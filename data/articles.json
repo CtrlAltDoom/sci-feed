@@ -63729,7 +63729,41 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-11-18",
-"fiche": null,
+"fiche": {
+"verdict": "Colite chronique guérie laisse neuroinflammation préfrontale persistante chez la souris; C1q corrélé à la fatigue chez patients IBD en rémission.",
+"type_etude": "expérimentale",
+"design": [
+"modèle souris",
+"colite chronique DSS",
+"transcriptomique"
+],
+"population": "Souris C57BL/6J (rcDSS) + patients IBD quiescent (exploratoire), effectifs non précisés",
+"intervention": "Induction colite chronique DSS (rcDSS) vs témoins sains; récupération 8 semaines; dosage sérique C1q patients",
+"resultats_cles": [
+"Activité locomotrice réduite chez souris rcDSS",
+"Module 123 gènes up-régulés (colon/plexus choroïde) avec C1q hub",
+"Neuroinflammation préfrontale persistante malgré récupération; corrélation C1q-fatigue chez patients IBD quiescent"
+],
+"conclusion": "La colite chronique asymptomatique entraîne une neuroinflammation durable dans le cortex préfrontal des souris, avec un rôle central potentiel du C1q, y compris chez des patients IBD en rémission.",
+"limites": [
+"Étude préclinique (souris), extrapolation humaine limitée",
+"Corrélation exploratoire chez patients sans relation causale, effectifs non précisés"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Mécanismes neuroinflammation fatigue IBD, axe intestin-cerveau",
+"mots_cles_fr": [
+"neuroinflammation",
+"colite chronique",
+"C1q",
+"fatigue"
+],
+"titre_court": "Neuroinflammation préfrontale post-colite chronique souris",
+"conclusion_simple": "Une colite chronique guérie laisse une neuroinflammation préfrontale persistante chez la souris, avec un rôle possible du C1q corrélé à la fatigue chez des patients IBD en rémission.",
+"modele": "nvidia/nemotron-3-ultra-550b-a55b:free",
+"date": "2026-11-28"
+},
 "revue_oa": "S102243518",
 "libre_verifie": "2026-11-20"
 },
@@ -65505,7 +65539,41 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-11-18",
-"fiche": null,
+"fiche": {
+"verdict": "Postbiotiques L. plantarum préviennent neuroinflammation induite par LPS chez le porc via modulation microbiote et inflammasome NLRP3, confirmé par FMT chez la souris.",
+"type_etude": "essai randomisé",
+"design": [
+"randomisé",
+"modèle porcin",
+"transplantation fécale souris"
+],
+"population": "60 porcs (4 groupes: contrôle, LPS, CFS, CFS+LPS) + souris receveuses FMT, effectifs par groupe non précisés",
+"intervention": "Postbiotiques L. plantarum (CFS 0,8%) 28 jours vs milieu MRS, puis challenge LPS Salmonella",
+"resultats_cles": [
+"CFS atténue lésions organiques, améliore jonctions serrées cérébrales, inverse profil cytokinique",
+"CFS inhibe activation inflammasome NLRP3 cérébral",
+"CFS module métabolisme tryptophane, enrichit Lactobacillus; FMT-CFS protège souris contre Salmonella"
+],
+"conclusion": "Les postbiotiques de Lactiplantibacillus plantarum atténuent la neuroinflammation induite par le LPS de Salmonella via la modulation de l'axe microbiote-intestin-cerveau, suggérant un potentiel comme supplément nutritionnel.",
+"limites": [
+"Modèles animaux uniquement (porc, souris), pas de données humaines",
+"Effectifs par groupe non précisés, aveugle non mentionné"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Postbiotiques, axe microbiote-intestin-cerveau, neuroinflammation",
+"mots_cles_fr": [
+"postbiotiques",
+"Lactiplantibacillus plantarum",
+"neuroinflammation",
+"axe microbiote-intestin-cerveau"
+],
+"titre_court": "Postbiotiques L. plantarum contre neuroinflammation LPS porc",
+"conclusion_simple": "Des postbiotiques de L. plantarum donnés avant un stress inflammatoire protègent le cerveau et modulent le microbiote chez le porc, avec confirmation par transplantation fécale chez la souris.",
+"modele": "nvidia/nemotron-3-ultra-550b-a55b:free",
+"date": "2026-11-28"
+},
 "revue_oa": "S2483688756",
 "libre_verifie": "2026-11-20"
 },
@@ -66584,7 +66652,41 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-11-18",
-"fiche": null,
+"fiche": {
+"verdict": "Vésicules extracellulaires de Lindera aggregata réduisent inflammation intestinale et troubles anxio-dépressifs chez la souris colitique via axe microbiote-cerveau et voie TLR4/p38 MAPK.",
+"type_etude": "expérimentale",
+"design": [
+"modèle souris",
+"colite DSS aiguë",
+"vésicules extracellulaires ora"
+],
+"population": "Souris modèle colite ulcéreuse aiguë (DSS) traitées par LALEVs ou LAREVs vs témoins, effectifs non précisés",
+"intervention": "Vésicules extracellulaires feuilles (LALEVs) et racines (LAREVs) Lindera aggregata par voie orale vs non traité",
+"resultats_cles": [
+"Restauration barrière intestinale, normalisation longueur colon, arrêt perte poids, réduction cytokines (TNF-α, IL-6, IL-1β)",
+"Amélioration activité spontanée, réduction anxiété, dépression, troubles cognitifs",
+"Suppression passage LPS/facteurs inflammatoires dans sang, inhibition activation microglies/astrocytes via TLR4/p38 MAPK, neuroprotection"
+],
+"conclusion": "Les vésicules extracellulaires de Lindera aggregata ciblent l'inflammation intestinale et soulagent les troubles psychiatriques associés à l'IBD via l'axe microbiote-intestin-cerveau, offrant une thérapie double cible potentielle.",
+"limites": [
+"Préprint non révisé par pairs, modèle souris aigu",
+"Effectifs non précisés, absence groupe contrôle positif, mécanisme partiel"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Vésicules extracellulaires, troubles psychiatriques IBD, axe intestin-cerveau",
+"mots_cles_fr": [
+"vésicules extracellulaires",
+"Lindera aggregata",
+"IBD",
+"troubles psychiatriques"
+],
+"titre_court": "Vésicules Lindera aggregata améliorent troubles psychiatriques IBD sou",
+"conclusion_simple": "Des vésicules extracellulaires de plante administrées par voie orale réduisent l'inflammation intestinale et les troubles anxio-dépressifs chez la souris colitique via l'axe microbiote-cerveau.",
+"modele": "nvidia/nemotron-3-ultra-550b-a55b:free",
+"date": "2026-11-28"
+},
 "revue_oa": "S4306525896"
 },
 {
