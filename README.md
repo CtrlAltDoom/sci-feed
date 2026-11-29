@@ -5,7 +5,7 @@ Agrégateur de publications scientifiques, gratuit et open source, avec une **fi
 - **Sources** : PubMed, Europe PMC (dont les preprints medRxiv, bioRxiv et PsyArXiv), OpenAlex, ClinicalTrials.gov, ainsi que tous les flux RSS de revues ou de blogs que vous ajoutez.
 - **Fonctionnement automatique** : chaque matin, GitHub collecte les nouveautés, rédige les fiches et publie votre page. Votre ordinateur n'a pas besoin d'être allumé.
 - **Lecture** : une page web pensée pour le téléphone, avec des filtres (thème, type d'étude, niveau de preuve), la gestion des lus, des favoris et des articles masqués, ainsi qu'un export Zotero.
-- **Flux RSS en sortie** : un flux global (`feed.xml`), un flux par thème et un par étiquette, utilisables dans Feedly, Inoreader, etc.
+- **Flux RSS en sortie** : un flux global (`feed.xml`), un flux par thème et un par mot-clé, utilisables dans Feedly, Inoreader, etc.
 - **Coût** : 0 €. Tout passe par des services gratuits.
 
 > ⚠️ Les fiches sont générées par IA à partir des seuls abstracts. Elles servent à trier, pas à remplacer la lecture de l'article.
@@ -47,7 +47,7 @@ Tout se règle dans **`config.yaml`**. Sur GitHub, ouvrez le fichier, cliquez su
   `[[A, B], [C, D]]` signifie : (A ou B) **et** (C ou D), recherché dans le titre et l'abstract.
 - **`designs_forts_seulement: true`** : ne garde que les essais randomisés, les méta-analyses et les revues systématiques. Utile pour les sujets très larges comme « anxiété ».
 - **`exclure`** : mots qui écartent un article s'ils figurent dans le titre (par exemple « in vitro »).
-- **Étiquettes** (`etiquettes`) : filtres de tri colorés, calculés sur les articles déjà collectés. Elles ne lancent aucune recherche et ne coûtent rien. Même syntaxe que les thèmes, avec en plus :
+- **Mots-clés** (`etiquettes`, appelés « Mots-clés » dans l'appli) : filtres de tri colorés, calculés sur les articles déjà collectés. Elles ne lancent aucune recherche et ne coûtent rien. Même syntaxe que les thèmes, avec en plus :
   - `"mot*"` : troncature (`alexithymi*` trouve alexithymia, alexithymic…) ;
   - `titre_seulement: true` : ne cherche que dans le titre (pour les mots présents dans presque tous les abstracts, comme anxiété) ;
   - `titre: [[...]]` : mots qui suffisent s'ils sont dans le titre ; `sauf: [...]` : mots qui annulent l'étiquette (voir l'exemple « Étude animale ») ;

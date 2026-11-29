@@ -73,6 +73,9 @@ h1 { font-size: 1.15rem; margin: 0; letter-spacing: -.01em; }
 .themes.gestion .chip.a-modifier::after { content: " ✎"; }
 .themes.gestion .chip.cachee { opacity: .5; text-decoration: line-through; border-style: dashed; }
 .themes.gestion .chip.cachee::after { content: " ↺"; }
+.section-puces { margin: 12px 0 6px; font-size: .85rem; font-weight: 700; }
+.section-puces:first-of-type { margin-top: 2px; }
+.section-puces small { font-weight: 400; color: var(--doux); }
 .aide-gestion { font-size: .78rem; color: var(--doux); margin: 0 0 8px; }
 
 /* couleurs par famille (puces, étiquettes des cartes, légende) */

@@ -589,7 +589,7 @@
       `${nbNouveaux} nouveau${nbNouveaux > 1 ? "x" : ""} depuis ta dernière visite`;
     if (!liste.length) {
       $("liste").innerHTML = `<p class="vide">${etat.vue === "nouveaux" ? "Rien de nouveau depuis ta dernière visite." : etat.vue === "favoris"
-        ? (DATA.articles.some((a) => etat.favoris[a.id]) ? "Aucun favori pour ces thèmes ou étiquettes." : "Pas encore de favori : touchez « ☆ Favori » sous un article.")
+        ? (DATA.articles.some((a) => etat.favoris[a.id]) ? "Aucun favori pour ces thèmes ou mots-clés." : "Pas encore de favori : touchez « ☆ Favori » sous un article.")
         : "Aucun article pour ces filtres."}</p>`;
       $("plus").hidden = true;
       return;
@@ -637,13 +637,16 @@
     const bascule = `<button class="bascule" id="chips-bascule" aria-expanded="${etat.chipsOuverts}"></button>`;
     let html;
     if (etat.chipsOuverts) {
-      const groupe = (titre, liste, fam, fin = "") => liste.length || fin ? `<div class="groupe"><span class="groupe-titre${fam != null ? " f-" + fam : ""}">${esc(titre)}</span>` +
+      const groupe = (titre, liste, fam, fin = "") => liste.length || fin ? `<div class="groupe">${titre ? `<span class="groupe-titre${fam != null ? " f-" + fam : ""}">${esc(titre)}</span>` : ""}` +
         liste.map((p) => p.html).join("") + fin + `</div>` : "";
+      // grand titre d'un bloc de puces, avec ce qu'il fait (les thèmes collectent, les mots-clés trient)
+      const section = (titre, aide, n) => n ? `<p class="section-puces">${esc(titre)} <small>· ${esc(aide)}</small></p>` : "";
       const ajout = mesSujets().length < MAX_SUJETS ? `<button class="bascule ajout" data-act="ajouter-sujet" type="button">＋ Ajouter un sujet</button>` : "";
       html = (gestion ? `<p class="aide-gestion">Touchez une puce pour la masquer ou la remettre, ou un de vos sujets pour le modifier ou le supprimer.</p>`
         : `<div class="groupe">${tous}</div>`) +
+        section("Thèmes de collecte", "cherchés chaque nuit", 1) + groupe("", themes) +
         groupe("Mes sujets", persos, "perso", ajout) +
-        groupe("Thèmes de collecte", themes) +
+        section("Mots-clés", "pour cibler parmi les articles déjà là", etiqs.length) +
         ORDRE_FAMILLES.map((f) => groupe(NOM_FAMILLE[f], etiqs.filter((p) => p.famille === f), f)).join("") +
         `<div class="groupe">${gestion ? "" : bascule}<button class="bascule" data-act="gerer" type="button" aria-pressed="${gestion}">` +
         `${gestion ? "✓ Terminé" : "✎ Modifier les sujets"}</button></div>`;
@@ -724,7 +727,7 @@
     const li = (href, nom) => `<li><a href="${esc(href)}">${esc(nom)}</a></li>`;
     $("liste-flux").innerHTML = (DATA.meta.podcast ? [li(DATA.meta.podcast, "🎧 Podcast : l'audio du jour (AntennaPod, Podcast Addict…)")] : [])
       .concat(DATA.meta.themes.map((t) => li(`feed-${t.id}.xml`, t.nom)))
-      .concat(DATA.meta.etiquettes.map((t) => li(`feed-etiquette-${t.id}.xml`, "Étiquette : " + t.nom))).join("");
+      .concat(DATA.meta.etiquettes.map((t) => li(`feed-etiquette-${t.id}.xml`, "Mot-clé : " + t.nom))).join("");
   }
 
   // ---------- audio du jour : les articles de la notification du matin, en quelques minutes ----------
@@ -757,7 +760,7 @@
         <span class="perso-nom" title="${esc(m.mots.join(", "))}">${esc(m.nom)} <small>${esc(m.mots.slice(0, 3).join(", "))}${m.mots.length > 3 ? "…" : ""}</small></span>
         <button class="lien" type="button" data-modifier="${esc(m.id)}">Modifier</button></div>`).join("") : "") +
       `<p class="perso-groupe">Thèmes de collecte</p>` + DATA.meta.themes.map((t) => ligne("t", t)).join("") +
-      `<p class="perso-groupe">Étiquettes</p>` + DATA.meta.etiquettes.map((t) => ligne("e", t)).join("");
+      `<p class="perso-groupe">Mots-clés</p>` + DATA.meta.etiquettes.map((t) => ligne("e", t)).join("");
     $("sujet-ajouter").hidden = ms.length >= MAX_SUJETS;
     majResumes();
   }
