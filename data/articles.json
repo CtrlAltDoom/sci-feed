@@ -105,7 +105,35 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-11-29",
-"fiche": null,
+"fiche": {
+"verdict": "Le stress prénatal modifierait le microbiote maternel et la programmation immunitaire du nourrisson.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"stress prénatal remodèle le microbiote maternel",
+"colonisation néonatale et immunité altérées",
+"risque accru de maladies inflammatoires et allergiques"
+],
+"conclusion": "Le stress prénatal agit comme régulateur intergénérationnel de la programmation immunitaire dépendante du microbiote.",
+"limites": [
+"pas de données primaires"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Pertinence clinique directe faible pour la pratique adulte.",
+"mots_cles_fr": [
+"stress prénatal",
+"microbiote",
+"programmation immunitaire"
+],
+"titre_court": "Stress prénatal, microbiote et santé infantile",
+"conclusion_simple": "Cette revue narrative ne fournit pas de recommandation clinique directe pour les troubles digestifs fonctionnels adultes.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-11-29"
+},
 "revue_oa": "",
 "libre_verifie": "2026-11-29"
 },
@@ -917,7 +945,39 @@
 "sii"
 ],
 "ajoute_le": "2026-11-29",
-"fiche": null,
+"fiche": {
+"verdict": "Le biofeedback ajouté au PEG n'améliore pas clairement le contrôle durable de la constipation.",
+"type_etude": "cohorte",
+"design": [
+"prospective",
+"non randomisé"
+],
+"population": "80 adultes, constipation fonctionnelle chronique",
+"intervention": "biofeedback + PEG 4000 vs PEG 4000 seul",
+"resultats_cles": [
+"différence CSS non significative à 12 mois (p = 0,425)",
+"BSFS différent à la semaine 4 (p = 0,029) mais observationnel",
+"aucune différence sur la qualité de vie (p = 0,164)"
+],
+"conclusion": "L'ajout de biofeedback au PEG 4000 n'apporte pas de supériorité claire sur le PEG seul.",
+"limites": [
+"perte de sujets à 12 mois",
+"non randomisé"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "faible",
+"pertinence": 3,
+"pertinence_raison": "Biofeedback comportemental pertinent pour les troubles digestifs fonctionnels.",
+"mots_cles_fr": [
+"constipation",
+"biofeedback",
+"PEG 4000"
+],
+"titre_court": "Biofeedback et PEG dans la constipation chronique",
+"conclusion_simple": "Le biofeedback ajouté au PEG n'a pas montré de supériorité claire et durable ; résultat à interpréter avec prudence.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-11-29"
+},
 "revue_oa": "S4377196282"
 },
 {
@@ -1194,7 +1254,37 @@
 "sii"
 ],
 "ajoute_le": "2026-11-29",
-"fiche": null,
+"fiche": {
+"verdict": "Propose une méthode de quantification du rééquilibrage des contrats de concession lors de la réforme fiscale brésilienne.",
+"type_etude": "autre",
+"design": [
+"proposition méthodologique"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Rééquilibrage fondé sur la charge fiscale réellement supportée, pas sur les taux nominaux.",
+"Distingue les effets sur recettes et sur coûts, dépenses et investissements.",
+"Préconise scénarios contrefactuels, matrices fiscales et critères de matérialité."
+],
+"conclusion": "Une méthodologie transparente, auditable et réplicable concilie précision, praticabilité et neutralité.",
+"limites": [
+"Article méthodologique, sans application empirique rapportée."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Sans lien avec la pratique clinique psychogastroentérologique.",
+"mots_cles_fr": [
+"réforme fiscale",
+"contrats de concession",
+"méthodologie"
+],
+"titre_court": "Rééquilibrage fiscal des concessions",
+"conclusion_simple": "Méthode proposée, non testée : utile en expertise fiscale, sans implication clinique.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-11-29"
+},
 "revue_oa": "S5407056551"
 },
 {
@@ -1288,7 +1378,39 @@
 "sii"
 ],
 "ajoute_le": "2026-11-29",
-"fiche": null,
+"fiche": {
+"verdict": "Propose treize exigences curriculaires pour enseigner la transition fiscale en sciences comptables.",
+"type_etude": "autre",
+"design": [
+"essai propositif",
+"analyse documentaire"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Matrice de 13 exigences curriculaires liées à une base normative et à un marco temporal.",
+"Les promotions 2025-2029 se forment pendant la coexistence des deux systèmes.",
+"Cas illustratif : les ementas suivent les anciens impôts et omettent IBS et CBS."
+],
+"conclusion": "Le curriculum doit traiter la transition comme contenu d’enseignement.",
+"limites": [
+"Ensaio propositif avec cas illustratif unique.",
+"Pas d’évaluation empirique des apprentissages."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ clinique et psychogastroentérologique.",
+"mots_cles_fr": [
+"curriculum",
+"comptabilité",
+"réforme fiscale"
+],
+"titre_court": "Enseigner la transition fiscale en comptabilité",
+"conclusion_simple": "Proposition curriculaire non évaluée : cadre pédagogique, pas preuve d’efficacité.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-11-29"
+},
 "revue_oa": "S4404661896"
 },
 {
@@ -1317,7 +1439,32 @@
 "sii"
 ],
 "ajoute_le": "2026-11-29",
-"fiche": null,
+"fiche": {
+"verdict": "Cette fiche technique décrit une cartouche optique sans prototype ni application clinique.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [],
+"conclusion": "Ce document présente une conception CAO de cartouche optique sans prototype fabriqué.",
+"limites": [
+"aucun prototype physique",
+"stade conceptuel uniquement"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Aucun lien avec la pratique clinique ou la santé digestive.",
+"mots_cles_fr": [
+"stockage de données",
+"cartouche optique",
+"CAO"
+],
+"titre_court": "Cartouche optique de stockage de données (conception)",
+"conclusion_simple": "Ce document technique n'a aucune implication pour la pratique clinique en psychogastroentérologie.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-11-29"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -2043,7 +2190,40 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-11-29",
-"fiche": null,
+"fiche": {
+"verdict": "Cartographie sept familles d’indicateurs de stress chez les volailles ; aucun indicateur unique n’est adéquat.",
+"type_etude": "revue systématique",
+"design": [
+"scoping review",
+"PRISMA-ScR"
+],
+"population": "2045 rapports inclus",
+"intervention": null,
+"resultats_cles": [
+"Sept familles d’indicateurs cartographiées : HPA, neurochimie, hématologie/immunité, autonomique/métabolique, croissance, comportement, capteurs.",
+"Glucocorticoïdes des plumes : mesure non invasive la plus validée, mais non validée comme stress chronique ou bien-être altéré.",
+"Capteurs comportementaux prometteurs mais validation précoce ; neurochimie surtout outil de recherche."
+],
+"conclusion": "Aucun indicateur unique ; proposent un cadre décisionnel et une checklist PSIR.",
+"limites": [
+"Revue de portée, sans évaluation quantitative de performance.",
+"Plusieurs biomarqueurs ne sont pas validés comme indicateurs de stress ou de bien-être."
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ clinique humain.",
+"mots_cles_fr": [
+"stress",
+"volaille",
+"indicateurs",
+"bien-être animal"
+],
+"titre_court": "Indicateurs de stress chez les volailles",
+"conclusion_simple": "Chez la volaille, aucun marqueur unique ; choisir selon stressor et délai, validation limitée.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-11-29"
+},
 "revue_oa": "S4210193948"
 },
 {
@@ -2841,7 +3021,41 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-11-29",
-"fiche": null,
+"fiche": {
+"verdict": "Chez des parents chinois, les programmes de mindfulness améliorent le bien-être et réduisent stress, anxiété et dépression.",
+"type_etude": "méta-analyse",
+"design": [
+"méta-analyse",
+"ECR",
+"PRISMA 2020"
+],
+"population": "17 rapports issus de 14 essais randomisés contrôlés",
+"intervention": "Programmes basés sur la mindfulness (MBP) chez des parents en sociétés chinoises",
+"resultats_cles": [
+"Amélioration du mindful parenting et du bien-être.",
+"Réduction du stress parental, de l’anxiété et de la dépression.",
+"Effets petits à moyens : Hedges’ g de 0,22 à 0,53."
+],
+"conclusion": "Preuves d’efficacité des MBP chez les parents chinois dans les populations incluses.",
+"limites": [
+"Analyses de sous-groupes sans différence significative.",
+"Hétérogénéité et qualité des ECR non détaillées dans l’abstract."
+],
+"niveau_preuve": 5,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Mindfulness parental, pas digestif ; intérêt indirect.",
+"mots_cles_fr": [
+"mindfulness",
+"parents",
+"anxiété",
+"dépression"
+],
+"titre_court": "Mindfulness pour parents chinois",
+"conclusion_simple": "Chez des parents chinois, le mindfulness améliore modérément stress et anxiété ; preuves limitées aux essais inclus.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-11-29"
+},
 "revue_oa": "S188440287"
 },
 {
@@ -4421,7 +4635,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-11-29",
-"fiche": null,
+"fiche": {
+"verdict": "Enquête en ligne : les personnes stomisées rapportent fuites, décrochages de poche et obstacles aux voyages.",
+"type_etude": "transversale",
+"design": [
+"transversale",
+"en ligne",
+"questionnaire non validé"
+],
+"population": "406 participants inclus sur 790 criblés (51 %)",
+"intervention": "Questionnaire Stoma Care and Management (SCMQ), 20 items non validé",
+"resultats_cles": [
+"Fuites, douleur ou saignement au nettoyage et décrochage de poche, surtout pendant le sommeil.",
+"Difficultés de voyage : toilettes adaptées, gestion des fournitures, méconnaissance du personnel aéroportuaire.",
+"Caractéristiques très importantes : sans fuite 89 %, sans odeur 82 %, nuits sans accident 80 %."
+],
+"conclusion": "Les produits actuels laissent des besoins persistants ; le SCMQ exploratoire non validé identifie des priorités d’amélioration.",
+"limites": [
+"Questionnaire non validé.",
+"Échantillon en ligne non représentatif ; résultats hypothèse-générants."
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Stomie et qualité de vie, proche de la psychogastroentérologie.",
+"mots_cles_fr": [
+"stomie",
+"qualité de vie",
+"enquête",
+"produits de soin"
+],
+"titre_court": "Expérience des produits de stomie",
+"conclusion_simple": "Enquête exploratoire non validée : fuites et décrochages fréquents, à confirmer avant généralisation.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-11-29"
+},
 "revue_oa": "S180811554",
 "libre_verifie": "2026-11-29"
 },
