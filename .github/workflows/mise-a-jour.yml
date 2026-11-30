@@ -1,0 +1,116 @@
+name: Mises à jour de SciFeed
+
+# Chaque lundi : s'il y a du nouveau dans le moteur partagé (CtrlAltDoom/scifeed), une demande de
+# fusion (« pull request ») est ouverte dans VOTRE dépôt, avec la liste des nouveautés. Rien ne
+# change tant que vous n'avez pas appuyé sur « Merge pull request » ; on peut aussi l'ignorer ou la
+# fermer. Vos fichiers personnels ne sont jamais touchés : config.yaml (vos thèmes et réglages) et
+# data/ (votre base d'articles).
+#
+# Une fois, dans Settings › Actions › General : cocher « Allow GitHub Actions to create and approve
+# pull requests ». Facultatif : un secret MAJ_TOKEN (clé « fine-grained » limitée à ce dépôt, droits
+# Contents, Pull requests et Workflows en écriture) permet de mettre à jour aussi les fichiers de
+# .github/workflows/ ; sans lui, ils sont signalés dans la demande, à recopier à la main.
+
+on:
+  schedule:
+    - cron: "41 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: mise-a-jour
+  cancel-in-progress: false
+
+env:
+  MOTEUR: https://github.com/CtrlAltDoom/scifeed.git
+
+jobs:
+  proposer:
+    if: github.repository != 'CtrlAltDoom/scifeed'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.MAJ_TOKEN || github.token }}
+
+      - name: Chercher les nouveautés du moteur
+        id: maj
+        env:
+          AVEC_WORKFLOWS: ${{ secrets.MAJ_TOKEN != '' }}
+        run: |
+          set -eu
+          git fetch -q "$MOTEUR" main
+          nouveau=$(git rev-parse FETCH_HEAD)
+          base=$(cat .scifeed-version 2>/dev/null || true)
+          if [ -z "$base" ]; then
+            # copie faite depuis le modèle : la version du moteur dont l'arbre est celui du 1er commit
+            racine=$(git rev-list --max-parents=0 HEAD | tail -1)
+            arbre=$(git rev-parse "$racine^{tree}")
+            base=$(git log FETCH_HEAD --format='%H %T' | awk -v t="$arbre" '$2==t {print $1; exit}')
+          fi
+          if [ -z "$base" ]; then
+            echo "::error::Version de départ inconnue : écrivez dans .scifeed-version l'identifiant du commit du moteur dont vous êtes parti."
+            exit 1
+          fi
+          if [ "$base" = "$nouveau" ]; then echo "À jour."; echo "rien=oui" >> "$GITHUB_OUTPUT"; exit 0; fi
+          exclus=(':(exclude)config.yaml' ':(exclude)data/**' ':(exclude).scifeed-version')
+          [ "$AVEC_WORKFLOWS" = "true" ] || exclus+=(':(exclude).github/workflows/**')
+          git diff --binary "$base" "$nouveau" -- . "${exclus[@]}" > "$RUNNER_TEMP/maj.patch"
+          git config user.name "veille-bot"
+          git config user.email "veille-bot@users.noreply.github.com"
+          git switch -q -C mises-a-jour
+          conflits=""
+          if [ -s "$RUNNER_TEMP/maj.patch" ]; then
+            git apply --3way --index "$RUNNER_TEMP/maj.patch" 2> "$RUNNER_TEMP/apply.log" || conflits=oui
+            # fichiers en conflit : on garde quand même l'état avec les marques <<<<<<< pour les montrer
+            git add -A -- . ':(exclude)config.yaml' ':(exclude)data/**'
+          fi
+          echo "$nouveau" > .scifeed-version
+          git add .scifeed-version
+          git commit -q -m "Mise à jour depuis le moteur SciFeed (${nouveau:0:7})"
+          {
+            echo "Nouveautés du moteur SciFeed depuis votre dernière mise à jour :"
+            echo
+            git log --reverse --format='- %s (%cs)' "$base..$nouveau"
+            echo
+            echo "Vos fichiers personnels ne sont pas touchés : \`config.yaml\` et \`data/\`."
+            if git diff --quiet "$base" "$nouveau" -- modele/config.yaml; then :; else
+              echo
+              echo "ℹ️ De nouveaux réglages sont apparus dans \`modele/config.yaml\` : sans rien faire, les valeurs par défaut s'appliquent ; pour les changer, recopiez-les dans votre \`config.yaml\`."
+            fi
+            wf=$(git diff --name-only "$base" "$nouveau" -- .github/workflows/)
+            if [ -n "$wf" ] && [ "$AVEC_WORKFLOWS" != "true" ]; then
+              echo
+              echo "⚠️ Fichiers de tâches GitHub modifiés dans le moteur, non repris automatiquement (il faudrait le secret MAJ_TOKEN) :"
+              echo "$wf" | sed 's/^/- /'
+            fi
+            if [ -n "$conflits" ]; then
+              echo
+              echo "⚠️ Certains fichiers modifiés chez vous ET dans le moteur sont en conflit (marques <<<<<<<). Ne fusionnez pas avant de les avoir corrigés, ou demandez de l'aide."
+            fi
+            echo
+            echo "Appuyez sur « Merge pull request » pour appliquer, ou fermez cette demande pour ignorer cette version."
+          } > "$RUNNER_TEMP/corps.md"
+          echo "titre=Mise à jour de SciFeed ($(git log -1 --format=%cs "$nouveau"))" >> "$GITHUB_OUTPUT"
+
+      - name: Proposer la mise à jour
+        if: steps.maj.outputs.rien != 'oui'
+        env:
+          GH_TOKEN: ${{ secrets.MAJ_TOKEN || github.token }}
+          TITRE: ${{ steps.maj.outputs.titre }}
+        run: |
+          set -eu
+          git push -q -f origin mises-a-jour
+          existante=$(gh api "repos/$GITHUB_REPOSITORY/pulls?head=${GITHUB_REPOSITORY_OWNER}:mises-a-jour&state=open" --jq '.[0].number // empty')
+          if [ -n "$existante" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/pulls/$existante" -f title="$TITRE" -F body=@"$RUNNER_TEMP/corps.md" > /dev/null
+            echo "Demande de fusion n°$existante mise à jour."
+          elif ! gh api "repos/$GITHUB_REPOSITORY/pulls" -f head=mises-a-jour -f base=main -f title="$TITRE" -F body=@"$RUNNER_TEMP/corps.md" --jq .html_url; then
+            echo "::error::GitHub refuse d'ouvrir la demande de fusion : cochez « Allow GitHub Actions to create and approve pull requests » dans Settings › Actions › General, puis relancez."
+            exit 1
+          fi
