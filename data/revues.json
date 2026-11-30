@@ -9986,5 +9986,192 @@
 "domaine": "Organizational Behavior and Human Resource Management",
 "articles_par_an": 12,
 "maj": "2026-11-29"
+},
+"S75411654": {
+"nom": "Key engineering materials",
+"type": "book series",
+"doaj": false,
+"citations_2ans": 0.71,
+"h_index": 75,
+"editeur": "Trans Tech Publications",
+"domaine": "Ceramics and Composites",
+"articles_par_an": 752,
+"maj": "2026-11-30"
+},
+"S2764566388": {
+"nom": "International Journal for Research in Applied Science and Engineering Technology",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.63,
+"h_index": 49,
+"editeur": "International Journal for Research in Applied Science and Engineering Technology (IJRASET)",
+"domaine": "Electrical and Electronic Engineering",
+"articles_par_an": 5824,
+"maj": "2026-11-30"
+},
+"S568598": {
+"nom": "Archives of Gynecology and Obstetrics",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 3.23,
+"h_index": 134,
+"editeur": "Springer Science+Business Media",
+"domaine": "Gynécologie",
+"articles_par_an": 564,
+"maj": "2026-11-30"
+},
+"S4377196123": {
+"nom": "Scientific periodicals of Ukraine",
+"type": "repository",
+"doaj": false,
+"citations_2ans": 0.09,
+"h_index": 13,
+"editeur": "",
+"domaine": "Literature and Literary Theory",
+"articles_par_an": 1773,
+"maj": "2026-11-30"
+},
+"S2755911950": {
+"nom": "Bioinformation",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 1.85,
+"h_index": 62,
+"editeur": "Biomedical Informatics",
+"domaine": "Drug Discovery",
+"articles_par_an": 1651,
+"maj": "2026-11-30"
+},
+"S2752766040": {
+"nom": "Voprosy Onkologii",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.18,
+"h_index": 16,
+"editeur": "Izdatelstvo Meditsina",
+"domaine": "Cancer Research",
+"articles_par_an": 640,
+"maj": "2026-11-30"
+},
+"S49393431": {
+"nom": "Journal of Wood Science",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 3.14,
+"h_index": 99,
+"editeur": "Springer Science+Business Media",
+"domaine": "Building and Construction",
+"articles_par_an": 75,
+"maj": "2026-11-30"
+},
+"S124362806": {
+"nom": "Psychology of Music",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 3.02,
+"h_index": 148,
+"editeur": "SAGE Publishing",
+"domaine": "Neurosciences cognitives",
+"articles_par_an": 70,
+"maj": "2026-11-30"
+},
+"S4210206143": {
+"nom": "Kidney Medicine",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 4.04,
+"h_index": 51,
+"editeur": "Elsevier BV",
+"domaine": "Nephrology",
+"articles_par_an": 375,
+"maj": "2026-11-30"
+},
+"S2898405426": {
+"nom": "Physics and Imaging in Radiation Oncology",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 3.62,
+"h_index": 44,
+"editeur": "Elsevier BV",
+"domaine": "Radiation",
+"articles_par_an": 235,
+"maj": "2026-11-30"
+},
+"S4387278393": {
+"nom": "Middle European Scientific Bulletin",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.67,
+"h_index": 31,
+"editeur": "",
+"domaine": "Language and Linguistics",
+"articles_par_an": 321,
+"maj": "2026-11-30"
+},
+"S135453612": {
+"nom": "International Journal of Clinical and Health Psychology",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 6.05,
+"h_index": 91,
+"editeur": "Elsevier BV",
+"domaine": "Psychologie cognitive",
+"articles_par_an": 124,
+"maj": "2026-11-30"
+},
+"S2764423505": {
+"nom": "Functional Foods in Health and Disease",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 3.12,
+"h_index": 41,
+"editeur": "Food Science Publisher",
+"domaine": "Biochemistry (medical)",
+"articles_par_an": 70,
+"maj": "2026-11-30"
+},
+"S2478262152": {
+"nom": "Nutrition and Diabetes",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 7.62,
+"h_index": 85,
+"editeur": "Springer Nature",
+"domaine": "Endocrinologie",
+"articles_par_an": 98,
+"maj": "2026-11-30"
+},
+"S3951382": {
+"nom": "Obstetrics and Gynecology International",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 2.97,
+"h_index": 70,
+"editeur": "Hindawi Publishing Corporation",
+"domaine": "Gynécologie",
+"articles_par_an": 58,
+"maj": "2026-11-30"
+},
+"S2765027927": {
+"nom": "Therapeutic Advances in Psychopharmacology",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 6.94,
+"h_index": 67,
+"editeur": "SAGE Publishing",
+"domaine": "Psychiatrie",
+"articles_par_an": 73,
+"maj": "2026-11-30"
+},
+"S7407064952": {
+"nom": "SRJ International Journal of Scientific Research",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0,
+"h_index": 0,
+"editeur": "",
+"domaine": "Médecines complémentaires",
+"articles_par_an": 28,
+"maj": "2026-11-30"
 }
 }
