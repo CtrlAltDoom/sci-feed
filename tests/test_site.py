@@ -299,6 +299,35 @@ class TestSite(unittest.TestCase):
         lien = p.locator(".carte", has_text="Alexithymia").locator("a", has_text="Chercher une version")
         self.assertIn("scholar.google.com/scholar?q=Alexithymia%20and%20interoception", lien.get_attribute("href"))
 
+    def test_partager_et_demander_a_l_ia(self):
+        p = self.page
+        # partage espionné (navigator.share) ; presse-papiers et ouverture de Gemini interceptés
+        p.evaluate("""() => { window.__partage = null; window.__copie = null; window.__ouvert = null;
+            navigator.share = (d) => { window.__partage = d; return Promise.resolve(); };
+            navigator.clipboard.writeText = (t) => { window.__copie = t; return Promise.resolve(); };
+            window.open = (u) => { window.__ouvert = u; return null; }; }""")
+        carte = self.deplier(p.locator(".carte", has_text="Gut-directed"))
+        carte.locator('button[data-act="partager"]').click()
+        p.wait_for_function("window.__partage !== null")
+        d = p.evaluate("window.__partage")
+        self.assertEqual(d["title"], "Gut-directed hypnotherapy in IBS: a randomized trial")
+        for morceau in ("Martin A, Durand B · Revue fictive", "Résumé IA : L'hypnose digestive", "• 52 % vs 27 %",
+                        "https://exemple.org/1"):
+            self.assertIn(morceau, d["text"])
+        self.assertNotIn("zygomorphique", d["text"])                 # pas d'abstract dans le partage
+        carte.locator('button[data-act="ia"]').click()
+        p.wait_for_function("window.__ouvert !== null")
+        self.assertEqual(p.evaluate("window.__ouvert"), "https://gemini.google.com/app")
+        q = p.evaluate("window.__copie")
+        self.assertIn("de façon critique", q)
+        self.assertIn("zygomorphique", q)                            # l'abstract est joint à la question
+        self.assertIn("Question copiée", p.text_content("#annonce"))
+        # sans feuille de partage (ordinateur) : le texte est copié
+        p.evaluate("() => { navigator.share = undefined; window.__copie = null; }")
+        carte.locator('button[data-act="partager"]').click()
+        p.wait_for_function("window.__copie !== null")
+        self.assertIn("Article copié", p.text_content("#annonce"))
+
     def test_fond_ecran(self):
         """Photo choisie dans Personnaliser : gardée sur l'appareil, thème sombre forcé, cartes lisibles."""
         p = self.page
