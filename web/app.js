@@ -489,6 +489,82 @@
              enCours: (id) => st.id === id && st.etat !== "arret" };
   })();
 
+  // ---------- partager / demander à l'IA ----------
+  // Partager : feuille de partage du téléphone (message, mail, appli IA…), sinon texte copié.
+  // Demander à l'IA : Gemini ne sait pas recevoir une question par son adresse, donc la question
+  // (article + abstract + consigne de relecture) est copiée, puis Gemini s'ouvre : il reste à coller.
+  const IA_URL = "https://gemini.google.com/app";
+  const lienArticle = (a) => a.doi ? "https://doi.org/" + a.doi : a.url || "";
+  function reference(a) {
+    const aut = a.auteurs || [];
+    return [aut.length ? aut.slice(0, 3).join(", ") + (aut.length > 3 ? " et al." : "") : "", a.revue,
+      (a.date || "").slice(0, 4), a.doi && "DOI " + a.doi, a.pmid && "PMID " + a.pmid, a.nct].filter(Boolean).join(" · ");
+  }
+  function texteAPartager(a, avecAbstract) {
+    const f = a.fiche, l = [a.titre, reference(a)];
+    if (a.retracte) l.push("⚠ Article rétracté");
+    if (a.preprint) l.push("Preprint (pas encore relu par les pairs)");
+    if (f) {
+      const quoi = [f.type_etude && f.type_etude !== "autre" ? f.type_etude : "", renseigne(f.population)].filter(Boolean).join(", ");
+      l.push("");
+      if (f.verdict) l.push("Résumé IA : " + f.verdict);
+      if (quoi) l.push("Étude : " + quoi);
+      (f.resultats_cles || []).forEach((x) => l.push("• " + x));
+    }
+    if (avecAbstract && a.resume) l.push("", "Abstract original :", a.resume);
+    const lien = lienArticle(a);
+    if (lien) l.push("", lien);
+    return l.join("\n");
+  }
+  function questionIA(a) {
+    const profil = ((etat.reglages || {}).profil || "").trim();
+    return "Aide-moi à lire cet article scientifique de façon critique, en français et sans jargon inutile :\n" +
+      "1. la question posée et la méthode (type d'étude, population, comparateur) ;\n" +
+      "2. les résultats principaux, avec la taille des effets si elle est connue ;\n" +
+      "3. les biais et limites, et la solidité des conclusions ;\n" +
+      "4. ce que cela change (ou non) en pratique clinique.\n" +
+      "Si tu peux ouvrir le lien, appuie-toi sur l'article complet, sinon dis-le. Ensuite je te poserai mes questions.\n" +
+      (profil ? "Pour situer mes besoins : " + profil + "\n" : "") + "\n" + texteAPartager(a, true);
+  }
+  let annonceMinuterie = 0;
+  function annoncer(msg) {
+    let el = $("annonce");
+    if (!el) { el = document.createElement("div"); el.id = "annonce"; el.setAttribute("role", "status"); document.body.appendChild(el); }
+    el.textContent = msg; el.classList.add("visible");
+    clearTimeout(annonceMinuterie);
+    annonceMinuterie = setTimeout(() => el.classList.remove("visible"), 6000);
+  }
+  async function copier(texte) {
+    try { await navigator.clipboard.writeText(texte); return true; } catch (e) { /* navigateur ancien ou refus */ }
+    const zone = document.createElement("textarea");
+    zone.value = texte; zone.setAttribute("readonly", ""); zone.style.cssText = "position:fixed;opacity:0;top:0";
+    document.body.appendChild(zone); zone.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    zone.remove();
+    return ok;
+  }
+  // l'abstract n'est peut-être pas encore chargé : on l'attend un instant (sans bloquer si pas de réseau)
+  const avecDetails = (a) => sansDetails(a)
+    ? Promise.race([chargerDetails([a]).catch(() => { }), new Promise((r) => setTimeout(r, 1500))]) : Promise.resolve();
+  async function partager(a) {
+    await avecDetails(a);
+    const texte = texteAPartager(a, false);
+    if (navigator.share) {
+      try { await navigator.share({ title: a.titre, text: texte }); return; }
+      catch (e) { if (e && e.name === "AbortError") return; }   // fermé par l'utilisateur
+    }
+    annoncer(await copier(texte) ? "Article copié : colle-le dans un message, un mail ou une appli IA."
+      : "Copie impossible sur ce navigateur.");
+  }
+  async function demanderIA(a) {
+    await avecDetails(a);
+    const ok = await copier(questionIA(a));
+    window.open(IA_URL, "_blank", "noopener");
+    annoncer(ok ? "Question copiée ✓ Dans Gemini, appuie longuement dans la zone de saisie puis « Coller »."
+      : "Copie impossible : utilise plutôt « Partager » puis choisis Gemini.");
+  }
+
   // ---------- rendu ----------
   // cartes repliées par défaut (méta + titre + preuve / pertinence) ; toucher le titre déplie la fiche IA.
   // Les cartes dépliées le restent pendant la visite, même quand la liste est redessinée.
@@ -549,6 +625,8 @@
         <button data-act="fav" class="${fav ? "actif" : ""}">${fav ? "★ Favori" : "☆ Favori"}</button>
         <button data-act="lu">${lu ? "↺ Non lu" : "✓ Lu"}</button>
         ${ecoute.possible(a) ? `<button data-act="ecouter" class="${ecoute.enCours(a.id) ? "actif" : ""}" title="${a.audio ? "Écouter la fiche (continue écran éteint)" : "Lire la fiche à voix haute"}">${ecoute.libelle(a.id)}</button><button data-act="stop" title="Arrêter la lecture"${ecoute.enCours(a.id) ? "" : " hidden"}>■ Stop</button>` : ""}
+        <button data-act="partager" title="Envoyer l'article (message, mail, appli IA…)">📤 Partager</button>
+        <button data-act="ia" title="Copier une question sur cet article et ouvrir Gemini">✨ Demander à l'IA</button>
         <button data-act="masquer">${masque ? "Réafficher" : "Pas intéressé"}</button>
         ${a.url_libre ? `<a href="${esc(a.url_libre)}" target="_blank" rel="noopener">Texte libre ↗</a>` : ""}
         ${!a.url_libre && !a.essai_registre ? `<a href="https://scholar.google.com/scholar?q=${encodeURIComponent(a.titre)}" target="_blank" rel="noopener" title="Google Scholar trouve souvent une version déposée par les auteurs">Chercher une version ↗</a>` : ""}
@@ -1175,6 +1253,10 @@
       }
       if (b.dataset.act === "ecouter") { const a = PAR_ID.get(id); if (a) ecoute.basculer(a); return; }
       if (b.dataset.act === "stop") { ecoute.arreter(); return; }
+      if (b.dataset.act === "partager" || b.dataset.act === "ia") {
+        const a = PAR_ID.get(id); if (a) (b.dataset.act === "ia" ? demanderIA : partager)(a);
+        return;
+      }
       const bascule = (cat) => poser(cat, id, etat[cat][id] ? 0 : 1);
       if (b.dataset.act === "fav") bascule("favoris");
       if (b.dataset.act === "lu") bascule("lus");
