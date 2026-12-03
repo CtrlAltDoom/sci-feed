@@ -837,7 +837,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-02",
-"fiche": null,
+"fiche": {
+"verdict": "L'anxiété et la dépression sont fréquentes dans la MICI, avec des prévalences variant selon l'âge et la région.",
+"type_etude": "transversale",
+"design": [
+"analyse secondaire",
+"multinationale",
+"données réelles"
+],
+"population": "Patients MICI (Crohn et RCH) via 15 bases de données (7 pays)",
+"intervention": null,
+"resultats_cles": [
+"Prévalence anxiété : 8,0% à 45,9% ; dépression : 7,9% à 47,9%",
+"Anxiété prédominante durant l'enfance ; dépression plus fréquente à l'âge adulte",
+"Variations significatives selon le pays et le type de base de données"
+],
+"conclusion": "L'anxiété et la dépression sont des comorbidités majeures de la MICI, avec des profils évoluant selon l'âge.",
+"limites": [
+"Hétérogénéité des bases de données",
+"Prédominance de données US"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 5,
+"pertinence_raison": "Cœur de cible : comorbidités psy dans les troubles digestifs inflammatoires.",
+"mots_cles_fr": [
+"MICI",
+"anxiété",
+"dépression",
+"épidémiologie"
+],
+"titre_court": "Anxiété et dépression dans la MICI",
+"conclusion_simple": "La charge mentale est lourde et persistante dans la MICI, nécessitant une vigilance accrue selon l'âge du patient.",
+"modele": "google/gemma-4-31b-it:free",
+"date": "2026-12-03"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-02"
 },
@@ -1232,7 +1266,39 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-02",
-"fiche": null,
+"fiche": {
+"verdict": "Les symptômes dépressifs et l'usage exclusif du mobile sont des prédicteurs d'une moindre réponse à la TCC anxiété enfant.",
+"type_etude": "essai randomisé",
+"design": [
+"analyse secondaire",
+"guidée en ligne"
+],
+"population": "185 enfants (5-12 ans) avec troubles anxieux",
+"intervention": "Programme OSI (TCC en ligne guidée par parents + support thérapeute)",
+"resultats_cles": [
+"Symptômes dépressifs élevés : prédisent moins d'amélioration (β = .18, p < .05)",
+"Usage exclusif smartphone par parents : prédit moins d'amélioration (β = .18, p < .05)",
+"Faible complétion (< 7 modules) : prédit moins d'amélioration (β = -.15, p < .05)"
+],
+"conclusion": "L'efficacité de l'intervention OSI dépend de la sévérité des symptômes initiaux, du support technique et de l'observance parentale.",
+"limites": [
+"Analyse secondaire"
+],
+"niveau_preuve": 4,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Intérêt pour la TCC et l'anxiété, bien que population pédiatrique.",
+"mots_cles_fr": [
+"TCC",
+"anxiété enfant",
+"santé numérique",
+"facteurs prédictifs"
+],
+"titre_court": "Prédicteurs de réponse TCC anxiété enfant",
+"conclusion_simple": "L'efficacité d'une TCC en ligne pour enfants est réduite en cas de comorbidité dépressive ou d'accès limité via smartphone.",
+"modele": "google/gemma-4-31b-it:free",
+"date": "2026-12-03"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-02"
 },
@@ -2138,7 +2204,36 @@
 "sii"
 ],
 "ajoute_le": "2026-12-02",
-"fiche": null,
+"fiche": {
+"verdict": "Les populations d'algues rouges dérivantes présentent une clonalité accrue et une différenciation génétique par rapport aux formes fixées.",
+"type_etude": "expérimentale",
+"design": [
+"génomique",
+"comparative"
+],
+"population": "Algues Furcellaria lumbricalis (Suède)",
+"intervention": null,
+"resultats_cles": [
+"Populations dérivantes : moins de lignées génétiques et richesse génotypique moindre",
+"Absence d'isolement par la distance pour les formes dérivantes",
+"Différenciation génétique site-spécifique"
+],
+"conclusion": "Les tapis d'algues dérivantes sont auto-entretenus par propagation clonale et constituent des écotypes distincts.",
+"limites": [],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Sujet botanique/génomique sans aucun lien avec la psychogastroentérologie.",
+"mots_cles_fr": [
+"génomique",
+"algues rouges",
+"clonalité"
+],
+"titre_court": "Génomique de l'algue F. lumbricalis",
+"conclusion_simple": "L'étude montre que certaines algues rouges se propagent clonalement en dérivant, formant des écosystèmes propres.",
+"modele": "google/gemma-4-31b-it:free",
+"date": "2026-12-03"
+},
 "revue_oa": "S7407052728"
 },
 {
@@ -2640,7 +2735,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-02",
-"fiche": null,
+"fiche": {
+"verdict": "Les applications médicales des cannabinoïdes sont validées pour des indications ciblées mais restent insuffisantes ou hétérogènes en psychiatrie et gastroentérologie.",
+"type_etude": "revue narrative",
+"design": [
+"revue critique",
+"cadre produit-indication-résul"
+],
+"population": "Patients souffrant de pathologies neurologiques, oncologiques, douloureuses ou psychiatriques",
+"intervention": "Cannabinoïdes et cannabis médical vs comparateurs",
+"resultats_cles": [
+"Preuves solides pour le cannabidiol dans certaines épilepsies réfractaires.",
+"Résultats hétérogènes, préliminaires ou insuffisants pour l'anxiété, l'insomnie et les MII (maladies inflammatoires chroniques intestinales)."
+],
+"conclusion": "Les cannabinoïdes ont des applications limitées et validées ; les allégations généralistes manquent de preuves.",
+"limites": [
+"Revue narrative sujette au biais de sélection",
+"Hétérogénéité des formulations"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Aborde le cannabis dans les troubles fonctionnels intestinaux et l'anxiété.",
+"mots_cles_fr": [
+"cannabinoïdes",
+"cannabidiol",
+"anxiété",
+"MII"
+],
+"titre_court": "Applications médicales des cannabinoïdes",
+"conclusion_simple": "Pas de preuve robuste pour l'usage systématique du cannabis dans l'anxiété ou les troubles digestifs fonctionnels.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S2764761641"
 },
 {
@@ -2680,7 +2807,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-02",
-"fiche": null,
+"fiche": {
+"verdict": "Protocole d'étude visant à évaluer l'impact de l'hémodialyse sur les symptômes urémiques et la qualité de vie.",
+"type_etude": "protocole",
+"design": [
+"cohorte prospective",
+"multicentrique"
+],
+"population": "178 adultes avec insuffisance rénale terminale (eGFR < 15)",
+"intervention": "Initiation de l'hémodialyse",
+"resultats_cles": [
+"Prévalence baseline : syndrome jambes sans repos (21,9%), anxiété (16,0%), dépression (16,3%)",
+"Charge symptomatique globale faible au début de l'étude"
+],
+"conclusion": "L'étude RESET DIALYSIS permettra de préciser dans quelle mesure la dialyse améliore des symptômes spécifiques liés à l'urémie.",
+"limites": [
+"Exclusion dialyse péritonéale/domicile",
+"Faible prévalence symptomatique initiale"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Mentionne anxiété/dépression/GI, mais contexte urologique/néphrologique.",
+"mots_cles_fr": [
+"hémodialyse",
+"symptômes urémiques",
+"qualité de vie",
+"insuffisance rénale"
+],
+"titre_court": "Impact dialyse sur symptômes urémiques",
+"conclusion_simple": "Cette étude future cherchera à savoir si la dialyse réduit réellement l'anxiété et les troubles digestifs liés à l'urémie.",
+"modele": "google/gemma-4-31b-it:free",
+"date": "2026-12-03"
+},
 "revue_oa": "S2764509245"
 },
 {
@@ -2712,7 +2871,40 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-02",
-"fiche": null,
+"fiche": {
+"verdict": "Étude rétrospective sur 187 enfants montrant des résultats fonctionnels anorectaux favorables à 36 mois post-opératoires, supérieurs après 5 ans.",
+"type_etude": "cohorte",
+"design": [
+"rétrospective",
+"monocentrique"
+],
+"population": "187 patients pédiatriques, âge médian 5 ans",
+"intervention": "Reconstruction pour malformations anorectales",
+"resultats_cles": [
+"Score fonctionnel intestinal médian de 18",
+"63,1 % de continence obtenue",
+"18,7 % de constipation persistante"
+],
+"conclusion": "Les résultats fonctionnels post-opératoires à 36 mois étaient plus favorables chez les enfants de plus de 5 ans.",
+"limites": [
+"Rétrospectif",
+"Monocentrique"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ de la psychogastroentérologie fonctionnelle adulte/pédiatrique.",
+"mots_cles_fr": [
+"malformation anorectale",
+"pédiatrie",
+"continence",
+"fonction intestinale"
+],
+"titre_court": "Devenir fonctionnel après chirurgie anorectale pédiatrique",
+"conclusion_simple": "La continence et la fonction intestinale après chirurgie pour malformation anorectale s'avèrent satisfaisantes chez la majorité des enfants suivis.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S4210179913"
 },
 {
@@ -2742,7 +2934,37 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-02",
-"fiche": null,
+"fiche": {
+"verdict": "Revue qualitative soulignant le rôle clé du pharmacien dans la prévention des risques liés aux compléments alimentaires.",
+"type_etude": "revue narrative",
+"design": [
+"revue intégrative"
+],
+"population": "littérature scientifique",
+"intervention": "Rôle d'orientation et prévention des pharmaciens",
+"resultats_cles": [
+"Risques de troubles gastro-intestinaux et hépatiques",
+"Importance du conseil officinal pour l'usage rationnel"
+],
+"conclusion": "Le pharmacien joue un rôle fondamental pour promouvoir l'usage sûr des compléments alimentaires et prévenir les complications.",
+"limites": [
+"Approche qualitative sans méta-analyse quantitative"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Pas d'implication directe pour la pratique psychothérapeutique en gastroentérologie.",
+"mots_cles_fr": [
+"compléments alimentaires",
+"pharmacien",
+"sécurité",
+"troubles gastro-intestinaux"
+],
+"titre_court": "Rôle du pharmacien face aux compléments alimentaires",
+"conclusion_simple": "L'encadrement pharmaceutique des compléments alimentaires prévient les effets indésirables gastro-intestinaux et hépatiques.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S4404677285"
 },
 {
@@ -2779,7 +3001,37 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-02",
-"fiche": null,
+"fiche": {
+"verdict": "Le défi oral positif peut guider l'immunothérapie orale, mais les preuves sont hétérogènes hors cacahuète.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Preuves les plus solides pour l'OIT de l'arachide",
+"Œuf, lait de vache et noix : preuves hétérogènes et de moindre certitude",
+"Risques : symptômes digestifs, anaphylaxie, œsophagite éosinophile"
+],
+"conclusion": "Le défi oral positif doit être considéré comme un point de décision thérapeutique, et pas seulement comme un point de terminaison diagnostique.",
+"limites": [
+"revue narrative basée sur la littérature et l'expérience locale",
+"preuves hétérogènes pour les aliments autres que l'arachide"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Peu pertinente : allergie alimentaire pédiatrique, non psychogastroentérologie.",
+"mots_cles_fr": [
+"allergie alimentaire",
+"immunothérapie orale",
+"enfants",
+"défi oral"
+],
+"titre_court": "Défi oral positif et immunothérapie chez l'enfant",
+"conclusion_simple": "Le défi oral positif peut guider l'immunothérapie orale, mais les preuves sont hétérogènes hors cacahuète et les risques à peser.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-03"
+},
 "revue_oa": "S2764413502"
 },
 {
@@ -3572,7 +3824,33 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-02",
-"fiche": null,
+"fiche": {
+"verdict": "Dataset de 89 patients anxieux ou TOC décrivant les variables pré/post exposition, sans résultats.",
+"type_etude": "autre",
+"design": [],
+"population": "89 patients avec troubles anxieux ou TOC, centre spécialisé néerlandais",
+"intervention": "traitement d'exposition intensif, pas de comparateur décrit",
+"resultats_cles": [],
+"conclusion": null,
+"limites": [
+"dataset uniquement, pas de résultats rapportés",
+"pas de groupe contrôle décrit"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Exposition, TOC, anxiété, modes schématiques : très pertinent pour TCC.",
+"mots_cles_fr": [
+"anxiété",
+"TOC",
+"exposition",
+"modes schématiques"
+],
+"titre_court": "Modes schématiques, exposition, anxiété et TOC",
+"conclusion_simple": "Ce dataset décrit des variables pré/post exposition chez des patients anxieux ou TOC, sans résultats encore publiés.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-03"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -3692,7 +3970,40 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-02",
-"fiche": null,
+"fiche": {
+"verdict": "Étude de cohorte (n=886) montrant des associations modestes entre microbiote intestinal et symptômes socio-émotionnels et comportementaux infantiles.",
+"type_etude": "cohorte",
+"design": [
+"longitudinale",
+"transversale",
+"multicentrique"
+],
+"population": "886 enfants de 2 à 9 ans (FinnBrain Birth Cohort)",
+"intervention": "Séquençage métagénomique fécal et échelles comportementales",
+"resultats_cles": [
+"Hausse de Clostridium et Veillonella liée aux symptômes autistiques",
+"Bacteroides augmentés et Firmicutes diminués en cas de troubles des conduites à 5 ans"
+],
+"conclusion": "De modestes associations lient la composition du microbiote intestinal aux symptômes socio-émotionnels et comportementaux de l'enfant.",
+"limites": [
+"Corrélations sans preuve de causalité directe",
+"Données métaboliques fonctionnelles manquantes"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Axe intestin-cerveau et symptômes comportementaux en développement pédiatrique.",
+"mots_cles_fr": [
+"microbiote intestinal",
+"axe intestin-cerveau",
+"pédiatrie",
+"symptômes comportementaux"
+],
+"titre_court": "Microbiote et santé mentale infantile (FinnBrain)",
+"conclusion_simple": "Certains profils microbiens s'associent modestement aux troubles du comportement et socio-émotionnels de l'enfant.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-02"
 },
@@ -4153,7 +4464,40 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-02",
-"fiche": null,
+"fiche": {
+"verdict": "La chirurgie par enveloppe dure améliore le handicap et la satisfaction chez les patients porteurs de kystes de Tarlov symptomatiques.",
+"type_etude": "cohorte",
+"design": [
+"rétrospective",
+"monocentrique"
+],
+"population": "49 patients sur 237 avec kystes de Tarlov, un chirurgien",
+"intervention": "chirurgie par enveloppe dure (dural wrapping), pré/post sans comparateur",
+"resultats_cles": [
+"87,3 % de patients satisfaits",
+"ODI : 46,6 → 25,1 (p<0,001)",
+"UDI-6 : 7,12 → 4,49 (p=0,002)"
+],
+"conclusion": "Le kyste de Tarlov symptomatique doit être signalé ; la chirurgie par enveloppe dure améliore le handicap fonctionnel et urinaire avec une forte satisfaction.",
+"limites": [
+"rétrospective, monocentrique, sans groupe contrôle",
+"taux de réponse 49/237"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Kystes de Tarlov et symptômes digestifs : faible pertinence pour psychogastroentérologie.",
+"mots_cles_fr": [
+"kyste de Tarlov",
+"chirurgie",
+"symptômes urinaires",
+"handicap fonctionnel"
+],
+"titre_court": "Kystes de Tarlov : chirurgie et symptômes",
+"conclusion_simple": "La chirurgie des kystes de Tarlov peut réduire le handicap urinaire, mais l'étude est rétrospective sans groupe témoin.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-03"
+},
 "revue_oa": "S4210173140"
 },
 {
@@ -4368,7 +4712,33 @@
 "hypnose"
 ],
 "ajoute_le": "2026-12-02",
-"fiche": null,
+"fiche": {
+"verdict": "Colloque historique sur Janet et Bergson concernant l'hypnose, la mémoire et la fausse reconnaissance, sans données cliniques.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [],
+"conclusion": null,
+"limites": [
+"pas de données empiriques",
+"symposium historique et philosophique"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Hypnose et mémoire : intérêt théorique, peu de pertinence clinique directe.",
+"mots_cles_fr": [
+"hypnose",
+"mémoire",
+"dissociation",
+"Janet"
+],
+"titre_court": "Colloque Janet et Bergson : hypnose et mémoire",
+"conclusion_simple": "Ce colloque historique sur Janet et Bergson n'apporte pas de données cliniques exploitables pour la pratique.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-03"
+},
 "revue_oa": "S4306402281"
 },
 {
@@ -4400,7 +4770,38 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-02",
-"fiche": null,
+"fiche": {
+"verdict": "Protocole de validation d'échelles auto-rapportées évaluant la peur de l'asthme et l'évitement chez l'enfant et l'adolescent.",
+"type_etude": "protocole",
+"design": [
+"étude psychométrique",
+"planifiée"
+],
+"population": "enfants et adolescents de 8 à 17 ans avec asthme et leurs parents",
+"intervention": "Validation des échelles FAS-C, ABC-C et ARCS",
+"resultats_cles": [
+"Évaluation psychométrique des comportements d'évitement et de la peur de l'asthme",
+"Comparaison via les scores RCADS d'anxiété et dépression"
+],
+"conclusion": "L'étude fournira des outils validés pour évaluer l'anxiété liée à l'asthme en pédiatrie.",
+"limites": [
+"Étude méthodologique en cours / protocole"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Intéressant pour l'évaluation de l'évitement, de l'anxiété et des réponses parentales en maladies chroniques.",
+"mots_cles_fr": [
+"asthme",
+"anxiété",
+"évitement",
+"validation psychométrique"
+],
+"titre_court": "Validation d'échelles d'anxiété liée à l'asthme pédiatrique",
+"conclusion_simple": "Cette démarche vise à valider des outils mesurant l'évitement et l'anxiété liés à l'asthme chez le jeune.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S4306401127"
 },
 {
@@ -4712,7 +5113,37 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-02",
-"fiche": null,
+"fiche": {
+"verdict": "L'escalade de dose en radiothérapie courte du rectum augmente les réponses complètes mais avec une toxicité variable.",
+"type_etude": "revue systématique",
+"design": [],
+"population": null,
+"intervention": "escalade de dose (boost) + radiothérapie courte (25Gy/5 fractions) vs radiothérapie courte seule",
+"resultats_cles": [
+"toxicité grade ≥3 : 0 à 62,5 %",
+"pCR et cCR jusqu'à 28 % avec le boost",
+"11 études incluses sur 884 enregistrements"
+],
+"conclusion": "L'escalade de dose semble faisable en radiothérapie courte du rectum, mais la variabilité des techniques et des résultats nécessite des recherches prospectives.",
+"limites": [
+"hétérogénéité des techniques",
+"pas de méta-analyse"
+],
+"niveau_preuve": 5,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Radiothérapie du cancer du rectum : non pertinente pour la psychogastroentérologie.",
+"mots_cles_fr": [
+"cancer du rectum",
+"radiothérapie",
+"escalade de dose",
+"réponse complète"
+],
+"titre_court": "Cancer du rectum : radiothérapie courte et escalade dose",
+"conclusion_simple": "L'escalade de dose en radiothérapie courte du rectum semble faisable mais les preuves sont hétérogènes et nécessitent des recherches.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-03"
+},
 "revue_oa": "S2898297225"
 },
 {
@@ -5365,7 +5796,41 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-02",
-"fiche": null,
+"fiche": {
+"verdict": "Étude animale montrant que les polysaccharides de Ganoderma lucidum réduisent le déclin cognitif via l'axe Blautia coccoides-butyrate-NLRP3.",
+"type_etude": "expérimentale",
+"design": [
+"in vitro",
+"in vivo",
+"modèle animal"
+],
+"population": "souris âgées et modèles knock-out NLRP3",
+"intervention": "Administration de polysaccharides de Ganoderma lucidum ou Blautia coccoides",
+"resultats_cles": [
+"Enrichissement en Blautia coccoides et hausse du butyrate fécal",
+"Suppression de l'activation microgliale et de l'inflammasome NLRP3 hippocampal",
+"Amélioration des performances cognitives"
+],
+"conclusion": "Les polysaccharides atténuent le vieillissement cérébral via un axe microbiote-butyrate-NLRP3.",
+"limites": [
+"Étude animale",
+"Translatabilité chez l'humain à démontrer"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Lien microbiote-butyrate-neuroinflammation pertinent pour l'axe intestin-cerveau.",
+"mots_cles_fr": [
+"microbiote",
+"butyrate",
+"neuroinflammation",
+"axe intestin-cerveau"
+],
+"titre_court": "Effet neuroprotecteur des polysaccharides et microbiote",
+"conclusion_simple": "Le microbiote et ses métabolites (butyrate) jouent un rôle clé dans la réduction de la neuroinflammation liée à l'âge.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S2737664142",
 "libre_verifie": "2026-12-02"
 },
@@ -6322,7 +6787,40 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "L'association de mésalazine orale et de lavements échelonnés améliore significativement la rémission symptomatique et endoscopique dans la rectocolite hémorragique distale.",
+"type_etude": "essai non randomisé",
+"design": [
+"monocentrique",
+"rétrospectif",
+"comparatif"
+],
+"population": "88 patients adultes avec rectocolite hémorragique active légère à modérée (type E2)",
+"intervention": "Mésalazine orale (4 g/j) + lavement de mésalazine (4 g/j) vs mésalazine orale seule (4 g/j) pendant 30 jours",
+"resultats_cles": [
+"Taux d'efficacité supérieur dans le groupe combiné (77,27% vs 34,09%)",
+"OR=6,58 pour la supériorité de la combinaison",
+"Amélioration de la cicatrisation muqueuse endoscopique"
+],
+"conclusion": "La combinaison orale et topique de mésalazine montre une efficacité supérieure à la monothérapie orale pour le soulagement à court terme.",
+"limites": [
+"Nature rétrospective",
+"Faible effectif et suivi court"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Concerne la proctologie et les MICI, hors champ psychologique direct.",
+"mots_cles_fr": [
+"rectocolite hémorragique",
+"mésalazine",
+"lavement"
+],
+"titre_court": "Mésalazine orale et lavement dans la RCH",
+"conclusion_simple": "L'association de mésalazine orale et en lavement semble plus efficace que la voie orale seule dans la RCH gauche.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S24112332",
 "libre_verifie": "2026-12-01"
 },
@@ -6641,7 +7139,34 @@
 "sii"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "La signalisation sérotoninergique module la motricité gastrique et offre des cibles thérapeutiques pertinentes (agonistes 5-HT4, antagonistes) dans la dyspepsie fonctionnelle et la gastroparésie.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Implication des récepteurs 5-HT dans la physiologie et la motricité gastrique",
+"Intérêt des agonistes 5-HT4 et de certains psychotropes (mirtazapine, buspirone) sur les symptômes de la dyspepsie"
+],
+"conclusion": "La modulation sérotoninergique reste une approche thérapeutique clé dans les troubles moteurs gastriques malgré le besoin de grands essais.",
+"limites": [
+"Revue narrative sans méta-analyse formelle"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Lien direct avec les troubles fonctionnels digestifs et l'usage de psychotropes (mirtazapine, buspirone).",
+"mots_cles_fr": [
+"sérotonine",
+"dyspepsie fonctionnelle",
+"gastroparésie"
+],
+"titre_court": "Sérotonine et motricité gastrique",
+"conclusion_simple": "Certains modulateurs de la sérotonine (mirtazapine, buspirone) sont utiles pour cibler les symptômes de la dyspepsie fonctionnelle.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S7407053152"
 },
 {
@@ -6670,7 +7195,36 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Le rôle du microbiote intestinal et des régimes dans la sclérose latérale amyotrophique reste à explorer par des essais cliniques rigoureux chez l'humain.",
+"type_etude": "revue systématique",
+"design": [
+"PRISMA-ScR"
+],
+"population": "Patients atteints de sclérose latérale amyotrophique (SLA)",
+"intervention": "Interventions diététiques et modulation du microbiote intestinal",
+"resultats_cles": [
+"Potentiel bénéfice théorique des suppléments et régimes via l'axe intestin-cerveau",
+"Manque crucial d'essais contrôlés randomisés de haute qualité chez l'humain"
+],
+"conclusion": "Des études longitudinales et des essais randomisés à grande échelle sont nécessaires pour valider les interventions diététiques dans la SLA.",
+"limites": [
+"Absence de données probantes chez l'humain"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ de la psychogastroentérologie fonctionnelle.",
+"mots_cles_fr": [
+"microbiote",
+"sclérose latérale amyotrophique",
+"régime"
+],
+"titre_court": "Microbiote et régimes dans la SLA",
+"conclusion_simple": "Les bienfaits des régimes et du microbiote sur la SLA ne sont pas encore démontrés chez l'humain.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S4377196424"
 },
 {
@@ -8525,7 +9079,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Un protocole de phase I évalue la faisabilité de l'intensification radiothérapique guidée par IRM associée à une hyperthermie pour le cancer du pancréas localement avancé.",
+"type_etude": "protocole",
+"design": [
+"monocentrique",
+"ouvert",
+"ouvert, non comparatif"
+],
+"population": "16 patients atteints d'un cancer du pancréas localement avancé non résécable",
+"intervention": "Radiothérapie adaptative guidée par IRM (MRIgRT) combinée à une hyperthermie régionale",
+"resultats_cles": [
+"Objectif principal : tolérance et toxicité de grade ≥ 3",
+"Évaluation de la qualité de vie et du contrôle local"
+],
+"conclusion": "Cette étude de phase I vise à établir la sécurité préliminaire de ce traitement multimodal consolidateur.",
+"limites": [
+"Effectif très faible (16 patients)",
+"Absence de groupe contrôle"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Concerne l'oncologie lourde, sans rapport avec les TFD ou la psychologie.",
+"mots_cles_fr": [
+"cancer du pancréas",
+"radiothérapie",
+"hyperthermie"
+],
+"titre_court": "Radiothérapie et hyperthermie en oncologie pancréatique",
+"conclusion_simple": "Ce protocole pilote évalue la sécurité d'une radiothérapie adaptée par IRM associée à l'hyperthermie.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S28603624",
 "libre_verifie": "2026-12-01"
 },
@@ -8568,7 +9154,40 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Les enfants atteints de gastroparésie présentent une altération majeure de leur qualité de vie liée à la santé, corrélée aux symptômes digestifs et aux inquiétudes.",
+"type_etude": "transversale",
+"design": [
+"comparatif",
+"multicentrique"
+],
+"population": "95 patients pédiatriques avec gastroparésie, 95 parents et 245 contrôles sains",
+"intervention": "Évaluation comparative des échelles PedsQL (qualité de vie, symptômes digestifs)",
+"resultats_cles": [
+"Diminution significative de la qualité de vie physique, émotionnelle et sociale (p<0,001)",
+"76,8% des patients rapportent un score total inférieur d'un écart-type aux normes",
+"Les régressions lient les symptômes et l'anxiété/inquiétude à la baisse de qualité de vie"
+],
+"conclusion": "La gastroparésie pédiatrique entraîne une altération sévère de la qualité de vie, soulignant la nécessité de cibler les symptômes et l'accompagnement psychologique.",
+"limites": [
+"Données déclaratives",
+"Caractère transversal"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "correcte",
+"pertinence": 4,
+"pertinence_raison": "Met en lumière l'impact psychologique, les inquiétudes et les symptômes des troubles moteurs digestifs.",
+"mots_cles_fr": [
+"gastroparésie",
+"qualité de vie",
+"pédiatrie",
+"symptômes digestifs"
+],
+"titre_court": "Qualité de vie dans la gastroparésie pédiatrique",
+"conclusion_simple": "La gastroparésie pédiatrique altère profondément la qualité de vie, soulignant l'importance de traiter l'anxiété et les symptômes.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S66441642",
 "libre_verifie": "2026-12-01"
 },
@@ -8861,7 +9480,39 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Le programme SMART ameliore la resilience et reduit le stress, l'anxiete chez le personnel soignant militaire.",
+"type_etude": "essai randomisé",
+"design": [
+"multicentrique",
+"ouvert"
+],
+"population": "89 personnels de sante de l'armee de l'air americaine (30 bras randomise, 59 bras pragmatique)",
+"intervention": "Programme Stress Management and Resilience Training (SMART) en presentiel ou par ordinateur vs autoselection.",
+"resultats_cles": [
+"Hausse des scores de resilience (CD-10) de 2,7 a 2,9 points a 12, 24 et 36 semaines.",
+"Ameliorations du stress, de l'anxiete et de la qualite de vie maintenues jusqu'a la semaine 36."
+],
+"conclusion": "Le programme SMART ameliore significativement la resilience, le stress et l'anxiete et est facile a implementer.",
+"limites": [
+"Faible effectif ayant complete l'evaluation de base",
+"Absence de groupe controle actif"
+],
+"niveau_preuve": 4,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Interet pour la gestion du stress et la resilience en pratique clinique.",
+"mots_cles_fr": [
+"resilience",
+"stress",
+"gestion du stress",
+"militaire"
+],
+"titre_court": "Programme SMART et resilience chez le personnel soignant",
+"conclusion_simple": "Le programme SMART semble ameliorer durablement la resilience et reduire le stress chez les soignants.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S207859457",
 "libre_verifie": "2026-12-01"
 },
@@ -9440,7 +10091,38 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Une approche de biologie systemique identifie des alterations metaboliques specifiques dans l'axe intestin-cerveau liees a la maladie d'Alzheimer.",
+"type_etude": "autre",
+"design": [
+"modelisation computationnelle",
+"multi-omiques"
+],
+"population": "Modeles cellulaires et donnees de cohortes (Alzheimer et maladies inflammatoires de l'intestin)",
+"intervention": "Developpement de modeles metaboliques a l'echelle du genome (GEMs) specifiques par type cellulaire.",
+"resultats_cles": [
+"Identification d'alterations du metabolisme des acides gras et des glycerophospholipides.",
+"Implication potentielle des facteurs de transcription des recepteurs nucleaires dans l'axe intestin-cerveau."
+],
+"conclusion": "Ces etudes fournissent une base computationnelle reliant les changements metaboliques aux interactions intestin-cerveau dans Alzheimer.",
+"limites": [
+"Donnees theoriques necessitant une validation experimentale approfondie"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Lien axe intestin-cerveau et metabolismes lipidiques, eloigne de la clinique immediate.",
+"mots_cles_fr": [
+"axe intestin-cerveau",
+"metabolisme",
+"maladie d'Alzheimer",
+"biologie systemique"
+],
+"titre_court": "Axe intestin-cerveau et metabolomique dans Alzheimer",
+"conclusion_simple": "La modelisation systemique aide a comprendre les liens metaboliques entre intestin et cerveau dans la neurodegeneration.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S7407051384"
 },
 {
@@ -9470,7 +10152,38 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Protocole de revue exploratoire sur la manipulation antibiotique et l'axe tryptophane-serotonine de l'intestin au cerveau.",
+"type_etude": "protocole",
+"design": [
+"revue exploratoire",
+"double codage aveugle"
+],
+"population": "Etudes animales et humaines utilisant la manipulation antibiotique",
+"intervention": "Revue de la litterature methodologique sur l'exposition aux antibiotiques et l'axe serotoninergique.",
+"resultats_cles": [
+"Mise en place d'un codebook verrouille et de procedures de codage en aveugle.",
+"utilisation d'outils d'intelligence artificielle pour assister le criblage."
+],
+"conclusion": "Ce protocole etablit une methodologie rigoureuse pour une revue exploratoire future.",
+"limites": [
+"Etude en cours, pas de resultats cliniques disponibles"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Concerne l'axe intestin-cerveau, la serotonine et le microbiote.",
+"mots_cles_fr": [
+"antibiotiques",
+"serotonine",
+"axe intestin-cerveau",
+"tryptophane"
+],
+"titre_court": "Protocole : antibiotiques et axe serotoninergique",
+"conclusion_simple": "Ce protocole decrit une methode rigoureuse pour etudier l'impact des antibiotiques sur la serotonine intestinale.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S7407050956"
 },
 {
@@ -9836,7 +10549,38 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Revue narrative des cibles pharmacologiques non monoaminergiques dans le traitement de la depression majeure.",
+"type_etude": "revue narrative",
+"design": [
+"revue de la litterature"
+],
+"population": "Patients souffrant de trouble depressif majeur (MDD)",
+"intervention": "Analyse des mecanismes non monoaminergiques (glutamate, neurosteroides, microbiome, inflammation, etc.)",
+"resultats_cles": [
+"Interet confirme pour les voies glutamatergiques (ketamine) et les neurosteroides (zuranolone).",
+"Implication du microbiome intestinal et des voies neuroinflammatoires dans la pathogenie."
+],
+"conclusion": "Les nouvelles cibles pharmacologiques offrent des alternatives prometteuses mais necessitent davantage de developpement clinique.",
+"limites": [
+"Absence de meta-analyse quantitative",
+"Risque de biais de selection des etudes"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Traite de la depression, des pistes neuroinflammatoires et du microbiote.",
+"mots_cles_fr": [
+"depression",
+"pharmacologie",
+"glutamate",
+"microbiome"
+],
+"titre_court": "Nouvelles cibles pharmacologiques dans la depression",
+"conclusion_simple": "De nouvelles pistes pharmacologiques agissant hors des monoamines ouvrent des perspectives pour la depression.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -9935,7 +10679,37 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Revue narrative montrant que les cellules stromales mesenchymateuses agissent surtout par immunomodulation paracrine dans la maladie de Crohn.",
+"type_etude": "revue narrative",
+"design": [
+"analyse qualitative structuree"
+],
+"population": "Patients atteints de la maladie de Crohn avec fistules perianales",
+"intervention": "Therapie par cellules stromales mesenchymateuses (CSM)",
+"resultats_cles": [
+"Rejet de l'hypothese du remplacement cellulaire direct au profit d'une immunomodulation paracrine et extracellulaire.",
+"Implication de la polarisation des macrophages (PGE2/IL-6) et de la suppression des lymphocytes T par IDO."
+],
+"conclusion": "Les CSM agissent principalement via la regulation du micro-environnement immunitaire, orientant vers de nouveaux tests de puissance.",
+"limites": [
+"Donnees de traçage de lignee in situ encore limitees chez l'humain"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Pathologie digestive (Crohn) et mecanismes immunitaires pertinents en psychogastro.",
+"mots_cles_fr": [
+"maladie de Crohn",
+"cellules souches",
+"immunomodulation",
+"fistules"
+],
+"titre_court": "Mecanismes des cellules souches dans Crohn perianal",
+"conclusion_simple": "Les cellules stromales mesenchymateuses agissent dans Crohn par immunomodulation plutot que par remplacement cellulaire.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S2595292759"
 },
 {
@@ -10238,7 +11012,34 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Les ISRS sont des traitements de première ligne efficaces pour la dépression et l'anxiété, agissant via la neuroplasticité.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Efficacité similaire entre les différents ISRS.",
+"Effets secondaires fréquents incluant troubles digestifs et insomnie.",
+"Action thérapeutique liée à la promotion de la neuroplasticité."
+],
+"conclusion": "Les ISRS restent le traitement pharmacologique de première ligne pour divers troubles psychiatriques malgré des effets secondaires connus.",
+"limites": [],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Utile pour comprendre les traitements de l'anxiété et de la dépression en lien avec la gastro-entérologie.",
+"mots_cles_fr": [
+"ISRS",
+"antidépresseurs",
+"neuroplasticité",
+"anxiété"
+],
+"titre_court": "Rôle et effets des inhibiteurs sélectifs de la sérotonine",
+"conclusion_simple": "Les ISRS sont utiles pour l'anxiété et la dépression mais nécessitent un sevrage progressif en raison de leurs effets secondaires.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S4306463855",
 "libre_verifie": "2026-12-01"
 },
@@ -11254,7 +12055,41 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Revue systématique: chatbots TCC réduisent symptômes dépressifs à court terme chez jeunes non cliniques.",
+"type_etude": "revue systématique",
+"design": [
+"PRISMA",
+"protocole enregistré",
+"synthèse narrative"
+],
+"population": "31 études, 17 ECR, jeunes 16-25 ans, surtout étudiants non cliniques.",
+"intervention": "Chatbots, 48% IA, cadre TCC 74%; comparateurs hétérogènes.",
+"resultats_cles": [
+"13 ECR dépression: 7 réponses significatives post-intervention.",
+"Anxiété, stress, bien-être: preuves moins cohérentes.",
+"Attrition 37-60% si non guidé >2 semaines."
+],
+"conclusion": "Les chatbots peuvent compléter mais non remplacer les services, avec preuves limitées aux populations non cliniques.",
+"limites": [
+"pas de méta-analyse",
+"échantillons étudiants non cliniques"
+],
+"niveau_preuve": 5,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Chatbots TCC jeunes; peu transposable au SII adulte.",
+"mots_cles_fr": [
+"chatbot",
+"TCC",
+"jeunes adultes",
+"dépression"
+],
+"titre_court": "Chatbots TCC pour jeunes adultes",
+"conclusion_simple": "Preuves limitées à court terme chez étudiants non cliniques; à compléter, pas substituer aux soins.",
+"modele": "baidu/ernie-5.5-flash-preview:free",
+"date": "2026-12-03"
+},
 "revue_oa": "S92766711"
 },
 {
@@ -11936,7 +12771,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Les troubles urinaires bas (LUTS) touchent 18 à 28 % des jeunes hommes et altèrent significativement leur qualité de vie.",
+"type_etude": "revue systématique",
+"design": [
+"synthèse narrative"
+],
+"population": "Hommes âgés de 18 à 40 ans (plusieurs cohortes incluses)",
+"intervention": null,
+"resultats_cles": [
+"Prévalence des LUTS modérés à sévères entre 24,4 % et 28,7 % dans certaines cohortes.",
+"Déclin de la qualité de vie corrélé à la sévérité des symptômes.",
+"Association avec des symptômes dépressifs, somatiques, douleurs et troubles défécatoires."
+],
+"conclusion": "Les LUTS sont fréquents chez les jeunes hommes et réduisent leur qualité de vie, nécessitant une attention accrue.",
+"limites": [
+"Risque de biais élevé dans les études incluses",
+"Causalité non établie"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Lien intéressant entre troubles urinaires, douleurs et troubles défécatoires chez le jeune homme.",
+"mots_cles_fr": [
+"LUTS",
+"jeunes hommes",
+"qualité de vie",
+"comorbidités"
+],
+"titre_court": "Troubles urinaires bas et qualité de vie chez le jeune homme",
+"conclusion_simple": "Les troubles urinaires chez les jeunes hommes s'accompagnent souvent de troubles défécatoires et altèrent la qualité de vie.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S2738950867"
 },
 {
@@ -12168,7 +13035,37 @@
 "sii"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Protocole de revue exploratoire visant à analyser la gestion de la constipation fonctionnelle pédiatrique en soins primaires.",
+"type_etude": "protocole",
+"design": [
+"revue exploratoire"
+],
+"population": "Enfants et jeunes de 0 à 18 ans souffrant de constipation fonctionnelle",
+"intervention": "Évaluation de la prise en charge en soins primaires (Royaume-Uni et international)",
+"resultats_cles": [
+"Conception d'une stratégie de recherche structurée selon le cadre PCC.",
+"Objectif d'identifier les obstacles et facilitateurs des soins fondés sur des données probantes."
+],
+"conclusion": "Ce protocole vise à cartographier la variabilité de la gestion de la constipation fonctionnelle pédiatrique.",
+"limites": [
+"Étude en cours / protocole sans résultats cliniques"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Concerne la constipation fonctionnelle pédiatrique mais sous un angle purement organisationnel et de soins primaires.",
+"mots_cles_fr": [
+"constipation fonctionnelle",
+"pédiatrie",
+"soins primaires",
+"protocole"
+],
+"titre_court": "Gestion de la constipation pédiatrique en soins primaires",
+"conclusion_simple": "Ce protocole étudiera les pratiques de soins pour la constipation fonctionnelle de l'enfant.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S7407050956"
 },
 {
@@ -12265,7 +13162,34 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Revue des stratégies thérapeutiques émergentes et de la pathophysiologie de la maladie d'Alzheimer.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"implication de multiples axes pathologiques (amyloïde, tau, axe intestin-cerveau).",
+"Approbation récente de lecanemab et aducanumab nécessitant confirmation de sécurité."
+],
+"conclusion": "La recherche de médicaments plus sûrs et efficaces pour la maladie d'Alzheimer reste un défi majeur.",
+"limites": [
+"Absence de méthodologie systématique explicite"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ clinique direct (maladie d'Alzheimer).",
+"mots_cles_fr": [
+"maladie d'Alzheimer",
+"thérapeutique",
+"axe intestin-cerveau"
+],
+"titre_court": "Stratégies thérapeutiques dans la maladie d'Alzheimer",
+"conclusion_simple": "La prise en charge de la maladie d'Alzheimer évolue avec de nouvelles cibles biologiques mais nécessite prudence.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -12355,7 +13279,35 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Proposition d'un modèle multidimensionnel en IRM pour la maladie de Crohn périanale dissociant volume et inflammation.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "Patients atteints de maladie de Crohn fistulisante périanale",
+"intervention": "Évaluation par imagerie IRM multidimensionnelle",
+"resultats_cles": [
+"Le volume de la fistule reflète la charge structurelle plutôt que l'activité inflammatoire.",
+"Nécessité de distinguer charge structurelle, activité biologique et fardeau patient."
+],
+"conclusion": "L'évaluation de la maladie de Crohn périanale par IRM doit intégrer structure, biologie et symptômes cliniques.",
+"limites": [
+"Article d'opinion / perspective clinique"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Intéressant pour la compréhension médicale globale des pathologies ano-périnéales chroniques.",
+"mots_cles_fr": [
+"Crohn périanal",
+"IRM",
+"fistules",
+"évaluation multidimensionnelle"
+],
+"titre_court": "Imagerie IRM multidimensionnelle dans le Crohn périanal",
+"conclusion_simple": "L'évaluation des fistules de Crohn doit combiner volume, signes inflammatoires et retentissement sur la qualité de vie.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S91064148"
 },
 {
@@ -12386,7 +13338,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Série de trois femmes: porphyrie variegata révélée par symptômes neuropsychiatriques et retard diagnostique.",
+"type_etude": "étude de cas",
+"design": [
+"rétrospective",
+"séquençage NGS"
+],
+"population": "3 femmes adultes.",
+"intervention": "Porphyrie variegata; givosiran et gestion multidisciplinaire chez une patiente.",
+"resultats_cles": [
+"Variantes PPOX hétérogènes, dont une de signification incertaine.",
+"5 admissions, 156 jours, 15 470 EUR documentés.",
+"Aucune nouvelle admission après givosiran chez une patiente."
+],
+"conclusion": "La porphyrie variegata doit être suspectée devant plaintes neuropsychiatriques atypiques et manifestations multisystémiques.",
+"limites": [
+"série sélectionnée",
+"pas de causalité établie"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Porfiria rare; intérêt diagnostique marginal en psychogastro.",
+"mots_cles_fr": [
+"porphyrie variegata",
+"neuropsychiatrique",
+"diagnostic retard"
+],
+"titre_court": "Porfiria variegata et neuropsy",
+"conclusion_simple": "À évoquer devant symptômes neuropsychiatriques atypiques et signes multisystémiques; série limitée.",
+"modele": "baidu/ernie-5.5-flash-preview:free",
+"date": "2026-12-03"
+},
 "revue_oa": "S4210200765"
 },
 {
@@ -12627,7 +13611,35 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Préprint technique sur architecture logicielle multi-corps, sans données cliniques.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Système multi-substrat avec tests automatisés.",
+"Aucune donnée clinique rapportée."
+],
+"conclusion": "L’architecture vise la continuité somatique multi-substrat sans validation clinique.",
+"limites": [
+"préprint technique",
+"pas de validation clinique"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Aucun lien avec pratique clinique ou hypnose.",
+"mots_cles_fr": [
+"informatique",
+"embodiment",
+"préprint"
+],
+"titre_court": "Architecture logicielle multi-corps",
+"conclusion_simple": "Aucune portée clinique directe; travail technique préliminaire.",
+"modele": "baidu/ernie-5.5-flash-preview:free",
+"date": "2026-12-03"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -12656,7 +13668,41 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "TCC auto-guidée culturellement adaptée réduit dépression chez insuffisants cardiaques à court terme.",
+"type_etude": "essai randomisé",
+"design": [
+"parallèle",
+"ouvert",
+"1:1"
+],
+"population": "70 adultes insuffisance cardiaque, FE<40%, NYHA II-III, PHQ-9 ≥5.",
+"intervention": "8 séances individuelles guidées CaCBT-GSH + traitement usuel vs traitement usuel.",
+"resultats_cles": [
+"PHQ-9: 12,57 à 8,71 vs 12,20 à 12,71; p<0,001.",
+"Classe NYHA favorisée après intervention.",
+"Hospitalisations sans différence."
+],
+"conclusion": "CaCBT-GSH est associée à une forte réduction des symptômes dépressifs à court terme.",
+"limites": [
+"ouvert, non aveugle",
+"petit effectif, court terme"
+],
+"niveau_preuve": 4,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "TCC auto-guidée utile, mais population cardiaque non digestive.",
+"mots_cles_fr": [
+"TCC",
+"auto-guidage",
+"dépression",
+"insuffisance cardiaque"
+],
+"titre_court": "TCC guidée dépression cardiaque",
+"conclusion_simple": "Réduction rapide des symptômes dépressifs, mais étude ouverte, petite et non digestive.",
+"modele": "baidu/ernie-5.5-flash-preview:free",
+"date": "2026-12-03"
+},
 "revue_oa": "S4389158235"
 },
 {
@@ -12851,7 +13897,35 @@
 "sii"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Article juridique brésilien sur délégation fiscale, sans portée clinique.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Analyse constitutionnelle de la délégation présumée.",
+"Conclusion d’inconstitutionnalité des dispositifs attaqués."
+],
+"conclusion": "La délégation présumée de compétence fiscale est jugée inconstitutionnelle.",
+"limites": [
+"article juridique",
+"pas de données cliniques"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Sujet juridique brésilien hors champ clinique.",
+"mots_cles_fr": [
+"droit fiscal",
+"Brésil",
+"inconstitutionnalité"
+],
+"titre_court": "Droit fiscal brésilien et délégation",
+"conclusion_simple": "Sans rapport avec la pratique psychogastroentérologique.",
+"modele": "baidu/ernie-5.5-flash-preview:free",
+"date": "2026-12-03"
+},
 "revue_oa": "S2738405246"
 },
 {
@@ -12950,7 +14024,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Apport isoflavone élevé associé à moins de frailité, dépression et marche plus rapide chez seniors japonais, mais pas force musculaire.",
+"type_etude": "cohorte",
+"design": [
+"longitudinale",
+"cohorte"
+],
+"population": "782 adultes ≥65 ans, communauté japonaise",
+"intervention": "Isoflavone (quartiles) vs Q1",
+"resultats_cles": [
+"Frailité: OR 0,73 par quartile (IC 0,60-0,89, p=0,002)",
+"Dépression: aOR 0,78 (IC 0,67-0,92, p=0,003)",
+"Vitesse gait max: +0,029 m/s par quartile (p=0,020)"
+],
+"conclusion": "Auteurs concluent qu'un apport isoflavone élevé est associé à moins de frailité, moins de symptômes dépressifs et marche plus rapide, mais pas indépendamment à la force musculaire ou masse musculaire.",
+"limites": [
+"Ajustement fibre/protéine atténue les effets vers null",
+"Pas d'interaction sexe significative (p=0,14-0,35)"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Lien faible avec la pratique en psychogastroentérologie",
+"mots_cles_fr": [
+"isoflavones",
+"fraîlité",
+"dépression"
+],
+"titre_court": "Apport isoflavones frailité japonais ≥65 ans",
+"conclusion_simple": "Des apports élevés en isoflavones associés à moins de frailité, moins de dépression et marche plus rapide chez japonais ≥65 ans, mais pas à la force musculaire, probablement dus aux aliments soyers.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-03"
+},
 "revue_oa": "S110785341"
 },
 {
@@ -13147,7 +14253,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Rev systémique d'essais sur transition care obésité jeunes adultes montre pas d'effet HbA1c, amélioration taux transfert ou readiness avec certitude très faible.",
+"type_etude": "revue systématique",
+"design": [
+"revue systématique",
+"meta-analyse"
+],
+"population": "Adolescents/jeunes adultes obésité (AYALwO) et autres maladies chroniques (T1D, IBD, arthrose, asthme)",
+"intervention": "Interventions transition care obésité gestion",
+"resultats_cles": [
+"Pas d'effet HbA1c en 7 RCTs (MD 0,12% IC -0,59 à 0,83)",
+"Taux transfert plus élevé avec rappels rendez-vous (1 RCT) ou même médecin (1 RCT)",
+"Amélioration readiness transition avec programmes éducation patient (1 RCT, 1 NRSI)"
+],
+"conclusion": "Auteurs concluent qu'aucune étude pour AYALwO n'a été trouvée, preuves limitées sur autres maladies montrant amélioration taux transfert ou readiness certitude très faible, soulignant besoin de recherches futures.",
+"limites": [
+"Pas d'essai identifié pour AYALwO",
+"Certitude très faible pour tous les effets (biais, indirectness, imprécision)"
+],
+"niveau_preuve": 5,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Intérêt modéré pour transition obésité, faible pour gastro-entérologie fonctionnelle",
+"mots_cles_fr": [
+"transition care",
+"obésité",
+"adolescents"
+],
+"titre_court": "Transition obésité adolescents jeunes adultes",
+"conclusion_simple": "Pas de trial identifiée pour adolescents obésité, preuves très faibles montrant amélioration transfert ou readiness, soulignant besoin de recherches futures.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-03"
+},
 "revue_oa": "S44372797",
 "libre_verifie": "2026-12-01"
 },
@@ -13208,7 +14346,31 @@
 "sii"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Présentation des infrastructures de cryo-microscopie électronique du campus EPN pour la biologie structurale.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Environ 30 équipes bénéficient du temps de microscope Krios.",
+"Utilisation de deux microscopes Glacios pour le tri préalable."
+],
+"conclusion": "L'accès au microscope Krios est indispensable pour les échantillons difficiles en biologie structurale.",
+"limites": [],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ clinique et psychogastroentérologie.",
+"mots_cles_fr": [
+"cryo-microscopie",
+"biologie structurale"
+],
+"titre_court": "Cryo-microscopie électronique EPN/Grenoble",
+"conclusion_simple": "Étude descriptive sans lien avec la pratique clinique ou la psychogastroentérologie.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S7407051764"
 },
 {
@@ -13438,7 +14600,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "L'anastomose en arc de cercle après gastrectomie proximale améliore la qualité de vie à 6 mois et réduit le reflux.",
+"type_etude": "essai non randomisé",
+"design": [
+"prospective",
+"unicentrique"
+],
+"population": "57 patients (30 arc de cercle, 27 tube gastrique) opérés d'un cancer gastrique",
+"intervention": "Anastomose en arc de cercle vs anastomose sur tube gastrique",
+"resultats_cles": [
+"Moins d'esophagite de reflux à 1 an (3.8% vs 30.0%, p < 0.05).",
+"Meilleurs scores de reflux (p = 0.004) et d'indigestion (p = 0.003) à 6 mois."
+],
+"conclusion": "L'anastomose en arc de cercle offre de meilleurs résultats fonctionnels et de qualité de vie.",
+"limites": [
+"Faible effectif",
+"Étude unicentrique"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "correcte",
+"pertinence": 2,
+"pertinence_raison": "Concerne la chirurgie gastrique, peu direct pour la prise en charge psychologique.",
+"mots_cles_fr": [
+"gastrectomie",
+"qualité de vie",
+"reflux",
+"anastomose"
+],
+"titre_court": "Qualité de vie après gastrectomie proximale",
+"conclusion_simple": "Une technique chirurgicale réduit les troubles digestifs post-opératoires, intéressant pour le contexte médico-chirurgical.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S158473028",
 "libre_verifie": "2026-12-01"
 },
@@ -13514,7 +14708,39 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Les stratégies de soutien (musique, communication, préparation) réduisent l'anxiété et l'inconfort en médecine nucléaire.",
+"type_etude": "revue systématique",
+"design": [
+"synthèse thématique",
+"PRISMA 2020"
+],
+"population": "2376 participants (dont 351 enfants) à travers 17 études",
+"intervention": "Stratégies de soutien (sensoriel, communication, information, confort psychologique)",
+"resultats_cles": [
+"Interventions musicales et environnementales associées à une baisse de l'anxiété.",
+"Stratégies préparatoires pédiatriques associées à une baisse de la détresse."
+],
+"conclusion": "Les stratégies de soutien améliorent l'expérience patient mais nécessitent des études comparatives plus larges.",
+"limites": [
+"Forte hétérogénéité",
+"Absence de méta-analyse quantitative"
+],
+"niveau_preuve": 5,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Pertinent pour la gestion de l'anxiété procédurale médicale générale.",
+"mots_cles_fr": [
+"anxiété",
+"imagerie médicale",
+"stratégies de soutien",
+"pédiatrie"
+],
+"titre_court": "Soutien du patient en médecine nucléaire",
+"conclusion_simple": "Les approches psychologiques et sensorielles réduisent l'anxiété médicale, utile pour gérer l'hypervigilance procédurale.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S113483602",
 "libre_verifie": "2026-12-01"
 },
@@ -13688,7 +14914,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Les dysfonctions sexuelles sont fréquentes chez les patients psychiatriques non médiqués, remettant en cause l'imputation psychotrope seule.",
+"type_etude": "revue systématique",
+"design": [
+"synthèse narrative",
+"PRISMA"
+],
+"population": "3095 participants uniques (troubles dépressifs, anxieux, TOC, bipolaires, psychotiques)",
+"intervention": "Évaluation de la fonction sexuelle chez des patients sans traitement psychotrope",
+"resultats_cles": [
+"Prévalence de la dysfonction sexuelle : 33%-77.2% dans les troubles anxieux, 39%-76% dans les TOC, 45.1%-100% dans la dépression.",
+"Baisse du désir sexuel le plus fréquemment rapportée."
+],
+"conclusion": "La dysfonction sexuelle est hautement prévalente dans les troubles psychiatriques indépendamment des psychotropes.",
+"limites": [
+"Études majoritairement transversales",
+"Petits échantillons"
+],
+"niveau_preuve": 5,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Éclaire la psychopathologie des troubles anxieux et obsessionnels et l'impact somatique.",
+"mots_cles_fr": [
+"dysfonction sexuelle",
+"troubles psychiatriques",
+"anxiété",
+"TOC"
+],
+"titre_court": "Dysfonction sexuelle sans psychotropes",
+"conclusion_simple": "L'anxiété et les TOC s'accompagnent fréquemment de troubles sexuels intrinsèques, à explorer cliniquement hors iatrogénie.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-03"
+},
 "revue_oa": "S159512450",
 "libre_verifie": "2026-12-01"
 },
@@ -13878,7 +15136,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Consensus RAND/UCLA définit 3 scénarios pour usage approprié de la WMC en dyspepsie, nausée, constipation.",
+"type_etude": "autre",
+"design": [
+"RAND/UCLA",
+"expert panel"
+],
+"population": "Patients dyspepsie, nausée, constipation consult gastro-entérologue",
+"intervention": "Exposition WMC après critères de sélection",
+"resultats_cles": [
+"WMC dyspepsie: EGDs non révélatoires, test celiac, H. pylori, essai PPI",
+"WMC nausées: symptômes postprandiaux, EGDs non révélatoires, test H. pylori, essai PPI",
+"WMC constipation: symptômes forme/fréquence selles, échec laxatifs OTC/prescription, pas troubles evacuation rectale, dépistage cancer colon à jour"
+],
+"conclusion": "Auteurs rapportent des scénarios typiques pour considérer la WMC chez patients référérés pour dyspepsie, nausée, constipation.",
+"limites": [
+"Scénarios limités à trois présentations symptomatiques",
+"Pas de données sur efficacité clinique de la WMC"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Intérêt modéré pour algorithmes diagnostic GI",
+"mots_cles_fr": [
+"capsule motility",
+"dyspepsie",
+"constipation"
+],
+"titre_court": "Capsule motility dyspepsie constipation",
+"conclusion_simple": "La WMC appropriée après critères spécifiques pour dyspepsie, nausée et constipation, symptômes interférant qualité de vie.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-03"
+},
 "revue_oa": "S84837402"
 },
 {
@@ -14065,7 +15355,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Enquête transversale multicenter identifie divergences patients/oncologues en SDM, priorités survie et effets secondaires, besoin d'améliorer communication.",
+"type_etude": "autre",
+"design": [
+"transversale",
+"multicentre"
+],
+"population": "Patients HR+/HER2- BC avancée/métastatique (France, Italie, Espagne) et oncologues",
+"intervention": "Évaluation SDM et communication traitement",
+"resultats_cles": [
+"76% patients connaissance limitée thérapies ciblées",
+"Majorité souhaite implication partielle ou pleine en SDM (68% pleine, 20% partielle)",
+"Patients et cliniciens préfèrent traitements oraux pour commodité/déplacements"
+],
+"conclusion": "Auteurs soulignent besoin d'améliorer communication sur thérapies ciblées, efficacité, AEs, différences pays émergeantes, soutien psychologique et infirmier en SDM.",
+"limites": [
+"Design transversale, pas d'inférence causale",
+"Différences transversales pays non explicitées"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Intérêt limité pour cancer sein, lien communication AEs",
+"mots_cles_fr": [
+"décision partagée",
+"cancer sein",
+"communication"
+],
+"titre_court": "SDM et communication cancer du sein",
+"conclusion_simple": "Patients et oncologues divergent sur SDM et communication AEs, priorités survie et effets secondaires, besoin d'améliorer soutien psychologique/infirmier.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-03"
+},
 "revue_oa": "S192926780",
 "libre_verifie": "2026-12-01"
 },
@@ -14212,7 +15534,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Exteroception auto-rapportée positivement associée à plusieurs dimensions symptômes ED, surtout avoidant/restrictif, soutenant approche sensorielle.",
+"type_etude": "transversale",
+"design": [
+"transversale",
+"auto-rapport"
+],
+"population": "221 adultes australiens non cliniques",
+"intervention": "Auto-rapport sensibilité exteroceptive",
+"resultats_cles": [
+"Exteroception positivement associée à la restraint alimentaire, concern mangé, poids, forme",
+"Plus forte association pour symptômes avoidant/restrictif",
+"Associations orthorexie non significatives après correction Holm-Bonferroni"
+],
+"conclusion": "Auteurs concluent que l'exteroception auto-rapportée est positivement associée à plusieurs dimensions de symptômes ED, surtout avoidant/restrictif, soutenant consideration sensorielle en évaluation ED.",
+"limites": [
+"Associations orthorexie non significatives après correction",
+"Preuves limitées de modération par variables sociodémographiques"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Fort intérêt exteroception et troubles alimentaires",
+"mots_cles_fr": [
+"exteroception",
+"troubles alimentaires",
+"symptômes"
+],
+"titre_court": "Exteroception et troubles alimentaires",
+"conclusion_simple": "Exteroception auto-rapportée associée à plusieurs dimensions symptômes ED, surtout avoidant/restrictif, soutenant approche sensorielle.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-03"
+},
 "revue_oa": "S47939261"
 },
 {
@@ -14243,7 +15597,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-01",
-"fiche": null,
+"fiche": {
+"verdict": "Supplémentation probiotique associée à une réduction des symptômes gastro-intestinaux et une meilleure qualité de vie en périménopause.",
+"type_etude": "essai non randomisé",
+"design": [
+"bras unique",
+"pilote",
+"virtuel"
+],
+"population": "140 femmes en périménopause",
+"intervention": "Symprove (probiotique multi-souches, 70 mL/jour) pendant 12 semaines",
+"resultats_cles": [
+"Score MENQOL (QoL) : amélioration de 46% (p < 0.001)",
+"Symptômes GI : diminution de 63% (p < 0.001)",
+"Charge symptomatique globale : diminution de 52% (p < 0.001)"
+],
+"conclusion": "La supplémentation quotidienne par Symprove améliore la qualité de vie et les symptômes digestifs chez les femmes en périménopause.",
+"limites": [
+"Absence de groupe contrôle",
+"Étude pilote"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Intérêt pour le versant gastro-intestinal, mais population spécifique périménopause.",
+"mots_cles_fr": [
+"probiotiques",
+"périménopause",
+"symptômes gastro-intestinaux",
+"qualité de vie"
+],
+"titre_court": "Probiotiques et symptômes en périménopause",
+"conclusion_simple": "Un probiotique pourrait réduire les troubles digestifs en périménopause, mais des essais contrôlés sont nécessaires pour confirmer l'effet.",
+"modele": "google/gemma-4-31b-it:free",
+"date": "2026-12-03"
+},
 "revue_oa": "S94788606",
 "libre_verifie": "2026-12-01"
 },
