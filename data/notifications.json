@@ -59,18 +59,23 @@
   "doi:10.1093/nutrit/nuaf268": "2026-12-01",
   "doi:10.3390/ejihpe16120186": "2026-12-01",
   "doi:10.1542/pir.2025-006853": "2026-12-01",
-  "t:signalsandtheselfinteroceptionandemotionregulation": "2026-12-01"
+  "t:signalsandtheselfinteroceptionandemotionregulation": "2026-12-01",
+  "doi:10.2196/93766": "2026-12-03",
+  "doi:10.2174/0118743501510167261116074725": "2026-12-03",
+  "doi:10.1080/17474124.2026.2772584": "2026-12-03",
+  "doi:10.17816/cp15900": "2026-12-03",
+  "doi:10.3389/fmicb.2026.2012221": "2026-12-03"
  },
- "dernier_envoi": "2026-12-01",
+ "dernier_envoi": "2026-12-03",
  "dernier_hebdo": "2026-11-29",
  "envoi_du_jour": {
-  "jour": "2026-12-01",
+  "jour": "2026-12-03",
   "ids": [
-   "doi:10.1002/brb3.71954",
-   "doi:10.1093/nutrit/nuaf268",
-   "doi:10.3390/ejihpe16120186",
-   "doi:10.1542/pir.2025-006853",
-   "t:signalsandtheselfinteroceptionandemotionregulation"
+   "doi:10.2196/93766",
+   "doi:10.2174/0118743501510167261116074725",
+   "doi:10.1080/17474124.2026.2772584",
+   "doi:10.17816/cp15900",
+   "doi:10.3389/fmicb.2026.2012221"
   ]
  }
 }
