@@ -3031,7 +3031,10 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-04",
-"fiche": null,
+"fiche": {
+"titre_court": "Feasibilité thérapie interoceptive anxiété NHS",
+"conclusion_simple": "Cette étude de faisabilité testera une thérapie interoceptive numérique pour l'anxiété dans les services NHS, mais les résultats cliniques restent à confirmer."
+},
 "revue_oa": "S2764511738"
 },
 {
