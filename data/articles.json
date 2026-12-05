@@ -1038,7 +1038,40 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-05",
-"fiche": null,
+"fiche": {
+"verdict": "Chez la souris, isoflurane post-réveil recrute sélectivement des noyaux sous-corticaux.",
+"type_etude": "expérimentale",
+"design": [
+"cartographie Fos",
+"modèle animal"
+],
+"population": "Souris mâles et femelles, effectif non précisé.",
+"intervention": "Isoflurane 0,3% après récupération du réflexe; comparaison éveil.",
+"resultats_cles": [
+"Isoflurane post-RORR: activation sous-corticale sélective.",
+"Cortex ventral orbitaire région la plus intégrée.",
+"Comparaison aux états d’éveil influence l’interprétation."
+],
+"conclusion": "L’état isoflurane post-RORR recrute des circuits sous-corticaux sélectifs plutôt qu’une réactivation globale.",
+"limites": [
+"Modèle animal",
+"Causalité non testée"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Anesthésie animale; intérêt limité pour pratique digestive.",
+"mots_cles_fr": [
+"anesthésie",
+"souris",
+"cartographie cérébrale",
+"intéroception"
+],
+"titre_court": "Cartographie cérébrale chez la souris anesthésiée",
+"conclusion_simple": "Chez la souris, l’anesthésie recrute des circuits sous-corticaux; pertinence clinique incertaine.",
+"modele": "baidu/ernie-5.5-flash-preview:free",
+"date": "2026-12-05"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-05"
 },
@@ -1299,7 +1332,38 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-05",
-"fiche": null,
+"fiche": {
+"verdict": "Nanoparticles de rosemary protègent contre ulcères gastriques éthanol en rat, via réduction stress oxydatif et défense antioxydante.",
+"type_etude": "expérimentale",
+"design": [
+"modèle rat",
+"ulcères éthanol"
+],
+"population": "30 rats Wistar mâles",
+"intervention": "AgNPs rosemary + famotidine",
+"resultats_cles": [
+"1) AgNPs rosemary réduisent MDA, ROS, NO chez rats ulcérés.",
+"2) Histologie : amélioration architecture gastrique et récupération.",
+"3) Famotidine 50 mg/kg améliore paramètres oxydatifs."
+],
+"conclusion": "Les nanopros rosemary protègent contre ulcères gastriques éthanol en rat par réduction stress oxydatif et défense antioxydante.",
+"limites": [
+"modèle animal, pas d'application humaine"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Intérêt limité pour troubles GI fonctionnels, focus sur ulcères et oxydatif.",
+"mots_cles_fr": [
+"nanoparticles rosemary",
+"ulcère gastrique",
+"stress oxydatif"
+],
+"titre_court": "Nanoparticles rosemary ulcère gastrique oxydatif",
+"conclusion_simple": "Les nanopros rosemary montrent un potentiel protecteur contre ulcères gastriques éthanol en rat par réduction stress oxydatif, mais résultats préliminaires nécessitent validation humaine.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-05"
+},
 "revue_oa": ""
 },
 {
@@ -2888,7 +2952,41 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-05",
-"fiche": null,
+"fiche": {
+"verdict": "Chez la souris, des probiotiques réduisent inflammation et stress oxydatif et modulent barrière intestinale et axe intestin-cerveau, sans toxicité visible.",
+"type_etude": "expérimentale",
+"design": [
+"essai animal",
+"7 groupes",
+"J7 et J14"
+],
+"population": "66 souris femelles Swiss albino",
+"intervention": "5 souches probiotiques vs PBS et L. rhamnosus GG",
+"resultats_cles": [
+"Baisse générale IL-6, IL-8, LPS et MDA.",
+"Hausse des enzymes antioxydantes et de MUC-2, claudine-1, zonuline-1.",
+"Pas de signe histopathologique de toxicité cérébrale, rénale ou hépatique."
+],
+"conclusion": "Les souches réduisent le stress oxydatif, soutiennent la barrière muqueuse, limitent l'inflammation systémique et l'endotoxémie, et modulent des protéines de barrière hémato-encéphalique.",
+"limites": [
+"Perméabilité des barrières fonctionnelles non évaluée.",
+"Modèle murin."
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Mécanismes intestin-cerveau, mais transposition humaine incertaine.",
+"mots_cles_fr": [
+"probiotiques",
+"axe intestin-cerveau",
+"barrière intestinale",
+"inflammation"
+],
+"titre_court": "Probiotiques et axe intestin-cerveau chez la souris",
+"conclusion_simple": "Chez la souris, ces probiotiques semblent réduire l'inflammation et soutenir la barrière intestinale, mais l'effet clinique humain reste à établir.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-12-05"
+},
 "revue_oa": "S196734849"
 },
 {
@@ -4441,7 +4539,38 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-05",
-"fiche": null,
+"fiche": {
+"verdict": "Revue comparant les altérations CSTC sous ISRS ou kétamine dans le TOC, mais l'abstract ne rapporte aucun résultat.",
+"type_etude": "revue systématique",
+"design": [
+"revue systématisée"
+],
+"population": null,
+"intervention": "ISRS vs kétamine ; altérations CSTC",
+"resultats_cles": [
+"Aucun résultat présenté dans l'abstract.",
+"Objectif : comparer les altérations fonctionnelles et structurelles CSTC."
+],
+"conclusion": null,
+"limites": [
+"Abstract sans résultats.",
+"Méthode de sélection non détaillée."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "TOC et traitements, mais sans données exploitables.",
+"mots_cles_fr": [
+"TOC",
+"kétamine",
+"ISRS",
+"CSTC"
+],
+"titre_court": "ISRS et kétamine dans le TOC : revue",
+"conclusion_simple": "Cette revue annonce une comparaison des circuits cérébraux sous ISRS ou kétamine dans le TOC, mais aucun résultat n'est disponible dans l'abstract.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-12-05"
+},
 "revue_oa": "S7407060681"
 },
 {
@@ -4472,7 +4601,40 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-05",
-"fiche": null,
+"fiche": {
+"verdict": "Protocole bibliométrique sur le langage centré condition/personne dans la recherche sur le TOC ; pas de résultat clinique.",
+"type_etude": "protocole",
+"design": [
+"bibliométrique",
+"validation"
+],
+"population": "400 enregistrements bibliographiques",
+"intervention": "Analyse du langage condition-first vs person-first",
+"resultats_cles": [
+"Protocole et amendements déposés.",
+"Échantillon de validation de 400 enregistrements.",
+"Pas de résultats cliniques."
+],
+"conclusion": null,
+"limites": [
+"Étude non préenregistrée.",
+"Amendements après accès aux données."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Sujet langagier, sans implication clinique directe.",
+"mots_cles_fr": [
+"TOC",
+"langage",
+"bibliométrie",
+"protocole"
+],
+"titre_court": "Langage dans la recherche sur le TOC",
+"conclusion_simple": "Ce document décrit un protocole d'analyse du langage dans les publications sur le TOC, sans résultat clinique utilisable.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-12-05"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -4501,7 +4663,35 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-05",
-"fiche": null,
+"fiche": {
+"verdict": "Chapitre sur le TOC et le rôle de l'ergothérapie dans l'évaluation et l'intervention centrées sur la personne.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "Ergothérapie, évaluation et intervention centrées sur le client",
+"resultats_cles": [
+"Décrit le retentissement du TOC sur routines, social et bien-être.",
+"Aborde la dynamique familiale et le travail interprofessionnel."
+],
+"conclusion": "L'ergothérapie a un rôle dans l'évaluation et l'intervention centrées sur le client dans le TOC.",
+"limites": [
+"Chapitre non systématique.",
+"Pas de données empiriques."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "TOC et retentissement fonctionnel, hors psychogastroentérologie.",
+"mots_cles_fr": [
+"TOC",
+"ergothérapie",
+"retentissement fonctionnel"
+],
+"titre_court": "TOC et ergothérapie",
+"conclusion_simple": "Ce chapitre rappelle l'impact fonctionnel du TOC et le rôle de l'ergothérapie, sans apporter de données d'efficacité.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-12-05"
+},
 "revue_oa": "S4306463855",
 "libre_verifie": "2026-12-05"
 },
@@ -4537,7 +4727,41 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-05",
-"fiche": null,
+"fiche": {
+"verdict": "Chez 368 soignants, prévalence auto-rapportée de dermatite de contact professionnelle de 25,5 %, liée au lavage fréquent des mains et à l’allergie.",
+"type_etude": "transversale",
+"design": [
+"monocentrique",
+"auto-questionnaire",
+"patch tests"
+],
+"population": "368 soignants d’un hôpital tertiaire en Tanzanie",
+"intervention": "Questionnaire NOSQ-2002 et patch tests chez les cas suspects ; pas de comparateur",
+"resultats_cles": [
+"Prévalence sur 12 mois : 25,5 %.",
+"Symptômes : sécheresse squameuse 67,0 %, prurit 35,1 %, papules 18,1 %.",
+"Patch tests positifs : nickel 26,1 %, puis méthyl dibromo glutaronitrile et fragrance mix II."
+],
+"conclusion": "La dermatite de contact professionnelle auto-rapportée chez les soignants nécessite attention et patch tests en cas de suspicion.",
+"limites": [
+"Auto-rapport ; pas de diagnostic clinique systématique.",
+"Monocentrique."
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors psychogastroentérologie.",
+"mots_cles_fr": [
+"dermatite de contact",
+"soignants",
+"prévalence",
+"patch tests"
+],
+"titre_court": "Dermatite de contact chez soignants",
+"conclusion_simple": "Un quart des soignants rapporte une dermatite de contact professionnelle, surtout avec lavage fréquent des mains ; données auto-rapportées monocentriques.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-12-05"
+},
 "revue_oa": "S4210178129"
 },
 {
@@ -5067,7 +5291,40 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-05",
-"fiche": null,
+"fiche": {
+"verdict": "Proposition théorique d’un modèle neurodéveloppemental des TOC centré sur les projections préfronto-sous-corticales et le striatum dorsal.",
+"type_etude": "revue narrative",
+"design": [
+"théorique",
+"analyse-synthèse"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Modèle : vulnérabilité développementale des projections préfronto-sous-corticales centrées sur le striatum dorsal.",
+"Vulnérabilité d’interaction caudé-limbique (amygdale, insula, lobe temporal médian) pour dimensions agressivité/peur, contamination, symétrie/ordre.",
+"Explique la dissociation entre troubles cognitifs et sévérité des TOC."
+],
+"conclusion": "Le cadre analyse-synthèse fournit une stratégie concise pour étudier les mécanismes neuronaux des troubles psychiatriques.",
+"limites": [
+"Théorique, sans validation empirique directe.",
+"Pas de données de patients."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Modèle neurobiologique des TOC, sans application clinique directe.",
+"mots_cles_fr": [
+"TOC",
+"striatum dorsal",
+"neurodéveloppement",
+"modèle théorique"
+],
+"titre_court": "Modèle neurobiologique des TOC",
+"conclusion_simple": "Un modèle théorique relie TOC, striatum dorsal et circuits limbiques, mais reste à valider empiriquement.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-12-05"
+},
 "revue_oa": "S4210198242",
 "libre_verifie": "2026-12-05"
 },
@@ -5109,7 +5366,41 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-05",
-"fiche": null,
+"fiche": {
+"verdict": "Chez la souris, un consortium probiotique à 9 souches améliore métabolisme, cognition et inflammation dans un modèle Alzheimer.",
+"type_etude": "expérimentale",
+"design": [
+"essai animal",
+"6 groupes",
+"préventif/thérapeutique"
+],
+"population": "90 souris BALB/c",
+"intervention": "Consortium probiotique 9 souches 10^7 ou 10^9 CFU/mL, pré ou post-traitement vs modèle HFD/STZ",
+"resultats_cles": [
+"Amélioration glycémique, insulinorésistance et dyslipidémie.",
+"Baisse IL-6, TNF-α et activation microgliale ; baisse stress oxydatif.",
+"Amélioration mémoire spatiale et de reconnaissance."
+],
+"conclusion": "Le consortium atténue les troubles cognitifs métaboliques en modulant l'axe intestin-cerveau, l'inflammation, le stress oxydatif et les voies neurotrophiques.",
+"limites": [
+"Modèle murin HFD/STZ.",
+"Transposition humaine non établie."
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Axe intestin-cerveau, mais modèle animal et cible Alzheimer.",
+"mots_cles_fr": [
+"probiotiques",
+"axe intestin-cerveau",
+"neuroinflammation",
+"cognition"
+],
+"titre_court": "Probiotiques et cognition chez la souris",
+"conclusion_simple": "Chez la souris, ce consortium probiotique améliore des marqueurs métaboliques et cognitifs, mais l'application humaine reste incertaine.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-12-05"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-05"
 },
@@ -5506,7 +5797,41 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-05",
-"fiche": null,
+"fiche": {
+"verdict": "Chez la souris, la modification du microbiote intestinal est associée à moins de neuro-inflammation et à une meilleure survie dans le paludisme cérébral.",
+"type_etude": "expérimentale",
+"design": [
+"modèle murin",
+"16S rRNA",
+"antibiothérapie"
+],
+"population": "Souris C57BL/6 sensibles et B6.WLA résistantes infectées par Plasmodium berghei ANKA",
+"intervention": "Remodelage du microbiote par antibiotiques ; comparaison sensibles/résistantes",
+"resultats_cles": [
+"Communautés microbiennes distinctes selon sensibilité/résistance.",
+"Antibiothérapie : profils métaboliques cécaux modifiés, moindre activation gliale, inflammation et perméabilité intestinale/hémato-encéphalique réduites.",
+"Survie améliorée en phase aiguë malgré parasitémie comparable précocement."
+],
+"conclusion": "L’axe intestin-cerveau pourrait moduler le paludisme cérébral ; stratégies microbiotiques à étudier en adjuvant.",
+"limites": [
+"Modèle murin.",
+"Mécanismes causaux non établis."
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Paludisme cérébral murin, hors pratique clinique digestive.",
+"mots_cles_fr": [
+"microbiote",
+"paludisme cérébral",
+"axe intestin-cerveau",
+"souris"
+],
+"titre_court": "Microbiote et paludisme cérébral murin",
+"conclusion_simple": "Chez la souris, modifier le microbiote réduit neuro-inflammation et améliore la survie dans le paludisme cérébral ; transposition humaine inconnue.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-12-05"
+},
 "revue_oa": "S2898358376"
 },
 {
@@ -5883,7 +6208,38 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-05",
-"fiche": null,
+"fiche": {
+"verdict": "Myopathie GI observée en CKD, corrélée symptômes GI et altérations structurelles musculaires.",
+"type_etude": "transversale",
+"design": [
+"cross-sectional",
+"ultrasound"
+],
+"population": "36 sains + 42 CKD stade 3-5 + 40 HD",
+"intervention": null,
+"resultats_cles": [
+"Épaisseur musculaire œsophagienne significativement réduite selon l'insuffisance rénale (P<.001).",
+"Scores GSRS élevés chez patients HD [7 (5.25, 11.50)], surtout reflux, dyspepsie, constipation.",
+"Corrélation inverse épaisseur-muscle vs GSRS (r=-0.407 P<.001) et prédiction indépendante de sévérité (B=-3.070 IC95% -5.475 à -0.666 P=.013)."
+],
+"conclusion": "La myopathie GI, par atrophie segmentale et dysfonction ultrastructurale, contribue aux symptômes CKD, apportant une base structurelle directe.",
+"limites": [
+"design transversal, pas de causalité établie"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Intérêt pour bases structurelles des troubles GI fonctionnels en CKD.",
+"mots_cles_fr": [
+"myopathie GI",
+"maladie rénale chronique",
+"score GSRS"
+],
+"titre_court": "Myopathie GI en maladie rénale chronique",
+"conclusion_simple": "Altérations musculaires GI en CKD corréleront avec symptômes, suggérant base structurelle ; design transversal limite causalité.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-05"
+},
 "revue_oa": "S186113128"
 },
 {
@@ -6040,7 +6396,38 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-05",
-"fiche": null,
+"fiche": {
+"verdict": "Restoration de Parabacteroides distasonis atténue la sarcopenie CKD via activation TGR5/FXR–PPAR, reliant sur les acides biliaires.",
+"type_etude": "cohorte",
+"design": [
+"modèle souris",
+"inhibition BSH"
+],
+"population": "275 patients HD",
+"intervention": "probiotic P. distasonis",
+"resultats_cles": [
+"1) P. distasonis épuisée en CKD souris et HD sarcopeniques (n=275).",
+"2) LCA corrélée positivement masse musculaire qualité HD (n=275).",
+"3) Restitution P. distasonis améliore atrophie musculaire via axe BSH-LCA–TGR5/FXR."
+],
+"conclusion": "Le rôle causal de P. distasonis protège contre la sarcopenie CKD via axe BSH-LCA–TGR5/FXR–PPAR, suggérant une thérapie probiotique.",
+"limites": [
+"design observationnel humain, translatabilité souris"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Intérêt pour axe gut-brain, microbiota, sarcopenie CKD.",
+"mots_cles_fr": [
+"Parabacteroides distasonis",
+"sarcopenie CKD",
+"acides biliaires"
+],
+"titre_court": "Parabacteroides distasonis atténue sarcopenie CKD",
+"conclusion_simple": "Restauration P. distasonis atténue sarcopenie CKD via axe BSH-LCA–TGR5/FXR, design observationnel limite causalité.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-05"
+},
 "revue_oa": "S186113128"
 },
 {
@@ -6949,7 +7336,41 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-05",
-"fiche": null,
+"fiche": {
+"verdict": "Chez la souris insomniaque, l’exercice aérobie améliore le sommeil via Akkermansia muciniphila, le butyrate et des marqueurs GABAergiques.",
+"type_etude": "expérimentale",
+"design": [
+"modèle murin",
+"transplantation fécale",
+"supplémentation"
+],
+"population": "Souris modèle d’insomnie chronique induite par pCPA et stress chronique imprévisible léger",
+"intervention": "Exercice aérobie modéré ; transplantation fécale ; supplémentation en A. muciniphila ou tributyrine",
+"resultats_cles": [
+"AE raccourcit la latence, prolonge la durée de sommeil, réduit l’inflammation hypothalamique et améliore la barrière intestinale.",
+"A. muciniphila et métabolisme du butyrate associés aux améliorations ; FMT reproduit certains effets.",
+"Tributyrine améliore le sommeil et active les neurones GABAergiques VLPO ; effet atténué par GLPG0974."
+],
+"conclusion": "Le remodelage microbien est associé au métabolisme du butyrate et à des changements GABAergiques.",
+"limites": [
+"Modèle animal.",
+"Associations, causalité partielle."
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Axe microbiote-sommeil, mais données murines.",
+"mots_cles_fr": [
+"exercice aérobie",
+"insomnie",
+"microbiote",
+"butyrate"
+],
+"titre_court": "Exercice, microbiote et sommeil murin",
+"conclusion_simple": "Chez la souris, l’exercice améliore l’insomnie via microbiote, butyrate et GABA ; pertinence humaine à établir.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-12-05"
+},
 "revue_oa": "S106450229",
 "libre_verifie": "2026-12-05"
 },
@@ -10989,7 +11410,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-04",
-"fiche": null,
+"fiche": {
+"verdict": "Chez 24 femmes avec incontinence fécale, le biofeedback améliore les paramètres manométriques et les scores d’incontinence jusqu’à 6 mois.",
+"type_etude": "essai non randomisé",
+"design": [
+"prospectif",
+"avant-après",
+"monocentrique"
+],
+"population": "24 femmes incontinentes comparées à 25 femmes saines",
+"intervention": "Protocole de biofeedback de 8 semaines ; manométrie haute résolution/3D selon London Protocol",
+"resultats_cles": [
+"Avant BF, pressions de repos, squeeze, endurance, toux plus basses et longueur fonctionnelle plus courte vs saines.",
+"Après BF : pressions augmentées, longueur fonctionnelle et volume rectal toléré augmentés ; améliorations persistantes à 3 et 6 mois.",
+"Scores d’incontinence plus bas après BF, à 3 et 6 mois."
+],
+"conclusion": "Les paramètres haute résolution et 3D peuvent affiner le diagnostic d’incontinence fécale et guider un biofeedback personnalisé.",
+"limites": [
+"Petit effectif.",
+"Pas de groupe contrôle randomisé ; préprint."
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Biofeedback et manométrie anorectale en troubles digestifs.",
+"mots_cles_fr": [
+"incontinence fécale",
+"biofeedback",
+"manométrie anorectale",
+"femmes"
+],
+"titre_court": "Biofeedback dans l’incontinence fécale",
+"conclusion_simple": "Chez des femmes incontinentes, un biofeedback de 8 semaines améliore manométrie et symptômes jusqu’à 6 mois, mais étude petite et non randomisée.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-12-05"
+},
 "revue_oa": "S4306525896"
 },
 {
@@ -11747,7 +12202,41 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-04",
-"fiche": null,
+"fiche": {
+"verdict": "Modèle de rat: activation immune maternelle liée à des altérations du microbiote et des SCFA.",
+"type_etude": "expérimentale",
+"design": [
+"modèle animal",
+"métagénomique",
+"métabolomique"
+],
+"population": "Ratons issus d’un modèle d’activation immune maternelle par Poly I:C; effectif non précisé.",
+"intervention": "Activation immune maternelle (Poly I:C); comparateur non précisé.",
+"resultats_cles": [
+"Butyrate, isobutyrate, isovalerate augmentés; isohexanoate diminué.",
+"Enrichissement en Limosilactobacillus reuteri corrélé aux SCFA.",
+"Gènes ldh, puuE, atoB augmentés."
+],
+"conclusion": "L’activation immune maternelle modifie l’axe microbiote-SCFA; L. reuteri pourrait fournir des précurseurs du butyrate.",
+"limites": [
+"Validation fonctionnelle requise",
+"Lien intestin-cerveau non testé"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Modèle animal; axe microbiote-SCFA peu transposable cliniquement.",
+"mots_cles_fr": [
+"microbiote",
+"SCFA",
+"modèle animal",
+"axe intestin-cerveau"
+],
+"titre_court": "Microbiote et SCFA dans un modèle de rat",
+"conclusion_simple": "Chez le rat, l’activation immune maternelle modifie le microbiote et les SCFA; lien clinique non démontré.",
+"modele": "baidu/ernie-5.5-flash-preview:free",
+"date": "2026-12-05"
+},
 "revue_oa": "S2484704948"
 },
 {
@@ -13256,7 +13745,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-04",
-"fiche": null,
+"fiche": {
+"verdict": "Mesures périoculaires pilotes chez 276 adultes thaïlandais, variables selon sexe et âge.",
+"type_etude": "transversale",
+"design": [
+"pilote",
+"photographie standardisée"
+],
+"population": "276 participants sains, faculté dentaire, Khon Kaen, trois groupes d’âge.",
+"intervention": "Photographie standardisée; comparaison selon sexe et âge.",
+"resultats_cles": [
+"Sexe influence IPD, OCD, PFW, angle paupières.",
+"Âge influence taille iris, PFH, angle.",
+"Mesures de référence pour prothèses oculaires."
+],
+"conclusion": "Ces mesures fournissent des références périoculaires pour améliorer les prothèses oculaires thaïlandaises.",
+"limites": [
+"Pilote",
+"Population non clinique"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Aucun lien avec psychogastroentérologie ou hypnose.",
+"mots_cles_fr": [
+"mesures périoculaires",
+"prothèse oculaire",
+"adulte"
+],
+"titre_court": "Mesures oculaires chez 276 adultes thaïlandais",
+"conclusion_simple": "Données pilotes utiles pour prothèses oculaires, sans pertinence digestive.",
+"modele": "baidu/ernie-5.5-flash-preview:free",
+"date": "2026-12-05"
+},
 "revue_oa": "S7407066796"
 },
 {
@@ -18061,7 +18582,40 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-02",
-"fiche": null,
+"fiche": {
+"verdict": "Quatre profils de résilience avant coloscopie; anxiété préprocédure principal prédicteur.",
+"type_etude": "transversale",
+"design": [
+"transversale",
+"profils latents"
+],
+"population": "870 patients consécutifs, première coloscopie, centre tertiaire, Chine de l’Ouest.",
+"intervention": "Première coloscopie; comparaison entre profils de résilience.",
+"resultats_cles": [
+"Quatre profils: élevé, modéré, optimisme dominant, bas.",
+"Anxiété prédictive de tout profil non élevé.",
+"Qualité préparation coloscopie liée aux profils."
+],
+"conclusion": "Un dépistage bref de l’anxiété peut identifier les patients coloscopie nécessitant soutien.",
+"limites": [
+"Transversale",
+"Préprint"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Anxiété et résilience avant coloscopie, utiles en psychogastro.",
+"mots_cles_fr": [
+"résilience",
+"coloscopie",
+"anxiété",
+"profils latents"
+],
+"titre_court": "Résilience et anxiété avant coloscopie",
+"conclusion_simple": "L’anxiété pré-coloscopie identifie les patients à soutenir; profil transversal à confirmer.",
+"modele": "baidu/ernie-5.5-flash-preview:free",
+"date": "2026-12-05"
+},
 "revue_oa": "S4306525896"
 },
 {
@@ -18312,7 +18866,40 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-02",
-"fiche": null,
+"fiche": {
+"verdict": "Étude épigénétique préliminaire du TOC infantile: signaux inflammatoires après TCC.",
+"type_etude": "cohorte",
+"design": [
+"pré/post TCC",
+"contrôle apparié"
+],
+"population": "28 patients TOC à début infantile et 31 témoins sains appariés.",
+"intervention": "TCC chez TOC à début infantile; comparaison avant/après et témoins.",
+"resultats_cles": [
+"Pas de DMR; 76 DMP dans gènes neurodéveloppement/immunité.",
+"Scores IL-6/CRP prédits modestement contributifs.",
+"Après TCC, scores inflammatoires se rapprochent des témoins."
+],
+"conclusion": "La variation épigénétique semble environnementale; les scores inflammatoires pourraient être modulés par la TCC.",
+"limites": [
+"Petit effectif",
+"Réplication nécessaire"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "TOC, TCC, inflammation; pertinence indirecte pour pratique.",
+"mots_cles_fr": [
+"TOC",
+"TCC",
+"épigénétique",
+"inflammation"
+],
+"titre_court": "Épigénétique et réponse à la TCC dans le TOC",
+"conclusion_simple": "Étude préliminaire: signaux inflammatoires possibles après TCC, à répliquer.",
+"modele": "baidu/ernie-5.5-flash-preview:free",
+"date": "2026-12-05"
+},
 "revue_oa": "S4306525896"
 },
 {
