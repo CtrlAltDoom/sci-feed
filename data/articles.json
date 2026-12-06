@@ -431,7 +431,41 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-06",
-"fiche": null,
+"fiche": {
+"verdict": "Chez l'adulte TDAH, impulsivité et compulsivité sont positivement corrélées et partagent des voies cognitives-motivationnelles distinctes.",
+"type_etude": "transversale",
+"design": [
+"cas-témoins appariés",
+"analyse de chemins multi-group",
+"analyse factorielle"
+],
+"population": "60 adultes TDAH vs 60 témoins appariés",
+"intervention": null,
+"resultats_cles": [
+"Symptômes OC élevés dans TDAH : obsessions (d=.71), thésaurisation (d=.61)",
+"Plaintes mnésiques → anxiété → symptômes OC plus fort dans TDAH (effet indirect .285 vs .165)",
+"Corrélation impulsivité-compulsivité positive (r=.592), plus forte dans TDAH (r=.664 vs .379)"
+],
+"conclusion": "L'impulsivité et la compulsivité ne sont pas des pôles opposés mais montrent une variance partagée et des voies distinctes dans le TDAH, suggérant un traitement basé sur les mécanismes plutôt que le diagnostic catégoriel.",
+"limites": [
+"Transversal : pas d'inférence causale",
+"Auto-questionnaires uniquement"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Mécanismes TDAH-TOC, hypervigilance, évitement",
+"mots_cles_fr": [
+"TDAH",
+"TOC",
+"impulsivité",
+"compulsivité"
+],
+"titre_court": "Voies cognitives liant TDAH et symptômes obsessionnels-compulsifs",
+"conclusion_simple": "Chez l'adulte TDAH, impulsivité et compulsivité sont liées positivement via des voies distinctes (mémoire-anxiété-obsessions ; flexibilité cognitive), suggérant des sous-types mécanistiques pour guide",
+"modele": "nvidia/nemotron-3-ultra-550b-a55b:free",
+"date": "2026-12-06"
+},
 "revue_oa": "S160879026",
 "libre_verifie": "2026-12-06"
 },
@@ -1129,7 +1163,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-06",
-"fiche": null,
+"fiche": {
+"verdict": "Biothérapies de l'asthme sévère pédiatrique : profil de sécurité globalement favorable mais effets indésirables cliniquement pertinents observés.",
+"type_etude": "cohorte",
+"design": [
+"rétrospective",
+"monocentrique",
+"données réelles"
+],
+"population": "44 enfants asthme sévère, 50 lignes de traitement (omalizumab 18, mépolizumab 11, dupilumab 21)",
+"intervention": "Biothérapies (omalizumab, mépolizumab, dupilumab) sans comparateur",
+"resultats_cles": [
+"Taux d'EI : omalizumab 5,6%, mépolizumab 45,5%, dupilumab 23,8%",
+"Angioedème (2) et réactions au site d'injection sous mépolizumab → arrêts",
+"Hypereosinophilie fréquente sous dupilumab (4/21), un anaphylaxie à deux biothérapies"
+],
+"conclusion": "Les biothérapies ont un profil de sécurité favorable en pédiatrie mais des EI graves rares peuvent survenir même après usage prolongé, nécessitant une surveillance individualisée.",
+"limites": [
+"Petit effectif, monocentrique, rétrospectif",
+"Pas de groupe contrôle, suivi hétérogène"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Asthme pédiatrique, hors champ psychogastroentérologie",
+"mots_cles_fr": [
+"asthme sévère",
+"biothérapies",
+"pédiatrie",
+"effets indésirables"
+],
+"titre_court": "Effets indésirables des biothérapies dans l'asthme sévère de l'enfant",
+"conclusion_simple": "Les biothérapies sont globalement sûres chez l'enfant asthmatique sévère mais nécessitent une vigilance pour des réactions rares et tardives comme l'angioedème ou l'anaphylaxie.",
+"modele": "nvidia/nemotron-3-ultra-550b-a55b:free",
+"date": "2026-12-06"
+},
 "revue_oa": "S154273993"
 },
 {
@@ -1222,7 +1290,41 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-06",
-"fiche": null,
+"fiche": {
+"verdict": "Cadre théorique reliant processus biologiques multi-échelles à l'expérience corporelle subjective via 22 domaines expérientiels.",
+"type_etude": "revue narrative",
+"design": [
+"prépublication",
+"théorique",
+"modélisation ontologique"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Profil sémantique ancré sur la personne avec 22 domaines d'expérience indexables",
+"Matrice bidirectionnelle 173 connexions domaine-code avec rôles typés",
+"4 reconstructions mécanistiques (douleur SCN9A, fatigue, satiété, onctuosité)"
+],
+"conclusion": "L'article propose un registre sémantique et relationnel fini pour lier fonction biologique et expérience vécue, sans nouvelles données empiriques ni performance prédictive clinique.",
+"limites": [
+"Aucune donnée empirique nouvelle",
+"Cadre théorique non validé cliniquement"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Intéroception, expérience corporelle, cadre conceptuel",
+"mots_cles_fr": [
+"intéroception",
+"expérience corporelle",
+"ontologie",
+"fonction humaine"
+],
+"titre_court": "Modèle théorique liant biologie et expérience corporelle vécue",
+"conclusion_simple": "Un cadre conceptuel ambitieux pour relier processus biologiques et expérience subjective, mais sans validation empirique ni application clinique directe pour l'instant.",
+"modele": "nvidia/nemotron-3-ultra-550b-a55b:free",
+"date": "2026-12-06"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -1311,7 +1413,41 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-06",
-"fiche": null,
+"fiche": {
+"verdict": "Essai conceptuel sur corps synthétique auto-entretenu : le vouloir émerge du besoin, pas de l'intelligence.",
+"type_etude": "revue narrative",
+"design": [
+"prépublication",
+"théorique",
+"articles jumeaux"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Trois hypothèses (cellules synthétiques programmables, canal spécificatif, métabolisme auto-entretenu)",
+"Architecture 6 couches avec retour régulateur, transport comme plafond",
+"Deux gaps ingénierie, deux questions scientifiques ouvertes, pas de transfert modèle vers tissu neural"
+],
+"conclusion": "Un corps synthétique auto-entretenu nécessite une régulation par les besoins ; l'étape suivante traitable est un système artificiel régulé avec enjeux physiques, sans tissu synthétique.",
+"limites": [
+"Purement conceptuel, aucune donnée empirique",
+"Spéculatif, horizon lointain"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Théorie synthétique, hors pratique clinique",
+"mots_cles_fr": [
+"corps synthétique",
+"incarnation",
+"volonté",
+"métabolisme"
+],
+"titre_court": "Question du substrat : corps synthétique et origine du vouloir",
+"conclusion_simple": "Réflexion théorique sur les conditions d'un corps synthétique auto-entretenu ; aucune implication clinique directe, étape suivante proposée : système artificiel régulé avec enjeux physiques.",
+"modele": "nvidia/nemotron-3-ultra-550b-a55b:free",
+"date": "2026-12-06"
+},
 "revue_oa": "S4306400562"
 },
 {
