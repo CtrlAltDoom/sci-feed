@@ -12560,5 +12560,170 @@
 "domaine": "Cardiology and Cardiovascular Medicine",
 "articles_par_an": 19,
 "maj": "2026-12-06"
+},
+"S4306464293": {
+"nom": "Wiley eBooks",
+"type": "ebook platform",
+"doaj": false,
+"citations_2ans": 0.66,
+"h_index": 780,
+"editeur": "Wiley",
+"domaine": "Chemical Health and Safety",
+"articles_par_an": 21150,
+"maj": "2026-12-07"
+},
+"S4306401708": {
+"nom": "Repositorio Institucional E-DocUR (Universidad Del Rosario)",
+"type": "repository",
+"doaj": false,
+"citations_2ans": 0.04,
+"h_index": 57,
+"editeur": "Universidad del Rosario",
+"domaine": "History",
+"articles_par_an": 2372,
+"maj": "2026-12-07"
+},
+"S4210223820": {
+"nom": "World Journal of Advanced Research and Reviews",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 1.69,
+"h_index": 90,
+"editeur": "GSC Online Press",
+"domaine": "Plant Science",
+"articles_par_an": 6809,
+"maj": "2026-12-07"
+},
+"S144599796": {
+"nom": "Journal of Maxillofacial and Oral Surgery",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 1.11,
+"h_index": 62,
+"editeur": "Springer Science+Business Media",
+"domaine": "Chirurgie",
+"articles_par_an": 478,
+"maj": "2026-12-07"
+},
+"S160466835": {
+"nom": "Indian Journal of Surgical Oncology",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.86,
+"h_index": 41,
+"editeur": "Springer Science+Business Media",
+"domaine": "Pathology and Forensic Medicine",
+"articles_par_an": 324,
+"maj": "2026-12-07"
+},
+"S10043949": {
+"nom": "Learning and Motivation",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 8.18,
+"h_index": 104,
+"editeur": "Elsevier BV",
+"domaine": "Neurosciences cognitives",
+"articles_par_an": 127,
+"maj": "2026-12-07"
+},
+"S4210220967": {
+"nom": "Translational Gastroenterology and Hepatology",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 3.44,
+"h_index": 50,
+"editeur": "AME Publishing Company",
+"domaine": "Oncology",
+"articles_par_an": 150,
+"maj": "2026-12-07"
+},
+"S2738604745": {
+"nom": "Biology Medicine & Natural Product Chemistry",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 1.26,
+"h_index": 17,
+"editeur": "Sunan Kalijaga Islamic University",
+"domaine": "Plant Science",
+"articles_par_an": 308,
+"maj": "2026-12-07"
+},
+"S2764494274": {
+"nom": "International Journal of Business Administration",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 2.16,
+"h_index": 54,
+"editeur": "Sciedu Press",
+"domaine": "Organizational Behavior and Human Resource Management",
+"articles_par_an": 28,
+"maj": "2026-12-07"
+},
+"S4210224353": {
+"nom": "AcTion Aceh Nutrition Journal",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 1.88,
+"h_index": 35,
+"editeur": "Jurusan Gizi Politeknik Kesehatan Kemenkes Aceh",
+"domaine": "Pédiatrie",
+"articles_par_an": 142,
+"maj": "2026-12-07"
+},
+"S4210212960": {
+"nom": "Affective Science",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 5.91,
+"h_index": 43,
+"editeur": "Springer Science+Business Media",
+"domaine": "Psychologie sociale",
+"articles_par_an": 75,
+"maj": "2026-12-07"
+},
+"S4387284190": {
+"nom": "Revista Científica y Arbitrada de Psicología NUNA YACHAY",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.93,
+"h_index": 4,
+"editeur": "Universidad Laica Eloy Alfaro de Manabí",
+"domaine": "Psychologie clinique",
+"articles_par_an": 47,
+"maj": "2026-12-07"
+},
+"S4387289267": {
+"nom": "Eurasian Journal of Current Research in Psychology and Pedagogy",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.27,
+"h_index": 3,
+"editeur": "Turan University",
+"domaine": "Psychologie du développement",
+"articles_par_an": 56,
+"maj": "2026-12-07"
+},
+"S4393920138": {
+"nom": "International Journal of Health Sciences",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.14,
+"h_index": 3,
+"editeur": "",
+"domaine": "Chirurgie",
+"articles_par_an": 27,
+"maj": "2026-12-07"
+},
+"S7407080322": {
+"nom": "مجلة الشطرة للعلوم البيطرية والاحيائية",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.14,
+"h_index": 1,
+"editeur": "",
+"domaine": "Microbiology (medical)",
+"articles_par_an": 54,
+"maj": "2026-12-07"
 }
 }
