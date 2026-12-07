@@ -12725,5 +12725,126 @@
 "domaine": "Microbiology (medical)",
 "articles_par_an": 54,
 "maj": "2026-12-07"
+},
+"S7407050887": {
+"nom": "UC San Diego",
+"type": "repository",
+"doaj": false,
+"citations_2ans": 0.01,
+"h_index": 17,
+"editeur": "University of California San Diego",
+"domaine": "Spectroscopy",
+"articles_par_an": 9739,
+"maj": "2026-12-07"
+},
+"S199498439": {
+"nom": "Acta Psychiatrica Scandinavica",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 4.79,
+"h_index": 262,
+"editeur": "Wiley",
+"domaine": "Psychiatrie",
+"articles_par_an": 134,
+"maj": "2026-12-07"
+},
+"S13860802": {
+"nom": "Journal of Surgical Oncology",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 2.03,
+"h_index": 164,
+"editeur": "Wiley",
+"domaine": "Oncology",
+"articles_par_an": 481,
+"maj": "2026-12-07"
+},
+"S7407050933": {
+"nom": "China National GeneBank DataBase",
+"type": "repository",
+"doaj": false,
+"citations_2ans": 0,
+"h_index": 8,
+"editeur": "China National GeneBank",
+"domaine": "Biologie moléculaire",
+"articles_par_an": 1501,
+"maj": "2026-12-07"
+},
+"S2764627315": {
+"nom": "Gastroenterology and hepatology from bed to bench.",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 2.0,
+"h_index": 48,
+"editeur": "Shahid Beheshti University of Medical Sciences",
+"domaine": "Gastro-entérologie",
+"articles_par_an": 64,
+"maj": "2026-12-07"
+},
+"S2764593365": {
+"nom": "The Korean Journal of Helicobacter and Upper Gastrointestinal Research",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 0.62,
+"h_index": 13,
+"editeur": "Yong Chan Lee",
+"domaine": "Gastro-entérologie",
+"articles_par_an": 72,
+"maj": "2026-12-07"
+},
+"S7407075412": {
+"nom": "Revista Infoacceso",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0,
+"h_index": 2,
+"editeur": "",
+"domaine": "Médecines complémentaires",
+"articles_par_an": 883,
+"maj": "2026-12-07"
+},
+"S4387281279": {
+"nom": "KOLABORASI JURNAL PENGABDIAN MASYARAKAT",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 1.33,
+"h_index": 13,
+"editeur": "Yayasan Inspirasi El Burhani",
+"domaine": "Pédiatrie",
+"articles_par_an": 170,
+"maj": "2026-12-07"
+},
+"S4387288037": {
+"nom": "Jurnal Keperawatan Bunda Delima",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 2.35,
+"h_index": 9,
+"editeur": "Akademi Keperawatan Bunda Delima",
+"domaine": "Cardiology and Cardiovascular Medicine",
+"articles_par_an": 251,
+"maj": "2026-12-07"
+},
+"S4387279642": {
+"nom": "Rangahau Aranga AUT Graduate Review",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.35,
+"h_index": 4,
+"editeur": "Auckland University of Technology",
+"domaine": "Visual Arts and Performing Arts",
+"articles_par_an": 90,
+"maj": "2026-12-07"
+},
+"S4387292954": {
+"nom": "MLS Health & Nutrition Research",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.24,
+"h_index": 2,
+"editeur": "MLS Journals S.L.",
+"domaine": "Physiology (medical)",
+"articles_par_an": 18,
+"maj": "2026-12-07"
 }
 }
