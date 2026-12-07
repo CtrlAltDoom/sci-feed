@@ -12,6 +12,7 @@ from unittest import mock
 
 from veille import audio, core, libre, notifications, pipeline, resume_ia, sante, site
 from veille.sources import clinicaltrials, europepmc, openalex, pubmed, rss
+EXEMPLE = Path(__file__).resolve().parent / "config_exemple.yaml"   # thèmes d'exemple (le config.yaml du moteur est vide)
 
 AUJ = core.aujourd_hui().isoformat()
 
@@ -117,6 +118,46 @@ class FauxGitHub:
         return Reponse({"id": f"g{self.creations}"})
 
 
+class FauxCoffre:
+    """API « contents » d'un dépôt privé simulée (moi/sci-feed-donnees), avec l'historique des commits."""
+    def __init__(self, gh=None):
+        self.fichiers, self.commits, self.introuvable, self.jetons, self.gh = {}, [], False, set(), gh
+
+    def _nom(self, url):
+        return url.split("/contents/", 1)[1]
+
+    def get(self, url, headers=None, params=None, **kw):
+        if "/repos/" not in url:
+            return self.gh.get(url, headers=headers, params=params, **kw)
+        self.jetons.add((headers or {}).get("Authorization"))
+        r = Reponse({})
+        if self.introuvable or "/contents/" not in url:
+            r.status_code = 404 if self.introuvable else 200
+            return r
+        nom = self._nom(url)
+        if nom not in self.fichiers:
+            r.status_code = 404
+            return r
+        texte, sha = self.fichiers[nom]
+        return Reponse({"sha": sha, "content": core_b64(texte)})
+
+    def put(self, url, headers=None, json=None, **kw):
+        import base64
+        nom = self._nom(url)
+        actuel = self.fichiers.get(nom, (None, None))[1]
+        assert json.get("sha") == actuel, "sha périmé"
+        sha = f"s{len(self.commits) + 1}"
+        self.fichiers[nom] = (base64.b64decode(json["content"]).decode("utf-8"), sha)
+        self.commits.append((nom, json["message"]))
+        return Reponse({"content": {"sha": sha}})
+
+
+def core_b64(texte):
+    import base64
+    b = base64.b64encode(texte.encode("utf-8")).decode()
+    return "\n".join(b[i:i + 60] for i in range(0, len(b), 60))     # GitHub coupe les lignes
+
+
 def faux_get(self, url, params=None, **kw):
     if "unpaywall" in url:
         if url.endswith("inconnu"):
@@ -168,7 +209,7 @@ class TestVeille(unittest.TestCase):
                         mock.patch("time.sleep", lambda s: None)]
         for p in self.patches:
             p.start()
-        self.cfg = core.charger_config()
+        self.cfg = core.charger_config(EXEMPLE)
 
     def tearDown(self):
         for p in self.patches:
@@ -480,6 +521,57 @@ class TestVeille(unittest.TestCase):
         # 9. sans GIST_TOKEN : pas de copie, les favoris de l'appli protègent quand même
         self.assertEqual(purge({"favoris": {"a1": 1}}, jeton=""), ["a1", "a3"])
 
+    def test_coffre_prive(self):
+        """Coffre privé (DONNEES_TOKEN) : remplace les deux gists, reprend l'ancienne copie de secours,
+        garde chaque version (commits) et n'efface rien s'il est inaccessible."""
+        from veille import coffre
+        vieux, limite = "2026-01-01", "2026-06-01"
+        def base_neuve():
+            return core.Base([dict(core.nouvel_article(titre=f"Étude {i} : intéroception", url=f"https://exemple.org/{i}"),
+                                   id=f"a{i}", ajoute_le=vieux if i < 3 else AUJ) for i in range(4)])
+        ids = lambda b: sorted(a["id"] for a in b.articles)
+        gh = FauxGitHub()
+        gh.gists["g0"] = {"scifeed-favoris-secours.json": {"content": json.dumps(
+            {"favoris": {"a1": {"depuis": "2026-01-02", "article": base_neuve().articles[1]}}})}}
+        gh.synchro = {"favoris": {"a1": 1}}
+        cf = FauxCoffre(gh)
+        def purge(env_extra=None, base=None):
+            env = {"DONNEES_TOKEN": "github_pat_x", "GITHUB_REPOSITORY_OWNER": "moi",
+                   "SYNC_GIST_ID": "abc", "GIST_TOKEN": "j", "COFFRE": ""}
+            env.update(env_extra or {})
+            with mock.patch.dict("os.environ", env), mock.patch.object(core.requests, "get", cf.get), \
+                 mock.patch.object(core.requests, "put", cf.put), mock.patch.object(core.requests, "patch", gh.patch), \
+                 mock.patch.object(core.requests, "post", gh.post):
+                return ids(pipeline.purger(base or base_neuve(), limite))
+        with mock.patch.dict("os.environ", {"GITHUB_REPOSITORY_OWNER": "moi", "COFFRE": ""}):
+            self.assertEqual(coffre.depot(), "moi/sci-feed-donnees")
+        with mock.patch.dict("os.environ", {"GITHUB_REPOSITORY_OWNER": "moi", "COFFRE": "autre/coffre"}):
+            self.assertEqual(coffre.depot(), "autre/coffre")
+        # 1. coffre encore vide : état lu dans l'ancien gist, copie de secours reprise de l'ancien gist
+        self.assertEqual(purge(), ["a1", "a3"])
+        copie = json.loads(cf.fichiers["favoris-secours.json"][0])["favoris"]
+        self.assertEqual(list(copie), ["a1"])
+        self.assertEqual(copie["a1"]["article"]["titre"], "Étude 1 : intéroception")      # accents intacts
+        self.assertEqual(gh.creations, 0)                    # aucun nouveau gist
+        self.assertEqual(cf.jetons, {"Bearer github_pat_x"})
+        # 2. l'appli écrit dans le coffre : c'est lui qui fait foi (le gist n'est plus lu)
+        cf.fichiers["veille-synchro.json"] = (json.dumps({"favoris": {"a1": 1, "a2": 1}}), "x1")
+        gh.synchro = {"favoris": {}}
+        self.assertEqual(purge({"SYNC_GIST_ID": "", "GIST_TOKEN": ""}), ["a1", "a2", "a3"])
+        self.assertEqual(sorted(json.loads(cf.fichiers["favoris-secours.json"][0])["favoris"]), ["a1", "a2"])
+        self.assertEqual(len(cf.commits), 2)                 # chaque version est gardée dans l'historique
+        # 3. rien de changé : pas de commit inutile
+        purge({"SYNC_GIST_ID": "", "GIST_TOKEN": ""})
+        self.assertEqual(len(cf.commits), 2)
+        # 4. coffre introuvable (mauvais nom, jeton révoqué) : on n'efface rien
+        cf.introuvable = True
+        self.assertEqual(purge({"SYNC_GIST_ID": "", "GIST_TOKEN": ""}), ["a0", "a1", "a2", "a3"])
+        cf.introuvable = False
+        # 5. notifications : déjà vus lus dans le coffre
+        with mock.patch.dict("os.environ", {"DONNEES_TOKEN": "t", "GITHUB_REPOSITORY_OWNER": "moi", "COFFRE": ""}), \
+             mock.patch.object(core.requests, "get", cf.get):
+            self.assertEqual(notifications.deja_vus_dans_l_appli(), {"a1", "a2"})
+
     def test_favori_retracte(self):
         from veille import retractions
         base = core.Base([dict(core.nouvel_article(titre=f"Article {i}", url=f"https://exemple.org/{i}"),
@@ -715,7 +807,7 @@ class TestRattrapageIA(unittest.TestCase):
                         mock.patch.dict(os.environ, {"CLE_G": "g"})]
         for p in self.patches:
             p.start()
-        self.cfg = core.charger_config()
+        self.cfg = core.charger_config(EXEMPLE)
         self.cfg["ia"].update(pause_secondes=0, articles_par_requete=5, duree_max_minutes=240,
                               max_requetes_par_execution=600)
 
@@ -763,7 +855,7 @@ class TestRattrapageIA(unittest.TestCase):
             from veille import __main__ as cli
             cli.main()
         self.assertEqual(sortie.getvalue().strip(), "reste=4")
-        self.assertTrue(core.charger_config()["ia"]["rattrapage"]["auto"])   # config.yaml : auto: true
+        self.assertTrue(core.charger_config(EXEMPLE)["ia"]["rattrapage"]["auto"])   # config.yaml : auto: true
 
     def test_rattrapage_remplit_les_fiches(self):
         self.base(12)
@@ -888,10 +980,10 @@ class TestRattrapageIA(unittest.TestCase):
 
     def test_rattrapage_laisse_les_petits_quotas(self):
         import copy
-        cfg = resume_ia.reglages_rattrapage(copy.deepcopy(core.charger_config()))
+        cfg = resume_ia.reglages_rattrapage(copy.deepcopy(core.charger_config(EXEMPLE)))
         google = next(f for f in cfg["ia"]["fournisseurs"] if f["nom"] == "Google AI Studio")
         self.assertEqual(google["modeles"], ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite"])
-        self.assertIn("gemini-4-hydrogen", next(f for f in core.charger_config()["ia"]["fournisseurs"]
+        self.assertIn("gemini-4-hydrogen", next(f for f in core.charger_config(EXEMPLE)["ia"]["fournisseurs"]
                                                 if f["nom"] == "Google AI Studio")["modeles"])
         # fournisseur dont tous les modèles sont réservés : sauté
         cfg = {"ia": {"rattrapage": {"modeles_reserves": ["x"]},

@@ -113,7 +113,7 @@ def selectionner(cfg: dict, base, favoris: set[str] | None = None) -> list[dict]
 
 def favoris_appli() -> set[str]:
     from . import notifications
-    if not notifications.gist_configure():
+    if not notifications.etat_configure():
         return set()
     etat = notifications.etat_appli() or {}
     return {k for k, v in (etat.get("favoris") or {}).items() if v}

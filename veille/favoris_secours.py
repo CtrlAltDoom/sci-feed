@@ -1,4 +1,11 @@
-"""Copie de secours des favoris, dans un gist secret à part (jamais dans le dépôt public).
+"""Copie de secours des favoris, jamais dans le dépôt public.
+
+Avec le coffre privé (secret DONNEES_TOKEN, voir veille/coffre.py), la copie est le fichier
+« favoris-secours.json » du coffre ; chaque nuit qui la change fait un commit, donc l'historique
+du coffre garde aussi toutes les versions passées. Au premier passage, une ancienne copie trouvée
+dans le gist de secours (GIST_TOKEN) y est reprise.
+
+Ancien fonctionnement, sans coffre :
 
 Le gist de synchronisation de l'appli (SYNC_GIST_ID) peut être vidé par accident (nouveau
 téléphone, fausse manœuvre…). Chaque nuit, la veille recopie donc chaque favori, avec sa fiche
@@ -32,14 +39,22 @@ def jeton() -> str:
 
 
 def configure() -> bool:
-    return bool(jeton())
+    from . import coffre
+    return coffre.configure() or bool(jeton())
+
+
+def _decoder(contenu: str) -> dict:
+    copie = json.loads(contenu).get("favoris")
+    if not isinstance(copie, dict):
+        raise ValueError("pas de liste de favoris")
+    return copie
 
 
 def _en_tetes() -> dict:
     return {"Accept": "application/vnd.github+json", "Authorization": f"Bearer {jeton()}"}
 
 
-def lire() -> tuple[str | None, dict]:
+def _lire_gist() -> tuple[str | None, dict]:
     """(identifiant du gist de secours ou None s'il n'existe pas encore, copie {id: {...}}).
     Lève Illisible si GitHub ne répond pas ou si le contenu est abîmé."""
     try:
@@ -63,21 +78,15 @@ def lire() -> tuple[str | None, dict]:
             rr = requests.get(f["raw_url"], headers=_en_tetes(), timeout=60)
             rr.raise_for_status()
             contenu = rr.text
-        donnees = json.loads(contenu)
-        copie = donnees.get("favoris")
-        if not isinstance(copie, dict):
-            raise ValueError("pas de liste de favoris")
-        return g["id"], copie
+        return g["id"], _decoder(contenu)
     except Exception as ex:
         raise Illisible(str(ex)) from ex
 
 
-def ecrire(gist_id: str | None, copie: dict) -> str | None:
+def _ecrire_gist(gist_id: str | None, contenu: str) -> str | None:
     """Enregistre la copie (crée le gist secret s'il n'existe pas). Renvoie son identifiant,
     ou None en cas d'échec (on retentera la nuit suivante ; la purge, elle, s'appuie sur la
     copie en mémoire, donc rien n'est perdu)."""
-    contenu = json.dumps({"note": "Favoris de l'appli SciFeed : ces articles ne sont jamais effacés de la base.",
-                          "favoris": dict(sorted(copie.items()))}, ensure_ascii=False, indent=1)
     corps = {"files": {FICHIER: {"content": contenu}}}
     try:
         if gist_id:
@@ -90,3 +99,45 @@ def ecrire(gist_id: str | None, copie: dict) -> str | None:
     except Exception as ex:
         log.warning("Copie de secours des favoris non enregistrée (gist) : %s", ex)
         return None
+
+
+def lire() -> tuple[dict, dict]:
+    """(repère, copie {id: {...}}). Le repère est à rendre à ecrire(). Lève Illisible si la copie
+    existe peut-être mais n'a pas pu être lue."""
+    from . import coffre
+    if not coffre.configure():
+        gist_id, copie = _lire_gist()
+        return {"ou": "gist", "id": gist_id}, copie
+    try:
+        sha, texte = coffre.lire(coffre.SECOURS)
+        if texte is not None:
+            return {"ou": "coffre", "sha": sha}, _decoder(texte)
+    except Exception as ex:
+        raise Illisible(str(ex)) from ex
+    copie = {}
+    if jeton():         # premier passage avec le coffre : reprise de l'ancien gist de secours
+        _, copie = _lire_gist()
+        if copie:
+            log.info("Coffre privé : %d favoris repris de l'ancien gist de secours", len(copie))
+    return {"ou": "coffre", "sha": None, "a_creer": bool(copie)}, copie
+
+
+def a_ecrire(repere: dict) -> bool:
+    """Vrai si la copie doit être écrite même sans changement (reprise depuis l'ancien gist)."""
+    return bool((repere or {}).get("a_creer"))
+
+
+def ecrire(repere: dict, copie: dict) -> dict | None:
+    """Enregistre la copie. Renvoie le nouveau repère, ou None en cas d'échec (on retentera la nuit
+    suivante ; la purge, elle, s'appuie sur la copie en mémoire, donc rien n'est perdu)."""
+    from . import coffre
+    from .core import aujourd_hui
+    contenu = json.dumps({"note": "Favoris de l'appli SciFeed : ces articles ne sont jamais effacés de la base.",
+                          "favoris": dict(sorted(copie.items()))}, ensure_ascii=False, indent=1)
+    repere = repere or {}
+    if repere.get("ou") == "coffre":
+        sha = coffre.ecrire(coffre.SECOURS, contenu, repere.get("sha"),
+                            f"Copie de secours des favoris ({len(copie)}), veille du {aujourd_hui().isoformat()}")
+        return {"ou": "coffre", "sha": sha} if sha else None
+    gid = _ecrire_gist(repere.get("id"), contenu)
+    return {"ou": "gist", "id": gid} if gid else None

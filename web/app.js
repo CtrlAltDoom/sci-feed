@@ -15,7 +15,11 @@
   };
 
   // ---------- état local (lus, favoris, masqués, filtres) ----------
-  const CLE = "veille-etat-v1";
+  // Plusieurs SciFeed sur le même domaine (ex. compte.github.io/sci-feed/ et compte.github.io/scifeed/)
+  // partagent le stockage du navigateur : chacun garde ses données sous un nom à lui.
+  const DOSSIER_SITE = location.pathname.replace(/[^/]*$/, "");
+  const nomStockage = (nom) => nom + (["/", "/sci-feed/"].includes(DOSSIER_SITE) ? "" : ":" + DOSSIER_SITE);
+  const CLE = nomStockage("veille-etat-v1");
   // alias : raccourcis personnels des puces ("t:sii" / "e:anx_dep" -> "Anx") ; cachees : puces masquées
   // sujets : sujets de recherche ajoutés par le lecteur ("m_fibro" -> '{"nom":…,"mots":[…],"titre":false}')
   let etat = { lus: {}, favoris: {}, masques: {}, themes: [], etiquettes: [], chipsOuverts: false, panneauOuvert: false,
@@ -35,10 +39,14 @@
     etat.horo[cat + "|" + cle] = Date.now();
   };
 
-  // ---------- synchronisation entre appareils (gist GitHub secret) ----------
-  // Le jeton (droit « gist » uniquement) reste dans CE navigateur, jamais exporté ni publié.
+  // ---------- synchronisation entre appareils (coffre privé GitHub) ----------
+  // Les données vont dans un petit dépôt PRIVÉ du compte (par défaut <compte>/sci-feed-donnees), avec
+  // une clé « fine-grained » limitée à ce seul dépôt (droit Contents : lecture et écriture). Chaque
+  // envoi est un commit : l'historique du coffre garde toutes les versions. La clé reste dans CE
+  // navigateur, jamais exportée ni publiée. Ancien fonctionnement (gist secret, clé « gist ») :
+  // toujours lu, et recopié dans le coffre au premier branchement.
   const sync = (() => {
-    const CLE_SYNC = "veille-sync-v1", FICHIER = "veille-synchro.json", API = "https://api.github.com";
+    const CLE_SYNC = nomStockage("veille-sync-v1"), FICHIER = "veille-synchro.json", API = "https://api.github.com";
     let cfg = {}; try { cfg = JSON.parse(localStorage.getItem(CLE_SYNC) || "{}"); } catch (e) { }
     const garder = () => { try { localStorage.setItem(CLE_SYNC, JSON.stringify(cfg)); } catch (e) { } };
     let minuterie = null, enCours = null, dernierMessage = "", dernierOk = false;
@@ -47,16 +55,89 @@
       const el = document.getElementById("sync-statut");
       if (el) { el.textContent = (ok ? "✓ " : "") + m; el.className = ok ? "ok" : ""; }
     };
-    const appel = (chemin, options = {}) => fetch(API + chemin, Object.assign({}, options, {
-      headers: { Authorization: "Bearer " + cfg.jeton, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
+    const enCoffre = () => cfg.mode === "coffre";
+    // compte GitHub déduit de l'adresse du site (compte.github.io) : coffre proposé par défaut
+    const depotParDefaut = () => {
+      const h = location.hostname.toLowerCase();
+      return h.endsWith(".github.io") ? h.split(".")[0] + "/sci-feed-donnees" : "";
+    };
+    // texte <-> base64 (UTF-8 : accents des sujets et des raccourcis)
+    const versB64 = (t) => {
+      const o = new TextEncoder().encode(t); let s = "";
+      for (let i = 0; i < o.length; i += 0x8000) s += String.fromCharCode.apply(null, o.subarray(i, i + 0x8000));
+      return btoa(s);
+    };
+    const depuisB64 = (b) => new TextDecoder().decode(Uint8Array.from(atob(String(b).replace(/\s/g, "")), (c) => c.charCodeAt(0)));
+
+    const appel = (chemin, options = {}, jeton = cfg.jeton) => fetch(API + chemin, Object.assign({ cache: "no-store" }, options, {
+      headers: Object.assign({ Authorization: "Bearer " + jeton, Accept: "application/vnd.github+json", "Content-Type": "application/json" }, options.headers || {}),
     })).then((r) => {
-      if (r.status === 401) throw new Error("jeton refusé (expiré ou mal copié)");
-      if (r.status === 403 || r.status === 404) throw new Error("le jeton n'a pas le droit « gist »");
+      if (r.status === 401) throw new Error("clé refusée (révoquée ou mal copiée)");
+      if (r.status === 409 || r.status === 422) { const e = new Error("conflit"); e.conflit = true; throw e; }
+      if (r.status === 404) { const e = new Error("introuvable"); e.introuvable = true; throw e; }
+      if (r.status === 403) throw new Error(enCoffre() ? "la clé n'a pas le droit d'écrire dans le coffre (Contents : Read and write)" : "le jeton n'a pas le droit « gist »");
       if (!r.ok) throw new Error("GitHub a répondu " + r.status);
       return r.status === 204 ? null : r.json();
     });
 
-    // retrouve le gist de synchronisation sur le compte, ou le crée (secret)
+    // ----- coffre privé -----
+    async function lireCoffre() {
+      try {
+        const f = await appel(`/repos/${cfg.depot}/contents/${FICHIER}`);
+        let texte = f.content ? depuisB64(f.content) : null;
+        if (texte == null) {        // plus de 1 Mo : contenu brut demandé à part
+          texte = await fetch(`${API}/repos/${cfg.depot}/contents/${FICHIER}`, { cache: "no-store",
+            headers: { Authorization: "Bearer " + cfg.jeton, Accept: "application/vnd.github.raw+json" } }).then((r) => r.text());
+        }
+        return { sha: f.sha, texte, donnees: JSON.parse(texte || "{}") };
+      } catch (e) {
+        if (!e.introuvable) throw e;
+        try { await appel(`/repos/${cfg.depot}`); }
+        catch (e2) { throw e2.introuvable ? new Error(`coffre « ${cfg.depot} » introuvable : vérifiez son nom, et que la clé y a accès`) : e2; }
+        return { sha: null, texte: null, donnees: null };        // coffre vide : premier envoi
+      }
+    }
+    async function lireAncienGist() {          // passage depuis l'ancien gist : lu une seule fois
+      const a = cfg.ancien;
+      if (!a || !a.jeton) return null;
+      let id = a.gist;
+      if (!id) {
+        for (let page = 1; page <= 10 && !id; page++) {
+          const liste = await appel(`/gists?per_page=100&page=${page}`, {}, a.jeton);
+          const g = liste.find((x) => x.files && x.files[FICHIER]);
+          if (g) id = g.id; else if (liste.length < 100) break;
+        }
+      }
+      if (!id) return null;
+      const g = await appel(`/gists/${id}`, {}, a.jeton);
+      const f = g.files[FICHIER];
+      if (!f) return null;
+      return JSON.parse((f.truncated ? await fetch(f.raw_url).then((r) => r.text()) : f.content) || "{}");
+    }
+    async function synchroniserCoffre() {
+      for (let essai = 0; essai < 3; essai++) {
+        const distant = await lireCoffre();
+        let change = distant.donnees ? fusionner(distant.donnees) : false;
+        if (cfg.ancien) {
+          try { const vieux = await lireAncienGist(); if (vieux && fusionner(vieux)) change = true; }
+          catch (e) { /* ancien gist illisible : on n'insiste pas, les données locales suffisent */ }
+        }
+        if (change) { enregistrer(true); calculerNoms(); rafraichir(true); }
+        const texte = JSON.stringify(etatPartage(), null, 1);
+        const sansDate = (t) => String(t).replace(/"exporte_le": "[^"]*"/, "");
+        if (distant.texte != null && sansDate(texte) === sansDate(distant.texte)) { if (cfg.ancien) { delete cfg.ancien; garder(); } return; }    // rien de neuf
+        try {
+          await appel(`/repos/${cfg.depot}/contents/${FICHIER}`, { method: "PUT", body: JSON.stringify(Object.assign(
+            { message: distant.sha ? "Synchronisation de l'appli" : "Premier envoi de l'appli", content: versB64(texte) },
+            distant.sha ? { sha: distant.sha } : {})) });
+          if (cfg.ancien) { delete cfg.ancien; garder(); }       // le gist reste sur GitHub, intact
+          return;
+        } catch (e) { if (!e.conflit) throw e; }           // un autre appareil vient d'écrire : on relit et refusionne
+      }
+      throw new Error("trop d'écritures simultanées, nouvel essai plus tard");
+    }
+
+    // ----- ancien gist (appareils pas encore passés au coffre) -----
     async function trouverGist() {
       if (cfg.gist) return cfg.gist;
       for (let page = 1; page <= 10; page++) {
@@ -70,13 +151,14 @@
         public: false, files: { [FICHIER]: { content: JSON.stringify(etatPartage()) } } }) });
       cfg.gist = cree.id; garder(); return cree.id;
     }
-
-    async function lire(id) {
-      const g = await appel(`/gists/${id}`);
-      const f = g.files[FICHIER];
-      if (!f) return null;
-      const texte = f.truncated ? await fetch(f.raw_url).then((r) => r.text()) : f.content;
-      return JSON.parse(texte || "{}");
+    async function synchroniserGist() {
+      let id = await trouverGist(), distant = null;
+      try {
+        const g = await appel(`/gists/${id}`), f = g.files[FICHIER];
+        if (f) distant = JSON.parse((f.truncated ? await fetch(f.raw_url).then((r) => r.text()) : f.content) || "{}");
+      } catch (e) { if (e.introuvable) { cfg.gist = ""; id = await trouverGist(); } else throw e; }
+      if (distant && fusionner(distant)) { enregistrer(true); calculerNoms(); rafraichir(true); }
+      await appel(`/gists/${id}`, { method: "PATCH", body: JSON.stringify({ files: { [FICHIER]: { content: JSON.stringify(etatPartage()) } } }) });
     }
 
     async function synchroniser() {
@@ -85,13 +167,10 @@
       enCours = (async () => {
         try {
           statut("Synchronisation…");
-          let id = await trouverGist(), distant;
-          try { distant = await lire(id); }
-          catch (e) { if (/404|gist/.test(e.message)) { cfg.gist = ""; id = await trouverGist(); distant = null; } else throw e; }
-          if (distant && fusionner(distant)) { enregistrer(true); calculerNoms(); rafraichir(true); }
-          await appel(`/gists/${id}`, { method: "PATCH", body: JSON.stringify({ files: { [FICHIER]: { content: JSON.stringify(etatPartage()) } } }) });
+          await (enCoffre() ? synchroniserCoffre() : synchroniserGist());
           cfg.derniere = new Date().toISOString(); garder();
-          statut("Clé enregistrée · synchronisé à " + new Date().toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" }), true);
+          statut((enCoffre() ? "Coffre privé · " : "Ancien gist · ") + "synchronisé à "
+            + new Date().toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" }), true);
         } catch (e) {
           statut(navigator.onLine === false ? "Hors connexion : synchronisation au retour du réseau" : "Échec : " + e.message);
         } finally { enCours = null; }
@@ -101,12 +180,21 @@
 
     return {
       actif: () => !!cfg.jeton,
+      coffre: () => enCoffre(),
+      depot: () => cfg.depot || "",
+      depotParDefaut,
       message: () => dernierMessage || (cfg.jeton ? "Connecté" : "Non configurée"),
       ok: () => dernierOk,
       planifier() { if (!cfg.jeton) return; clearTimeout(minuterie); minuterie = setTimeout(synchroniser, 4000); },
       maintenant: synchroniser,
-      connecter(jeton) { cfg = { jeton: jeton.trim() }; garder(); return synchroniser(); },
-      deconnecter() { cfg = {}; garder(); statut("Non configurée (le gist reste sur GitHub)"); },
+      // branche le coffre ; l'ancien gist éventuel est relu une fois puis oublié (il reste sur GitHub)
+      connecter(jeton, depot) {
+        const ancien = cfg.mode !== "coffre" && cfg.jeton ? { jeton: cfg.jeton, gist: cfg.gist || "" } : cfg.ancien;
+        cfg = { mode: "coffre", jeton: jeton.trim(), depot: depot.trim().replace(/^https:\/\/github\.com\//, "").replace(/\/+$/, "") };
+        if (ancien) cfg.ancien = ancien;
+        garder(); return synchroniser();
+      },
+      deconnecter() { cfg = {}; garder(); statut("Non configurée (les données restent dans le coffre, sur GitHub)"); },
       demarrer() {
         synchroniser();
         // retour sur l'appli : on récupère ; départ (appli fermée, écran éteint) : on envoie tout de suite
@@ -165,7 +253,8 @@
   const calculerNoms = () => {
     nomsThemes = Object.fromEntries(DATA.meta.themes.map((t) => [t.id, libelle("t", t)]));
     nomsEtiq = Object.fromEntries(DATA.meta.etiquettes.map((t) => [t.id, libelle("e", t)]));
-    mesSujets().forEach((m) => { nomsThemes[m.id] = m.nom; famThemes[m.id] = "perso"; });
+    mesThemes().forEach((m) => { nomsThemes[m.id] = m.nom; famThemes[m.id] = "perso"; });
+    mesMots().forEach((m) => { nomsEtiq[m.id] = m.nom; famEtiq[m.id] = "perso"; });
   };
 
   // ---------- sujets ajoutés par le lecteur ----------
@@ -189,23 +278,35 @@
     Object.entries(etat.sujets || {}).forEach(([id, v]) => {
       let d; try { d = typeof v === "string" ? JSON.parse(v) : v; } catch (e) { return; }
       if (!d || !d.nom || !Array.isArray(d.mots) || !d.mots.length) return;
-      liste.push({ id, nom: String(d.nom), mots: d.mots.map(String), titre: !!d.titre, cree: d.cree || 0,
+      liste.push({ id, nom: String(d.nom), mots: d.mots.map(String), titre: !!d.titre, cree: d.cree || 0, tri: id.startsWith("k_"),
         motifs: d.mots.map((m) => { try { return motif(String(m)); } catch (e) { return null; } }).filter(Boolean) });
     });
     liste.sort((x, y) => x.cree - y.cree || x.nom.localeCompare(y.nom));
     cacheSujets = { cle, liste };
     return liste;
   }
+  // m_… : thèmes de recherche (cherchés aussi par la collecte) ; k_… : mots-clés de tri (appli seulement)
+  const mesThemes = () => mesSujets().filter((m) => !m.tri);
+  const mesMots = () => mesSujets().filter((m) => m.tri);
+  const MAX_MOTS_CLES = 20;
   const texteArticle = (a) => ((a.titre || "") + " " + (a.resume || a.extrait || "") + " " + (a.mots_cles || []).join(" ")).toLowerCase();
   const correspond = (m, a, texte) => (a.themes || []).includes(m.id) ||
     m.motifs.some((r) => r.test(m.titre ? (a.titre || "").toLowerCase() : texte));
   // thèmes de l'article : ceux de la collecte + les sujets personnels qui lui correspondent
   function themesDe(a) {
-    const ms = mesSujets();
+    const ms = mesThemes();
     if (!ms.length) return a.themes || [];
     const texte = texteArticle(a);
     const ids = (a.themes || []).filter((t) => !t.startsWith("m_"));
     ms.forEach((m) => { if (correspond(m, a, texte)) ids.push(m.id); });
+    return ids;
+  }
+  // mots-clés de l'article : ceux du site + mes mots-clés de tri qui lui correspondent
+  function etiquettesDe(a) {
+    const ms = mesMots();
+    if (!ms.length) return a.etiquettes || [];
+    const texte = texteArticle(a), ids = (a.etiquettes || []).slice();
+    ms.forEach((m) => { if (m.motifs.some((r) => r.test(m.titre ? (a.titre || "").toLowerCase() : texte))) ids.push(m.id); });
     return ids;
   }
   const ORDRE_FAMILLES = ["sujet", "mecanisme", "approche", "animal", ""];
@@ -291,7 +392,7 @@
     const mots = q ? q.split(/\s+/) : [];
     const niv = parseInt(etat.niveau, 10) || 0;
     const nivRevue = parseInt(etat.revue, 10) || 0;
-    if (mots.length || etat.themes.some((t) => t.startsWith("m_"))) chercherDansAbstracts();
+    if (mots.length || etat.themes.some((t) => t.startsWith("m_")) || etat.etiquettes.some((t) => t.startsWith("k_"))) chercherDansAbstracts();
     let liste = DATA.articles.filter((a) => {
       const masque = !!etat.masques[a.id];
       if (etat.vue === "masques") { if (!masque) return false; } else if (masque) return false;
@@ -300,7 +401,7 @@
       if (etat.vue === "favoris" && !etat.favoris[a.id]) return false;
       // OU à l'intérieur des thèmes, OU à l'intérieur des étiquettes, ET entre les deux
       if (etat.themes.length && !themesDe(a).some((t) => etat.themes.includes(t))) return false;
-      if (etat.etiquettes.length && !(a.etiquettes || []).some((t) => etat.etiquettes.includes(t))) return false;
+      if (etat.etiquettes.length && !etiquettesDe(a).some((t) => etat.etiquettes.includes(t))) return false;
       switch (etat.type) {
         case "synthese": if (!estSynthese(a)) return false; break;
         case "ecr": if (!estECR(a)) return false; break;
@@ -528,7 +629,7 @@
     }
 
     const tags = themesDe(a).filter((t) => nomsThemes[t]).map((t) => `<span class="tag f-${esc(famThemes[t] || "")}">${esc(nomsThemes[t])}</span>`)
-      .concat((a.etiquettes || []).filter((t) => t !== "animal" && nomsEtiq[t])
+      .concat(etiquettesDe(a).filter((t) => t !== "animal" && nomsEtiq[t])
         .map((t) => `<span class="tag f-${esc(famEtiq[t] || "")}">${esc(nomsEtiq[t])}</span>`)).join("");
     const fav = !!etat.favoris[a.id], lu = !!etat.lus[a.id], masque = !!etat.masques[a.id];
     const ouvert = ouverts.has(a.id);
@@ -617,19 +718,20 @@
     DATA.articles.forEach((a) => {
       if (vueFav ? !etat.favoris[a.id] : (etat.masques[a.id] || etat.lus[a.id])) return;
       themesDe(a).forEach((t) => { cT[t] = (cT[t] || 0) + 1; });
-      (a.etiquettes || []).forEach((t) => { cE[t] = (cE[t] || 0) + 1; });
+      etiquettesDe(a).forEach((t) => { cE[t] = (cE[t] || 0) + 1; });
     });
     const gestion = gestionPuces && etat.chipsOuverts;
     const puce = (genre, t, n) => {
       const actif = (genre === "t" ? etat.themes : etat.etiquettes).includes(t.id);
-      const cachee = !!etat.cachees[genre + ":" + t.id], perso = t.id.startsWith("m_");
+      const cachee = !!etat.cachees[genre + ":" + t.id], perso = /^[mk]_/.test(t.id);
       const titre = gestion ? (perso ? "Modifier ou supprimer ce sujet" : cachee ? "Remettre cette puce" : "Masquer cette puce") : t.nom;
       return { actif, cachee, html: `<button class="chip f-${esc(t.famille || "")}${cachee ? " cachee" : ""}${gestion ? (perso ? " a-modifier" : " a-masquer") : ""}" ` +
         `data-genre="${genre}" data-id="${esc(t.id)}" title="${esc(titre)}" aria-pressed="${gestion ? false : actif}">` +
         `${esc(libelle(genre, t))}${n && !gestion ? `<span class="n">${n}</span>` : ""}</button>` };
     };
     const garder = (p) => gestion || !p.cachee;
-    const persos = mesSujets().map((m) => puce("t", { id: m.id, nom: m.nom, court: m.nom, famille: "perso" }, cT[m.id]));
+    const persos = mesThemes().map((m) => puce("t", { id: m.id, nom: m.nom, court: m.nom, famille: "perso" }, cT[m.id]));
+    const mesEtiqs = mesMots().map((m) => puce("e", { id: m.id, nom: m.nom, court: m.nom, famille: "perso" }, cE[m.id]));
     const themes = DATA.meta.themes.map((t) => puce("t", t, cT[t.id])).filter(garder);
     const etiqs = DATA.meta.etiquettes.map((t) => Object.assign(puce("e", t, cE[t.id]), { famille: t.famille || "" })).filter(garder);
     const aucun = !etat.themes.length && !etat.etiquettes.length;
@@ -641,19 +743,21 @@
         liste.map((p) => p.html).join("") + fin + `</div>` : "";
       // grand titre d'un bloc de puces, avec ce qu'il fait (les thèmes collectent, les mots-clés trient)
       const section = (titre, aide, n) => n ? `<p class="section-puces">${esc(titre)} <small>· ${esc(aide)}</small></p>` : "";
-      const ajout = mesSujets().length < MAX_SUJETS ? `<button class="bascule ajout" data-act="ajouter-sujet" type="button">＋ Ajouter un sujet</button>` : "";
+      const ajoutMot = mesMots().length < MAX_MOTS_CLES ? `<button class="bascule ajout" data-act="ajouter-motcle" type="button">＋ Ajouter un mot-clé</button>` : "";
+      const ajout = mesThemes().length < MAX_SUJETS ? `<button class="bascule ajout" data-act="ajouter-sujet" type="button">＋ Ajouter un sujet</button>` : "";
       html = (gestion ? `<p class="aide-gestion">Touchez une puce pour la masquer ou la remettre, ou un de vos sujets pour le modifier ou le supprimer.</p>`
         : `<div class="groupe">${tous}</div>`) +
         section("Thèmes de collecte", "cherchés chaque nuit", 1) + groupe("", themes) +
         groupe("Mes sujets", persos, "perso", ajout) +
-        section("Mots-clés", "pour cibler parmi les articles déjà là", etiqs.length) +
+        section("Mots-clés", "pour cibler parmi les articles déjà là", 1) +
+        groupe("Mes mots-clés", mesEtiqs, "perso", ajoutMot) +
         ORDRE_FAMILLES.map((f) => groupe(NOM_FAMILLE[f], etiqs.filter((p) => p.famille === f), f)).join("") +
         `<div class="groupe">${gestion ? "" : bascule}<button class="bascule" data-act="gerer" type="button" aria-pressed="${gestion}">` +
         `${gestion ? "✓ Terminé" : "✎ Modifier les sujets"}</button></div>`;
     } else {
       // 2 lignes qui défilent horizontalement ; « Tous » et le bouton restent en 1re colonne,
       // les filtres actifs viennent juste après
-      const toutes = persos.concat(themes, etiqs.sort((x, y) => ORDRE_FAMILLES.indexOf(x.famille) - ORDRE_FAMILLES.indexOf(y.famille)));
+      const toutes = persos.concat(themes, mesEtiqs, etiqs.sort((x, y) => ORDRE_FAMILLES.indexOf(x.famille) - ORDRE_FAMILLES.indexOf(y.famille)));
       html = tous + bascule + toutes.filter((p) => p.actif).concat(toutes.filter((p) => !p.actif)).map((p) => p.html).join("");
     }
     const nav = $("themes");
@@ -755,13 +859,16 @@
         <input type="text" data-alias="${esc(cle)}" value="${esc(etat.alias[cle] || "")}" placeholder="${esc(t.court || t.nom)}" maxlength="30">
       </div>`;
     };
-    const ms = mesSujets();
-    $("perso-puces").innerHTML = (ms.length ? `<p class="perso-groupe">Mes sujets</p>` + ms.map((m) => `<div class="perso-ligne perso-mien f-perso">
+    const ms = mesThemes(), mk = mesMots();
+    const mien = (m) => `<div class="perso-ligne perso-mien f-perso">
         <span class="perso-nom" title="${esc(m.mots.join(", "))}">${esc(m.nom)} <small>${esc(m.mots.slice(0, 3).join(", "))}${m.mots.length > 3 ? "…" : ""}</small></span>
-        <button class="lien" type="button" data-modifier="${esc(m.id)}">Modifier</button></div>`).join("") : "") +
+        <button class="lien" type="button" data-modifier="${esc(m.id)}">Modifier</button></div>`;
+    $("perso-puces").innerHTML = (ms.length ? `<p class="perso-groupe">Mes sujets</p>` + ms.map(mien).join("") : "") +
+      (mk.length ? `<p class="perso-groupe">Mes mots-clés de tri</p>` + mk.map(mien).join("") : "") +
       `<p class="perso-groupe">Thèmes de collecte</p>` + DATA.meta.themes.map((t) => ligne("t", t)).join("") +
       `<p class="perso-groupe">Mots-clés</p>` + DATA.meta.etiquettes.map((t) => ligne("e", t)).join("");
     $("sujet-ajouter").hidden = ms.length >= MAX_SUJETS;
+    $("motcle-ajouter").hidden = mk.length >= MAX_MOTS_CLES;
     majResumes();
   }
   // ce qu'on voit sur chaque rubrique repliée des réglages
@@ -823,7 +930,12 @@
 
   function brancherPerso() {
     const majSync = () => {
-      $("sync-off").hidden = sync.actif(); $("sync-on").hidden = !sync.actif();
+      const surCoffre = sync.actif() && sync.coffre();
+      $("sync-off").hidden = surCoffre; $("sync-on").hidden = !sync.actif();
+      $("sync-ancien").hidden = !(sync.actif() && !surCoffre);
+      if (!$("sync-depot").value) $("sync-depot").value = sync.depot() || sync.depotParDefaut();
+      const ou = sync.depot();
+      $("sync-ou").innerHTML = surCoffre ? `Coffre : <a href="https://github.com/${esc(ou)}/commits/main" target="_blank" rel="noopener">${esc(ou)} ↗</a> (historique des versions)` : "";
       $("sync-statut").textContent = (sync.ok() ? "✓ " : "") + sync.message();
       $("sync-statut").className = sync.ok() ? "ok" : "";
       majResumes();
@@ -836,10 +948,12 @@
       if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) $("perso").close();
     });
     $("sync-connecter").addEventListener("click", () => {
-      const j = $("sync-jeton").value.trim();
-      if (!/^(ghp_|github_pat_)\w{20,}/.test(j)) { $("sync-statut").textContent = "Ce n'est pas une clé GitHub (elle commence par ghp_ ou github_pat_)."; return; }
+      const j = $("sync-jeton").value.trim(), d = $("sync-depot").value.trim().replace(/^https:\/\/github\.com\//, "").replace(/\/+$/, "");
+      if (/^ghp_/.test(j)) { $("sync-statut").textContent = "Cette clé « classique » ouvre tout le compte : créez plutôt la clé du coffre (étape 2), qui commence par github_pat_."; return; }
+      if (!/^github_pat_\w{20,}/.test(j)) { $("sync-statut").textContent = "Ce n'est pas une clé du coffre (elle commence par github_pat_)."; return; }
+      if (!/^[\w.-]+\/[\w.-]+$/.test(d)) { $("sync-statut").textContent = "Indiquez le coffre sous la forme compte/sci-feed-donnees."; return; }
       $("sync-jeton").value = "";
-      sync.connecter(j).then(majSync);
+      sync.connecter(j, d).then(majSync);
       majSync();
     });
     $("sync-maintenant").addEventListener("click", () => sync.maintenant().then(majSync));
@@ -863,6 +977,7 @@
       const b = e.target.closest("[data-modifier]"); if (b) sujetDialogue.ouvrir(b.dataset.modifier, true);
     });
     $("sujet-ajouter").addEventListener("click", () => sujetDialogue.ouvrir(null, true));
+    $("motcle-ajouter").addEventListener("click", () => sujetDialogue.ouvrir(null, true, true));
     $("perso-export").addEventListener("click", exporterEtat);
     $("perso-import").addEventListener("change", (e) => {
       const f = e.target.files[0]; if (!f) return;
@@ -878,27 +993,32 @@
 
   // ---------- fenêtre « Nouveau sujet » / « Modifier le sujet » ----------
   const sujetDialogue = (() => {
-    let id = null, depuisReglages = false, minuterie;
+    let id = null, depuisReglages = "", tri = false, minuterie;     // depuisReglages : fenêtre à rouvrir ensuite
     const dlg = () => $("sujet-dialogue");
     const lire = () => ({ nom: $("sujet-nom").value.trim().slice(0, 30), mots: decouperMots($("sujet-mots").value).slice(0, MAX_MOTS),
       titre: $("sujet-titre-seul").checked });
     const apercu = () => {
       const d = lire();
       if (!d.mots.length) { $("sujet-apercu").textContent = "Ajoutez au moins un mot-clé (3 lettres ou plus)."; return; }
-      const m = { id: id || "m_apercu", mots: d.mots, titre: d.titre, motifs: d.mots.map(motif) };
+      const m = { id: id || (tri ? "k_apercu" : "m_apercu"), mots: d.mots, titre: d.titre, motifs: d.mots.map(motif) };
       const n = DATA.articles.filter((a) => correspond(m, a, texteArticle(a))).length;
       const attente = DATA.articles.some(sansDetails);
       $("sujet-apercu").textContent = `${n} article${n > 1 ? "s" : ""} déjà dans SciFeed ${n > 1 ? "correspondent" : "correspond"}` +
         (attente && !d.titre ? " (recherche dans les abstracts en cours…)" : ".");
       if (attente && !d.titre) chargerDetails(DATA.articles).then(() => { if (dlg().open) apercu(); }, () => { });
     };
-    const texteCollecte = () => sync.actif()
+    const texteCollecte = () => tri
+      ? "Un mot-clé de tri ne cherche pas de nouveaux articles : il sert à repérer et à filtrer, parmi les articles de vos thèmes, ceux qui en parlent. Il apparaît sur les cartes et dans Filtres."
+      : sync.actif()
       ? "Appareil synchronisé : le sujet filtre tout de suite les articles déjà collectés, et la collecte de la nuit cherchera aussi ces mots-clés dans PubMed, Europe PMC et OpenAlex pour ajouter de nouveaux articles."
       : "Sans synchronisation, le sujet filtre seulement les articles déjà collectés. Connectez la synchronisation (Réglages) pour que la collecte de la nuit cherche aussi de nouveaux articles sur ce sujet.";
-    function ouvrir(cle, reglages) {
+    function ouvrir(cle, reglages, motCle) {
       const m = cle && mesSujets().find((x) => x.id === cle);
-      id = m ? m.id : null; depuisReglages = !!reglages;
-      $("sujet-titre").textContent = m ? "Modifier le sujet" : "Nouveau sujet";
+      id = m ? m.id : null; depuisReglages = reglages === true ? "perso" : (reglages || ""); tri = m ? m.tri : !!motCle;
+      $("sujet-titre").textContent = tri ? (m ? "Modifier le mot-clé de tri" : "Nouveau mot-clé de tri")
+        : (m ? "Modifier le thème de recherche" : "Nouveau thème de recherche");
+      $("sujet-nom").placeholder = tri ? "ex. Enfants" : "ex. Fibromyalgie";
+      $("sujet-mots").placeholder = tri ? "child*, adolescen*, pediatric" : "fibromyalgia, central sensitization, chronic widespread pain";
       $("sujet-nom").value = m ? m.nom : "";
       $("sujet-mots").value = m ? m.mots.join(", ") : "";
       $("sujet-titre-seul").checked = m ? m.titre : false;
@@ -906,30 +1026,31 @@
       $("sujet-message").textContent = "";
       $("sujet-collecte").textContent = texteCollecte();
       apercu();
-      if (depuisReglages) $("perso").close();
+      if (depuisReglages) $(depuisReglages).close();
       dlg().showModal();
       if (!m) $("sujet-nom").focus();
     }
-    const fini = () => { calculerNoms(); enregistrer(); rafraichir(); if (depuisReglages) afficherPerso(); dlg().close(); };
+    const fini = () => { calculerNoms(); enregistrer(); rafraichir(); if (depuisReglages === "perso") afficherPerso(); dlg().close(); };
     function enregistrer_() {
       const d = lire();
       if (!d.nom) { $("sujet-message").textContent = "Donnez un nom à la puce."; $("sujet-nom").focus(); return; }
       if (!d.mots.length) { $("sujet-message").textContent = "Ajoutez au moins un mot-clé (3 lettres ou plus)."; $("sujet-mots").focus(); return; }
       let nouvel = id;
       if (!nouvel) {
-        const base = "m_" + (d.nom.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "").slice(0, 20) || "sujet");
+        const base = (tri ? "k_" : "m_") + (d.nom.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "").slice(0, 20) || "sujet");
         nouvel = base; let i = 2;
         while (etat.sujets[nouvel]) nouvel = base + "_" + i++;
       }
       const avant = mesSujets().find((x) => x.id === nouvel);
       poser("sujets", nouvel, JSON.stringify({ nom: d.nom, mots: d.mots, titre: d.titre || undefined, cree: avant ? avant.cree : Date.now() }));
-      if (!id && !etat.themes.includes(nouvel)) etat.themes = [nouvel];      // nouveau sujet : on l'affiche tout de suite
+      if (!id && !tri && !etat.themes.includes(nouvel)) etat.themes = [nouvel];      // nouveau sujet : on l'affiche tout de suite
       fini();
     }
     function supprimer() {
       if (!id) return;
       poser("sujets", id, "");
       etat.themes = etat.themes.filter((t) => t !== id);
+      etat.etiquettes = etat.etiquettes.filter((t) => t !== id);
       fini();
     }
     function brancher_() {
@@ -937,7 +1058,11 @@
       $("sujet-supprimer").addEventListener("click", supprimer);
       ["sujet-mots", "sujet-titre-seul"].forEach((k) => $(k).addEventListener("input", () => { clearTimeout(minuterie); minuterie = setTimeout(apercu, 250); }));
       $("sujet-nom").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); $("sujet-mots").focus(); } });
-      dlg().addEventListener("close", () => { if (depuisReglages) { depuisReglages = false; $("perso").showModal(); } });
+      dlg().addEventListener("close", () => {
+        if (!depuisReglages) return;
+        const retour = depuisReglages; depuisReglages = "";
+        if (retour === "accueil") accueil.afficher(); else $(retour).showModal();
+      });
       dlg().addEventListener("click", (e) => {     // toucher en dehors : fermer
         if (e.target !== dlg()) return;
         const r = dlg().getBoundingClientRect();
@@ -947,12 +1072,59 @@
     return { ouvrir, brancher: brancher_ };
   })();
 
+  // ---------- écran d'accueil d'une nouvelle veille (aucun thème encore) ----------
+  // Profil du lecteur (pour l'IA), thèmes de recherche (cherchés chaque nuit), mots-clés de tri, coffre.
+  const accueil = (() => {
+    const dlg = () => $("accueil");
+    const vide = () => !DATA.meta.themes.length && !mesThemes().length;
+    const ligne = (m) => `<li><button class="lien" type="button" data-modifier="${esc(m.id)}">${esc(m.nom)}</button>
+      <small>${esc(m.mots.slice(0, 4).join(", "))}${m.mots.length > 4 ? "…" : ""}</small></li>`;
+    function afficher() {
+      const t = mesThemes(), k = mesMots();
+      $("accueil-themes").innerHTML = t.map(ligne).join("") || `<li class="vide">Aucun thème pour l'instant.</li>`;
+      $("accueil-mots").innerHTML = k.map(ligne).join("") || `<li class="vide">Aucun (facultatif).</li>`;
+      if (document.activeElement !== $("accueil-profil")) $("accueil-profil").value = (etat.reglages || {}).profil || "";
+      $("accueil-coffre").hidden = sync.actif() && sync.coffre();
+      $("accueil-fini").disabled = !t.length && !DATA.meta.themes.length;
+      $("accueil-fini").textContent = t.length || DATA.meta.themes.length ? "C'est parti" : "Ajoutez d'abord un thème";
+      if (!dlg().open) dlg().showModal();
+    }
+    function brancher_() {
+      $("accueil-ajouter-theme").addEventListener("click", () => sujetDialogue.ouvrir(null, "accueil"));
+      $("accueil-ajouter-mot").addEventListener("click", () => sujetDialogue.ouvrir(null, "accueil", true));
+      ["accueil-themes", "accueil-mots"].forEach((k) => $(k).addEventListener("click", (e) => {
+        const b = e.target.closest("[data-modifier]"); if (b) sujetDialogue.ouvrir(b.dataset.modifier, "accueil");
+      }));
+      $("accueil-profil").addEventListener("change", () => {
+        poser("reglages", "profil", $("accueil-profil").value.trim().slice(0, 600)); enregistrer();
+      });
+      $("accueil-connecter").addEventListener("click", () => {
+        dlg().close(); $("perso-ouvrir").click(); $("sec-sync").open = true;
+        $("sec-sync").scrollIntoView({ block: "start" });
+      });
+      $("accueil-fini").addEventListener("click", () => {
+        poser("reglages", "profil", $("accueil-profil").value.trim().slice(0, 600)); enregistrer();
+        try { sessionStorage.setItem(nomStockage("veille-accueil-vu"), "1"); } catch (e) { }
+        dlg().close();
+      });
+      $("accueil-plus-tard").addEventListener("click", () => {
+        try { sessionStorage.setItem(nomStockage("veille-accueil-vu"), "1"); } catch (e) { }
+        dlg().close();
+      });
+    }
+    function peutEtre() {
+      let vu = false; try { vu = !!sessionStorage.getItem(nomStockage("veille-accueil-vu")); } catch (e) { }
+      if (vide() && !vu) afficher();
+    }
+    return { afficher, brancher: brancher_, peutEtre, ouvert: () => dlg().open };
+  })();
+
   // ---------- fond d'écran (réglage de cet appareil seulement, jamais synchronisé) ----------
   // Choix et voile dans localStorage ; la photo de l'utilisateur (déjà réduite) dans IndexedDB.
   // Un fond actif force le thème sombre : les règles « prefers-color-scheme: dark » de style.css
   // sont recopiées sous html.fond-actif (une seule source de couleurs).
   const fond = (() => {
-    const CLE_FOND = "veille-fond-v1";
+    const CLE_FOND = nomStockage("veille-fond-v1");
     const INTEGRES = [{ id: "bleu-nuit", nom: "Bleu nuit", url: "fond-bleu-nuit.webp" }];   // fournies avec le site
     let cfg = { choix: "aucun", voile: 20, style: "verre" };
     try { Object.assign(cfg, JSON.parse(localStorage.getItem(CLE_FOND) || "{}")); } catch (e) { }
@@ -961,7 +1133,7 @@
 
     const base = () => new Promise((ok, ko) => {
       if (!window.indexedDB) return ko(new Error("indexedDB"));
-      const r = indexedDB.open("veille-fond", 1);
+      const r = indexedDB.open(nomStockage("veille-fond"), 1);
       r.onupgradeneeded = () => r.result.createObjectStore("images");
       r.onsuccess = () => ok(r.result); r.onerror = () => ko(r.error);
     });
@@ -1109,6 +1281,7 @@
     audioDuJour();
     brancherPerso();
     sujetDialogue.brancher();
+    accueil.brancher();
     etat.themes = (etat.themes || []).filter((t) => nomsThemes[t]);
     etat.etiquettes = (etat.etiquettes || []).filter((t) => nomsEtiq[t]);
     ["vue", "type", "niveau", "revue", "tri"].forEach((k) => {
@@ -1143,12 +1316,13 @@
     $("themes").addEventListener("click", (e) => {
       const act = e.target.closest("[data-act]");
       if (act && act.dataset.act === "ajouter-sujet") { sujetDialogue.ouvrir(null, false); return; }
+      if (act && act.dataset.act === "ajouter-motcle") { sujetDialogue.ouvrir(null, false, true); return; }
       if (act && act.dataset.act === "gerer") { gestionPuces = !gestionPuces; afficherThemes(); return; }
       if (e.target.closest(".bascule")) { etat.chipsOuverts = !etat.chipsOuverts; gestionPuces = false; enregistrer(); afficherThemes(); return; }
       const b = e.target.closest(".chip"); if (!b) return;
       const genre = b.dataset.genre, id = b.dataset.id;
       if (gestionPuces && etat.chipsOuverts && genre) {
-        if (id.startsWith("m_")) { sujetDialogue.ouvrir(id, false); return; }
+        if (/^[mk]_/.test(id)) { sujetDialogue.ouvrir(id, false); return; }
         const cle = genre + ":" + id;
         poser("cachees", cle, etat.cachees[cle] ? 0 : 1);
         majApresPerso(); return;
@@ -1206,6 +1380,7 @@
     });
     rafraichir();
     sync.demarrer();
+    accueil.peutEtre();                   // nouvelle veille sans aucun thème : écran d'accueil
     setTimeout(chargerArchive, 300);      // après le premier affichage
   }
 

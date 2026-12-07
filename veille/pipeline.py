@@ -22,18 +22,18 @@ FILTRE_LOCAL = {"openalex", "clinicaltrials"}
 def proteger_favoris(base: Base, etat: dict | None) -> set[str] | None:
     """Tient à jour la copie de secours des favoris et renvoie les identifiants à ne jamais effacer.
 
-    `etat` : l'état de l'appli lu dans le gist de synchronisation (None si pas de gist ou gist
-    illisible). La copie est gardée dans un gist secret à part (veille/favoris_secours.py, secret
-    GIST_TOKEN), jamais dans le dépôt public. Un article y entre dès qu'il est favori, avec toute sa
+    `etat` : l'état de l'appli lu dans le coffre privé ou l'ancien gist (None si absent ou
+    illisible). La copie est gardée dans le coffre privé (secret DONNEES_TOKEN) ou, à défaut, dans un
+    gist secret à part (secret GIST_TOKEN), jamais dans le dépôt public (veille/favoris_secours.py). Un article y entre dès qu'il est favori, avec toute sa
     fiche ; il n'en sort que si l'appli dit explicitement qu'il a été retiré des favoris (retrait
     daté). Un état de l'appli vidé par accident (plus aucun favori) ne retire rien. Un favori de la
     copie absent de la base y est remis. Renvoie None si la copie existe mais est illisible : on
     n'efface alors rien."""
     from . import favoris_secours as secours
-    gist_id, copie = None, {}
+    repere, copie = None, {}
     if secours.configure():
         try:
-            gist_id, copie = secours.lire()
+            repere, copie = secours.lire()
         except secours.Illisible as ex:
             log.warning("Copie de secours des favoris illisible : %s", ex)
             return None
@@ -66,19 +66,19 @@ def proteger_favoris(base: Base, etat: dict | None) -> set[str] | None:
             remis += 1
     if remis:
         log.warning("%d favoris absents de la base y ont été remis depuis la copie de secours", remis)
-    if change and secours.configure():
-        secours.ecrire(gist_id, copie)
+    if (change or secours.a_ecrire(repere)) and secours.configure():
+        secours.ecrire(repere, copie)
     return set(copie) | favs
 
 
 def purger(base: Base, limite: str) -> Base:
     """Efface les articles ajoutés avant `limite`, sauf les favoris de l'appli.
 
-    Les favoris sont lus dans le gist de synchronisation ET dans leur copie de secours (gist
-    secret à part, voir proteger_favoris). Au moindre doute, on n'efface rien ce jour-là : gist
-    de synchronisation illisible, au contenu inattendu, ou sans aucun favori ; copie illisible."""
+    Les favoris sont lus dans l'état de l'appli (coffre privé ou ancien gist) ET dans leur copie de
+    secours (voir proteger_favoris). Au moindre doute, on n'efface rien ce jour-là : état de
+    l'appli illisible, au contenu inattendu, ou sans aucun favori ; copie illisible."""
     from . import notifications   # import local : notifications dépend de pipeline
-    etat = notifications.etat_appli() if notifications.gist_configure() else None
+    etat = notifications.etat_appli() if notifications.etat_configure() else None
     if etat is not None and not isinstance(etat, dict):
         log.warning("État de l'appli (gist) inattendu : ignoré")
         etat = None
@@ -88,7 +88,7 @@ def purger(base: Base, limite: str) -> Base:
     if proteges is None:
         log.warning("Purge des anciens articles reportée : copie de secours des favoris illisible")
         return base
-    if notifications.gist_configure():
+    if notifications.etat_configure():
         if etat is None:
             log.warning("Purge des anciens articles reportée : favoris de l'appli illisibles")
             return base
@@ -168,7 +168,7 @@ def collecter(cfg: dict) -> int:
     depuis = jour - dt.timedelta(days=recul)
     themes = cfg.get("themes", [])
     from . import notifications, sujets   # import local : notifications dépend de pipeline
-    if notifications.gist_configure():    # sujets ajoutés dans l'appli (gist de synchronisation)
+    if notifications.etat_configure():    # sujets ajoutés dans l'appli (coffre privé ou gist)
         themes = sujets.ajouter_aux_themes(cfg, notifications.etat_appli())
     log.info("Collecte depuis le %s (%d thèmes)", depuis, len(themes))
 

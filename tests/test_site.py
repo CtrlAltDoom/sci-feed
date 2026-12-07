@@ -16,6 +16,7 @@ from pathlib import Path
 from unittest import mock
 
 from veille import audio, core, site
+EXEMPLE = Path(__file__).resolve().parent / "config_exemple.yaml"   # thèmes d'exemple (le config.yaml du moteur est vide)
 
 try:
     from playwright.sync_api import sync_playwright
@@ -54,7 +55,7 @@ class TestSite(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.tmp = Path(tempfile.mkdtemp())
-        cfg = core.charger_config()
+        cfg = core.charger_config(EXEMPLE)
         cfg["site"] = {"jours_recents": 30, "details_par_fichier": 100}
         cfg["audio"] = {"actif": True}
         mp3 = cls.tmp / "audio"                         # un MP3 (factice) pour l'article ARFID seulement
@@ -394,6 +395,123 @@ class TestSite(unittest.TestCase):
         p.wait_for_function("document.getElementById('perso').open")             # retour aux réglages
         self.assertIn("ARFID bis", p.inner_text("#perso-puces"))
         self.assertIn("1 à moi", p.inner_text("#sujets-resume"))
+
+    def test_coffre_prive(self):
+        """Synchronisation par le coffre privé : l'ancien gist est recopié sans rien perdre, une clé
+        « classique » est refusée, un conflit entre deux appareils est refusionné."""
+        import base64
+        p = self.page
+        coffre = {"fichier": None, "sha": 0, "puts": [], "conflit": 1, "jetons": set()}
+        gist = {"favoris": {"demo:3": 1}, "lus": {"demo:2": 1}, "horo": {"favoris|demo:3": 5, "lus|demo:2": 5}}
+        def api(route):
+            req, url = route.request, route.request.url
+            coffre["jetons"].add(req.headers.get("authorization"))
+            ok = lambda corps, statut=200: route.fulfill(status=statut, content_type="application/json", body=json.dumps(corps))
+            if "/gists/abc" in url:
+                return ok({"files": {"veille-synchro.json": {"content": json.dumps(gist)}}})
+            if url.endswith("/repos/moi/sci-feed-donnees"):
+                return ok({"private": True})
+            if "/contents/veille-synchro.json" in url:
+                if req.method == "GET":
+                    if coffre["fichier"] is None:
+                        return ok({"message": "Not Found"}, 404)
+                    return ok({"sha": f"s{coffre['sha']}", "content": base64.b64encode(coffre["fichier"].encode()).decode()})
+                corps = json.loads(req.post_data)
+                if coffre["conflit"]:                  # un autre appareil a écrit entre-temps
+                    coffre["conflit"] -= 1
+                    coffre["fichier"], coffre["sha"] = json.dumps({"favoris": {"demo:1": 1}, "horo": {"favoris|demo:1": 7}}), 1
+                    return ok({"message": "conflict"}, 409)
+                self.assertEqual(corps.get("sha"), f"s{coffre['sha']}" if coffre["sha"] else None)
+                coffre["fichier"] = base64.b64decode(corps["content"]).decode("utf-8")
+                coffre["sha"] += 1
+                coffre["puts"].append(corps["message"])
+                return ok({"content": {"sha": f"s{coffre['sha']}"}})
+            return ok({"message": "Not Found"}, 404)
+        self.ctx.route("https://api.github.com/**", api)
+        p.evaluate("localStorage.setItem('veille-sync-v1', JSON.stringify({jeton: 'ghp_ancienne', gist: 'abc'}))")
+        p.reload()
+        p.wait_for_function("document.querySelectorAll('.carte').length === 3")
+        p.click("#perso-ouvrir")
+        p.click("#sec-sync > summary")
+        self.assertTrue(p.locator("#sync-ancien").is_visible())                 # appareil encore sur le gist
+        self.assertTrue(p.locator("#sync-jeton").is_visible())
+        self.assertIn("visibility=private", p.get_attribute("#coffre-creer", "href"))
+        cle = p.get_attribute("#coffre-cle", "href")
+        self.assertIn("expires_in=none", cle)
+        self.assertIn("contents=write", cle)
+        self.assertNotIn("gist", cle)
+        # clé classique refusée (elle ouvrirait tout le compte)
+        p.fill("#sync-jeton", "ghp_" + "a" * 36)
+        p.fill("#sync-depot", "moi/sci-feed-donnees")
+        p.click("#sync-connecter")
+        self.assertIn("classique", p.inner_text("#sync-statut"))
+        p.fill("#sync-jeton", "github_pat_" + "b" * 40)
+        p.click("#sync-connecter")
+        p.wait_for_function("/Coffre privé · synchronisé/.test(document.getElementById('sync-statut').textContent)")
+        envoye = json.loads(coffre["fichier"])
+        self.assertEqual(sorted(k for k, v in envoye["favoris"].items() if v), ["demo:1", "demo:3"])   # gist + autre appareil
+        self.assertEqual(envoye["lus"].get("demo:2"), 1)
+        self.assertEqual(coffre["puts"], ["Synchronisation de l'appli"])
+        cfg = p.evaluate("JSON.parse(localStorage.getItem('veille-sync-v1'))")
+        self.assertEqual(cfg["mode"], "coffre")
+        self.assertNotIn("ancien", cfg)                                          # ancien gist oublié (resté sur GitHub)
+        self.assertNotIn("ghp_ancienne", json.dumps(cfg))
+        self.assertTrue(p.locator("#sync-ancien").is_hidden())
+        self.assertIn("moi/sci-feed-donnees", p.inner_text("#sync-ou"))
+        # rien de neuf : pas de commit inutile
+        p.click("#sync-maintenant")
+        p.wait_for_function("/synchronisé/.test(document.getElementById('sync-statut').textContent)")
+        p.wait_for_timeout(300)
+        self.assertEqual(len(coffre["puts"]), 1)
+        self.assertNotIn("Bearer ghp_" + "a" * 36, coffre["jetons"])
+
+    def test_accueil_nouvelle_veille(self):
+        """Nouvelle veille (aucun thème dans config.yaml) : écran d'accueil, profil, thème, mot-clé de tri."""
+        donnees = json.loads((self.tmp / "site" / "data.json").read_text(encoding="utf-8"))
+        donnees["meta"]["themes"], donnees["meta"]["etiquettes"] = [], []
+        ctx = self.navigateur.new_context(viewport={"width": 400, "height": 850})
+        ctx.route("**/data.json*", lambda r: r.fulfill(content_type="application/json", body=json.dumps(donnees)))
+        p = ctx.new_page()
+        p.on("pageerror", lambda e: self.erreurs.append(str(e)))
+        p.goto(self.url)
+        p.wait_for_selector("#accueil[open]")
+        self.assertTrue(p.locator("#accueil-fini").is_disabled())               # au moins un thème d'abord
+        self.assertTrue(p.locator("#accueil-coffre").is_visible())
+        p.fill("#accueil-profil", "Psychologue, douleur chronique")
+        p.click("#accueil-ajouter-theme")
+        self.assertEqual(p.inner_text("#sujet-titre"), "Nouveau thème de recherche")
+        p.fill("#sujet-nom", "Hypnose")
+        p.fill("#sujet-mots", "hypnotherap*, hypnosis")
+        p.click("#sujet-enregistrer")
+        p.wait_for_selector("#accueil[open]")                                   # retour à l'accueil
+        self.assertIn("Hypnose", p.inner_text("#accueil-themes"))
+        p.click("#accueil-ajouter-mot")
+        self.assertEqual(p.inner_text("#sujet-titre"), "Nouveau mot-clé de tri")
+        self.assertIn("ne cherche pas de nouveaux articles", p.inner_text("#sujet-collecte"))
+        p.fill("#sujet-nom", "Essais")
+        p.fill("#sujet-mots", "randomized")
+        p.click("#sujet-enregistrer")
+        p.wait_for_selector("#accueil[open]")
+        self.assertIn("Essais", p.inner_text("#accueil-mots"))
+        p.click("#accueil-fini")
+        self.assertFalse(p.locator("#accueil").evaluate("d => d.open"))
+        garde = p.evaluate("JSON.parse(localStorage.getItem('veille-etat-v1'))")
+        self.assertEqual(sorted(garde["sujets"]), ["k_essais", "m_hypnose"])
+        self.assertEqual(garde["reglages"]["profil"], "Psychologue, douleur chronique")
+        # le mot-clé de tri filtre parmi les articles (titre « randomized trial ») et s'affiche sur la carte
+        p.click("#btn-filtres")
+        p.click("#chips-bascule")
+        self.assertIn("mes mots-clés", p.inner_text("#themes").lower())
+        p.click('#themes .chip[data-id="k_essais"]')
+        p.wait_for_function("document.querySelectorAll('.carte').length === 1")
+        self.assertIn("Essais", p.locator(".carte .tags").first.text_content())
+        # le serveur ne collecte que les thèmes (m_…), jamais les mots-clés de tri (k_…)
+        from veille import sujets
+        self.assertEqual([t["id"] for t in sujets.depuis_etat(garde)], ["m_hypnose"])
+        p.reload()
+        p.wait_for_function("document.querySelectorAll('.carte').length >= 1")
+        self.assertFalse(p.locator("#accueil").evaluate("d => d.open"))          # déjà configurée : plus d'accueil
+        ctx.close()
 
     def test_hors_connexion(self):
         p = self.page
