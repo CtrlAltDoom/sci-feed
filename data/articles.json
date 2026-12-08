@@ -285,7 +285,10 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-07",
-"fiche": null,
+"fiche": {
+"titre_court": "Formule BYJYF soulage la dépression simulée",
+"conclusion_simple": "La formule BYJYF rééquilibre le microbiote et diminue les symptômes déprimants chez souris perturbées."
+},
 "revue_oa": "S7407050933"
 },
 {
@@ -456,7 +459,9 @@
 "pertinence_raison": "",
 "mots_cles_fr": [],
 "modele": "registre",
-"date": "2026-12-07"
+"date": "2026-12-07",
+"titre_court": "Évolution de l'IBS selon anxiété ou dépression",
+"conclusion_simple": "L'étude compare deux groupes d'IBS (anxieux ou dépressifs) sur traits initiaux et évolution à trois mois, cherchant biomarqueurs."
 },
 "mots_cles": [
 "Irritable Bowel Syndrome",
@@ -801,7 +806,9 @@
 "pertinence_raison": "",
 "mots_cles_fr": [],
 "modele": "registre",
-"date": "2026-12-07"
+"date": "2026-12-07",
+"titre_court": "Thérapie BEST pour l'autisme et émotions",
+"conclusion_simple": "Le groupe BEST améliore la régulation émotionnelle et plusieurs fonctions sur trois à quatre mois, mais il faut confirmer ces effets par un contrôle."
 },
 "mots_cles": [
 "Autism",
