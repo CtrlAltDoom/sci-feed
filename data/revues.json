@@ -13627,5 +13627,137 @@
 "domaine": "",
 "articles_par_an": 0,
 "maj": "2026-12-10"
+},
+"S7407056385": {
+"nom": "Institutional Repositories DataBase (IRDB)",
+"type": "repository",
+"doaj": false,
+"citations_2ans": 0.03,
+"h_index": 136,
+"editeur": "National Institute of Informatics",
+"domaine": "Cultural Studies",
+"articles_par_an": 62579,
+"maj": "2026-12-11"
+},
+"S133896805": {
+"nom": "Poultry Science",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 5.46,
+"h_index": 266,
+"editeur": "Elsevier BV",
+"domaine": "Animal Science and Zoology",
+"articles_par_an": 1852,
+"maj": "2026-12-11"
+},
+"S106546978": {
+"nom": "Thorax",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 1.9,
+"h_index": 341,
+"editeur": "BMJ",
+"domaine": "Pulmonary and Respiratory Medicine",
+"articles_par_an": 790,
+"maj": "2026-12-11"
+},
+"S4210180746": {
+"nom": "Advances in computational intelligence and robotics book series",
+"type": "book series",
+"doaj": false,
+"citations_2ans": 2.88,
+"h_index": 56,
+"editeur": "IGI Global",
+"domaine": "Education",
+"articles_par_an": 6269,
+"maj": "2026-12-11"
+},
+"S206643269": {
+"nom": "Current Medical Research and Opinion",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 3.63,
+"h_index": 157,
+"editeur": "Taylor & Francis",
+"domaine": "Endocrinologie",
+"articles_par_an": 226,
+"maj": "2026-12-11"
+},
+"S116305490": {
+"nom": "Journal of Developmental & Behavioral Pediatrics",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 2.12,
+"h_index": 173,
+"editeur": "Lippincott Williams & Wilkins",
+"domaine": "Psychologie clinique",
+"articles_par_an": 110,
+"maj": "2026-12-11"
+},
+"S193694675": {
+"nom": "Professional Psychology Research and Practice",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 1.88,
+"h_index": 169,
+"editeur": "American Psychological Association",
+"domaine": "Psychologie clinique",
+"articles_par_an": 77,
+"maj": "2026-12-11"
+},
+"S4210190764": {
+"nom": "Journal of the Canadian Association of Gastroenterology",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 0.62,
+"h_index": 35,
+"editeur": "Oxford University Press",
+"domaine": "Gastro-entérologie",
+"articles_par_an": 391,
+"maj": "2026-12-11"
+},
+"S119912628": {
+"nom": "The Journal of Microbiology",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 4.26,
+"h_index": 95,
+"editeur": "Springer Science+Business Media",
+"domaine": "Genetics",
+"articles_par_an": 96,
+"maj": "2026-12-11"
+},
+"S4210175137": {
+"nom": "JMIR Serious Games",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 8.35,
+"h_index": 79,
+"editeur": "JMIR Publications",
+"domaine": "Psychologie du développement",
+"articles_par_an": 146,
+"maj": "2026-12-11"
+},
+"S2764904848": {
+"nom": "Spinal Cord Series and Cases",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 1.04,
+"h_index": 34,
+"editeur": "Springer Nature",
+"domaine": "Clinical Neurology",
+"articles_par_an": 83,
+"maj": "2026-12-11"
+},
+"S4387281388": {
+"nom": "Schizophrenia",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 6.08,
+"h_index": 37,
+"editeur": "Springer Science+Business Media",
+"domaine": "Psychiatrie",
+"articles_par_an": 169,
+"maj": "2026-12-11"
 }
 }
