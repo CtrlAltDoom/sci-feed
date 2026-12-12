@@ -287,16 +287,40 @@ def adresse_site(cfg: dict) -> str:
     return ""
 
 
-def envoyer(cfg: dict, messages: list[dict]):
+def envoyer(cfg: dict, messages: list[dict], a_partir_de: dt.datetime | None = None):
+    """Envoie sur ntfy. a_partir_de : livraison programmée (ntfy garde les messages et les fait
+    sonner à cette heure-là, jusqu'à 3 jours à l'avance sur ntfy.sh)."""
     n = cfg.get("notifications", {})
     serveur = n.get("serveur", "https://ntfy.sh").rstrip("/")
     canal = os.environ.get("NTFY_TOPIC", "")
     en_tetes = {"Authorization": f"Bearer {os.environ['NTFY_TOKEN']}"} if os.environ.get("NTFY_TOKEN") else {}
     priorite = int(n.get("priorite", 3))
     for m in messages:
-        r = requests.post(serveur, json=dict(m, topic=canal, priority=priorite), headers=en_tetes, timeout=30)
+        m = dict(m, topic=canal, priority=priorite)
+        if a_partir_de is not None:
+            m["delay"] = str(int(a_partir_de.timestamp()))
+        r = requests.post(serveur, json=m, headers=en_tetes, timeout=30)
         r.raise_for_status()
         time.sleep(1)
+
+
+def moment_de_livraison(cfg: dict, maintenant: dt.datetime) -> dt.datetime | None:
+    """Mode « programmer_a » : quand les notifications doivent sonner sur le téléphone.
+    Les tâches GitHub partent souvent avec 10 à 20 h de retard : au lieu d'envoyer à l'heure où la
+    tâche tourne, on confie les messages à ntfy, qui les fait sonner à l'heure choisie.
+      - avant l'heure programmée (la nuit, ou 6 h 30) : ce matin à cette heure-là ;
+      - le matin, entre cette heure et « matin_jusqua » (9 h) : tout de suite (None) ;
+      - plus tard : demain matin à l'heure programmée."""
+    n = cfg.get("notifications", {})
+    h, m = (int(x) for x in n["programmer_a"].split(":"))
+    heure = maintenant.strftime("%H:%M")
+    ce_matin = maintenant.replace(hour=h, minute=m, second=0, microsecond=0)
+    if maintenant < ce_matin:
+        return ce_matin
+    if heure <= n.get("matin_jusqua", "09:00"):
+        return None
+    demain = maintenant.date() + dt.timedelta(days=1)
+    return dt.datetime.combine(demain, dt.time(h, m), tzinfo=maintenant.tzinfo)
 
 
 def notifier(cfg: dict, essai: bool = False, forcer: bool = False, client=None,
@@ -316,7 +340,24 @@ def notifier(cfg: dict, essai: bool = False, forcer: bool = False, client=None,
         except Exception:
             maintenant = dt.datetime.now()
     heure = maintenant.strftime("%H:%M")
-    if not (essai or forcer):
+    livraison = None            # None : tout de suite ; sinon heure programmée chez ntfy
+    jour_envoi = maintenant.date()
+    if n.get("programmer_a") and not (essai or forcer):
+        livraison = moment_de_livraison(cfg, maintenant)
+        if livraison is not None:
+            jour_envoi = livraison.date()
+        if (etat.get("dernier_envoi") or "") >= jour_envoi.isoformat():
+            log.info("Notifications : celles du %s sont déjà envoyées ou programmées.", jour_envoi)
+            return 0
+        if livraison is None:
+            if not pipeline.collecte_du_jour_faite(cfg, maintenant) and heure < n.get("attendre_collecte_jusqua", "08:00"):
+                log.info("Notifications : la collecte du jour n'est pas encore faite, on attend.")
+                return 0
+        elif jour_envoi > maintenant.date() and not pipeline.collecte_du_jour_faite(cfg, maintenant) \
+                and heure < n.get("programmer_sans_collecte_des", "20:00"):
+            log.info("Notifications de demain : on attend la collecte d'aujourd'hui pour les programmer.")
+            return 0
+    elif not (essai or forcer):
         if etat.get("dernier_envoi") == maintenant.date().isoformat():
             log.info("Notifications : déjà envoyées aujourd'hui.")
             return 0
@@ -344,7 +385,8 @@ def notifier(cfg: dict, essai: bool = False, forcer: bool = False, client=None,
         pipeline.sauvegarder(base)          # les textes courts servent aussi au site
     site = adresse_site(cfg)
     textes = [(a, *contenu(a, info, e)) for a, info, e in choix]
-    ecouter = audio_du_jour_en_ligne(cfg, maintenant.date())
+    # l'audio d'aujourd'hui parle des notifications d'aujourd'hui : pas de bouton sur celles de demain
+    ecouter = audio_du_jour_en_ligne(cfg, maintenant.date()) if jour_envoi == maintenant.date() else ""
     action_audio = [{"action": "view", "label": "🎧 Écouter", "url": ecouter}] if ecouter else []
 
     if n.get("format", "par_article") == "resume":
@@ -366,12 +408,15 @@ def notifier(cfg: dict, essai: bool = False, forcer: bool = False, client=None,
         for m in messages:
             print(f"\n[{m['title']}]\n{m['message']}\n→ {m['click']}")
         return len(messages)
-    envoyer(cfg, messages)
+    envoyer(cfg, messages, livraison)
     for a, _, _ in choix:
-        etat.setdefault("envoyes", {})[a["id"]] = maintenant.date().isoformat()
-    etat["dernier_envoi"] = maintenant.date().isoformat()
+        etat.setdefault("envoyes", {})[a["id"]] = jour_envoi.isoformat()
+    etat["dernier_envoi"] = jour_envoi.isoformat()
     # liste envoyée ce jour-là : l'audio du jour en parle si la collecte arrive après les notifications
-    etat["envoi_du_jour"] = {"jour": maintenant.date().isoformat(), "ids": [a["id"] for a, _, _ in choix]}
+    etat["envoi_du_jour"] = {"jour": jour_envoi.isoformat(), "ids": [a["id"] for a, _, _ in choix]}
     _sauver_etat(etat)
-    log.info("Notifications : %d envoyée(s).", len(messages))
+    if livraison is not None:
+        log.info("Notifications : %d programmée(s) pour le %s.", len(messages), livraison.strftime("%d/%m à %H:%M"))
+    else:
+        log.info("Notifications : %d envoyée(s).", len(messages))
     return len(messages)

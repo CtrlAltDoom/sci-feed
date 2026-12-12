@@ -169,6 +169,8 @@ class TestVeille(unittest.TestCase):
         for p in self.patches:
             p.start()
         self.cfg = core.charger_config()
+        self.programmer_a = self.cfg["notifications"].get("programmer_a")
+        self.cfg["notifications"]["programmer_a"] = ""     # ancien fonctionnement (envoi immédiat) par défaut
 
     def tearDown(self):
         for p in self.patches:
@@ -309,8 +311,8 @@ class TestVeille(unittest.TestCase):
         return n, envois
 
     def test_notifications_attendent_la_collecte(self):
-        matin = self._a_l_heure(8)
-        self._noter_collecte(None)                       # (a) 8 h, pas de collecte du jour : on attend
+        matin = self._a_l_heure(7, 30)
+        self._noter_collecte(None)                       # (a) 7 h 30, pas de collecte du jour : on attend
         self.assertEqual(self._notifier_a(matin), (0, []))
         self._noter_collecte(matin - dt.timedelta(days=1))
         self.assertEqual(self._notifier_a(matin), (0, []))
@@ -318,6 +320,12 @@ class TestVeille(unittest.TestCase):
         n, envois = self._notifier_a(matin)
         self.assertEqual(n, 1)
         self.assertEqual(len(envois), 1)
+
+    def test_notifications_8h_sans_collecte(self):
+        """GitHub en retard : à 8 h 15, on envoie avec les articles de la veille plutôt que rien."""
+        self._noter_collecte(self._a_l_heure(8) - dt.timedelta(days=1))
+        n, envois = self._notifier_a(self._a_l_heure(8, 15))
+        self.assertEqual((n, len(envois)), (1, 1))
 
     def test_notifications_apres_midi_et_soir(self):
         self._noter_collecte(self._a_l_heure(8) - dt.timedelta(days=1))
@@ -337,6 +345,39 @@ class TestVeille(unittest.TestCase):
         n, envois = self._notifier_a(self._a_l_heure(6, 5))
         self.assertEqual((n, len(envois)), (1, 1))
         self.assertEqual(self._notifier_a(self._a_l_heure(6, 25)), (0, []))   # une seule fois par jour
+
+    def test_programmer_apres_midi_pour_demain_7h(self):
+        """GitHub en retard : collecte finie à 16 h → notifications confiées à ntfy pour demain 7 h."""
+        self.assertEqual(self.programmer_a, "07:00")
+        self.cfg["notifications"]["programmer_a"] = "07:00"
+        apres_midi = self._a_l_heure(16)
+        self._noter_collecte(self._a_l_heure(15, 30))
+        n, envois = self._notifier_a(apres_midi)
+        demain_7h = self._a_l_heure(7, jour=apres_midi.date() + dt.timedelta(days=1))
+        self.assertEqual((n, len(envois)), (1, 1))
+        self.assertEqual(envois[0]["delay"], str(int(demain_7h.timestamp())))
+        etat = json.loads((self.tmp / "notifications.json").read_text(encoding="utf-8"))
+        self.assertEqual(etat["dernier_envoi"], demain_7h.date().isoformat())
+        self.assertEqual(self._notifier_a(self._a_l_heure(18)), (0, []))           # pas deux fois
+        self.assertEqual(self._notifier_a(demain_7h.replace(hour=7, minute=40)), (0, []))   # demain : déjà programmées
+
+    def test_programmer_attend_la_collecte_jusqua_20h(self):
+        self.cfg["notifications"]["programmer_a"] = "07:00"
+        self._noter_collecte(self._a_l_heure(8) - dt.timedelta(days=1))
+        self.assertEqual(self._notifier_a(self._a_l_heure(16)), (0, []))           # collecte du jour pas faite
+        n, envois = self._notifier_a(self._a_l_heure(20, 30))                     # le soir : avec ce qu'on a
+        self.assertEqual((n, len(envois)), (1, 1))
+        self.assertIn("delay", envois[0])
+
+    def test_programmer_la_nuit_et_le_matin(self):
+        self.cfg["notifications"]["programmer_a"] = "07:00"
+        self._noter_collecte(self._a_l_heure(1, 30))
+        n, envois = self._notifier_a(self._a_l_heure(2))                          # nuit : ce matin 7 h
+        self.assertEqual(envois[0]["delay"], str(int(self._a_l_heure(7).timestamp())))
+        (self.tmp / "notifications.json").unlink()
+        n, envois = self._notifier_a(self._a_l_heure(7, 30))                      # 7 h 30 : tout de suite
+        self.assertEqual((n, len(envois)), (1, 1))
+        self.assertNotIn("delay", envois[0])
 
     def test_collecte_du_jour_faite(self):
         from zoneinfo import ZoneInfo
