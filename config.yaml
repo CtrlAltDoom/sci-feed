@@ -292,9 +292,15 @@ notifications:
   nombre: 5                # articles par matin
   format: par_article      # par_article (une notification chacun) ou resume (une seule, avec la liste)
   fenetre_jours: 2         # articles ajoutés depuis N jours (jamais deux fois le même)
+  programmer_a: "07:00"    # les notifications sonnent à cette heure-là (heure de Paris), même si GitHub
+                           # tourne avec des heures de retard : ntfy les garde et les livre à l'heure.
+                           # Collecte finie l'après-midi → articles livrés le lendemain à 7 h.
+                           # Laisser vide ("") pour revenir à l'ancien fonctionnement (envoi immédiat).
+  matin_jusqua: "09:00"    # entre programmer_a et cette heure, une tâche qui tourne envoie tout de suite
+  programmer_sans_collecte_des: "20:00"  # pour demain : on attend la collecte du jour, sauf après cette heure
   heure_min: "06:00"       # rien avant (heure de Paris, été comme hiver)
-  heure_max: "21:00"       # les tâches GitHub partent parfois avec des heures de retard : on accepte d'envoyer tard plutôt que rien
-  attendre_collecte_jusqua: "12:00"  # avant cette heure, on attend que la collecte du jour soit faite ; après, on envoie avec ce qu'on a
+  heure_max: "21:00"       # (seulement si programmer_a est vide) les tâches GitHub partent parfois avec des heures de retard : on accepte d'envoyer tard plutôt que rien
+  attendre_collecte_jusqua: "08:00"  # avant cette heure, on attend que la collecte du jour soit faite ; après, on envoie avec ce qu'on a
   fuseau: "Europe/Paris"
   exclure: ["animal"]      # thèmes ou étiquettes jamais notifiés
   inclure: []              # si rempli : seulement ces thèmes / étiquettes
