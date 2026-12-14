@@ -13,8 +13,36 @@
 """
 import argparse
 import logging
+import os
+import sys
 
 from .core import charger_config
+
+
+def garde_proprietaire(cfg: dict):
+    """Une copie de la veille de quelqu'un d'autre (modèle, fork) ne tourne pas avec ses thèmes et sa
+    base : il faut d'abord lancer « Démarrer ma veille » (.github/workflows/demarrer.yml)."""
+    proprio = str(cfg.get("proprietaire") or "").strip().lower()
+    ici = os.environ.get("GITHUB_REPOSITORY_OWNER", "").strip().lower()
+    if proprio and ici and proprio != ici:
+        logging.getLogger("veille").error(
+            "Cette veille est encore celle de %s (thèmes et articles compris). Lancez d'abord, dans l'onglet "
+            "Actions de votre dépôt, « Démarrer ma veille » : elle repart à vide, à votre nom.", cfg["proprietaire"])
+        sys.exit(2)
+
+
+def profil_depuis_l_appli(cfg: dict):
+    """Profil du lecteur pour l'IA : config.yaml, sinon celui écrit dans l'appli (coffre privé)."""
+    ia = cfg.setdefault("ia", {})
+    if str(ia.get("profil_lecteur") or "").strip():
+        return
+    from . import notifications
+    profil = ""
+    if notifications.etat_configure():
+        etat = notifications.etat_appli() or {}
+        reg = etat.get("reglages") if isinstance(etat, dict) else None
+        profil = str((reg or {}).get("profil") or "").strip()[:600]
+    ia["profil_lecteur"] = profil or "lecteur scientifique (clinicien ou chercheur)."
 
 
 def main():
@@ -36,6 +64,9 @@ def main():
                         format="%(asctime)s %(levelname)s %(message)s", datefmt="%H:%M:%S")
     cfg = charger_config(args.config)
     from . import pipeline, resume_ia, sante, site
+    garde_proprietaire(cfg)
+    if args.action in ("tout", "resumer", "notifier", "audio"):
+        profil_depuis_l_appli(cfg)
     if args.rattrapage:                         # réglages ia.rattrapage (durée limitée : la file reste libre)
         resume_ia.reglages_rattrapage(cfg)
     if args.duree:

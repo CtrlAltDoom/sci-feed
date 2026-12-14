@@ -100,6 +100,7 @@
     <div id="perso-puces"></div>
     <p class="perso-actions">
       <button class="icone" id="sujet-ajouter" type="button">＋ Ajouter un sujet</button>
+      <button class="icone" id="motcle-ajouter" type="button">＋ Ajouter un mot-clé de tri</button>
       <button class="lien" id="perso-reinit" type="button">Remettre les noms et puces par défaut</button>
     </p>
   </details>
@@ -111,19 +112,24 @@
 
   <details class="perso-section" id="sec-sync">
     <summary>Synchronisation entre appareils <span class="sec-resume" id="sync-resume"></span></summary>
-    <p class="perso-aide">Retrouvez vos lus, favoris, masqués, sujets et raccourcis sur le téléphone et le PC. Gratuit : les données sont gardées dans un « gist » secret de <b>votre</b> compte GitHub.</p>
+    <p class="perso-aide">Retrouvez vos lus, favoris, masqués, sujets et raccourcis sur le téléphone et le PC. Gratuit et privé : les données sont gardées dans un <b>coffre privé</b>, un petit dépôt GitHub privé de <b>votre</b> compte, que vous seul pouvez lire. Chaque version y est gardée.</p>
+    <p class="perso-aide alerte" id="sync-ancien" hidden>Cet appareil utilise encore l'ancien « gist ». Passez au coffre privé ci-dessous : tout y sera recopié automatiquement, sans rien perdre.</p>
     <div id="sync-off">
       <ol class="perso-etapes">
-        <li><a id="sync-lien" href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Veille%20scientifique%20-%20synchronisation" target="_blank" rel="noopener">Créer une clé sur GitHub ↗</a> : la case « gist » est déjà cochée, et elle seule. Choisissez une durée (« No expiration » pour ne plus y penser), puis « Generate token » en bas de page.</li>
-        <li>Copiez la clé (elle commence par <code>ghp_</code>) et collez-la ici :</li>
+        <li><a id="coffre-creer" href="https://github.com/new?name=sci-feed-donnees&amp;visibility=private&amp;description=SciFeed%20%3A%20coffre%20priv%C3%A9%20de%20l%27appli%20(ne%20pas%20rendre%20public)" target="_blank" rel="noopener">Créer mon coffre privé ↗</a> : le nom est déjà rempli. Vérifiez que <b>Private</b> est coché, puis « Create repository ». Une seule fois, pas sur chaque appareil.</li>
+        <li><a id="coffre-cle" href="https://github.com/settings/personal-access-tokens/new?name=SciFeed%20coffre&amp;description=Synchronisation%20de%20l%27appli%20SciFeed%20(coffre%20priv%C3%A9%20seulement)&amp;expires_in=none&amp;contents=write" target="_blank" rel="noopener">Créer ma clé du coffre ↗</a> : tout est prérempli (droit « Contents » seulement, sans date d'expiration). Il reste un choix : dans « Repository access », prenez « Only select repositories », puis votre coffre. Enfin « Generate token ».</li>
+        <li>Copiez la clé (elle commence par <code>github_pat_</code>) et collez-la ici :</li>
       </ol>
       <p class="perso-actions">
-        <input type="password" id="sync-jeton" placeholder="ghp_…" autocomplete="off" spellcheck="false">
+        <input type="password" id="sync-jeton" placeholder="github_pat_…" autocomplete="off" spellcheck="false">
         <button class="icone" id="sync-connecter" type="button">Connecter</button>
       </p>
-      <p class="perso-aide">Refaire l'étape 2 sur chaque appareil (la même clé convient). Elle reste dans ce navigateur, ne donne accès qu'aux gists, et n'est jamais exportée.</p>
+      <p class="perso-actions"><label for="sync-depot">Coffre :</label>
+        <input type="text" id="sync-depot" placeholder="compte/sci-feed-donnees" autocomplete="off" spellcheck="false"></p>
+      <p class="perso-aide">Sur un autre appareil, refaites seulement l'étape 3 (la même clé convient). Elle reste dans ce navigateur, n'ouvre que le coffre, et n'est jamais exportée. Pour que la veille de la nuit tienne compte de vos favoris et de vos sujets, mettez aussi cette clé dans le secret <code>DONNEES_TOKEN</code> du dépôt de la veille.</p>
     </div>
     <div id="sync-on" hidden>
+      <p class="perso-aide" id="sync-ou"></p>
       <p class="perso-actions">
         <button class="icone" id="sync-maintenant" type="button">Synchroniser maintenant</button>
         <button class="lien" id="sync-deconnecter" type="button">Déconnecter cet appareil</button>
@@ -141,6 +147,25 @@
     </p>
     <p class="perso-aide" id="perso-message"></p>
   </details>
+  <p class="perso-aide perso-partage">Un collègue veut sa propre veille, avec ses thèmes ? <a href="installer.html" target="_blank" rel="noopener">Installer SciFeed pas à pas ↗</a> (gratuit, 15 minutes).</p>
+</dialog>
+
+<dialog class="perso accueil" id="accueil" aria-labelledby="accueil-titre">
+  <div class="perso-tete"><h2 id="accueil-titre">Bienvenue dans votre veille</h2>
+    <button class="icone" id="accueil-plus-tard" type="button">Plus tard</button></div>
+  <p class="perso-aide">Chaque nuit, elle cherche les nouveaux articles de <b>vos</b> thèmes dans PubMed, Europe PMC, OpenAlex et ClinicalTrials.gov, et en fait une fiche de lecture en français. Trois réglages pour commencer, modifiables ensuite dans Filtres et Réglages.</p>
+  <ol class="accueil-etapes">
+    <li><b>Qui êtes-vous ?</b> <small>(facultatif : aide l'IA à juger ce qui compte pour vous)</small>
+      <textarea id="accueil-profil" rows="2" maxlength="600" placeholder="ex. Psychologue clinicienne en libéral, TCC ; je m'intéresse à la douleur chronique et au sommeil."></textarea></li>
+    <li><b>Vos thèmes de recherche</b> <small>cherchés chaque nuit ; un article est retenu s'il contient au moins un de leurs mots-clés</small>
+      <ul class="accueil-liste" id="accueil-themes"></ul>
+      <button class="icone principal" id="accueil-ajouter-theme" type="button">＋ Ajouter un thème</button></li>
+    <li><b>Vos mots-clés de tri</b> <small>facultatif : pour repérer et filtrer, parmi les articles de vos thèmes, ceux qui parlent par exemple des enfants ou du sommeil</small>
+      <ul class="accueil-liste" id="accueil-mots"></ul>
+      <button class="icone" id="accueil-ajouter-mot" type="button">＋ Ajouter un mot-clé de tri</button></li>
+  </ol>
+  <p class="perso-aide alerte" id="accueil-coffre">Pour que la collecte de la nuit connaisse vos thèmes (et pour les retrouver sur vos autres appareils), connectez votre <b>coffre privé</b>. <button class="lien" id="accueil-connecter" type="button">Connecter le coffre…</button></p>
+  <p class="perso-actions"><button class="icone principal" id="accueil-fini" type="button">C'est parti</button></p>
 </dialog>
 
 <dialog class="perso" id="sujet-dialogue">
@@ -159,7 +184,7 @@
   <p class="perso-aide" id="sujet-collecte"></p>
   <p class="perso-actions">
     <button class="icone principal" id="sujet-enregistrer" type="button">Enregistrer</button>
-    <button class="lien danger" id="sujet-supprimer" type="button" hidden>Supprimer ce sujet</button>
+    <button class="lien danger" id="sujet-supprimer" type="button" hidden>Supprimer</button>
   </p>
   <p class="perso-aide" id="sujet-message"></p>
 </dialog>

@@ -8,6 +8,7 @@ from pathlib import Path
 from unittest import mock
 
 from veille import audio, core, notifications, pipeline, site
+EXEMPLE = Path(__file__).resolve().parent / "config_exemple.yaml"   # thèmes d'exemple (le config.yaml du moteur est vide)
 
 J = lambda n: (core.aujourd_hui() - dt.timedelta(days=n)).isoformat()
 FICHE = {"titre_court": "Hypnose digestive en groupe", "verdict": "Double le taux de répondeurs",
@@ -37,7 +38,7 @@ class FausseVoix:
 class _Bac(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
-        self.cfg = core.charger_config()
+        self.cfg = core.charger_config(EXEMPLE)
         self.cfg["audio"] = {"actif": True, "jours_conserves": 7, "max_par_jour": 25, "pertinence_min": 4}
         self.patches = [mock.patch.object(audio, "DOSSIER", self.tmp / "audio"),
                         mock.patch.object(pipeline, "DATA", self.tmp),
@@ -223,6 +224,7 @@ class TestAudioDuJour(_Bac):
     def test_script_de_secours_et_script_ia(self):
         base = self.base()
         jour = dt.date(2026, 11, 22)
+        self.cfg.setdefault("audio", {})["jours_conserves"] = 100000    # date fixe : jamais purgée par l'âge
         s = audio.script_secours(base.articles[:2], jour)
         self.assertTrue(s.startswith("Bonjour, voici la veille SciFeed du dimanche 22 novembre. 2 articles"))
         self.assertIn("Premier article : Étude 1. Double le taux de répondeurs. Piste 1 à confirmer.", s)
