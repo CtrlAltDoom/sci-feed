@@ -1,5 +1,2177 @@
 [
 {
+"id": "doi:10.1007/s10266-026-01645-4",
+"titre": "Does alexithymia predict empathy among dental students? Findings from a nationwide comparison of first- and final-year students in Türkiye",
+"resume": "This study aimed to investigate the relationship between alexithymia and empathy among dental students in Türkiye and to determine whether alexithymia predicts empathy independently of sociodemographic characteristics and educational level. In this cross-sectional study, data were collected from first- and final-year dental students enrolled in faculties located across four geographical regions of Türkiye. A total of 672 students completed a structured questionnaire comprising a sociodemographic information form, the Toronto Empathy Questionnaire (TEQ), and the 20-item Toronto Alexithymia Scale (TAS-20). Nonparametric analyses were performed using the Mann-Whitney U test, Kruskal-Wallis test, and Spearman's correlation analysis. Linear regression analyses were conducted to examine the predictive role of alexithymia on empathy. The mean TAS-20 total score was 53.24 ± 8.80, whereas the mean TEQ score was 51.57 ± 7.38. Total alexithymia scores were negatively correlated with empathy scores (r = - 0.228, p < 0.001). Among the alexithymia dimensions, externally oriented thinking (EOT) demonstrated the strongest negative association with empathy (r = - 0.328, p < 0.001). Regression analysis revealed that alexithymia significantly predicted empathy (β = -0.240, p < 0.001), accounting for 5.8% of the variance. When TAS-20 subdimensions were entered simultaneously into the model, externally oriented thinking (β = -0.318, p < 0.001) and difficulty describing feelings (β = -0.096, p = 0.045) remained significant predictors of empathy. Female students exhibited higher empathy levels, whereas male students demonstrated higher alexithymia scores. Educational interventions aimed at enhancing emotional awareness and patient-centered communication may help preserve empathic attitudes throughout dental education.",
+"auteurs": [
+"Gümüş Ayaz S",
+"Keçeci G",
+"Gören BD",
+"Kurt ŞE"
+],
+"revue": "Odontology",
+"date": "2026-12-14",
+"doi": "10.1007/s10266-026-01645-4",
+"pmid": "43181660",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43181660/",
+"url_libre": "",
+"types": [
+"IM"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"europepmc",
+"openalex",
+"pubmed"
+],
+"themes": [
+"alexithymie"
+],
+"ajoute_le": "2026-12-14",
+"fiche": {
+"verdict": "L'alexithymie prédit la baisse d'empathie ; EOT et difficulté à décrire les sentiments sont les principaux prédicteurs négatifs.",
+"type_etude": "autre",
+"design": [
+"transversale"
+],
+"population": "672 étudiants dentaires (1re et dernière année), 4 régions en Türkiye",
+"intervention": null,
+"resultats_cles": [
+"Alexithymie totalement corrélée négativement avec empathie (r = -0.228, p < 0.001) ; EOT associé négativement (r = -0.328, p < 0.001).",
+"Alexithymie prédit empathie (β = -0.240, p < 0.001 ; 5.8% variance).",
+"EOT (β = -0.318, p < 0.001) et difficulté à décrire les sentiments (β = -0.096, p = 0.045) restent significatifs."
+],
+"conclusion": "L'alexithymie, notamment EOT et la difficulté à décrire les sentiments, est associée à une empathie réduite chez les étudiants dentaires.",
+"limites": [
+"Cross-sectionnelle ; pas de groupe contrôle ; échantillon étudiant"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "L'alexithymie prédit l'empathie ; pertinent pour les interventions sur la conscience émotionnelle.",
+"mots_cles_fr": [
+"alexithymie",
+"empathie",
+"étudiants dentaires"
+],
+"titre_court": "Alexithymie prédit l'empathie des étudiants",
+"conclusion_simple": "L'alexithymie, surtout EOT et la difficulté à décrire les sentiments, prédit une empathie réduite chez les étudiants dentaires.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-14"
+},
+"revue_oa": "S151842127",
+"libre_verifie": "2026-12-14"
+},
+{
+"id": "doi:10.3748/wjg.123374",
+"titre": "Clinical features and biomarkers associated with ulcerative colitis: A systematic review and meta-analysis",
+"resume": "BACKGROUND Diagnosing ulcerative colitis (UC) remains a clinical challenge due to overlapping presentation with other intestinal disorders. While endoscopy serves as the reference standard, its routine application for initial assessment is constrained by its invasiveness. Improved recognition of non-invasive indicators associated with UC could facilitate timely patient stratification, but their association strengths relative to differential diagnoses have not been systematically quantified. AIM To systematically quantify the association strengths of clinical features and biomarkers with UC relative to its differential diagnoses. METHODS PubMed, EMBASE, Web of Science, the Cochrane Library, and four Chinese databases were systematically searched from inception up to October 15, 2025. Eligible studies evaluated the association strengths of clinical features and biomarkers with UC vs other differential diagnoses. Pooled odds ratios (ORs) and mean differences (MDs) were calculated as the primary outcomes using a random-effects model. Heterogeneity was evaluated through subgroup analyses, and sensitivity analyses were conducted by omitting high-risk studies and employing generalized linear mixed models. RESULTS Across 389 studies, bloody mucopurulent stools showed a strong positive association with UC vs intestinal tuberculosis [OR = 43.14, 95% confidence interval (CI): 5.75-323.92]. Conversely, perianal fistulas were inversely associated with UC vs Crohn’s disease (OR = 0.08, 95%CI: 0.04-0.14). Fecal calprotectin distinguished UC from irritable bowel syndrome (MD = 696.31 μg/g, 95%CI: 512.38-880.23), while perinuclear anti-neutrophil cytoplasmic antibodies were strongly associated with UC vs Crohn’s disease (OR = 8.70, 95%CI: 6.70-11.31). Comparing active UC with disease remission, fecal calprotectin (MD = 387.04 μg/g, 95%CI: 292.55-481.54) and C-reactive protein (MD = 12.94 mg/L, 95%CI: 10.48-15.41) were significantly elevated. CONCLUSION This meta-analysis systematically quantifies the multidimensional clinical and laboratory association strengths with UC, establishing a non-invasive framework that facilitates pre-endoscopic risk stratification and optimizes clinical resource allocation.",
+"auteurs": [
+"Kai Liu",
+"Xiao-Han Zhang",
+"Xiang-Yu Zhou",
+"Yu-Xuan Liu",
+"Pan Shi-qi",
+"Ting-xiu Liu",
+"Robb Russell",
+"Xuehui Wang",
+"Yao Yu-pu",
+"Xingjie Zhao",
+"Huiyi Sun",
+"Chuan-Lan Ju"
+],
+"revue": "World Journal of Gastroenterology",
+"date": "2026-12-14",
+"doi": "10.3748/wjg.123374",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.3748/wjg.123374",
+"url_libre": "https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&typeid=2&id=123374&filepath=8E31D0401EB18CD6271A9142AB7E05E3792C11F9A7FE845B21BD839A7E850275592C0B8EF9B68162",
+"types": [
+"review"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"sii"
+],
+"ajoute_le": "2026-12-14",
+"fiche": {
+"verdict": "Méta-analyse (389 études) quantifiant les signes cliniques et biomarqueurs non invasifs distinguant la RCH de ses diagnostics différentiels, dont le SII.",
+"type_etude": "méta-analyse",
+"design": [
+"revue systématique",
+"modèle à effets aléatoires"
+],
+"population": "389 études (patients avec RCH vs diagnostics différentiels ou rémission)",
+"intervention": "Évaluation de signes cliniques et biomarqueurs (calprotectine fécale, pANCA, CRP)",
+"resultats_cles": [
+"Calprotectine fécale distingue RCH du SII (DM = 696,31 μg/g, IC95% [512,38 ; 880,23])",
+"Selles mucopurulentes sanglantes associées à la RCH vs tuberculose intestinale (OR = 43,14)",
+"pANCA associés à la RCH vs maladie de Crohn (OR = 8,70) ; fistules périanales inversement associées (OR = 0,08)"
+],
+"conclusion": "Ces données établissent un cadre non invasif pour la stratification pré-endoscopique du risque de RCH.",
+"limites": [
+"Hétérogénéité possible entre les 389 études incluses",
+"Intervalles de confiance parfois très larges (ex. selles sanglantes)"
+],
+"niveau_preuve": 5,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Utile pour le diagnostic différentiel RCH vs SII via la calprotectine fécale.",
+"mots_cles_fr": [
+"rectocolite hémorragique",
+"calprotectine fécale",
+"diagnostic différentiel",
+"SII"
+],
+"titre_court": "Biomarqueurs de la RCH vs diagnostics différentiels",
+"conclusion_simple": "La calprotectine fécale aide à distinguer la rectocolite hémorragique du syndrome de l'intestin irritable avant l'endoscopie.",
+"modele": "gemini-4-hydrogen",
+"date": "2026-12-14"
+},
+"revue_oa": "S181459644"
+},
+{
+"id": "doi:10.1186/s40795-026-01574-z",
+"titre": "Feasibility and acceptability of a 12-week probiotic intervention for people with multiple sclerosis: a mixed-methods single-arm trial",
+"resume": "Background Increasing evidence suggests that the gut-brain axis plays a key role in the pathogenesis of Multiple Sclerosis (MS). MS is associated with an altered gut microbiome and increased intestinal permeability, potentially allowing pathogens to stimulate an immune response that affects the central nervous system. Microbiome-targeted therapies such as probiotics, have the potential to offer an alternative therapeutic approach to drug-based symptom management. This study aims to assess the feasibility, acceptability, safety and potential efficacy of a probiotic (Symprove™ UK) intervention for People with MS (PwMS). Methods Mixed-methods, single-arm feasibility trial, recruited through online MS groups and using remote data collection. Data were collected pre and post the 12-week probiotic intervention, with focus groups conducted after 12-weeks. Primary outcomes were recruitment, retention, adherence, acceptability and safety. Secondary outcomes included quality of life, MS symptoms, mental wellbeing, cognitive function, gut symptoms, functional ability and fatigue. Results Of 32 eligible participants, 29 were recruited (90.6%), with 98.8% adherence and 89.7% retention at 12-weeks. Side effects were mainly minor and transient; one participant experienced a pronounced gastrointestinal adverse event, so caution is advised for gastrointestinally sensitive individuals. Taking the probiotic was reported as acceptable, scoring highly in all seven acceptability domains; this was further reflected in the qualitative data. Exploratory findings suggested potential benefits in cognitive function (p = 0.007) after the 12-week probiotic intervention. Conclusions A 12-week probiotic intervention was feasible, safe and acceptable to PwMS. Improvements in health-related outcomes suggest probiotics could play a role in symptom management. Further research is recommended to verify these findings. Trial registration Title How realistic and acceptable is a 12week probiotic trial for people with MS? Registration number NCT07304713, and registration date 24/12/25.",
+"auteurs": [
+"Nik Kudiersky",
+"Lynne Ann Barker",
+"Caroline Dalton",
+"Basil Sharrack",
+"Krishnan Padmakumari Sivaraman Nair",
+"Sue Kesterton",
+"Anouska Carter"
+],
+"revue": "BMC Nutrition",
+"date": "2026-12-14",
+"doi": "10.1186/s40795-026-01574-z",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.1186/s40795-026-01574-z",
+"url_libre": "https://doi.org/10.1186/s40795-026-01574-z",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif",
+"psychogastro"
+],
+"ajoute_le": "2026-12-14",
+"fiche": {
+"verdict": "Une intervention probiotique de 12 semaines s’avère faisable, sûre et bien tolérée, avec des indices d’amélioration cognitive.",
+"type_etude": "méthodes mixtes",
+"design": [
+"single-arm",
+"mixed-methods",
+"remote"
+],
+"population": "29 participants PwMS",
+"intervention": "Symprove™ UK probiotic 12-week",
+"resultats_cles": [
+"98.8% adherence",
+"89.7% retention",
+"cognitive function improvement (p=0.007)"
+],
+"conclusion": "Probiotic intervention feasible, safe, acceptable; suggests potential symptom benefits, needs further study.",
+"limites": [
+"échantillon limité",
+"absence de groupe contrôle"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "faible",
+"pertinence": 3,
+"pertinence_raison": "Intérêt potentiel pour l'axe intestino-cerveau, mais population MS non ciblée",
+"mots_cles_fr": [
+"probiotic",
+"sclérose en plaques",
+"feasibilité",
+"acceptabilité"
+],
+"titre_court": "Faisabilité d'un probiotique chez Sclérose plaques",
+"conclusion_simple": "Un probiotique de plusieurs semaines s’avère sûr et acceptable chez les patients Sclérose, avec des signaux d’amélioration à explorer.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-14"
+},
+"revue_oa": "S2765040563"
+},
+{
+"id": "nct:NCT07992504",
+"titre": "Effect of Kinesio Taping on Functional Constipation After Caesarean Delivery",
+"resume": "This study will be conducted to investigate the effect of Kinesio taping on functional constipation among postpartum women following cesarean delivery.",
+"auteurs": [
+"Cairo University"
+],
+"revue": "ClinicalTrials.gov",
+"date": "2026-12-14",
+"doi": "",
+"pmid": "",
+"pmcid": "",
+"nct": "NCT07992504",
+"url": "https://clinicaltrials.gov/study/NCT07992504",
+"url_libre": "",
+"types": [
+"Essai enregistré"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": true,
+"sources": [
+"clinicaltrials"
+],
+"themes": [
+"sii"
+],
+"ajoute_le": "2026-12-14",
+"fiche": {
+"verdict": "Nouvel essai enregistré (pas encore en recrutement) — pas encore de résultats.",
+"type_etude": "essai interventionnel randomisé",
+"population": "48 participants prévus",
+"intervention": "Pelvic floor Physiotherapy program, Kinesio taping",
+"resultats_cles": [
+"Conditions : Functional Constipation, Postpartum Women",
+"Promoteur : Cairo University"
+],
+"conclusion": null,
+"limites": [],
+"niveau_preuve": null,
+"qualite_methodo": "non évaluable",
+"pertinence": null,
+"pertinence_raison": "",
+"mots_cles_fr": [],
+"modele": "registre",
+"date": "2026-12-14"
+},
+"mots_cles": [
+"Functional Constipation",
+"Postpartum Women",
+"Functional constipation",
+"kinesio taping",
+"kinesiology taping",
+"caesarean section",
+"cesarean delivery",
+"postpartum women",
+"post-cesarean rehabilitation",
+"taping",
+"bowel function",
+"postpartum constipation",
+"constipation"
+]
+},
+{
+"id": "nct:NCT07992725",
+"titre": "Randomized Phase II Study of Butyrate in Cancer Patients Undergoing High-Dose Chemotherapy With Stem Cell Transplantation",
+"resume": "1. Background of clinical trial: This clinical trial aims to find out if sodium butyrate capsules, taken per os, can reduce the gastrointestinal toxicity, including diarrhea, mucosal injury, and the need for supportive care in adults with lymphoma or multiple myeloma who receive high-dose chemotherapy followed by a transplant of stem cells (autologous stem cell transplantation). It will also look at whether sodium butyrate is safe and well-tolerated within this specific population. Butyrate is a short-chain fatty acid, produced by microbial fermentation of dietary fiber. It is deemed the main source of energy for the cells lining the bowel and maintaining it healthy. High-dose chemotherapy can damage the bowel lining and disturb the balance of gut microbiota, which often leads to diarrhea and other bowel problems during autologous stem cell transplantation. 2. The main question this trial aims to answer: \\- Does sodium butyrate increase the number of days, during the first 14 days after stem cell transplantation, that participants are alive and free of moderate or severe diarrhea? 3. Secondary questions include: * Does sodium butyrate lower the chance of severe diarrhea, the need for parenteral nutrition, and the length of the hospital stay? * Does it affect infectious complications, recovery of blood counts, and serious complications in the first 100 days after transplantation? 4\\) Researchers will compare sodium butyrate to a placebo (a capsule that looks the same but contains no butyrate) to see if sodium butyrate reduces diarrhea. Neither the participants nor their doctors will know who receives which. 5\\) Participants will: * Take 1 capsule twice a day from the time their stem cells are collected until they are admitted for transplantation (about 2 weeks to 3 months) * Take 2 capsules twice a day during the hospital stay for transplantation (about 4 weeks) * Take 1 capsule twice a day for 3 months after leaving the hospital * Have check-ups, blood tests, and answer questionnaires about their quality of life when admitted for transplantation, at hospital discharge, and 3 months after transplantation. * Give blood, urine, and stool samples so researchers can study gut bacteria and the signs of bowel damage",
+"auteurs": [
+"National Cancer Institute, Slovakia"
+],
+"revue": "ClinicalTrials.gov",
+"date": "2026-12-14",
+"doi": "",
+"pmid": "",
+"pmcid": "",
+"nct": "NCT07992725",
+"url": "https://clinicaltrials.gov/study/NCT07992725",
+"url_libre": "",
+"types": [
+"Essai enregistré"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": true,
+"sources": [
+"clinicaltrials"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-14",
+"fiche": {
+"verdict": "Nouvel essai enregistré (pas encore en recrutement) — pas encore de résultats.",
+"type_etude": "essai interventionnel randomisé",
+"population": "100 participants prévus",
+"intervention": "Sodium Butyrate, Placebo",
+"resultats_cles": [
+"Conditions : Lymphoma, Myeloma Multiple, Diarrhea",
+"Promoteur : National Cancer Institute, Slovakia"
+],
+"conclusion": null,
+"limites": [],
+"niveau_preuve": null,
+"qualite_methodo": "non évaluable",
+"pertinence": null,
+"pertinence_raison": "",
+"mots_cles_fr": [],
+"modele": "registre",
+"date": "2026-12-14"
+},
+"mots_cles": [
+"Lymphoma",
+"Myeloma Multiple",
+"Diarrhea",
+"Sodium Butyrate",
+"Short-Chain Fatty Acids",
+"gut microbiope",
+"Autologous Stem Cell Transplantation",
+"High-Dose Chemotherapy",
+"High-Dose Melphalan",
+"Gastrointestinal Toxicity",
+"Supportive Care"
+]
+},
+{
+"id": "nct:NCT07991412",
+"titre": "Effects of Telerehabilitation-Based Motor Imagery Added to Neuromuscular Exercise on Joint Position Sense, Interoceptive Awareness, and Balance in Individuals With Chronic Ankle Instability: A Randomized Controlled Trial",
+"resume": "Chronic ankle instability (CAI) causes repeated ankle sprains, a feeling of the ankle \"giving way,\" and balance problems after an initial ankle injury. Standard rehabilitation focuses on strengthening ankle muscles and balance training, while mental practice-known as motor imagery-involves mentally rehearsing movements without physically moving the joint. The goal of this clinical trial is to learn whether adding live, online motor imagery sessions to ankle strengthening exercises works better than standard online strengthening and neuromuscular balance exercises in adults aged 18 to 40 with chronic ankle instability. The main questions it aims to answer are: Does adding telerehabilitation-based motor imagery improve ankle joint position sense (proprioception) more than neuromuscular balance exercise? Does it improve body awareness (interoceptive awareness) and static and dynamic balance performance? Forty participants will be randomly assigned to one of two groups. Both groups will attend live, one-on-one video sessions with a physiotherapist three times a week for 6 weeks (45 minutes per session) and perform the same elastic-band ankle strengthening exercises. One group will also complete 15 minutes of neuromuscular balance exercises, while the other group will complete 15 minutes of guided visual and kinesthetic motor imagery. Participants will be evaluated at the beginning of the study and after 6 weeks.",
+"auteurs": [
+"Istanbul Kültür University"
+],
+"revue": "ClinicalTrials.gov",
+"date": "2026-12-14",
+"doi": "",
+"pmid": "",
+"pmcid": "",
+"nct": "NCT07991412",
+"url": "https://clinicaltrials.gov/study/NCT07991412",
+"url_libre": "",
+"types": [
+"Essai enregistré"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": true,
+"sources": [
+"clinicaltrials"
+],
+"themes": [
+"alexithymie"
+],
+"ajoute_le": "2026-12-14",
+"fiche": {
+"verdict": "Nouvel essai enregistré (pas encore en recrutement) — pas encore de résultats.",
+"type_etude": "essai interventionnel randomisé",
+"population": "40 participants prévus",
+"intervention": "Telerehabilitation-Based Progressive Ankle Resistance Exercise, Telerehabilitation-Based PETTLEP Motor Imagery",
+"resultats_cles": [
+"Conditions : Chronic Ankle Instability, CAI",
+"Promoteur : Istanbul Kültür University"
+],
+"conclusion": null,
+"limites": [],
+"niveau_preuve": null,
+"qualite_methodo": "non évaluable",
+"pertinence": null,
+"pertinence_raison": "",
+"mots_cles_fr": [],
+"modele": "registre",
+"date": "2026-12-14"
+},
+"mots_cles": [
+"Chronic Ankle Instability, CAI",
+"Chronic Ankle Instability",
+"Telerehabilitation",
+"Motor Imagery",
+"Neuromuscular Training"
+]
+},
+{
+"id": "nct:NCT07991048",
+"titre": "Effects of Self-Hypnosis on Parasympathetic Nervous System Activation in Patients With Chronic Pain: A Pilot Study (AHAV)",
+"resume": "The goal of this pilot randomized controlled clinical trial is to evaluate the feasibility of a hypnosis-based pain management program with or without self-hypnosis training in adults suffering from chronic pain. The study will include adults aged 18 years and older with chronic pain lasting more than three months who are referred for medical hypnosis consultations at the University Hospital of La Réunion. The main questions it aims to answer are: * Whether patients with chronic pain are willing to participate in a study comparing a hypnosis program combined with self-hypnosis training versus a hypnosis program alone (acceptability of recruitment). * Whether participants adhere to the assigned intervention and complete study follow-up procedures (feasibility of intervention delivery and retention).",
+"auteurs": [
+"Centre Hospitalier Universitaire de la Réunion"
+],
+"revue": "ClinicalTrials.gov",
+"date": "2026-12-14",
+"doi": "",
+"pmid": "",
+"pmcid": "",
+"nct": "NCT07991048",
+"url": "https://clinicaltrials.gov/study/NCT07991048",
+"url_libre": "",
+"types": [
+"Essai enregistré"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": true,
+"sources": [
+"clinicaltrials"
+],
+"themes": [
+"hypnose"
+],
+"ajoute_le": "2026-12-14",
+"fiche": {
+"verdict": "Nouvel essai enregistré (pas encore en recrutement) — pas encore de résultats.",
+"type_etude": "essai interventionnel randomisé",
+"population": "60 participants prévus",
+"intervention": "Self-Hypnosis Training",
+"resultats_cles": [
+"Conditions : Chronic Pain",
+"Promoteur : Centre Hospitalier Universitaire de la Réunion"
+],
+"conclusion": null,
+"limites": [],
+"niveau_preuve": null,
+"qualite_methodo": "non évaluable",
+"pertinence": null,
+"pertinence_raison": "",
+"mots_cles_fr": [],
+"modele": "registre",
+"date": "2026-12-14"
+},
+"mots_cles": [
+"Chronic Pain",
+"Self-Hypnosis",
+"Heart Rate Variability",
+"Parasympathetic Nervous System",
+"Vagus Nerve",
+"Acceptability",
+"Feasibility Study"
+]
+},
+{
+"id": "doi:10.1080/00325481.2026.2779385",
+"titre": "Could the functional constipation and prosthetic joint infection association reflect frailty rather than a gut-joint mechanism?",
+"resume": "",
+"auteurs": [
+"Zhiping H"
+],
+"revue": "Postgraduate medicine",
+"date": "2026-12-13",
+"doi": "10.1080/00325481.2026.2779385",
+"pmid": "43182000",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43182000/",
+"url_libre": "",
+"types": [
+"IM"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"europepmc",
+"pubmed"
+],
+"themes": [
+"sii"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "",
+"libre_verifie": "2026-12-14"
+},
+{
+"id": "doi:10.1002/advs.79098",
+"titre": "Microbiota-Associated Quercetagetin Attenuates Sepsis-Associated Encephalopathy by Inhibiting EGR1-Dependent Il12rb1 Transcription",
+"resume": "Sepsis-associated encephalopathy (SAE) is a frequent neurological complication of sepsis with limited targeted treatment options. Here, we identify Akkermansia muciniphila-associated quercetagetin (QG) as a candidate modulator of SAE susceptibility. Patients with SAE exhibited reduced A. muciniphila abundance, and transplantation of SAE-associated microbiota increased neurological dysfunction in LPS-challenged recipient mice. Live A. muciniphila pretreatment alleviated cognitive impairment, microglial activation, neuroinflammation, and synaptic injury. Metabolomic profiling and targeted measurements linked bacterial supplementation to increased QG availability, while fecal precursor analyses and bacterial culture experiments supported conversion of quercetagetin-7-O-glucoside into QG. Oral QG pretreatment reproduced major protective effects, and concentration-time measurements documented hippocampal exposure. Mechanistically, QG directly bound EGR1 and reduced its occupancy at the Il12rb1 promoter without significantly altering EGR1 expression, thereby suppressing Il12rb1 transcription and downstream TYK2-STAT4 signaling in microglia. Molecular docking and dynamics simulations suggested a QG-binding interface within the EGR1 zinc-finger domain, and a competitive peptide spanning this predicted region attenuated QG-mediated protection in vitro and in vivo. Together, these findings support an A. muciniphila-associated QG-EGR1-IL12RB1 pathway linking intestinal precursor biotransformation to microglial transcriptional regulation and provide a mechanistic basis for further investigation of QG in SAE.",
+"auteurs": [
+"Chen Y",
+"Xie X",
+"Ye X",
+"Tang Y",
+"Huang L",
+"Tang K",
+"Wu K",
+"Su Y",
+"Yu C",
+"Wu H",
+"Wu X"
+],
+"revue": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+"date": "2026-12-13",
+"doi": "10.1002/advs.79098",
+"pmid": "43182074",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43182074/",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psychogastro"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "",
+"libre_verifie": "2026-12-14"
+},
+{
+"id": "doi:10.15403/jgld-7335",
+"titre": "Anxiety and Depression in Inflammatory Bowel Disease: Clinical Predictors and Psychological Burden in a Cross-Sectional Cohort",
+"resume": "BACKGROUND AND AIMS: Inflammatory bowel disease (IBD) is characterized by a substantial impact on the patient's quality of life. Increasing evidence suggests that psychological comorbidities such as anxiety and depression are common among individuals with IBD and may influence disease course, treatment adherence, and clinical outcomes. We aimed to evaluate the prevalence and severity of anxiety and depression among patients with IBD and to identify potential clinical predictors associated with psychological distress. METHODS: We conducted a cross-sectional observational study that included 93 patients diagnosed with IBD and 53 individuals in the control group. Anxiety was assessed using the Hamilton Anxiety Rating Scale (HAM-A), while depressive symptoms were evaluated using the Beck Depression Inventory-II (BDI-II). Clinical variables included disease duration, disease activity, comorbidities, treatment type, treatment switching, calprotectin levels, surgical history, and extraintestinal manifestations. RESULTS: Significant differences were observed between the disease and control groups regarding both anxiety scores (median 6 vs 13, p=0.0002) and depression scores (median 8 vs 11, p=0.0095). However, no significant differences were found in the overall prevalence of anxiety or depression between groups. Female patients demonstrated significantly higher anxiety and depression scores compared with males. A weak positive correlation was identified between the number of comorbidities and anxiety scores (r=0.22, p=0.0345). Treatment switching was associated with significantly higher anxiety scores (p=0.0042). In multivariable regression analysis, female gender, calprotectin levels, and treatment switching were independent predictors of higher anxiety scores. CONCLUSIONS: Psychological distress represents an important comorbidity in patients with IBD. Anxiety severity appears to be associated with female gender, inflammatory activity, and therapeutic instability. These findings highlight the importance of integrating psychological assessment into the routine clinical management of patients with IBD.",
+"auteurs": [
+"Muru OM",
+"Pop CS",
+"Niculae T",
+"Diaconu LS",
+"Zivari M",
+"Filip PV"
+],
+"revue": "Journal of gastrointestinal and liver diseases : JGLD",
+"date": "2026-12-13",
+"doi": "10.15403/jgld-7335",
+"pmid": "43181091",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43181091/",
+"url_libre": "https://jgld.ro/jgld/index.php/jgld/article/download/7335/2445",
+"types": [
+"IM"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"europepmc",
+"openalex",
+"pubmed"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-14",
+"fiche": {
+"verdict": "L'anxiété et la dépression sont plus sévères dans la MICI, avec pour prédicteurs d'anxiété le sexe féminin, la calprotectine et le changement de traitement.",
+"type_etude": "transversale",
+"design": [
+"observationale",
+"avec groupe contrôle"
+],
+"population": "93 patients MICI et 53 contrôles",
+"intervention": null,
+"resultats_cles": [
+"Score d'anxiété (médiane 6 vs 13, p=0,0002) et de dépression (médiane 8 vs 11, p=0,0095) plus élevés dans le groupe MICI vs contrôles",
+"Prédicteurs indépendants d'anxiété : sexe féminin, calprotectine élevée, changement de traitement (p=0,0042)"
+],
+"conclusion": "La détresse psychologique est une comorbidité majeure dans la MICI, associée au sexe féminin, à l'activité inflammatoire et à l'instabilité thérapeutique.",
+"limites": [
+"Échantillon modeste (n=93)",
+"Design transversal n'établissant pas de lien de causalité"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Identifie des prédicteurs d'anxiété (inflammation, instabilité thérapeutique) utiles pour le ciblage psychologique en MICI.",
+"mots_cles_fr": [
+"MICI",
+"anxiété",
+"dépression",
+"calprotectine"
+],
+"titre_court": "Anxiété et dépression dans la MICI",
+"conclusion_simple": "L'anxiété en cas de MICI est liée à l'inflammation et aux changements thérapeutiques, militant pour un dépistage ciblé.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-14"
+},
+"revue_oa": "S165008743"
+},
+{
+"id": "doi:10.1016/j.euroneuro.2026.113929",
+"titre": "Psilocybin for obsessive-compulsive disorder: a systematic review and exploratory meta-analysis",
+"resume": "A considerable proportion of patients with obsessive-compulsive disorder (OCD) do not respond adequately to established treatments. Psilocybin may offer rapid symptom relief, but evidence in OCD remains limited. We searched PubMed and Scopus on July 17, 2026, for clinical studies evaluating psilocybin in OCD. Four studies comprising 71 participants met eligibility criteria: two randomised, parallel-group trials, a fixed-order within-subject dose comparison, and a sequential dose-escalation study. The primary meta-analysis included the two randomised trials reporting one-week Yale-Brown Obsessive Compulsive Scale (Y-BOCS) outcomes, while sensitivity analyses examined alternative dose selection and inclusion of the non-randomised study. The primary random-effects analysis favoured psilocybin over the respective active comparators (mean difference [MD] = 10.23 Y-BOCS points, 95% CI 5.65-14.80; p < 0.0001), with positive pooled estimates in both sensitivity analyses. However, statistical significance was not maintained using modified Hartung-Knapp inference (95% CI -19.44 to 39.89; p = 0.143), highlighting substantial uncertainty due to the very small number of studies. Across the included studies, OCD symptoms decreased within 24 h to one week of dosing. Data on longer-term outcomes were limited. Descriptive dose comparisons were insufficient to establish a reliable dose-response relationship. Most adverse events were transient and mild to moderate; one serious adverse event involving active suicidal ideation resolved within 72 h. Larger, adequately powered randomised controlled trials are needed to establish efficacy, optimal dosing, durability, and safety.",
+"auteurs": [
+"Erdogan NO",
+"Tumkaya S",
+"Yucens B",
+"Erritzoe D",
+"Godfrey K"
+],
+"revue": "European neuropsychopharmacology : the journal of the European College of Neuropsychopharmacology",
+"date": "2026-12-13",
+"doi": "10.1016/j.euroneuro.2026.113929",
+"pmid": "43181125",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43181125/",
+"url_libre": "",
+"types": [
+"IM",
+"review"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"europepmc",
+"openalex",
+"pubmed"
+],
+"themes": [
+"arfid_toc"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S168041952",
+"libre_verifie": "2026-12-14"
+},
+{
+"id": "doi:10.64898/2026.12.11.26370207",
+"titre": "Tourette syndrome and associated comorbidities: Phenomenology and associated risk factors",
+"resume": "Introduction: Tourette syndrome (TS) and other tic disorders frequently co-occur with neurodevelopmental, psychiatric and medical conditions that may contribute substantially to functional impairment and reduced quality of life. Common co-occurring conditions include attention-deficit/hyperactivity disorder (ADHD), obsessive-compulsive disorder (OCD), anxiety and depression, while autism spectrum traits, sleep problems and migraine/s have also been reported. Comparatively few studies have assessed multiple co-occurring conditions within a single framework, particularly in Australian children and adolescents. This study aims to characterise comorbidity profiles and associated demographic, developmental and clinical factors in children and adolescents with TS and other tic disorders. Methods and analysis. This mixed-methods study will recruit Australian children and adolescents aged 4 to 18 years with a Chronic Tic Disorder and a suspected or previously identified co-occurring condition. Following online eligibility screening, participants and their parents/caregivers will complete questionnaires assessing demographic and clinical characteristics, tic symptoms, neurodevelopmental and mental health difficulties, and adverse and positive childhood experiences, as well as an inhibitory control task to help separate the direct neurocognitive profile of a Chronic Tic Disorder from that of comorbid conditions such as ADHD. Participants reaching the threshold for at least one co-occurring condition will be invited to a structured clinical interview using the Diagnostic Interview Schedule for Children, Adolescents and Parents (DISCAP) and Children's Global Assessment Scale (CGAS). Additional diagnostic assessments may be administered where required. Participants may also be invited to provide a saliva sample for analysis of genes and inflammatory markers. The target outcome sample is approximately 250 parent/caregiver and child dyads. Latent profile analysis will be used to empirically derive comorbidity subgroups, followed by analyses of differences and associated factors across identified profiles.",
+"auteurs": [
+"Stylianakis AA",
+"Wall E",
+"Montgomery A",
+"Wu WT",
+"Virakorn EA",
+"Licari MK",
+"Maxwell A",
+"Studniberg Z",
+"Barker L",
+"Eapen V"
+],
+"revue": "medRxiv",
+"date": "2026-12-13",
+"doi": "10.64898/2026.12.11.26370207",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.64898/2026.12.11.26370207",
+"url_libre": "https://doi.org/10.64898/2026.12.11.26370207",
+"types": [
+"Preprint",
+"preprint"
+],
+"preprint": true,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"europepmc",
+"openalex",
+"rss"
+],
+"themes": [
+"arfid_toc"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S3005729997"
+},
+{
+"id": "doi:10.58931/cibdt.2026.4367",
+"titre": "Inflammatory Bowel Disease with Irritable Bowel Syndrome-Like Symptoms: Evaluation and Management",
+"resume": "Management of inflammatory bowel disease (IBD) has increasingly shifted toward a treat-to-target approach that emphasizes objective endpoints such as mucosal healing. However, even after achieving objective remission, at least one-third of patients continue to experience persistent gastrointestinal symptoms consistent with an overlap disorder of gut-brain interaction, such as irritable bowel syndrome (IBS). These symptoms, which include abdominal pain, altered bowel habits, and bloating, can significantly reduce patients’ quality of life, impair work productivity, increase psychological distress, and lead to greater healthcare utilization. Recognizing this diagnosis is important to avoid unnecessary investigations, inappropriate treatment escalation, and ongoing symptom burden. Recent consensus guidance from the Rome Foundation and the International Organization for the Study of Inflammatory Bowel Disease recommends the term “IBD with IBS-like symptoms” to describe patients with persistent gastrointestinal symptoms that are disproportionate to, or incompletely explained by, active inflammation or structural bowel disease. This review provides a practical approach to the evaluation and management of patients with IBD who experience IBS-like symptoms.",
+"auteurs": [
+"Rohita Reji",
+"Yasmin Nasser"
+],
+"revue": "Canadian IBD Today",
+"date": "2026-12-13",
+"doi": "10.58931/cibdt.2026.4367",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.58931/cibdt.2026.4367",
+"url_libre": "https://doi.org/10.58931/cibdt.2026.4367",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif",
+"sii"
+],
+"ajoute_le": "2026-12-14",
+"fiche": {
+"verdict": "Revue pratique sur l'évaluation et la prise en charge des symptômes de type SII persistant chez les patients en rémission de MICI.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "Patients atteints de MICI en rémission avec symptômes de type SII",
+"intervention": null,
+"resultats_cles": [
+"Au moins un tiers des patients MICI en rémission gardent des symptômes de type SII",
+"Ces symptômes altèrent la qualité de vie, la productivité et augmentent la détresse psychologique",
+"Le consensus Rome/IOIBD recommande le terme « MICI avec symptômes de type SII »"
+],
+"conclusion": "Reconnaître ce chevauchement évite des examens inutiles et une escalade thérapeutique inappropriée.",
+"limites": [
+"Revue narrative sans méthodologie systématique ni données chiffrées propres"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 5,
+"pertinence_raison": "Cible exactement le chevauchement MICI/SII, la détresse psychologique et l'évitement des soins inutiles.",
+"mots_cles_fr": [
+"MICI",
+"symptômes de type SII",
+"axe intestin-cerveau",
+"détresse psychologique"
+],
+"titre_court": "MICI en rémission avec symptômes de type SII",
+"conclusion_simple": "Un tiers des patients en rémission de MICI gardent des symptômes de type SII nécessitant une approche dédiée.",
+"modele": "gemini-4-hydrogen",
+"date": "2026-12-14"
+},
+"revue_oa": "S4387290929"
+},
+{
+"id": "doi:10.5281/zenodo.25156825",
+"titre": "Mangaba Reforma Tributária Instruct: Brazilian tax reform (IBS/CBS) Q&A",
+"resume": "Instruction and answer pairs in Brazilian Portuguese about the Brazilian tax reform (Constitutional Amendment 132/2023 and Complementary Law 214/2025: IBS, CBS and the Selective Tax). Used to train the Mangaba Reforma Tributária 1.7B model. Files (JSONL, chat format): train.jsonl (1,257), valid.jsonl (69), test.jsonl (69). Mirror of the Hugging Face dataset. Maintained by Mangaba AI (https://huggingface.co/mangaba-ai).",
+"auteurs": [
+"Dheiver Francisco Santos"
+],
+"revue": "Zenodo (CERN European Organization for Nuclear Research)",
+"date": "2026-12-13",
+"doi": "10.5281/zenodo.25156825",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.5281/zenodo.25156825",
+"url_libre": "https://doi.org/10.5281/zenodo.25156825",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"sii"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S4306400562"
+},
+{
+"id": "doi:10.17816/nb695668",
+"titre": "Intestinal microbiota as a potential therapeutic target in Parkinson's disease",
+"resume": "Parkinson's disease is one of the most common movement disorders in neurology. Today it is considered not only as a purely neurodegenerative disorder but also as a multisystem disease in whose pathogenesis the microbiota–gut–brain axis plays a key role. Data accumulated in recent years convincingly show that changes in the composition and metabolic activity of the gut microbiota are capable of triggering biochemical cascades that lead to α-synuclein aggregation, activation of pro-inflammatory immune mechanisms, and progression of neurodegeneration. At the same time, a growing body of research confirms the reverse side of this process: restoration of microbial balance may slow the course of Parkinson's disease and improve clinical outcomes. This review summarizes the findings of both basic and clinical studies demonstrating the promise of dietary strategies and the use of prebiotics, probiotics, postbiotics, faecal transplantation, and metabolic modulators in the treatment of Parkinson's disease. These approaches already show encouraging effects in early studies, indicating the possibility of not only symptomatic but also pathogenetic therapy. Thus, the gut microbiota is regarded as a real and highly promising therapeutic target. Future multicentre randomized trials based on modern multi-omics technologies are capable of introducing these methods into clinical practice, opening the way to personalized treatment of Parkinson's disease.",
+"auteurs": [
+"Zaynutdinkhuzha F. Sayfitdinkhuzhaev",
+"Н. Г. Жукова",
+"Irina A. Zhukova",
+"Igor Litvinenko"
+],
+"revue": "Neurology Bulletin",
+"date": "2026-12-13",
+"doi": "10.17816/nb695668",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.17816/nb695668",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychogastro"
+],
+"ajoute_le": "2026-12-14",
+"fiche": {
+"verdict": "Revue narrative soulignant le rôle du microbiote intestinal comme cible thérapeutique potentielle (probiotiques, TMT) dans la maladie de Parkinson.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "Stratégies nutritionnelles, pré/pro/postbiotiques, transplantation de microbiote fécal (TMT)",
+"resultats_cles": [
+"L'altération du microbiote favorise l'agrégation d'alpha-synucléine et la neuroinflammation",
+"La restauration microbienne pourrait ralentir la progression de la maladie de Parkinson"
+],
+"conclusion": "Le microbiote intestinal représente une cible thérapeutique prometteuse nécessitant de futurs essais randomisés multi-omiques.",
+"limites": [
+"Revue narrative sans méthodologie systématique déclarée"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Porte sur Parkinson et le microbiote, peu transférable au SII/TDF ou aux thérapies TCC/hypnose.",
+"mots_cles_fr": [
+"Parkinson",
+"microbiote",
+"axe intestin-cerveau",
+"probiotiques"
+],
+"titre_court": "Microbiote et maladie de Parkinson",
+"conclusion_simple": "Cibler le microbiote pourrait ralentir la maladie de Parkinson, mais des preuves cliniques plus solides restent nécessaires.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-14"
+},
+"revue_oa": "S4210169412",
+"libre_verifie": "2026-12-14"
+},
+{
+"id": "doi:10.1080/20002297.2026.2777058",
+"titre": "Acute-phase oral and gut microbiome signatures associated with stroke etiology and functional outcome in ischemic stroke",
+"resume": "Background The oral microbiome may contribute to ischemic stroke through the oral–gut–brain axis, but its relationship with gut dysbiosis and outcomes remains unclear. We investigated acute-phase oral and gut microbiome profiles in acute ischemic stroke (AIS). Materials and methods Stool, saliva, and tongue-swab specimens were prospectively collected from patients with AIS during acute hospitalization and analyzed by 16S rRNA gene sequencing. We included 79 patients and 60 healthy controls and evaluated diversity, community composition, differential abundance, and elastic net classifiers, with age-adjusted and specimen-specific sensitivity analyses. Results Patients with AIS showed reduced oral richness and age-adjusted differences in oral and gut community structure. Oral microbiota was enriched with periodontal-associated anaerobes (Parvimonas, Catonella), whereas gut microbiota showed depletion of putative short-chain fatty acid–producing genera. Exploratory analyses suggested differences between cardioembolic and noncardioembolic stroke; associations with 3-month functional outcome were weak and inconsistent across oral specimens. A stool-based classifier discriminated AIS from controls (cross-validated AUC 0.830); etiologic and outcome classifiers performed modestly (AUC ≈ 0.6). Conclusions Acute-phase oral and gut microbial profiles differed between patients with AIS and controls. Because sampling followed stroke onset and groups differed in age and vascular risk factors, these hypothesis-generating findings require confirmation in longitudinal, externally validated cohorts.",
+"auteurs": [
+"Hyunji Kim",
+"Sujin Oh",
+"Si Un Lee",
+"Sang Hyo Lee",
+"Keun‐Suh Kim",
+"Hyo‐Jung Lee",
+"Jun Yup Kim",
+"Kyoung Un Park"
+],
+"revue": "Journal of Oral Microbiology",
+"date": "2026-12-13",
+"doi": "10.1080/20002297.2026.2777058",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.1080/20002297.2026.2777058",
+"url_libre": "https://www.tandfonline.com/doi/pdf/10.1080/20002297.2026.2777058?needAccess=true",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychogastro"
+],
+"ajoute_le": "2026-12-14",
+"fiche": {
+"verdict": "Étude cas-témoins montrant une altération du microbiome oral et intestinal en phase aiguë d'AVC ischémique, sans lien solide avec le pronostic.",
+"type_etude": "cas-témoins",
+"design": [
+"prospective",
+"séquençage 16S rRNA"
+],
+"population": "79 patients avec AVC ischémique aigu et 60 témoins sains",
+"intervention": "Analyse du microbiome (selles, salive, écouvillon lingual) et classifieurs prédictifs",
+"resultats_cles": [
+"Classifieur basé sur les selles discriminant l'AVC des témoins (AUC = 0,830)",
+"Enrichissement oral en anaérobies parodontaux et déplétion intestinale en producteurs d'AGCC",
+"Associations faibles et incohérentes avec le pronostic fonctionnel à 3 mois (AUC ≈ 0,6)"
+],
+"conclusion": "Les profils microbiens diffèrent en phase aiguë d'AVC, mais nécessitent une validation longitudinale externe.",
+"limites": [
+"Prélèvements effectués après l'AVC",
+"Différences d'âge et de facteurs de risque vasculaire entre groupes"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ clinique (AVC ischémique aigu), malgré la mention de l'axe oral-intestin-cerveau.",
+"mots_cles_fr": [
+"AVC ischémique",
+"microbiome oral",
+"microbiome intestinal",
+"axe intestin-cerveau"
+],
+"titre_court": "Microbiome oral et intestinal dans l'AVC aigu",
+"conclusion_simple": "Le microbiome est altéré en phase aiguë d'AVC, mais sans lien clinique clair avec la récupération.",
+"modele": "gemini-4-hydrogen",
+"date": "2026-12-14"
+},
+"revue_oa": "S92385438"
+},
+{
+"id": "doi:10.1038/s41598-026-83518-y",
+"titre": "Propionic acid exposure induces developmental alterations in behavior, neuronal morphology, and circuit plasticity in a rat model of autism spectrum disorder",
+"resume": "Autism spectrum disorder (ASD) is a neurodevelopmental condition characterized by impairments in social communication and restricted, repetitive patterns of behavior, frequently accompanied by gastrointestinal disturbances. Increasing evidence implicates gut microbiota dysbiosis and altered microbiota–gut–brain signaling in ASD pathophysiology. Propionic acid (PPA), a short-chain fatty acid produced by anaerobic gut bacteria, induces ASD-like behavioral and neurobiological alterations in experimental rodent models. In the present study, we investigated developmental changes in behavioral phenotypes, neuronal morphology, and circuit function at postnatal days (PND) 30, 60, and 90 in a PPA-induced rat model generated by subcutaneous PPA administration from PND21 to PND25. PPA-treated rats exhibited developmental stage-dependent alterations in social preference, recognition memory, exploratory activity, and anxiety-related behavior, with significant treatment × age interactions across several behavioral outcomes. Morphological analysis revealed region- and age-dependent neuronal alterations, with early involvement of the amygdala and selected hippocampal and cerebellar regions, followed by broader abnormalities at PND60 and persistent alterations in several regions at PND90. In vivo electrophysiological recordings revealed age- and pathway-dependent alterations in neuronal responses to high-frequency stimulation across multiple neural circuits. At PND60 and PND90, PPA exposure altered the distribution and magnitude of excitatory and inhibitory neuronal response patterns in a pathway-dependent manner. Prominent functional alterations were observed within hippocampal–amygdala and hippocampal-prefrontal pathways. These findings indicate pathway-specific alterations in neuronal responsiveness across interconnected brain circuits during postnatal development. Early postnatal exposure to PPA induces ASD-like behavioral phenotypes in rats, accompanied by region-specific changes in neuronal morphology and circuit function. Together, these findings support the utility of this model for investigating neurobiological consequences of altered microbiota-derived metabolite exposure relevant to ASD.",
+"auteurs": [
+"Margarita Mirumyan",
+"Vergine A. Chavushyan",
+"Margarita Danielyan",
+"Artem Grigoryan",
+"Konstantin B. Yenkoyan"
+],
+"revue": "Scientific Reports",
+"date": "2026-12-13",
+"doi": "10.1038/s41598-026-83518-y",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.1038/s41598-026-83518-y",
+"url_libre": "https://www.nature.com/articles/s41598-026-83518-y_reference.pdf",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif",
+"psychogastro"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S196734849"
+},
+{
+"id": "doi:10.1007/s10571-026-01878-5",
+"titre": "Gut Dysbiosis to Glial Activation: A Multi-Stage Network Linking Microbial Signals, Barrier Breakdown, and Neuroinflammation",
+"resume": "Neuroinflammation lies at the core of many neurological disorders, and emerging evidence links gut dysbiosis to a multi-stage bidirectional network involving immune dysregulation, altered microbial metabolism, barrier dysfunction, and glial reprogramming. This review synthesises evidence that microbial metabolites function as signalling molecules that regulate immune cell differentiation, epithelial and blood-brain barrier integrity, and glial homeostasis. Dysbiosis disrupts these regulatory mechanisms, promoting Th17-skewed immune responses, pattern recognition receptor signalling, endothelial dysfunction, and increased barrier permeability, thereby facilitating the transmission of gut inflammatory signals to the central nervous system. Within the brain, microglia and astrocytes sense these peripheral cues and undergo context-dependent transcriptional and metabolic reprogramming instead of a simple binary activation, collectively sustaining chronic neuroinflammation through reciprocal immune-glial interactions. To restore the balance in the gut and improve neuronal outcomes, microbiota-targeted therapeutic strategies have been adapted over the years, including probiotics, prebiotics, synbiotics, microbial metabolites, and faecal microbiota transplantation. We also appraise dysbiosis across neuroinflammatory conditions, characterise the strength of evidence supporting key mechanistic links, and note that non-bacterial members of the gut ecosystem remains understudied. Together, this review presents the gut-brain-immune axis as a mechanistic bridge linking microbial dysbiosis to neuroinflammation while highlighting unresolved questions and emerging opportunities for precision microbiota-based interventions. Graphical Abstract Gut Dysbiosis induced neuroinflammation along the gut-brain axis. Gut microbial imbalance can alter the microbial metabolites, immune signalling pathways, and cause barrier disruption and subsequent activation of microglia and astrocytes, contributing to neuroinflammation through gut-brain interactions. (Figure made with BioRender.com).",
+"auteurs": [
+"Solanki Shil",
+"Manjunath Bandu Joshi",
+"Manash Kumar Paul",
+"Kamalesh Dattaram Mumbrekar"
+],
+"revue": "Cellular and Molecular Neurobiology",
+"date": "2026-12-13",
+"doi": "10.1007/s10571-026-01878-5",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.1007/s10571-026-01878-5",
+"url_libre": "https://doi.org/10.1007/s10571-026-01878-5",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychogastro"
+],
+"ajoute_le": "2026-12-14",
+"fiche": {
+"verdict": "Revue narrative synthétisant les mécanismes reliant la dysbiose intestinale, la rupture des barrières et la neuroinflammation gliale.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "Stratégies ciblant le microbiote (probiotiques, prébiotiques, synbiotiques, métabolites, TMF)",
+"resultats_cles": [
+"La dysbiose altère les métabolites microbiens et la perméabilité des barrières intestinale et hémato-encéphalique",
+"Reprogrammation transcriptionnelle et métabolique des microglies et astrocytes",
+"Les membres non bactériens de l'écosystème intestinal restent sous-étudiés"
+],
+"conclusion": "L'axe intestin-cerveau-immunité relie la dysbiose à la neuroinflammation, ouvrant la voie à des interventions ciblées.",
+"limites": [
+"Revue narrative sans méthode systématique",
+"Absence de données cliniques quantifiées"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Culture générale sur l'axe intestin-cerveau-immunité, mais trop fondamentale et centrée neurologie.",
+"mots_cles_fr": [
+"dysbiose intestinale",
+"neuroinflammation",
+"axe intestin-cerveau",
+"barrière intestinale"
+],
+"titre_court": "Dysbiose intestinale et neuroinflammation gliale",
+"conclusion_simple": "La dysbiose intestinale favoriserait la neuroinflammation via l'immunité et les barrières, mais les preuves restent mécanistiques.",
+"modele": "gemini-4-hydrogen",
+"date": "2026-12-14"
+},
+"revue_oa": "S33948212"
+},
+{
+"id": "doi:10.21608/hijnrp.2026.435614.1486",
+"titre": "The Effect of Psycho-Educational Program on Anxiety Symptoms to Improve Quality of Life among Patients Undergoing Heart Surgery",
+"resume": "Background: Preoperative anxiety leading to adverse physiological and psychological effects in the perioperative period of Heart surgery. One of the possible intervention strategies to reduce anxiety in the preoperative period and enhancing patients’ quality of life is psycho-education programs. Aim: This study aimed to evaluate the effect of psycho-educational program on anxiety symptoms to improve quality of life among patients undergoing heart surgery. Design: A quasi-experimental research design used to conduct the current study. Setting: This study was conducted at cardiac department in the center of cardiac and digestive system at Sohag city. Subject: A convenience sample of 50 patients undergoing heart surgery. Tools: Three tools used to collect data 1st tool A Structural interviewing questionnaire, 2nd tool The State-Trait Anxiety Inventory (STAI) and 3rd tool Quality of Life Scale (QOLS). Results: The results showed that, there was strong negative correlation between total anxiety symptoms and total quality of life among the studied patients at both pre & post program. Conclusions: The findings confirmed psycho-educational program had an effective role in reducing anxiety symptoms and improving quality of life among patients undergoing heart surgery. Also, There was a high statistically significant negative correlation between total anxiety levels and total quality of life among the studied patients at both pre & post program implementation. Recommendations: Regular assessment of patients’ anxiety levels before surgery as a part of nursing intervention and psycho-educational programs should be integrated for patients before surgery",
+"auteurs": [
+"Mohamed khaed Abdelfattah Elkady",
+"Ghada Mohammed Mourad",
+"Wafaa Osman Abd El-Fatah",
+"Sanaa Mostafa Khalifa"
+],
+"revue": "Helwan International Journal of Nursing Research and Practice",
+"date": "2026-12-13",
+"doi": "10.21608/hijnrp.2026.435614.1486",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.21608/hijnrp.2026.435614.1486",
+"url_libre": "https://doi.org/10.21608/hijnrp.2026.435614.1486",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-14",
+"fiche": {
+"verdict": "Un programme psycho-éducatif réduit l'anxiété et améliore la qualité de vie chez des patients bénéficiant d'une chirurgie cardiaque.",
+"type_etude": "essai non randomisé",
+"design": [
+"quasi-expérimental",
+"avant-après"
+],
+"population": "50 patients devant subir une chirurgie cardiaque",
+"intervention": "Programme psycho-éducatif préopératoire",
+"resultats_cles": [
+"Corrélation négative forte et significative entre anxiété (STAI) et qualité de vie (QOLS) en pré et post-intervention",
+"Réduction des symptômes anxieux et amélioration de la qualité de vie après le programme"
+],
+"conclusion": "La psycho-éducation est efficace pour réduire l'anxiété préopératoire et améliorer la qualité de vie des patients opérés du cœur.",
+"limites": [
+"Petit échantillon (n=50)",
+"Absence de groupe contrôle randomisé"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "faible",
+"pertinence": 2,
+"pertinence_raison": "Intérêt méthodologique pour la psycho-éducation et l'anxiété, mais population purement chirurgicale cardiaque.",
+"mots_cles_fr": [
+"psychoéducation",
+"anxiété préopératoire",
+"qualité de vie",
+"chirurgie"
+],
+"titre_court": "Psycho-éducation avant chirurgie cardiaque",
+"conclusion_simple": "La psycho-éducation préopératoire semble réduire l'anxiété et améliorer la qualité de vie, sous réserve de confirmation à plus grande échelle.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-14"
+},
+"revue_oa": "S4393919409"
+},
+{
+"id": "doi:10.83333/evipedia.3264-4517",
+"titre": "Lysine for Health & Longevity",
+"resume": "Lysine is an essential building block of protein, inexpensive and widely sold, most often taken to keep cold sores away. For health-focused adults who already eat enough protein, the evidence that it adds anything is thin. The cold sore studies point in both directions, and the most careful pooled analysis found no reliable effect, although some studies using higher daily amounts were favorable. Lower anxiety, fewer infections and modest strength gains appeared mainly in people whose diets were short of lysine, and several of those studies were funded by a company that makes lysine. Effects on blood sugar after a meal were small and inconsistent, and benefits for bone, kidneys, heart risk markers and long life rest on animal work, laboratory markers or theory; no study has tested lysine for lifespan. On the risk side, moderate amounts look well tolerated, with digestive discomfort the main complaint at high intakes. A single serious kidney case, the competition with arginine and a link between higher blood lysine and later diabetes are unresolved concerns rather than proven harms. People with inherited disorders of lysine breakdown, and likely those with kidney disease, face the clearest reasons for concern. Overall, the evidence base is small, old in places, partly industry-funded and mixed in its results. Lysine looks like a low-risk, low-certainty supplement whose clearest role is filling a dietary shortfall rather than extending healthy life.",
+"auteurs": [
+"Forever Healthy Foundation"
+],
+"revue": "evipedia.ai",
+"date": "2026-12-13",
+"doi": "10.83333/evipedia.3264-4517",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.83333/evipedia.3264-4517",
+"url_libre": "https://doi.org/10.83333/evipedia.3264-4517",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S7407155198"
+},
+{
+"id": "doi:10.17605/osf.io/jnwta",
+"titre": "Dimensions, roles and effect of family and social networks support to maternal complementary feeding practices among children aged 6–23 months in low- and middle-income countries: A scoping review",
+"resume": "The complementary feeding period is characterized by rapid growth and development, necessitating the timely introduction of diverse and nutrient-dense foods at six months (180 days) of age while continuing breastfeeding until two years of age and beyond (1, 2). Poor-quality complementary feeding is a major contributor to undernutrition and can have both immediate and lifelong consequences (3). Inadequate nutrition during the complementary feeding period can impair growth, metabolic, immune, and gut development, leading to undernutrition with long-term consequences for education, productivity, economic well-being, and quality of life, thereby perpetuating intergenerational cycles of poverty and malnutrition (4, 5). Complementary feeding practices remain inadequate in many Low- and Middle-Income Countries (LMICs), with only 31% of children achieving minimum dietary diversity and 18% meeting the minimum acceptable diet (6, 7). Although global stunting prevalence declined from 26.4% in 2012 to 23.2% in 2025, the burden remains highest in sub-Saharan Africa and South Asia due to persistent poverty, food insecurity, maternal undernutrition, and climate-related challenges (8). Mothers are the primary providers of complementary feeding in many LMICs and often balance child feeding and care with household, agricultural, and income-generating responsibilities (9, 10). However, their efforts are frequently constrained by limited support, cultural and social pressures, misconceptions, inadequate workplace support, and weak policy implementation (11). Similarly, complementary feeding practices are significantly influenced by paternal support, maternal decision-making autonomy, and social support (12, 13). Maternal complementary feeding support is provided by husbands, extended family members (grandmothers, grandfathers, relatives, older siblings, and other household members), peers, community mobilizations, healthcare providers, mHealth and mass media (11, 14). Such support is delivered four main forms such as emotional, informational, instrumental, and appraisal support (15). Competing demands from household responsibilities and livelihood activities often constrain mothers' ability to provide optimal feeding and care for young children (16). Maternal complementary feeding support can help alleviate these constraints by providing mothers with the time, resources, and autonomy to adopt recommended feeding practices (17, 18). However, evidence from LMICs consistently shows that greater maternal autonomy is associated with improved complementary feeding practices (18, 19). Similarly, responsive feeding requires active caregiver engagement and adequate support, while child nutrition outcomes are shaped by broader household, social, and environmental contexts rather than maternal behavior alone (20, 21). Previous reviews have examined family engagement in maternal and child nutrition and the measurement of caregiver intangible caregiver resources, including social support, in LMICs (14, 22). However, they do not specifically synthesize evidence on the dimensions, roles and effects social network support for complementary feeding. As an exploratory evidence synthesis approach, scoping reviews are particularly useful for mapping the breadth and nature of existing evidence, identifying knowledge gaps, clarifying key concepts, and informing future research, policy, and practice. (23, 24). Furthermore, they contribute to reducing research waste, supporting guideline development, and identifying priority areas for future investigation (25, 26). Therefore, this scoping review aims to map and synthesize the available evidence on dimensions and roles of family and social support mothers' complementary feeding practices in low- and middle-income countries. References 1. Organization. WH. Guideline for complementary feeding of infants and young children 6–23 months. https://www.who.int/publications/i/item/9789240081864. 2023. 2. Webb WG. 13 - Pediatric Disorders of Language. In: Webb WG, editor. Neurology for the Speech-Language Pathologist (Sixth Edition): Mosby; 2017. p. 272-90. 3. Hoffman DJ. Nutrients in Complementary Feeding Protect Against Wasting, but Not Stunting: Results from a Multi-Country Longitudinal Cohort Study. The Journal of Nutrition. 2021;151(1):5-6. 4. Grey K, Gonzales GB, Abera M, Lelijveld N, Thompson D, Berhane M, et al. Severe malnutrition or famine exposure in childhood and cardiometabolic non-communicable disease later in life: a systematic review. BMJ Glob Health. 2021;6(3). 5. Victora CG, Adair L, Fall C, Hallal PC, Martorell R, Richter L, et al. Maternal and child undernutrition: consequences for adult health and human capital. The lancet. 2008;371(9609):340-57. 6. United Nations Statistics Division (UNSD) adotDoEaSAD. Zero hunger. 2025. 7. Child UFE. Too many children are not eating the nutrient-rich foods they need to grow and develop. April 2026. 8. Arndt MB, Abate YH, Abbasi-Kangevari M, Abd ElHafeez S, Abdelmasseh M, Abd-Elsalam S, et al. Global, regional, and national progress towards the 2030 global nutrition targets and forecasts to 2050: a systematic analysis for the Global Burden of Disease Study 2021. The Lancet. 2024;404(10471):2543-83. 9. Organization WH. WHO Guideline for complementary feeding of infants and young children 6-23 months of age: World Health Organization; 2023. 10. Berhane HY, Ekström EC, Jirström M, Berhane Y, Turner C, Alsanius BW, et al. What Influences Urban Mothers' Decisions on What to Feed Their Children Aged Under Five-The Case of Addis Ababa, Ethiopia. Nutrients. 2018;10(9). 11. Bazzano AN, Kaji A, Felker-Kantor E, Bazzano LA, Potts KS. Qualitative studies of infant and young child feeding in lower-income countries: a systematic review and synthesis of dietary patterns. Nutrients. 2017;9(10):1140. 12. Allotey D, Flax VL, Ipadeola A, Kwasu S, Bentley ME, Worku B, et al. Maternal and paternal involvement in complementary feeding in Kaduna State, Nigeria: The continuum of gender roles in urban and rural settings. Matern Child Nutr. 2022;18(2):e13325. 13. Saaka M. Women's decision-making autonomy and its relationship with child feeding practices and postnatal growth. Journal of Nutritional Science. 2020;9:e38. 14. Martin SL, McCann JK, Gascoigne E, Allotey D, Fundira D, Dickin KL. Engaging family members in maternal, infant and young child nutrition activities in low- and middle-income countries: A systematic scoping review. Maternal & Child Nutrition. 2021;17(S1):e13158. 15. House JS. Work Stress and Social Support: Addison-Wesley Publishing Company; 1981. 16. Engle PL, Menon P, Haddad L. Care and Nutrition: Concepts and Measurement. World Development. 1999;27(8):1309-37. 17. Matare CR, Mbuya MN, Pelto G, Dickin KL, Stoltzfus RJ. Assessing Maternal Capabilities in the SHINE Trial: Highlighting a Hidden Link in the Causal Pathway to Child Health. Clin Infect Dis. 2015;61 Suppl 7(Suppl 7):S745-51. 18. Allotey D, Flax VL, Ipadeola AF, Kwasu S, Adair LS, Valle CG, et al. Fathers’ complementary feeding support strengthens the association between mothers’ decision-making autonomy and optimal complementary feeding in Nigeria. Current Developments in Nutrition. 2022;6(7):nzac098. 19. Ickes SB, Wu M, Mandel MP, Roberts AC. Associations between social support, psychological well-being, decision making, empowerment, infant and young child feeding, and nutritional status in Ugandan children ages 0 to 24 months. Maternal & Child Nutrition. 2018;14(1):e12483. 20. Bentley ME, Wasser HM, Creed-Kanashiro HM. Responsive Feeding and Child Undernutrition in Low- and Middle-Income Countries. The Journal of Nutrition. 2011;141(3):502-7. 21. Black RE, Victora CG, Walker SP, Bhutta ZA, Christian P, de Onis M, et al. Maternal and child undernutrition and overweight in low-income and middle-income countries. The Lancet. 2013;382(9890):427-51. 22. Martin SL, Zongrone AA, Craig HC, Litvin K, Fort P, Cooper S, et al. Measuring the intangible resources caregivers need to provide nurturing care during the complementary feeding period: a scoping review in low- and lower-middle-income countries. Public Health Nutrition. 2024;27(1):e78. 23. Covidence. A practical guide: data charting and extraction for scoping reviews 2026. 24. Peters MD, Marnie C, Colquhoun H, Garritty CM, Hempel S, Horsley T, et al. Scoping reviews: reinforcing and advancing the methodology and application. Systematic reviews. 2021;10(1):263. 25. Khalil H, Jia R, Moraes E, Munn Z, Alexander L, Peters M, et al. Scoping reviews and their role in identifying research priorities. Journal of clinical epidemiology. 2025;181:111712. 26. Khalil M, Ravaghi H, Samhouri D, Abo J, Ali A, Sakr H, et al. What is “hospital resilience”? A scoping review on conceptualization, operationalization, and evaluation. Frontiers in public health. 2022;10:1009400. 27. Peters MDJ, Marnie C, Tricco AC, Pollock D, Munn Z, Alexander L, et al. Updated methodological guidance for the conduct of scoping reviews. JBI Evidence Synthesis. 2020;18(10):2119-26. 28. Pollock D, Peters MDJ, Khalil H, McInerney P, Alexander L, Tricco AC, et al. Recommendations for the extraction, analysis, and presentation of results in scoping reviews. JBI Evid Synth. 2023;21(3):520-32. 29. Bank W. World Bank country and lending groups. World Bank Data Help Desk. . 2026",
+"auteurs": [
+"Werku Etafa",
+"Merga Dheresa",
+"Meseret Belete Fite",
+"Gudina Egata"
+],
+"revue": "Open Science Framework",
+"date": "2026-12-13",
+"doi": "10.17605/osf.io/jnwta",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.17605/osf.io/jnwta",
+"url_libre": "https://doi.org/10.17605/osf.io/jnwta",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S7407050956"
+},
+{
+"id": "doi:10.13140/rg.2.2.36294.72003",
+"titre": "The impact of alexithymia on the quality of women’s sexual life: a narrative review",
+"resume": "",
+"auteurs": [
+"Julia Kuca",
+"Błażej Pilarski",
+"Magdalena Stencel",
+"Magdalena Justyna Piegza",
+"Robert Pudło"
+],
+"revue": "",
+"date": "2026-12-13",
+"doi": "10.13140/rg.2.2.36294.72003",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.13140/rg.2.2.36294.72003",
+"url_libre": "",
+"types": [
+"review"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"alexithymie"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "",
+"libre_verifie": "2026-12-14"
+},
+{
+"id": "doi:10.17605/osf.io/w7u65",
+"titre": "THE MAX-SU.R.G.E. R (MAXimizing SUrgeon Recognition of Grabbing Emotional Reactions) PILOT STUDY",
+"resume": "Project Overview and Background While surgical well-being literature has historically focused on chronic occupational burnout, acute psychological trauma stemming from severe adverse events (SAEs)—such as intraoperative complications, unexpected patient mortality, or high-stakes near-misses—represents a distinct clinical entity known as Second Victim Syndrome (SVS). SVS is deeply intertwined with guilt, shame, and moral injury, frequently precipitating post-traumatic stress disorder (PTSD) symptoms (hypervigilance, insomnia, intrusive flashbacks, and avoidance), severe depression, impaired surgical decision-making, and premature career attrition. Existing research relies heavily on retrospective self-report questionnaires, which suffer from recall bias, fail to capture neurophysiological trauma signatures, and are vulnerable to underreporting due to surgical culture stigma and trait alexithymia. THE MAX-SU.R.G.E. R Pilot Study (MAXimizing SUrgeon Recognition of Grabbing Emotional Reactions), designed at the United Arab Emirates University (UAEU) by Dr. Monica Baiano, addresses this gap by leveraging smartphone-based digital phenotyping. By combining passive smartphone sensing with brief daily self-reports and camera-based autonomic monitoring, the project captures objective psychophysiological stress trajectories in real time without interfering with sterile surgical workflows or requiring wearable hardware. Purpose and Objectives The overarching purpose of this prospective, multicenter, international, observational pilot study is to determine whether continuous digital phenotyping can feasibly, reliably, and confidentially monitor acute stress and SVS trajectories among consultant surgeons working in high-intensity units. Specifically, the study pursues five core objectives: 1. Establish Feasibility and Protocol Adherence (Primary Objective): Evaluate participant recruitment, retention, compliance (>70% target), and data quality over a 6-month intensive monitoring phase (T0-T2). 2. Validate Digital Biomarkers Against Clinical Scales: Assess longitudinal, within-subject correlations between passive/active digital phenotypes and validated psychometric instruments (IES-6, Mini-Z Single-Item Burnout, and PHQ-4), while testing whether baseline alexithymia (PAQ-S) moderates the link between objective autonomic arousal and subjective distress. 3. Track Acute Hyperarousal and Enable Early Referral: Map pre- and post-event physiological and behavioral shifts anchored to critical clinical incidents, using rolling personal baselines to trigger automated, confidential in-app wellness referrals. 4. Evaluate Medium-Term Symptom Chronicity (T3–T4): Conduct optional, active-only remote follow-ups at 12 and 24 months to test whether early digital hyperarousal flags predict persistent PTSD symptoms, psychological support uptake, or early workload modifications. 5. Explore Long-Term Workforce Retention (T5): Perform an optional 5-year active follow-up to examine multi-year trauma recovery, the enduring impact of cumulative SAEs and medico-legal litigation, surgical workforce attrition, and lasting self-monitoring awareness. Methodology Summary The study will enroll a minimum of N = 25–30 consultant surgeons across high-intensity units (targeting over 20 completers and 4,500–5,400 person-days of data) operating under a Bring-Your-Own-Device (BYOD) model hosted on institutional data-compliant infrastructure (i.e. mindLAMP). Over the 6-month active phase (T0–T2), participants commit less than 2 minutes per day: • Morning Autonomic Physiology (~90 seconds): Within 5–10 minutes of waking under standardized basal conditions, participants record a 60-second fingertip smartphone camera photoplethysmography (PPG) reading (via offline tools such as OpenPPG or Lens HRV) to capture Resting Heart Rate (RHR) and Heart Rate Variability (RMSSD), logging these values alongside a 5-point sleep quality rating in mindLAMP. • Post-Shift Ecological Momentary Assessment (~30 seconds): A daily 4-item micro-survey captures duty status, exposure to severe adverse events (Index Events), perceived acute stress, intrusive rumination, and emotional depletion. • 24/7 Passive Smartphone Sensing (0 seconds): Background telemetry tracks circadian sleep-wake regularity (accelerometry and screen-unlock logs), hospital-geofenced workload intensity versus out-of-hospital spatial mobility (hashed GPS radius of gyration, convex hull area, and movement entropy), and abstracted keystroke dynamics (inter-key latency and backspace ratio without recording typed content). • Psychometric & Longitudinal Assessments: Validated English-language scales (BTQ, PAQ-S, Mini-Z, IES-6, and PHQ-4) are administered at baseline (T0), 3 months (T1), and 6 months (T2), followed by optional, active-only translational surveys at 12 months (T3), 24 months (T4), and 5 years (T5) via encrypted recontact tokens. Piecewise and longitudinal linear mixed-effects models (LMMs) will analyze within-subject trajectories. Expected Outcomes and Impact • Methodological & Regulatory Viability: Demonstrate high adherence (>70%) and data quality for a zero-cost, sterile-field-compatible, and privacy-preserving digital phenotyping workflow compliant with ccordinating hub and international partners' health data legislation, while providing variance and intraclass correlation estimates to power a future definitive, large multicenter trial. • Uncovering Hidden Distress: Identify objective behavioral and autonomic signatures of acute SVS (suppressed \\(lnRMSSD), elevated RHR, nocturnal screen unlocks, constricted off-duty mobility, and psychomotor slowing) and demonstrate that digital biomarkers can detect physiological hyperarousal in stoic or alexithymic surgeons who underreport subjective distress. • Prognostic Risk Stratification: Establish whether early physiological anomaly flags ( over 1.5–2.0 SD deviations persisting over 3 days) predict 1-, 2-, and 5-year symptom chronicity, medico-legal vulnerability, and surgical career attrition or subspecialty shifts. • Clinician Well-Being & Patient Safety: Operationalize an automated, strictly pseudonymous in-app referral pathway that connects distressed surgeons with timely psychological support before acute trauma progresses to chronic psychiatric morbidity—ultimately safeguarding surgical decision-making, team cohesion, and patient safety.",
+"auteurs": [
+"M. Baiano"
+],
+"revue": "Open Science Framework",
+"date": "2026-12-13",
+"doi": "10.17605/osf.io/w7u65",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.17605/osf.io/w7u65",
+"url_libre": "https://doi.org/10.17605/osf.io/w7u65",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"alexithymie"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S7407050956"
+},
+{
+"id": "doi:10.5281/zenodo.25140378",
+"titre": "2026-2027 Clinical CBT, DBT & ACT Techniques, Treatment-Plan Templates & Open Behavioral Therapy Taxonomy (10 Reference PDFs + Datasets)",
+"resume": "Open-access 2026-2027 clinical reference library and structured taxonomy published by BehavioralTherapyTechniques.com under Creative Commons Attribution 4.0 International (CC BY 4.0). Built for licensed outpatient therapists, counselors, clinical social workers, psychologists, supervisors, and group practices. Interactive web editions, fillable client handouts, and editable practice kits are available at: Full Clinical Worksheet & Technique Library (209 techniques) SMART Clinical Treatment-Plan Templates (16 conditions + discharge summary) Group-Practice & Clinic Team Licensing Clinician CE, EHR & Practice Resources Included 10 Clinical Reference PDFs: 1. Cognitive Behavioral Therapy (CBT) Clinical Techniques & Treatment-Plan Reference (2026-2027): Evidence-graded CBT, cognitive restructuring, and REBT protocols, session steps, client worksheets, and SMART treatment-plan templates for outpatient clinicians and group practices. 2. Dialectical Behavior Therapy (DBT) Skills, Distress Tolerance & Treatment-Plan Reference (2026-2027): Structured clinical guide across all four DBT modules (mindfulness, distress tolerance, emotion regulation, interpersonal effectiveness), diary-card tracking, and measurable treatment-plan objectives. 3. Acceptance & Commitment Therapy (ACT) Hexaflex, Values & Defusion Clinical Reference (2026-2027): Clinical protocols for cognitive defusion, ACT Matrix formulation, values clarification, committed action, and mindfulness-based behavioral interventions with printable client handouts. 4. Exposure Therapy, ERP for OCD, Panic & Fear Hierarchy Clinical Reference (2026-2027): Step-by-step graded exposure, interoceptive exposure, ERP for OCD, SUDS fear-ladder design, and relaxation protocols paired with measurable SMART treatment plans. 5. Behavioral Activation, Depression & Mood Tracking Clinical Reference (2026-2027): Activity scheduling, mastery-and-pleasure monitoring, behavioral experiments, PHQ-9 tracking thresholds, and outpatient depression treatment-plan templates. 6. ADHD Executive Functioning, Operant Strategies & Parent Training Reference (2026-2027): Behavioral contracts, token economies, task initiation, environmental scaffolding, and separate SMART treatment plans for school-age children and adults with ADHD. 7. Trauma-Informed Grounding, PTSD Stabilization & Treatment-Plan Reference (2026-2027): Clinical grounding protocols, sensory stabilization, safety planning structure, trauma-informed CBT/exposure interventions, and measurable PTSD treatment-plan objectives. 8. Outpatient Clinical Documentation Reference: Treatment Plans, SOAP/DAP/BIRP Notes & Discharge Summaries (2026-2027): Audit-ready documentation guide covering SMART treatment-plan architecture, SOAP, DAP, BIRP, and GIRP progress-note templates, intervention phrasing, and discharge summary checklists. 9. Structured Group Therapy Curriculum & Facilitation Clinical Reference (2026-2027): Multi-week adult and adolescent group therapy curricula for CBT, DBT, ACT, anger management, coping skills, relapse prevention, and social anxiety, with group-note templates. 10. Measurement-Based Care (PHQ-9, GAD-7) & Behavioral Therapy Evidence Taxonomy (2026-2027): Complete reference index of 209 behavioral therapy techniques across 16 clinical approaches and 31 conditions, paired with PHQ-9/GAD-7 screening thresholds and scoring workflows. Included Structured Datasets (CSV & JSON): 2026-2027-behavioral-therapy-techniques-taxonomy.csv & .json (209 evidence-graded CBT, DBT, ACT, exposure, behavioral activation, trauma, and behavioral techniques) 2026-2027-clinical-treatment-plan-goals-objectives.csv & .json (16 structured clinical treatment plans with problem statements, SMART goals, objectives, interventions, and discharge criteria)",
+"auteurs": [
+"BehavioralTherapyTechniques.com"
+],
+"revue": "Zenodo (CERN European Organization for Nuclear Research)",
+"date": "2026-12-13",
+"doi": "10.5281/zenodo.25140378",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.5281/zenodo.25140378",
+"url_libre": "https://doi.org/10.5281/zenodo.25140378",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"alexithymie",
+"arfid_toc"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S4306400562"
+},
+{
+"id": "doi:10.5281/zenodo.25153999",
+"titre": "Hypnosis and Meditation: Mechanistic Distinctions, Clinical Applications, and Safety Profiles",
+"resume": "Hypnosis and meditation are mind-body practices often juxtaposed in the domain of integrative therapies but are epistemologically and operationally distinct. This narrative review aims to clarify some phenomenological differences, neural and electroencephalographic correlates, systemic physiological effects, and safety profiles of hypnosis and meditation, with particular attention to clinical applications in chronic pain and mental health. Hypnosis relies on suggestibility and an operator-guided relationship; meditation is an exercise in attentional self-regulation. At the neural level, both modulate the Default Mode Network and the connectivity between the central executive network and the salience network, but only meditation shows an increase in DMN–SN connectivity. At the EEG level, hypnosis is associated with beta and alpha activation with suppression of slow waves, while meditation shows a theta/alpha profile and a possible reduction of resting delta in experts; neither is equivalent to sleep. At the psychoneurosomatic level, both favor a shift toward a trophotropic balance and modulate the ANS–HPA–immune axes, with different kinetics: hypnosis acts more acutely on the stress response and immune protection, whereas meditation produces more sustained effects on cortisol, inflammation, and immune re-education. At the epigenetic level, meditation is associated with modifications in DNA methylation and the regulation of histone deacetylases, while hypnosis shows effects on anti-inflammatory genes and experience-dependent plasticity; both appear to converge on the epigenetic modulation of glucocorticoid signaling. A pilot study by Mahony (2012) using the Adjective Check List demonstrates that the choice between the two practices in chronic pain can be guided by personality traits and pain characteristics, paving the way for psychological precision medicine. Indications, contraindications, and limitations of the review are discussed.",
+"auteurs": [
+"Alessandro Mahony"
+],
+"revue": "Zenodo (CERN European Organization for Nuclear Research)",
+"date": "2026-12-13",
+"doi": "10.5281/zenodo.25153999",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.5281/zenodo.25153999",
+"url_libre": "https://doi.org/10.5281/zenodo.25153999",
+"types": [
+"preprint"
+],
+"preprint": true,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"hypnose"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S4306400562"
+},
+{
+"id": "doi:10.5281/zenodo.25162425",
+"titre": "Digital Cognitive Behavioural Therapy for Depression: Engagement, Dropout, and the Illusion of Scale",
+"resume": "Internet-delivered cognitive behavioural therapy works in trials and disappoints in practice, and the gap is mostly about who finishes the course. Meta-analyses of guided programmes report effect sizes near 0.6 against waitlist or usual care, roughly double the 0.3 seen when users work through material alone. Those estimates come from samples where most participants completed treatment under reminder systems and clinician contact. In routine deployments, fewer than a third of users complete eight modules, and completion is strongly patterned by age, income, and digital confidence. Dropout is treated here not as noise around an efficacy estimate but as the parameter that governs population impact. The comparison spans guided and unguided formats, the equity consequences of shifting care to apps, blended models in primary care, and the reimbursement rules that should govern payment at scale. The central claim is that access without support is not the same intervention as the one that was tested.",
+"auteurs": [
+"Clara Lindqvist",
+"Shreya Chen"
+],
+"revue": "Zenodo (CERN European Organization for Nuclear Research)",
+"date": "2026-12-13",
+"doi": "10.5281/zenodo.25162425",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.5281/zenodo.25162425",
+"url_libre": "https://doi.org/10.5281/zenodo.25162425",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychotherapies"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S4306400562"
+},
+{
+"id": "doi:10.47210/bjohns.2026.v34i3.358",
+"titre": "Integrating Cognitive and Cochlear Therapies in Management of Tinnitus",
+"resume": "Introduction: Tinnitus is a common and distressing condition characterized by the perception of sound without an external stimulus, often associated with psychological distress such as anxiety, depression, and difficulty in concentration. The study was designed to evaluate and compare the efficacy of cognitive behavioural therapy combined with intratympanic steroid injection versus intratympanic steroid injection alone in idiopathic tinnitus. Material and Methods: This prospective randomized study included 70 patients divided into two groups of 35 each; the study group received standard treatment along with Cognitive Behavioral Therapy (CBT), while the control group received standard treatment alone. Tinnitus severity was assessed using the Tinnitus Handicap Inventory (THI) at baseline, day 7, day 15, one month, three months, and six months. Results: The mean age was 42.5 ± 12.8 years in Group A and 42.0 ± 10.2 years in Group B. Of the total cohort, 39 were male and 31 were female The mean THI scores showed a significant improvement in the study group (37.9 to 19.3) compared to the control group (35.8 to 30.4) over six months (p < 0.05). Conclusion: The findings suggest that combining standard treatment with CBT offers superior outcomes in reducing tinnitus severity and its psychological impact, thereby enhancing patients’ quality of life.",
+"auteurs": [
+"Kiyekali Chishi",
+"H Murali",
+"Karthik Shamanna",
+"Madhusudhan Shivappa"
+],
+"revue": "Bengal Journal of Otolaryngology and Head Neck Surgery",
+"date": "2026-12-13",
+"doi": "10.47210/bjohns.2026.v34i3.358",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.47210/bjohns.2026.v34i3.358",
+"url_libre": "https://doi.org/10.47210/bjohns.2026.v34i3.358",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychotherapies"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S2738957369"
+},
+{
+"id": "doi:10.5281/zenodo.25160022",
+"titre": "Supplementary materials for \"Interpreting executive-task differences in obsessive-compulsive disorder: covariate overlap and measurement in two open datasets\"",
+"resume": "Supplementary materials, analysis code and aggregate results for the PsyArXiv preprint “Interpreting executive-task differences in obsessive-compulsive disorder: covariate overlap and measurement in two open datasets” by Alireza Sedghi and Hojjatollah Farahani. S1 File contains analysis code, a licensed Cohort 1 derivative, a Cohort 2 retrieval and hash-check script, and aggregate result files. Cohort 1 data: Mendeley Data, CC BY 4.0, https://doi.org/10.17632/xymn6yy784.1. Cohort 2 file is third-party data in the public GitHub repository of Biria and colleagues (commit 60845827a104d7a386fa7915a2fe656583e5eaf7), has no license, and is not redistributed here; the original authors gave written permission for this use.",
+"auteurs": [
+"Alireza Sedghi",
+"Hojjatollah Farahani"
+],
+"revue": "Zenodo (CERN European Organization for Nuclear Research)",
+"date": "2026-12-13",
+"doi": "10.5281/zenodo.25160022",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.5281/zenodo.25160022",
+"url_libre": "https://doi.org/10.5281/zenodo.25160022",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"arfid_toc"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S4306400562"
+},
+{
+"id": "doi:10.31146/1682-8658-ecg-249-5-5-19",
+"titre": "Current concepts of gastritis and the problem of phenotyping in patients with cerebrovascular diseases",
+"resume": "Relevance of the work. Chronic gastritis remains one of the most common pathologies in the clinic of internal diseases. Existing staging systems (OLGA/OLGIM) allow for effective stratification of cancer risk, but they do not take into account the vascular component and are primarily focused on neoplastic transformation, leaving open the questions of predicting non-oncological complications (erosions, bleeding, anemia), especially in comorbid patients. A special group includes patients with severe cerebrovascular diseases (CVD). In addition to the classic factors of aggression (Helicobacter pylori, antiplatelet agents), this category of patients has a systemic pathophysiological background, such as endothelial dysfunction and microangiopathy, which can modify the structure and function of the gastric mucosa. Systemic endothelial dysfunction in CVD is characterized by an imbalance of vasoactive substances, overexpression of adhesion molecules, and pro-inflammatory cytokines, leading to to the violation of local angiogenesis and microcirculation. A key role in the pathogenesis of ischemic damage is played by thromboinflammation (thromboinflammation), which is directly related to the state of microcirculation in various organs. The concept of the brain-gut axis opens up new prospects for understanding gastroduodenal pathology in neurological patients. In CVD, neurohumoral dysregulation factors are added, which can further affect motility, secretion, and microcirculation in the gastroduodenal zone. Materials and methods. In accordance with the set goal, the analysis of the world literature was performed using the TripDataBase search system, which allowed to study and structure the main pathophysiological mechanisms of chronic gastritis in patients with CVD. Results. According to the data of the world literature. despite the presence of theoretical prerequisites for secondary damage to the gastric mucosa in patients with CVD, a systematic analysis of the state of the microcirculatory bed (CD34) and its relationship with the mucin profile (MUC5AC, MUC2) has not been previously studied in this patient population. There are no predictive models for the risk of gastrointestinal complications that take into account the morphological characteristics of the mucous membrane in addition to standard clinical factors. Conclusion. The need to identify a “vascular-modified” phenotype of gastritis in patients with cerebrovascular diseases has been substantiated. Integration of clinical, endoscopic (in white light and narrow-spectrum imaging modes), and immunohistochemical parameters (CD34, MUC5AC, MUC2) will allow the development of a prognostic model for the risk of gastrointestinal complications, which is in line with the principles of personalized medicine and has high clinical significance for the management of comorbid patients at high risk of both vascular events and hemorrhagic complications.",
+"auteurs": [
+"A. A. Tashmatova",
+"R. T. Tairova",
+"Г. В. Белова",
+"M. A. Romanchuk"
+],
+"revue": "Экспериментальная и клиническая гастроэнтерология",
+"date": "2026-12-12",
+"doi": "10.31146/1682-8658-ecg-249-5-5-19",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.31146/1682-8658-ecg-249-5-5-19",
+"url_libre": "https://doi.org/10.31146/1682-8658-ecg-249-5-5-19",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychogastro"
+],
+"ajoute_le": "2026-12-14",
+"fiche": {
+"verdict": "Revue plaidant pour l'identification d'un phénotype d'usure vasculaire de la gastrite chez les patients avec pathologies cérébrovasculaires.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"La dysfonction endothéliale et la neurodysrégulation dans les AVC modifient la muqueuse gastrique",
+"Besoin de modèles prédictifs intégrant l'endoscopie et les marqueurs immunohistochimiques (CD34, MUC5AC, MUC2)"
+],
+"conclusion": "Définir un phénotype vasculaire de gastrite permettra d'anticiper les complications hémorragiques chez les patients vasculaires somatiques.",
+"limites": [
+"Revue narrative théorique",
+"Pas de données cliniques originales fournies"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Gastroentérologie somatique et histologique très spécifique, sans lien avec la prise en charge psychologique.",
+"mots_cles_fr": [
+"gastrite",
+"maladie cérébrovasculaire",
+"axe cerveau-intestin",
+"histologie"
+],
+"titre_court": "Phénotypage vasculaire de la gastrite",
+"conclusion_simple": "Une approche intégrative histologique et vasculaire pourrait mieux prévenir les saignements gastriques chez les patients victimes d'AVC.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-14"
+},
+"revue_oa": "S4306540638"
+},
+{
+"id": "doi:10.31146/1682-8658-ecg-254-10-100-104",
+"titre": "Stem cell therapy for complex perianal fistulas in Crohn’s disease patients",
+"resume": "Perianal fistulas are a severe complication of Crohn’s disease, significantly reducing patients’ quality of life. Despite the use of immunosuppressive and biological therapy, as well as modern surgical techniques, many patients fail to achieve sustained and long-term remission. In the last decade, cell-based therapies aimed at correcting the local inflammatory response and stimulating regenerative processes have attracted the attention of researchers. This review summarizes current data on the efficacy, safety, and potential of autologous and allogeneic cell products for the treatment of perianal fistulas in Crohn’s disease.",
+"auteurs": [
+"З. М. Абдулатипова",
+"O. V. Knyazev",
+"Mikhail A. Danilov",
+"Grigory I. Krotov"
+],
+"revue": "Экспериментальная и клиническая гастроэнтерология",
+"date": "2026-12-12",
+"doi": "10.31146/1682-8658-ecg-254-10-100-104",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.31146/1682-8658-ecg-254-10-100-104",
+"url_libre": "https://www.nogr.org/jour/article/download/3620/3016",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S4306540638"
+},
+{
+"id": "doi:10.31146/1682-8658-ecg-254-10-191-196",
+"titre": "Prolonged variant of Hirschsprung’s disease",
+"resume": "Hirschsprung disease (HD) is a congenital pathology of the colon characterized by the absence of ganglia in the submucosal and myenteric nerve plexuses throughout the entire colon or a portion thereof, leading to impaired innervation of a bowel segment, which manifests as refractory constipation. In adults, this disease is typically a rare cause of refractory constipation, as it most often manifests during the neonatal period or in childhood. Objective. To present a clinical case of a prolonged form of Hirschsprung’s disease masquerading as constipation. Materials and methods. Patient A., 36 years old, presented with complaints of constipation lasting up to 6-9 days, abdominal pain, abdominal bloating, and weakness. The patient underwent plain abdominal radiography, fiber-optic colonoscopy, double-contrast barium enema, and anorectal manometry to assess the rectoanal inhibitory reflex (RAIR). Results. The examination revealed marked colonic dilation (abdominal X-ray, barium enema). Anorectal manometry showed no reflex relaxation of the internal sphincter in response to increased rectal pressure (RAIR), a finding consistent with Hirschsprung’s disease. Conclusion. Although Hirschsprung’s disease is predominantly a pediatric condition, it must be considered when adult patients present with complaints of constipation. The clinical case described here highlights the importance of a comprehensive workup to identify the underlying cause of chronic constipation. Timely diagnosis and appropriate surgical treatment can not only improve quality of life but also prevent the development of serious complications.",
+"auteurs": [
+"O. V. Knyazev",
+"L.Kh. Indeykina",
+"Alina A. Makarova",
+"Yu.A. Streltsov",
+"Alexander V. Leontiev",
+"Mikhail A. Danilov",
+"И Н Ручкина",
+"Sabel'nikova Ea"
+],
+"revue": "Экспериментальная и клиническая гастроэнтерология",
+"date": "2026-12-12",
+"doi": "10.31146/1682-8658-ecg-254-10-191-196",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.31146/1682-8658-ecg-254-10-191-196",
+"url_libre": "https://doi.org/10.31146/1682-8658-ecg-254-10-191-196",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S4306540638"
+},
+{
+"id": "doi:10.22037/ghfbb.v19i01.3336",
+"titre": "Evaluating the effects of kefir on chemotherapy-related adverse effects in colorectal cancer: a randomized controlled trial",
+"resume": "Background: Colorectal cancer (CRC) is the most common gastrointestinal malignancy worldwide. FOLFOX chemotherapy frequently causes gastrointestinal and oral symptoms that impair quality of life and can force dose reductions. Kefir, a probiotic fermented-milk product, may attenuate these symptoms without compromising treatment. We evaluated whether kefir supplementation reduces chemotherapy-related symptoms in patients with CRC. Methods: In a single-centre, parallel-group, assessor-blinded, superiority randomized controlled trial, 40 adults with stage III–IV CRC receiving standard 12-cycle FOLFOX were allocated 1:1 to kefir (250 mL, four times weekly for six weeks from cycle 10) or to heat-inactivated kefir (placebo). The primary outcome was the incidence of chemotherapy-related gastrointestinal and oral symptoms (Memorial Symptom Assessment Scale, MSAS). Between-group differences were assessed by chi-square/Fisher's exact tests with odds ratios (OR) and 95% confidence intervals (CI). Results: Forty participants (mean age 62.1 years; 57.5% male) were randomized and analyzed, with no losses to follow-up. Compared with placebo, the kefir group had a lower incidence of dry mouth (25% vs 65%; OR 0.18, 95% CI 0.05–0.70), taste alteration (25% vs 65%; OR 0.18, 0.05–0.70), flatulence (45% vs 90%; OR 0.09, 0.02–0.50), appetite loss (40% vs 90%; OR 0.07, 0.01–0.41), weight loss (15% vs 70%; OR 0.08, 0.02–0.36), nausea (55% vs 90%; OR 0.14, 0.03–0.75), and constipation (15% vs 55%; OR 0.14, 0.03–0.65) (all P<0.05). Vomiting, diarrhea, and sleep disturbance did not differ significantly between groups. Conclusion: Kefir supplementation was associated with a lower incidence of several chemotherapy-related symptoms in patients with CRC. Keywords (MeSH): Colorectal Neoplasms; Antineoplastic Combined Chemotherapy Protocols; Kefir; Probiotics; Quality of Life; Gastrointestinal Diseases.",
+"auteurs": [
+"Bahareh Lashtoo Aghaee",
+"Shahrbanoo Keyhanian",
+"Zeinab Alizadeh",
+"Sajad Ahmadnejad",
+"Samaneh Farrokhfar",
+"Shima Hashemi",
+"Erfan Darban Razavi",
+"Alireza Vahdatinia",
+"Ali Saravi"
+],
+"revue": "Gastroenterology and hepatology from bed to bench.",
+"date": "2026-12-12",
+"doi": "10.22037/ghfbb.v19i01.3336",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.22037/ghfbb.v19i01.3336",
+"url_libre": "https://doi.org/10.22037/ghfbb.v19i01.3336",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S2764627315"
+},
+{
+"id": "t:evaluatingtheeffectsofkefironchemotherapyrelatedadverseeffectsincolorectalcancerarandomizedcontrolledtrialkefirandchemotherapytolerance",
+"titre": "Evaluating the effects of kefir on chemotherapy-related adverse effects in colorectal cancer: a randomized controlled trial: Kefir and chemotherapy tolerance",
+"resume": "Background: Colorectal cancer (CRC) is the most common gastrointestinal malignancy worldwide. FOLFOX chemotherapy frequently causes gastrointestinal and oral symptoms that impair quality of life and can force dose reductions. Kefir, a probiotic fermented-milk product, may attenuate these symptoms without compromising treatment. We evaluated whether kefir supplementation reduces chemotherapy-related symptoms in patients with CRC. Methods: In a single-centre, parallel-group, assessor-blinded, superiority randomized controlled trial, 40 adults with stage III–IV CRC receiving standard 12-cycle FOLFOX were allocated 1:1 to kefir (250 mL, four times weekly for six weeks from cycle 10) or to heat-inactivated kefir (placebo). The primary outcome was the incidence of chemotherapy-related gastrointestinal and oral symptoms (Memorial Symptom Assessment Scale, MSAS). Between-group differences were assessed by chi-square/Fisher's exact tests with odds ratios (OR) and 95% confidence intervals (CI). Results: Forty participants (mean age 62.1 years; 57.5% male) were randomized and analyzed, with no losses to follow-up. Compared with placebo, the kefir group had a lower incidence of dry mouth (25% vs 65%; OR 0.18, 95% CI 0.05–0.70), taste alteration (25% vs 65%; OR 0.18, 0.05–0.70), flatulence (45% vs 90%; OR 0.09, 0.02–0.50), appetite loss (40% vs 90%; OR 0.07, 0.01–0.41), weight loss (15% vs 70%; OR 0.08, 0.02–0.36), nausea (55% vs 90%; OR 0.14, 0.03–0.75), and constipation (15% vs 55%; OR 0.14, 0.03–0.65) (all P<0.05). Vomiting, diarrhea, and sleep disturbance did not differ significantly between groups. Conclusion: Kefir supplementation was associated with a lower incidence of several chemotherapy-related symptoms in patients with CRC. Keywords (MeSH): Colorectal Neoplasms; Antineoplastic Combined Chemotherapy Protocols; Kefir; Probiotics; Quality of Life; Gastrointestinal Diseases.",
+"auteurs": [
+"Bahareh Lashtoo Aghaee",
+"Shahrbanoo Keyhanian",
+"Zeinab Alizadeh",
+"Sajad Ahmadnejad",
+"Samaneh Farrokhfar",
+"Shima Hashemi",
+"Erfan Darban Razavi",
+"Alireza Vahdatinia",
+"Ali Saravi"
+],
+"revue": "Gastroenterology and hepatology from bed to bench.",
+"date": "2026-12-12",
+"doi": "",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "",
+"url_libre": "https://journals.sbmu.ac.ir/ghfbb/index.php/ghfbb/article/view/3336",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S2764627315"
+},
+{
+"id": "doi:10.7759/cureus.121087",
+"titre": "Efficacy of Smartphone-Based Interventions for Postpartum Depression: A Systematic Review of Recent Evidence",
+"resume": "Postpartum depression is a common maternal mental health condition associated with adverse outcomes for mothers, infants, and families. Despite the availability of effective psychological treatments, many postpartum women face barriers to care, including stigma, childcare demands, limited time, transportation difficulties, and a shortage of specialist services. This systematic review aimed to evaluate the efficacy of smartphone-based interventions for preventing or reducing postpartum depressive symptoms. Randomized controlled trials published from January 1, 2020, onward were eligible if they evaluated smartphone-delivered or smartphone-optimized interventions, including mobile applications, short message service or text messaging programs, and smartphone-accessible digital platforms. Studies were included if participants were postpartum women or if interventions began during pregnancy but reported postpartum depressive outcomes. The primary outcome was change in depressive symptoms measured using validated scales, such as the Edinburgh Postnatal Depression Scale or the Patient Health Questionnaire-9. Risk of bias was assessed using the Cochrane Risk of Bias 2 tool. Owing to clinical and methodological heterogeneity, findings were synthesized narratively. Nine reports were included, representing eight independent randomized controlled trials and one secondary analysis. Interventions included cognitive behavioral therapy (CBT)-based mobile applications, mindfulness training, digital therapeutics, internet-based CBT, telenursing applications, and mobile health programs. Several postpartum-focused interventions demonstrated significant reductions in depressive symptoms, particularly MamaLift Plus, Smart Mama, and app-based CBT interventions. Antenatal-start prevention trials and adjunctive smartphone interventions showed more mixed findings. Secondary outcomes suggested potential improvements in anxiety, stress, behavioral activation, self-efficacy, and health-promoting behaviors, although effects on mother-infant bonding and sleep were less consistent. Risk-of-bias concerns mainly related to deviations from intended interventions, missing outcome data, and self-reported outcome measurement. Smartphone-based interventions appear to be a promising approach for reducing postpartum or perinatal depressive symptoms, particularly when they include structured therapeutic components such as CBT, behavioral activation, mindfulness, or multimodal digital therapy. However, effects varied across studies, and evidence was less consistent for antenatal-start prevention trials and adjunctive interventions. Further high-quality trials with longer follow-up, standardized outcomes, and clearer reporting of engagement and implementation factors are needed.",
+"auteurs": [
+"Joshna Joshy",
+"Jyothish Joshy",
+"Hana Nazar Mohammed",
+"Darya Borhanifard",
+"Aryan Garg",
+"Md Sajidul Huq"
+],
+"revue": "Cureus",
+"date": "2026-12-12",
+"doi": "10.7759/cureus.121087",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.7759/cureus.121087",
+"url_libre": "https://www.cureus.com/articles/532965-efficacy-of-smartphone-based-interventions-for-postpartum-depression-a-systematic-review-of-recent-evidence.pdf",
+"types": [
+"review"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychotherapies"
+],
+"ajoute_le": "2026-12-14",
+"fiche": {
+"verdict": "Revue systématique de 8 essais randomisés : plusieurs interventions smartphone (CBT, mindfulness) réduisent les symptômes dépressifs post-partum ; effets variables selon le type d'intervention.",
+"type_etude": "revue systématique",
+"design": [
+"revue systématique"
+],
+"population": "Femmes post-partum",
+"intervention": "Interventions smartphone (applications CBT, mindfulness, internet-CBT, télésanté, mobile health)",
+"resultats_cles": [
+"8 essais randomisés (9 rapports) ; plusieurs interventions (MamaLift Plus, Smart Mama, app CBT) réduisent les symptômes dépressifs.",
+"Antenatal-start et interventions adjuvantes : résultats mixtes.",
+"Outcomes secondaires : anxiété, stress, activation comportementale, auto-efficacité ; liaison mère-enfant et sommeil moins consistent."
+],
+"conclusion": "Les interventions smartphone avec composants thérapeutiques structurés (CBT, activation comportementale, mindfulness) semblent réduire les symptômes dépressifs post-partum, mais les effets varient.",
+"limites": [
+"Hétérogénéité, synthèse narrative",
+"Risques de biais : écarts d'intention, données manquantes, résultats auto-rapportés"
+],
+"niveau_preuve": 5,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Interventions numériques pour dépression post-partum ; pertinente pour réduire les symptômes dépressifs.",
+"mots_cles_fr": [
+"dépression post-partum",
+"interventions smartphone",
+"essais randomisés"
+],
+"titre_court": "Smartphone pour la dépression post-partum",
+"conclusion_simple": "Les applications smartphone avec composants thérapeutiques semblent réduire la dépression post-partum, mais les effets varient.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-14"
+},
+"revue_oa": "S2738950867"
+},
+{
+"id": "doi:10.54899/dcs.v23i102.174",
+"titre": "O IBS E A CBS COMO RESPOSTA ÀS DISFUNÇÕES DA TRIBUTAÇÃO DO CONSUMO NO BRASIL: OS FUNDAMENTOS DO MODELO IVA NA EMENDA CONSTITUCIONAL No 132/2023",
+"resume": "O artigo examina os fundamentos do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS), instituídos pela Emenda Constitucional no 132/2023, e investiga em que medida esses tributos incorporam o modelo do imposto sobre valor agregado e corrigem as disfunções estruturais da tributação do consumo no Brasil. Parte-se da comparação entre a tributação monofásica norte-americana e o IVA europeu, para demonstrar que a plurifasia associada à não cumulatividade e a uma base ampla reduz a sonegação e elimina o efeito cascata. Em seguida, sistematizam-se os problemas do modelo anterior: a fragmentação da base de incidência entre IPI, ICMS, ISSQN, PIS e Cofins, a complexidade normativa, a não cumulatividade limitada e a cobrança do ICMS na origem, causa da guerra fiscal. Sustenta-se que os pilares do novo modelo, quais sejam, base ampla, neutralidade, não cumulatividade plena, tributação no destino e uniformidade normativa, respondem de forma direta a cada uma dessas disfunções. Por fim, analisa-se a opção por dois tributos em vez de um IVA único e defende-se que a competência compartilhada do IBS e o Comitê Gestor remodelam, sem romper, o pacto federativo, pois preservam a autonomia dos entes subnacionais na fixação de suas alíquotas.",
+"auteurs": [
+"Romulo Faria Ferreira",
+"Henrique Collar Veith",
+"Vinícius de Marco Medina"
+],
+"revue": "Derecho y cambio social",
+"date": "2026-12-11",
+"doi": "10.54899/dcs.v23i102.174",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.54899/dcs.v23i102.174",
+"url_libre": "https://doi.org/10.54899/dcs.v23i102.174",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"sii"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S4404663731"
+},
+{
+"id": "t:survgldynamicdistributionalforecastingofremaininggenerationlengthinlargelanguagemodels",
+"titre": "SurvGL: Dynamic Distributional Forecasting of Remaining Generation Length in Large Language Models",
+"resume": "Accurately predicting large language model (LLM) generation length is critical for latency-aware scheduling, memory allocation, and cost-efficient serving. However, LLM generation length is inherently stochastic and difficult to predict. Prompt-based length estimates fail to account for information revealed during generation, while point estimates cannot quantify the uncertainty associated with response length, particularly the risk of substantially longer outputs. We therefore propose SurvGL (Survival-based Generation Length distribution modeling), which uses LLM decoder hidden states to forecast the full distribution of remaining generation length. A lightweight multilayer perceptron (MLP) estimates the discrete-time hazard of end-of-sequence (EOS) emission. The survival likelihood accommodates right-censored observations from truncated or interrupted requests. We also introduce SurvGL-AR(1), which applies a first-order autoregressive update to smooth decoder hidden states across successive decoding steps. Across four LLMs, three datasets, and three decoding settings, SurvGL and SurvGL-AR(1) achieve lower step-weighted integrated Brier scores (Global-IBS) than both baselines in 31 and 30 of the 36 configurations, respectively. Their prediction heads update 128 forecasts in 0.17--0.40\\,ms per batch, with speedups of 4.1--14.8 times over the faster baseline. These results support further implementation of SurvGL for uncertainty-aware LLM serving.",
+"auteurs": [
+"Gansen Deng",
+"Chengqian Xian",
+"Lianbing Deng"
+],
+"revue": "arXiv",
+"date": "2026-12-11",
+"doi": "",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "",
+"url_libre": "https://arxiv.org/pdf/2612.18160",
+"types": [
+"preprint"
+],
+"preprint": true,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"sii"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S4306400194"
+},
+{
+"id": "t:bodyfuturespredictiveinteroceptionforpreservingfutureactioncapacityunderselfinduceddegradation",
+"titre": "BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation",
+"resume": "Robots do not remain the same as they act. Sustained effort heats motors, depletes energy, accumulates damage, and can gradually reduce the physical action delivered by the same command. Yet most learned dynamics models focus on how actions change the external world while implicitly treating the robot's own action interface as fixed. We ask instead whether a robot can predict how its actions will change what its body is capable of doing next. We call this predictive interoception: action-conditioned prediction of future internal body state and embodied capability. To study it, we introduce Future Action Capacity (FAC), a normalized scalar proxy for remaining capability, and BodyFutures-Bench, which augments four simulated control morphologies with usage-dependent body dynamics and capability loss. We fit an Interoceptive World Model (IWM), freeze it, and combine its predicted future-capacity cost with current-body and reserve terms in a predictive-preservation objective for subsequent policy learning. In a standardized FeverAnt comparison with 5 training seeds and 50 evaluation episodes per seed, PPO trained with predictive preservation achieves 11.5% higher task reward and 9.8% higher final FAC, increases integrated FAC by 5.1%, and reduces effort-plus-contact cost by 20.5% relative to task-only PPO. FAC also tracks independently computed delivered-torque authority across 68,921 body states ($ρ=0.847$). Finally, using 69 measured permanent-magnet synchronous motor sessions spanning 184.8 hours, an identified thermal law achieves a median rollout $R^2=0.931$ across eight held-out sessions, while IWM-style forecasts increasingly outperform temporal baselines at longer horizons. These results suggest that a useful robot model should predict what an action will do to the world and what that action will leave the body capable of doing next.",
+"auteurs": [
+"Rahath Malladi",
+"Rajesh K. Gupta",
+"Tauhidur Rahman"
+],
+"revue": "arXiv",
+"date": "2026-12-10",
+"doi": "",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "",
+"url_libre": "https://arxiv.org/pdf/2612.17733",
+"types": [
+"preprint"
+],
+"preprint": true,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"alexithymie"
+],
+"ajoute_le": "2026-12-14",
+"fiche": {
+"verdict": "Étude robotique explorant l'interception prédictive comme modèle de préservation des capacités internes, conceptuellement transposable à la régulation humaine.",
+"type_etude": "expérimentale",
+"design": [
+"simulation",
+"comparatif"
+],
+"population": "4 morphologies simulées",
+"intervention": "Modèle 'Interoceptive World Model' (IWM) vs PPO standard",
+"resultats_cles": [
+"IWM améliore la récompense de tâche (+11,5%)",
+"IWM augmente la capacité finale (+9,8%)"
+],
+"conclusion": "Les modèles prédictifs de l'état interne améliorent la préservation des capacités d'action chez les robots.",
+"limites": [
+"Étude purement robotique",
+"Absence de données cliniques humaines"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Conceptuellement intéressant pour l'interception, mais hors champ clinique.",
+"mots_cles_fr": [
+"interception",
+"modélisation",
+"robotique"
+],
+"titre_court": "Interception prédictive chez les robots",
+"conclusion_simple": "Concept intéressant d'interception prédictive en robotique, sans application clinique directe pour le moment.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-14"
+},
+"revue_oa": "S4306400194"
+},
+{
+"id": "doi:10.46799/adv.v4i12.782",
+"titre": "7 Self-Regulated Learning and Academic Anxiety: Systematic Literature Review of The PRISMA Model and its Implications for Guidance and Counseling Services",
+"resume": "Academic anxiety and self-regulated learning (SRL) are often examined separately, although both are important considerations in the provision of guidance and counseling (GC) services. This systematic review aimed to synthesize evidence published between 2021 and 2026 regarding the relationship between SRL and academic anxiety and the effectiveness of counseling interventions in reducing academic anxiety. The review was conducted in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 guidelines. Literature searches were conducted on October 28, 2026, comprising two searches in Scopus and an additional search using web search engines for publications from 2021 to 2026. A total of 27 studies met the eligibility criteria, comprising 11 experimental or intervention studies, two qualitative intervention studies, three reviews or meta-analyses, and 11 correlational studies. The correlational studies generally indicated that higher levels of SRL were associated with lower academic anxiety. However, all correlational studies employed cross-sectional designs, limiting conclusions regarding the direction of causality. Ten of the 11 experimental studies reported reductions in academic anxiety following counseling interventions or cognitive behavioral therapy (CBT). Nevertheless, these studies generally involved small sample sizes and methodological limitations, while one study could not be adequately assessed. Two recent studies employed more rigorous methodological approaches, including routine verbal counseling as a comparison condition and a randomized controlled trial design. One meta-analysis reported that academic skills interventions did not significantly reduce academic anxiety, suggesting the importance of directly addressing anxiety through targeted interventions. None of the included studies assessed SRL as an outcome of counseling interventions. Based on these findings, an integrated guidance and counseling service model was proposed by aligning counseling service components with the phases of Zimmerman's SRL model. The proposed model remains conceptual and requires further empirical validation.",
+"auteurs": [
+"Herlin Novianti",
+"Yusi Riksa Yustiana",
+"Sudaryat Nurdin Akhmad"
+],
+"revue": "Advances In Social Humanities Research",
+"date": "2026-12-10",
+"doi": "10.46799/adv.v4i12.782",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.46799/adv.v4i12.782",
+"url_libre": "https://doi.org/10.46799/adv.v4i12.782",
+"types": [
+"review"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychotherapies"
+],
+"ajoute_le": "2026-12-14",
+"fiche": {
+"verdict": "Revue systématique confirmant le lien inverse entre autorégulation (SRL) et anxiété académique, et l'efficacité des TCC/counseling.",
+"type_etude": "revue systématique",
+"design": [
+"PRISMA 2020",
+"27 études incluses"
+],
+"population": "Études publiées 2021-2026",
+"intervention": "Counseling / TCC vs contrôle",
+"resultats_cles": [
+"SRL élevé associé à une anxiété plus faible",
+"10/11 études expérimentales montrent une réduction de l'anxiété via TCC/counseling"
+],
+"conclusion": "L'autorégulation est liée à l'anxiété ; les TCC sont efficaces pour réduire l'anxiété académique.",
+"limites": [
+"Petits échantillons dans les études incluses",
+"Hétérogénéité méthodologique"
+],
+"niveau_preuve": 5,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Lien direct avec la pratique TCC et la gestion de l'anxiété.",
+"mots_cles_fr": [
+"TCC",
+"anxiété",
+"autorégulation",
+"counseling"
+],
+"titre_court": "Autorégulation et anxiété académique",
+"conclusion_simple": "Les TCC et le renforcement de l'autorégulation sont des leviers efficaces pour réduire l'anxiété.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-14"
+},
+"revue_oa": "S5407045497"
+},
+{
+"id": "doi:10.17605/osf.io/jwqy5",
+"titre": "Neurochemical Correlates of Response Inhibition: A 7T fMRS Study of GABA and Glutamate Dynamics in the Pre-Supplementary Motor Area",
+"resume": "Response inhibition refers to the ability to withhold or cancel an action that is inappropriate or no longer required. It is a core component of cognitive control and supports flexible, goal-directed behaviour (Verbruggen et al., 2019; Verbruggen & Logan, 2008). Impairments in inhibitory control are relevant to several clinical, neurodevelopmental, and neurodiverse conditions, including ADHD, OCD, substance use disorders, and other conditions associated with impulsivity or compulsivity (Barkley, 1997; Chamberlain et al., 2006; Goldstein & Volkow, 2002; Murley et al., 2020; Senkowski et al., 2024). The Stop-Signal Task (SST) is a widely used behavioural paradigm for measuring reactive inhibition (Verbruggen et al., 2019). In this task, participants make speeded responses to frequent go stimuli but must attempt to cancel their response when an infrequent stop signal occurs. The task allows standard behavioural indices of inhibitory control to be estimated, including post-error slowing (PES), stop-signal reaction time (SSRT), stop success rate, go reaction time (Go RT), failed-stop RT, omission errors, stop-signal delay (SSD), and choice errors (Danielmeier & Ullsperger, 2011; Verbruggen et al., 2019). Previous neuroimaging and neuropsychological research has implicated a frontal inhibitory-control network in response inhibition, including the pre-supplementary motor area (pre-SMA), right inferior frontal cortex (rIFC), and connected subcortical regions; related medial frontal activity has sometimes been labelled as dorsal anterior cingulate cortex (dACC) or adjacent medial frontal cortex, although anatomical nomenclature varies across studies (Aron, 2011; De Joode et al., 2023; Hermans et al., 2018). Within this network, the pre-SMA is particularly relevant because of its involvement in action cancellation, motor control, and the implementation of stopping after a stop signal is detected (Hermans et al., 2018). Functional magnetic resonance spectroscopy (fMRS) provides a non-invasive method for measuring task-related neurochemical changes during cognitive performance (Stanley & Raz, 2018). Static MRS studies suggest that inhibitory control may be related to GABAergic and glutamatergic neurochemistry within frontal control regions (Hermans et al., 2018; Murley et al., 2020; Weidacker et al., 2022). However, much of this evidence is based on ‘static’ MRS measures, which are typically acquired at rest. These studies are informative, but they cannot directly determine whether GABA and glutamate (Glu) levels change during active inhibitory control or whether such task-related changes are associated with stopping performance (De Joode et al., 2023; Hermans et al., 2018; Murley et al., 2020; Weidacker et al., 2022). The present study will use fMRS at 7T to measure GABA and Glu dynamics in the pre-SMA while participants perform an fMRS-compatible SST. Before the fMRS data collection, a pilot fMRI study (N = 8), which falls outside the remit of this preregistration, will use BOLD fMRI to quantify SST-related activity and inform voxel placement for the fMRS study proposed here. The SST will be kept consistent between the fMRI and fMRS studies, except for the timing changes required to accommodate the different scan types, and a revised speed-cue rule. The use of 7T scanning is expected to improve sensitivity to GABA and Glu compared with lower-field strength approaches, and the task design will be optimised to preserve interpretable SST behaviour while allowing task-related spectroscopy analyses (Murley et al., 2020; Pradhan et al., 2015). Task performance will be validated against standard stop-signal criteria before any behavioural-neurochemical associations are examined: the go omission rate, P(respond|signal) (the probability of responding when a stop signal is presented), and the race-model check that mean RT on failed stop trials is shorter than mean go RT (Verbruggen et al., 2019). The study will examine GABA and Glu estimates across task and rest periods, with particular interest in whether inhibition-demand periods differ from go-only and rest periods. Stop-signal probability will also be manipulated between blocks (20% versus 40% of trials) in order to vary proactive inhibitory control, that is, the anticipatory preparation to stop that is engaged before any stop signal is presented. Proactive and reactive inhibition are dissociable: proactive control is expressed behaviourally as slowing of Go responses as stop probability increases, whereas reactive stopping is indexed by SSRT (Aron, 2011; Verbruggen & Logan, 2009). The block-level analyses therefore address two distinct questions: whether pre-SMA GABA and Glu are modulated during task performance relative to rest and to a go-only control condition, and whether the magnitude of any such modulation scales with proactive inhibitory demand. In addition to these block-level analyses, we will conduct event-related fMRS analyses comparing more specific trial outcomes, including successful and unsuccessful stop trials. If the event-related data are not sufficiently reliable because of inadequate data quality or insufficient usable trials, these analyses will still be reported but interpreted as feasibility-limited rather than confirmatory. Overall, the study aims to characterise GABAergic and glutamatergic neurochemical dynamics during response inhibition in the human pre-SMA and to determine whether these measures are associated with individual differences in stopping performance.",
+"auteurs": [
+"Siavash Rakhtshah",
+"Ryan Elson",
+"Daniel Cocking",
+"Katherine Dyke",
+"Claudia Danielmeier"
+],
+"revue": "Open Science Framework",
+"date": "2026-12-10",
+"doi": "10.17605/osf.io/jwqy5",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.17605/osf.io/jwqy5",
+"url_libre": "https://doi.org/10.17605/osf.io/jwqy5",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"arfid_toc"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S7407050956"
+},
+{
+"id": "doi:10.1177/26350254261476078",
+"titre": "Open Reduction and Headless Compression Screw Fixation of a Knee Osteochondritis Dissecans Lesion After Arthroscopic Evaluation",
+"resume": "BACKGROUND: This case describes a 14-year-old male who presented with intermittent limping and progressive left knee pain over several months, without constitutional or neurologic symptoms. Imaging revealed a lucent lesion in the weightbearing lateral aspect of the medial femoral condyle, consistent with osteochondritis dissecans (OCD), which magnetic resonance imaging confirmed as an osteochondral lesion without initial instability. INDICATIONS: Conservative management failed, and due to persistent pain and lesion progression, the patient underwent diagnostic knee arthroscopy followed by open reduction and internal fixation of the medial femoral condyle OCD fragment. TECHNIQUE DESCRIPTION: The patient is positioned supine, and standard anterolateral and anteromedial portals are used for diagnostic arthroscopy to confirm the integrity of the menisci and cruciate ligaments. The OCD lesion is identified, outlined, and detached with a curved osteotome. A medial parapatellar arthrotomy provides access, and cancellous bone graft is harvested through a proximal tibial cortical window. The lesion bed is debrided and drilled with a premeasured K-wire based on preoperative imaging to protect the distal femoral physis and promote revascularization. The bone graft is packed into the defect, the OCD fragment reduced, and fixation achieved with 2 headless compression screws. Fluoroscopy confirms appropriate screw placement and stable fixation before closure. RESULTS: The patient had an uneventful recovery with progressive improvement in symptoms and function. He underwent planned hardware removal at 5 months and subsequently achieved full, painless range of motion, normal gait, and return to sports at 8 months without recurrent symptoms. DISCUSSION/CONCLUSION: Fixation of unstable OCD lesions with headless compression screws provides stable fixation while preserving native cartilage and joint congruity, enabling favorable functional recovery and return to sport. PATIENT CONSENT DISCLOSURE STATEMENT: The author(s) attests that consent has been obtained from any patient(s) appearing in this publication. If the individual may be identifiable, the author(s) has included a statement of release or other written form of approval from the patient(s) with this submission for publication.",
+"auteurs": [
+"Leite CBG",
+"Sherman N",
+"Nezwek T",
+"McGovern MM",
+"Franco D",
+"Krabb N",
+"Matzkin E",
+"Medina G"
+],
+"revue": "Video journal of sports medicine",
+"date": "2026-12-08",
+"doi": "10.1177/26350254261476078",
+"pmid": "43182260",
+"pmcid": "PMC13863585",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43182260/",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13863585/",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"arfid_toc"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S4210216201"
+},
+{
+"id": "doi:10.1016/j.ahjo.2026.101037",
+"titre": "Auxiliary Outpatient Management of Ventricular Assist Device Bleeding: The AXOUT VAD BLEED Pilot Study",
+"resume": "BACKGROUND: Left ventricular assist device (LVAD) implantation continues to provide improvements in survival and quality of life in patients with end-stage heart failure. Although newer generation devices have demonstrated greater hemocompatibility, angiodysplastic bleeding remains a common adverse event. Medical therapy with angiotensin II blockade and inhibition of hypoxia inducible factor 1α have been demonstrated to potentially mitigate this bleeding risk in retrospective studies. This pilot study prospectively evaluates the safety as well as efficacy of a protocolized institution of both digoxin and angiotensin II blockade in the early post-operative period. METHODS AND RESULTS: Nine patients were initiated on once daily digoxin 125 μg and losartan 25 mg on post-operative day 7 after implantation of a HeartMate 3 LVAD. The primary endpoint was laboratory evidence of angiogenic dysregulation. No patient required cessation of digoxin or losartan due to renal dysfunction, hyperkalemia or hypotension. Digoxin and losartan therapy was associated with decreasing Angiopoietin II levels [mean difference = -3073 pg/mL, 95% CI [-5728 to -416.8], p < 0.05] and a decrease in hemoglobin burden in stool as assessed by quantitative fecal immunochemical testing [1.3 ± 0.806 mg Hb/g vs 0.54 ± 0.321 mg Hb/g (p < 0.05)]. There was a significant linear relationship between qFIT and angiopoietin II levels (r = 0.446, p = 0.04). CONCLUSIONS: Initiation of digoxin and losartan is safe in the early LVAD post-operative period and is associated with decreasing fecal hemoglobin content and Angiopoietin II levels. This suggests these therapies may provide vascular stability.",
+"auteurs": [
+"Ricci J",
+"Bruno K",
+"Gegoutchadze K",
+"Darakjian A",
+"Parker A",
+"Vilaro J",
+"Aranda J",
+"Ahmed MM"
+],
+"revue": "American heart journal plus : cardiology research and practice",
+"date": "2026-11-26",
+"doi": "10.1016/j.ahjo.2026.101037",
+"pmid": "43182601",
+"pmcid": "PMC13864089",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43182601/",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13864089/",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S4210207075"
+},
+{
+"id": "doi:10.1186/s13063-026-10007-y",
+"titre": "Effect of pea protein-enriched snacks and vitamin D supplementation on the progression of sarcopenia in elderly subjects: study protocol of the SARC-PEA randomised controlled trial",
+"resume": "BACKGROUND: The progressive ageing of the population (age > 65 years) underscores the urgent need for effective strategies for the prevention of sarcopenia, a condition characterised by the gradual loss of muscle mass and muscle strength and a decline in physical performance. Adequate intake of dietary protein and vitamin D (VD) has been identified as a key factor in mitigating the progression of this condition. The SARC-PEA study aims to evaluate the efficacy of a nutritional intervention involving the consumption of a pea protein-enriched snack, coupled with VD supplementation, in slowing the progression of sarcopenia. The use of plant proteins is necessary from the perspective of a protein transition. However, human intervention studies to date have primarily focused on the effects of animal proteins (mainly whey) on the progression of this disease. A study of the effects of plant proteins, particularly pea proteins, has not yet been conducted and will gather information on their effectiveness in modulating disease-related markers. METHODS: We propose a monocentric, single-blind, parallel randomised clinical trial to evaluate the efficacy of consuming a snack enriched with pea proteins and supplementing VD in slowing the progression of sarcopenia. Patients who met the inclusion criteria and signed the informed consent form would be randomly assigned to the intervention group or the control group. The intervention will last 3 months, with no follow-up. The primary outcome is the appendicular skeletal muscle mass index measured by bioimpedance analysis. Secondary outcomes include muscle strength by measuring grip strength and leg strength (chair stand test); physical performance by the \"Short Physical Performance Battery\"; and inflammatory response and other blood biomarkers related to sarcopenia, such as CRP, IL-6, TNF-alpha, ox-LDL, IGF-1, 25-hydroxycholecalciferol, albumin, leptin, triglycerides, haemoglobin, and C-terminal fragment of agrin. In addition, the following will be assessed: eating habits using a food frequency questionnaire and repeated 3-day food records, and their quality of life using the SarQoL questionnaire. Finally, the effect of the nutritional intervention on modulation of the gut microbiome and its metabolites (SCFA) will be evaluated using 16S rRNA sequencing, bioinformatic analysis and high-performance liquid chromatography. DISCUSSION: The results will provide insights into the effectiveness of the consumption of a pea protein functionalised palatable snack paired with VD supplementation. Moreover, including a variety of outcome measures-such as muscle mass, strength, physical performance, biomarkers, and gut microbiome composition-in a single trial allows for a thorough evaluation of the intervention's effects across multiple physiological systems. TRIAL REGISTRATION: ClinicalTrials.gov, NCT07356440. Registered on 12/01/2026, available at https://clinicaltrials.gov/study/NCT07356440 .",
+"auteurs": [
+"Bisson G",
+"Cavarape A",
+"Isola M",
+"De Martino M",
+"Fiori F",
+"Frossi B",
+"Parpinel M",
+"Pellegrini N"
+],
+"revue": "Trials",
+"date": "2026-09-24",
+"doi": "10.1186/s13063-026-10007-y",
+"pmid": "43181909",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43181909/",
+"url_libre": "https://doi.org/10.1186/s13063-026-10007-y",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null,
+"revue_oa": "S109512841",
+"libre_verifie": "2026-12-14"
+},
+{
+"id": "doi:10.1186/s12888-026-08626-5",
+"titre": "High-sensitivity C-reactive protein modulates the association between antimicrobial resistance genes pathway and depressive symptoms in first-episode and drug-naïve patients with major depressive disorder",
+"resume": "BACKGROUND: Gut dysbiosis and systemic inflammation are robustly associated with major depressive disorder (MDD), but the relationship between the gut microbiota, their metabolic pathways and inflammation remains unclear in MDD. METHODS: We enrolled 61 first-episode and drug-naïve patients with MDD and 33 matched healthy controls(HC). Participants data included demographic data, serum inflammatory indices high-sensitivity C-reactive protein (hs-CRP), white blood cells (WBC), neutrophils, lymphocytes, monocytes, eosinophils, basophils), and gut microbiota (metagenomics sequencing) were involved; depressive symptoms were assessed by the 17-item Hamilton Depression Rating Scale (HAMD-17) in patients. RESULTS: Compared with HC, patients with MDD exhibited elevated hs-CRP levels, significant dysregulation of 27 taxa and 7 microbial metabolic pathways. At the species level, our findings suggest a selective enrichment of Ruminococcus bicirculans, Actinomyces sp. ICM47 and Alistipes finegoldii in patients with MDD relative to HC. Additionally, the scores of HAMD-17 were inversely correlated with both the abundance of Fusobacterium mortiferum and the relative abundance of the antimicrobial resistance genes pathway. A moderation analysis suggested that the association between the antimicrobial resistance genes pathway and depressive symptoms varied with serum hs-CRP levels in an exploratory statistical model, though this finding requires independent replication. CONCLUSION: This study demonstrates that the serum of hs-CRP may influence the association between the antimicrobial resistance genes pathway and depressive symptoms, suggesting that low-grade inflammation may interact with intestinal metabolic pathways in the context of MDD. However, the causal direction linking microbial metabolic pathways to depressive symptoms remains to be clarified. CLINICAL TRIAL NUMBER: Not applicable.",
+"auteurs": [
+"Wu J",
+"Li H",
+"Zhang Z",
+"Huang Y",
+"Zhu B",
+"Chen S",
+"He L",
+"Zhang Z",
+"Chen B",
+"He Y",
+"Liu C",
+"Lin S"
+],
+"revue": "BMC psychiatry",
+"date": "2026-09-23",
+"doi": "10.1186/s12888-026-08626-5",
+"pmid": "43181722",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43181722/",
+"url_libre": "https://doi.org/10.1186/s12888-026-08626-5",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-14",
+"fiche": {
+"verdict": "Étude cas-témoins suggérant que la CRP ultrasensible module le lien entre gènes de résistance microbienne et sévérité dépressive dans le TDM.",
+"type_etude": "cas-témoins",
+"design": [
+"métagénomique",
+"modèle de modération"
+],
+"population": "61 patients avec TDM (premier épisode, naïfs de traitement) et 33 témoins sains appariés",
+"intervention": "Dosage hs-CRP, séquençage métagénomique fécal et échelle HAMD-17",
+"resultats_cles": [
+"hs-CRP élevée et dysrégulation de 27 taxons et 7 voies métaboliques chez les patients TDM",
+"Score HAMD-17 inversement corrélé à Fusobacterium mortiferum et à la voie des gènes de résistance aux antimicrobiens",
+"La hs-CRP module l'association entre cette voie et les symptômes dépressifs (modèle exploratoire)"
+],
+"conclusion": "L'inflammation de bas grade (hs-CRP) pourrait interagir avec les voies métaboliques intestinales dans la dépression.",
+"limites": [
+"Analyse de modération exploratoire nécessitant une réplication indépendante",
+"Design transversal ne permettant pas d'établir la causalité"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Intéressant sur le lien microbiote-inflammation-dépression, mais mécanistique et sans implication clinique directe.",
+"mots_cles_fr": [
+"trouble dépressif majeur",
+"microbiote intestinal",
+"hs-CRP",
+"inflammation"
+],
+"titre_court": "CRP, microbiote et dépression majeure",
+"conclusion_simple": "L'inflammation de bas grade semble moduler le lien entre métabolisme microbien et dépression, mais cela reste exploratoire.",
+"modele": "gemini-4-hydrogen",
+"date": "2026-12-14"
+},
+"revue_oa": "S94610253",
+"libre_verifie": "2026-12-14"
+},
+{
+"id": "doi:10.1186/s40359-026-05514-1",
+"titre": "Caregiver mental health in chronic neurological disorders: A comparative study of depression, anxiety, and OCD in Parkinson's and multiple sclerosis caregivers",
+"resume": "BACKGROUND: Caregivers of individuals with chronic neurological disorders like Parkinson's Disease (PD) and Multiple Sclerosis (MS) are at an increased risk for mental health problems. While the burden on these caregivers is recognized, direct comparisons between the two groups are scarce. METHODS: In this observational cross-sectional study, 240 family caregivers (120 for PD, 120 for MS) were recruited from neurology clinics in Iran. Participants underwent interviews of the Beck Anxiety Inventory (BAI), Hamilton Depression Rating Scale (HDRS), and Obsessive-Compulsive Inventory-Revised (OCI-R). Data on demographics and clinical characteristics were collected. RESULTS: High rates of mental health issues were found in both caregiver groups. MS caregivers showed higher raw prevalence rates (Anxiety: 56%; Depression: 50%; OC symptoms: 32.9%) compared to PD caregivers (Anxiety: 50%; Depression: 36%; OC symptoms: 24.3%). However, after adjusting for confounders, multivariable logistic regression revealed that the type of disease (MS vs. PD) was not an independent predictor of anxiety, depression, or OC symptoms. CONCLUSIONS: Caregivers of both PD and MS patients in Iran experience a significant and comparable psychological burden, with rates of depression, anxiety, and clinically significant OC symptoms substantially exceeding population norms. While the type of neurological disorder did not independently predict mental health outcomes in this study, the findings underscore the critical need for healthcare systems to provide routine screening and targeted psychological support for all family caregivers, irrespective of the patient's specific diagnosis. Future research should incorporate disease severity and caregiving intensity to further elucidate these relationships.",
+"auteurs": [
+"Hojjatipour F",
+"Soleimani S",
+"Salari M",
+"Etemadifar M"
+],
+"revue": "BMC psychology",
+"date": "2026-09-09",
+"doi": "10.1186/s40359-026-05514-1",
+"pmid": "43181937",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43181937/",
+"url_libre": "https://doi.org/10.1186/s40359-026-05514-1",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"arfid_toc"
+],
+"ajoute_le": "2026-12-14",
+"fiche": {
+"verdict": "Étude transversale montrant une charge mentale élevée (anxiété, dépression, TOC) chez les aidants de patients neurologiques, sans différence selon la pathologie.",
+"type_etude": "transversale",
+"design": [
+"comparatif",
+"observationnel"
+],
+"population": "240 aidants (120 Parkinson, 120 Sclérose en plaques)",
+"intervention": "Évaluation psychométrique (BAI, HDRS, OCI-R)",
+"resultats_cles": [
+"Prévalence élevée : Anxiété (>50%), Dépression (>36%), TOC (>24%)",
+"Pas de différence significative entre les deux maladies après ajustement"
+],
+"conclusion": "Les aidants de patients chroniques subissent une charge psychologique majeure nécessitant un dépistage systématique.",
+"limites": [
+"Étude transversale (pas de causalité)",
+"Contexte culturel spécifique (Iran)"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Transposable aux aidants de patients avec maladies digestives chroniques.",
+"mots_cles_fr": [
+"aidants",
+"anxiété",
+"dépression",
+"TOC"
+],
+"titre_court": "Santé mentale des aidants (Parkinson/SEP)",
+"conclusion_simple": "Les aidants de patients chroniques présentent une forte prévalence de troubles anxio-dépressifs et TOC, justifiant un dépistage systématique.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-14"
+},
+"revue_oa": "S2764871139",
+"libre_verifie": "2026-12-14"
+},
+{
+"id": "doi:10.1016/j.jpha.2026.101677",
+"titre": "Self-assembled nanovesicles integrated patch mediated transdermal delivery of Chinese medicinal formula alleviates insomnia with high safety",
+"resume": "Insomnia, a prevalent neurological disease, is characterized by neurotransmitter disorder, inflammation and oxidative stress. Current treatments are often limited in efficacy due to their single-target regulatory mechanisms. YiNianJin (YNJ) is a classical formula that employs multiple therapeutic effects in treating insomnia. However, conventional oral delivery of YNJ formula is challenged by notable limitations, including Hg2+ accumulation released from cinnabar, limited bioavailability of active constituents, that resulted in both of the toxicity issue and limited therapeutic efficacy. To address these multiple obstacles, we developed a peptide self-assembled penetrating nanovesicles integrated within a controlled releasing matrix, forming into YNJ patch (YNJP). Cinnabar is encapsulated within nanovesicles functionalized with cell-penetrating peptide (TAT, YGRKKRRQRRR) and intestinal wall penetrating peptide (CSK, CSKSSDYQC), forming TAT/CSK-cinnabar vesicles (TCCV), and integrated into a controlled-release polymeric matrix, loaded with other herbal components, forming into a hybrid patch. YNJP is shown to significantly enhance the sequential penetration of cinnabar across the stratum corneum (SC), abdominal fat, and small intestinal wall, along with the obvious efficacy in the transdermal delivery of other herbal components. Compared with the conventional oral delivery of YNJ, YNJP significantly reduced the Hg2+ accumulation in major organs by 58.3%-85.8%. In addition to inhibit the inflammation and oxidative stress to relieve insomnia, YNJP can also restore the brain-gut axis mediated serotonin (5-HT) release and 5-hydroxytryptamine 1A receptors (5-HT1AR) activation, representing a safe and innovative transdermal delivery platform for Chinese formulae containing both multiple homogenous components and toxic compound, as well as offering a new Chinese medicine scheme for the treatment of complex disorders such as insomnia with high efficiency and biosafety.",
+"auteurs": [
+"Ren Y",
+"Song F",
+"Zhang Z",
+"Wei S",
+"Du M",
+"Li H",
+"Peng L"
+],
+"revue": "Journal of pharmaceutical analysis",
+"date": "2026-05-29",
+"doi": "10.1016/j.jpha.2026.101677",
+"pmid": "43182548",
+"pmcid": "PMC13864062",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43182548/",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13864062/",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psychogastro"
+],
+"ajoute_le": "2026-12-14",
+"fiche": {
+"verdict": "Un patch transdermique à nanovésicules réduit la toxicité et améliore la délivrance d'une formule chinoise contre l'insomnie chez l'animal.",
+"type_etude": "expérimentale",
+"design": [
+"préclinique",
+"in vivo"
+],
+"population": null,
+"intervention": "Patch transdermique de YiNianJin (YNJP) vs administration orale classique de YNJ",
+"resultats_cles": [
+"Réduction de l'accumulation de Hg2+ de 58,3% à 85,8% dans les organes majeurs",
+"Inhibition de l'inflammation/stress oxydatif et restauration de la libération de 5-HT / activation des récepteurs 5-HT1AR"
+],
+"conclusion": "Le patch YNJP constitue une plateforme transdermique sûre et efficace pour délivrer des formules chinoises complexes contre l'insomnie.",
+"limites": [
+"Modèle animal uniquement",
+"Pas de données cliniques humaines"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Étude préclinique pharmacologique sur l'insomnie et la phytothérapie chinoise, très éloignée de la pratique clinique.",
+"mots_cles_fr": [
+"insomnie",
+"axe intestin-cerveau",
+"sérotonine",
+"pharmacologie"
+],
+"titre_court": "Patch transdermique pour l'insomnie",
+"conclusion_simple": "Un patch transdermique innovant montre une efficacité préclinique sur l'insomnie mais nécessite des études chez l'humain.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-14"
+},
+"revue_oa": "S2765050281"
+},
+{
+"id": "pmid:43181071",
+"titre": "[When Recycling Becomes Compulsive: Bottle and Can Collecting from Public Bins as a Potential Behavioral Addiction Among Marginalized Urban Populations]",
+"resume": "This theoretical essay examines a philosophically underexplored question: under what conceptual and structural conditions does a socially sanctioned subsistence practice cross the threshold into compulsive, agency-undermining behavior? Drawing on Griffiths' components model, the author argues that systematic bottle-and-can collecting from public waste bins creates conditions-intermittent reinforcement, legal-risk arousal, social marginalization, and economic necessity-that may erode voluntary control in vulnerable individuals. The analysis addresses foundational questions in the philosophy of addiction: what distinguishes compulsive behavior from habit, and when does a rational response to circumstance become an expression of impaired autonomy? Compulsive behavior is understood in a transdiagnostic sense, not as a symptom of obsessive-compulsive disorder; bin-searching is not claimed to be inherently addictive. The proposed conceptual framework shows how environmental policy, phenomenological experience, and structural vulnerability may converge in a candidate behavioral addiction. Empirical investigation and philosophical scrutiny of addiction's conceptual boundaries are needed. Keywords: autonomy; behavioral addiction; compulsive behavior; conceptual analysis; philosophy of addiction; urban poverty.",
+"auteurs": [
+"Szabó A"
+],
+"revue": "Psychiatria Hungarica : A Magyar Pszichiatriai Tarsasag tudomanyos folyoirata",
+"date": "2026-01-01",
+"doi": "",
+"pmid": "43181071",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43181071/",
+"url_libre": "",
+"types": [
+"English Abstract"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"arfid_toc"
+],
+"ajoute_le": "2026-12-14",
+"fiche": null
+},
+{
 "id": "doi:10.1002/cncr.70694",
 "titre": "A randomized controlled eHealth clinical trial to improve quality of life and decrease stress in ovarian cancer survivors",
 "resume": "BACKGROUND: Ovarian cancer (OC) survivors have a high likelihood of recurrence, and are at risk for a compromised health-related quality of life (HRQOL). Few interventions have been tested to improve their HRQOL. The Living WELL study was a phase 2 multisite randomized controlled trial examining the efficacy of an 11-week web-delivered group-based psychosocial intervention (Mindful Living [ML]) versus a health education control (Healthy Lifestyles [HL]). METHODS: Women (aged 18-90 years) within 5 years of primary OC treatment were assessed prerandomization and postintervention. Analyses compared pre- to postintervention changes in ML versus HL participants via intent-to-treat linear mixed models. Primary outcomes were HRQOL (Functional Assessment of Cancer Therapy-Ovarian) and perceived stress (Perceived Stress Scale). Secondary outcomes included anxiety, distress, insomnia, depression, fatigue, and social support. Targeted intervention skills were also examined. RESULTS: Survivors (N = 259; median age, 61 years) were randomly assigned to the ML (n = 135) and HL (n = 124) arms. Significant HRQOL improvements were observed in both treatments (ML, p < .001; HL, p < .01) but the hypothesized greater effect of ML versus HL was not observed (p = .46). Clinically significant HRQOL improvements were reported by 40.4% of ML and 33.0% of HL participants. Significant treatment-by-time interaction effects were not observed for perceived stress or secondary outcomes but were observed for skills. ML had beneficial effects on relaxation ability, coping confidence, psychological flexibility, and cancer worry compared to HL (p < .05). CONCLUSIONS: Both psychosocial and health education interventions for OC survivors improved HRQOL; only ML improved targeted skills. Such web-delivered interventions can be easily disseminated and scaled to provide survivorship care benefits to an understudied cancer population with a high likelihood of recurrence.",
@@ -96,6 +2268,8 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -510,7 +2684,38 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-13",
-"fiche": null,
+"fiche": {
+"verdict": "Facteur commun de désagrégation émotionnelle, mais variance unique des perspectives enfant non détectée par les parents, surtout chez les jeunes autistes.",
+"type_etude": "autre",
+"design": [
+"trifactor model"
+],
+"population": "814 adolescents (314 autistes, 500 généraux ; 11-17 ans)",
+"intervention": null,
+"resultats_cles": [
+"Facteur commun robuste de désagrégation émotionnelle (Common) ; variance unique de la perspective enfant (Child-Perspective) non détectée par les parents, surtout chez les autistes.",
+"Chez les jeunes autistes, l'anxiété prédit le facteur commun (réactivité et dysphorie) ; l'alexithymie prédit le facteur commun et la Child-Perspective pour la réactivité.",
+"Aucun prédicteur pour la Child-Perspective de la dysphorie dans le modèle autiste."
+],
+"conclusion": "Les différences d'informant révèlent des données cliniques uniques ; l'auto-évaluation est essentielle pour mesurer la désagrégation émotionnelle chez les adolescents.",
+"limites": [
+"Pas de groupe contrôle",
+"Pas d'aveugle mentionné"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Mesure de la désagrégation émotionnelle et alexithymie chez les jeunes autistes ; pertinent pour l'évaluation clinique.",
+"mots_cles_fr": [
+"désagrégation émotionnelle",
+"alexithymie",
+"perspectives parent-enfant"
+],
+"titre_court": "Désagrégation émotionnelle et perspectives enfant",
+"conclusion_simple": "Les adolescents ont des expériences de désagrégation émotionnelle non vues par les parents ; chez les autistes, l'alexithymie est liée.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-14"
+},
 "revue_oa": "S1824407"
 },
 {
@@ -603,7 +2808,38 @@
 "sii"
 ],
 "ajoute_le": "2026-12-13",
-"fiche": null,
+"fiche": {
+"verdict": "Méta-analyse : troubles de l'intestin-gras-bras très prévalents chez les patients avec troubles alimentaires (58% anorexie, 66% boulimie, 70% EDNOS) ; maladies GI organiques rares (2%-18%).",
+"type_etude": "méta-analyse",
+"design": [
+"méta-analyse"
+],
+"population": "53 études ; patients avec troubles alimentaires (anorexie, boulimie, ED non spécifiée)",
+"intervention": null,
+"resultats_cles": [
+"Prévalence DGI : 58% (IC 35-78) anorexie ; 66% (IC 38-86) boulimie ; 70% (IC 31-93) ED non spécifiée.",
+"Prévalence maladies GI organiques : 2% (IC 1-8) à 18% (IC 6-44).",
+"Hétérogénéité considérable entre études."
+],
+"conclusion": "Les troubles de l'intestin-gras-bras sont très prévalents chez les patients avec troubles alimentaires ; l'évaluation des comorbidités GI dans les soins pluridisciplinaires est recommandée.",
+"limites": [
+"Hétérogénéité considérable",
+"IC larges"
+],
+"niveau_preuve": 5,
+"qualite_methodo": "non évaluable",
+"pertinence": 5,
+"pertinence_raison": "SII prévalente chez patients avec troubles alimentaires ; évaluation GI dans les soins pluridisciplinaires.",
+"mots_cles_fr": [
+"prévalence DGI",
+"troubles alimentaires",
+"méta-analyse"
+],
+"titre_court": "DGI prévalents chez les patients avec ED",
+"conclusion_simple": "Les troubles de l'intestin-gras-bras sont fréquents chez les patients avec troubles alimentaires ; évaluation GI recommandée.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-14"
+},
 "revue_oa": "S4210234357"
 },
 {
@@ -854,7 +3090,7 @@
 {
 "id": "doi:10.1016/j.newideapsych.2026.101335",
 "titre": "Interoceptive pacing and the temporal organization of minimal selfhood: A working proposal for a layered model of affective experience",
-"resume": "",
+"resume": "Current models of selfhood in affective neuroscience emphasize interoception, predictive regulation, and bodily self-consciousness. These frameworks converge on the idea that the self is fundamentally embodied, yet they leave relatively underspecified how the temporal organization of bodily regulation contributes to the continuity of self-experience. Here, we propose, as a working hypothesis, that this gap may be addressed by introducing a candidate temporal organizing process: interoceptive pacing. Interoceptive pacing refers to the ongoing coordination of viscero-somatic rhythms, both with one another and with their neural integration, in ways that maintain dynamically organized body–body and brain–body relations over time. From this view, this temporally structured bodily organization may support minimal self-experience by providing a potential experiential anchor rather than requiring physiological constancy or uniform synchronization across systems. The central intuition is that minimal selfhood is not primarily cognitive or reflective but affective and bodily, grounded in the ongoing regulation of the internal milieu. Higher forms of self-experience may then develop as layered expansions of this foundational anchor. Interoceptive pacing, we suggest, may therefore provide part of the bodily-temporal scaffolding of minimal selfhood, with implications for clinical, altered, and developmental states in which self-experience is destabilized, transformed, or reorganized.",
 "auteurs": [
 "Omer Horovitz",
 "Orli Dahan"
@@ -878,7 +3114,31 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-13",
-"fiche": null,
+"fiche": {
+"verdict": "Proposition théorique : 'interoceptive pacing' décrit une coordination temporale des rythmes corporels comme ancrage de la minimal selfhood.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [],
+"conclusion": "La mise en évidence de 'interoceptive pacing' propose un processus organisationnel temporel de la régulation corporelle comme ancrage de la minimal selfhood.",
+"limites": [
+"Aucune donnée empirique ; hypothèse de travail"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Intérêt pour l'intéroception ; modèle théorique sur la régulation corporelle et la selfhood.",
+"mots_cles_fr": [
+"intéroception",
+"régulation corporelle",
+"minimal selfhood"
+],
+"titre_court": "Coordination corporelle et minimal selfhood",
+"conclusion_simple": "Le 'interoceptive pacing' propose que la régulation corporelle en temps organisé soutient la continuité de la selfhood.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-14"
+},
 "revue_oa": "S158706580"
 },
 {
@@ -2316,7 +4576,8 @@
 "url": "https://pubmed.ncbi.nlm.nih.gov/43170232/",
 "url_libre": "https://portlandpress.com/clinsci/article-pdf/141/1/31/994733/cs-2025-0047c.pdf",
 "types": [
-"Review"
+"Review",
+"review"
 ],
 "preprint": false,
 "retracte": false,
@@ -2418,7 +4679,8 @@
 "types": [
 "IM",
 "Review",
-"review"
+"review",
+"review-article"
 ],
 "preprint": false,
 "retracte": false,
@@ -4570,12 +6832,14 @@
 "url": "https://doi.org/10.7759/cureus.121019",
 "url_libre": "https://doi.org/10.7759/cureus.121019",
 "types": [
-"Case Reports"
+"Case Reports",
+"case-report"
 ],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
 "openalex",
 "pubmed"
 ],
@@ -20500,7 +22764,9 @@
 "nct": "",
 "url": "https://doi.org/10.1590/0102-672020260000063e1992",
 "url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13844029/",
-"types": [],
+"types": [
+"Comparative Study"
+],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
@@ -30186,17 +32452,20 @@
 "revue": "The Korean Journal of Helicobacter and Upper Gastrointestinal Research",
 "date": "2026-12-06",
 "doi": "10.7704/kjhugr.2026.0060",
-"pmid": "",
-"pmcid": "",
+"pmid": "43181276",
+"pmcid": "PMC13864254",
 "nct": "",
 "url": "https://doi.org/10.7704/kjhugr.2026.0060",
 "url_libre": "https://doi.org/10.7704/kjhugr.2026.0060",
-"types": [],
+"types": [
+"Review"
+],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "psy_digestif"
@@ -45606,7 +47875,7 @@
 {
 "id": "doi:10.1016/j.jpsychores.2026.113027",
 "titre": "Manualized group psychotherapy for patients with post-COVID-19 syndrome: A pilot randomized controlled trial evaluating psychological features associated with somatic symptoms",
-"resume": "Publication date: Available online 4 December 2026 Source: Journal of Psychosomatic Research Author(s): Kimberly Colditz, Melanie Elgner, Marius Binneböse, Christine Allwang, Florian Junne, Caroline Rometsch",
+"resume": "BACKGROUND: Persistent somatic symptoms, such as fatigue, dyspnea, and chronic pain are widely reported in post-COVID-19 syndrome (PCS), associated with functional limitations and a worsening of the psychological condition. Although psychosocial approaches are recommended, outpatient group psychotherapy has rarely been evaluated in randomized controlled trials (RCT). METHODS: Outpatients were allocated to an intervention group (IG; n = 21) or waitlist control group (CG; n = 19), alternating between usual care and 10-session manualized group psychotherapy. Baseline assessment (t1IG, t1CG) and changes in psychological features associated with somatic symptoms (SSD-12), fatigue (FAS), perceived stress (PSQ-20), and self-communication (OPD-SFEKI) were assessed after treatment (t2IG, t3CG), post-waiting (t2CG), and at 3-month follow-up (t3IG, t4CG). Linear mixed-effects models were used, examining group differences over time. RESULTS: Analyses showed no significant intervention effects on psychological features associated with somatic symptoms (F(2, 39.3) = 0.24, p = .786), fatigue (F(2, 42.5) = 1.44, p = .248), or self-communication (F(2, 38.6) = 1.63, p = .208). Perceived stress decreased over time (F(3, 29.9) = 4.56, p = .010), without significant between-group differences, limiting time point identification. CONCLUSION: In this pilot RCT, outpatient manualized group psychotherapy showed no significant changes in psychological outcomes. Perceived stress tended to decrease over time, but statistical limitations warrant caution. Patients with PCS seem to suffer from notable psychological distress associated with somatic symptoms. Evaluating group psychotherapy efficacy for PCS requires larger samples and adapted designs. Therefore, no conclusions regarding efficacy can be drawn. TRIAL REGISTRATION: DRKS00041585 (retrospectively, 14 September 2026).",
 "auteurs": [
 "Kimberly Colditz",
 "Melanie Elgner",
@@ -45618,7 +47887,7 @@
 "revue": "Journal of Psychosomatic Research",
 "date": "2026-12-01",
 "doi": "10.1016/j.jpsychores.2026.113027",
-"pmid": "",
+"pmid": "43181142",
 "pmcid": "",
 "nct": "",
 "url": "https://doi.org/10.1016/j.jpsychores.2026.113027",
@@ -45629,6 +47898,7 @@
 "essai_registre": false,
 "sources": [
 "openalex",
+"pubmed",
 "rss"
 ],
 "themes": [
@@ -57873,8 +60143,8 @@
 "revue": "Photoacoustics",
 "date": "2026-12-01",
 "doi": "10.1016/j.pacs.2026.100914",
-"pmid": "",
-"pmcid": "",
+"pmid": "43182254",
+"pmcid": "PMC13863707",
 "nct": "",
 "url": "https://doi.org/10.1016/j.pacs.2026.100914",
 "url_libre": "https://www.sciencedirect.com/science/article/pii/S2213597926001205/pdf",
@@ -57883,7 +60153,8 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "sii"

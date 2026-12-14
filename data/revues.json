@@ -14408,5 +14408,137 @@
 "domaine": "",
 "articles_par_an": 0,
 "maj": "2026-12-13"
+},
+"S168041952": {
+"nom": "European Neuropsychopharmacology",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 1.38,
+"h_index": 169,
+"editeur": "Elsevier BV",
+"domaine": "Psychiatrie",
+"articles_par_an": 795,
+"maj": "2026-12-14"
+},
+"S4404663731": {
+"nom": "Derecho y cambio social",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.09,
+"h_index": 19,
+"editeur": "",
+"domaine": "Law",
+"articles_par_an": 3486,
+"maj": "2026-12-14"
+},
+"S33948212": {
+"nom": "Cellular and Molecular Neurobiology",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 8.7,
+"h_index": 139,
+"editeur": "Springer Science+Business Media",
+"domaine": "Neurosciences",
+"articles_par_an": 224,
+"maj": "2026-12-14"
+},
+"S4210169412": {
+"nom": "Neurology Bulletin",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.3,
+"h_index": 9,
+"editeur": "Aptekarskiy Pereulok",
+"domaine": "Neurologie",
+"articles_par_an": 47,
+"maj": "2026-12-14"
+},
+"S151842127": {
+"nom": "Odontology",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 3.84,
+"h_index": 74,
+"editeur": "Springer Science+Business Media",
+"domaine": "General Dentistry",
+"articles_par_an": 346,
+"maj": "2026-12-14"
+},
+"S2765050281": {
+"nom": "Journal of Pharmaceutical Analysis",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 8.7,
+"h_index": 88,
+"editeur": "Elsevier BV",
+"domaine": "Analytical Chemistry",
+"articles_par_an": 281,
+"maj": "2026-12-14"
+},
+"S92385438": {
+"nom": "Journal of Oral Microbiology",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 8.57,
+"h_index": 88,
+"editeur": "Taylor & Francis",
+"domaine": "Periodontics",
+"articles_par_an": 189,
+"maj": "2026-12-14"
+},
+"S4210216201": {
+"nom": "Video Journal of Sports Medicine",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 0.42,
+"h_index": 8,
+"editeur": "SAGE Publishing",
+"domaine": "Chirurgie",
+"articles_par_an": 141,
+"maj": "2026-12-14"
+},
+"S5407045497": {
+"nom": "Advances In Social Humanities Research",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 2.24,
+"h_index": 17,
+"editeur": "",
+"domaine": "Law",
+"articles_par_an": 191,
+"maj": "2026-12-14"
+},
+"S2738957369": {
+"nom": "Bengal Journal of Otolaryngology and Head Neck Surgery",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 0.26,
+"h_index": 7,
+"editeur": "The Association of Otolaryngologists of India, West Bengal",
+"domaine": "Otorhinolaryngology",
+"articles_par_an": 56,
+"maj": "2026-12-14"
+},
+"S4393919409": {
+"nom": "Helwan International Journal of Nursing Research and Practice",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 0.58,
+"h_index": 6,
+"editeur": "",
+"domaine": "Research and Theory",
+"articles_par_an": 167,
+"maj": "2026-12-14"
+},
+"S4387290929": {
+"nom": "Canadian IBD Today",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.19,
+"h_index": 2,
+"editeur": "Catalytic Health",
+"domaine": "Gastro-entérologie",
+"articles_par_an": 17,
+"maj": "2026-12-14"
 }
 }
