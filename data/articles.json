@@ -1174,7 +1174,10 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-14",
-"fiche": null,
+"fiche": {
+"titre_court": "Phénotypage numérique pour stress aigu chez chirurgiens",
+"conclusion_simple": "Cette étude pilote évalue la faisabilité d'un suivi numérique du stress aigu chez les chirurgiens ; son utilité clinique reste à confirmer."
+},
 "revue_oa": "S7407050956"
 },
 {
