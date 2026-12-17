@@ -1727,6 +1727,70 @@
    "fiches": 5,
    "attente": 371,
    "ia_erreur": ""
+  },
+  {
+   "date": "2026-12-17T06:15+00:00",
+   "sources": {
+    "pubmed": {
+     "essais": 7,
+     "echecs": 0,
+     "recus": 197
+    },
+    "europepmc": {
+     "essais": 7,
+     "echecs": 7,
+     "recus": 0
+    },
+    "openalex": {
+     "essais": 7,
+     "echecs": 0,
+     "recus": 237
+    },
+    "clinicaltrials": {
+     "essais": 7,
+     "echecs": 0,
+     "recus": 47
+    },
+    "RSS Neurogastroenterology & Motility": {
+     "essais": 1,
+     "echecs": 0,
+     "recus": 1
+    },
+    "RSS Alimentary Pharmacology & Therapeutics": {
+     "essais": 1,
+     "echecs": 0,
+     "recus": 4
+    },
+    "RSS Gastroenterology": {
+     "essais": 1,
+     "echecs": 0,
+     "recus": 100
+    },
+    "RSS Journal of Psychosomatic Research": {
+     "essais": 1,
+     "echecs": 0,
+     "recus": 57
+    },
+    "RSS Int. Journal of Clinical and Experimental Hypnosis": {
+     "essais": 1,
+     "echecs": 0,
+     "recus": 0
+    },
+    "RSS medRxiv — Gastroentérologie": {
+     "essais": 1,
+     "echecs": 0,
+     "recus": 4
+    },
+    "RSS medRxiv — Psychiatrie & psychologie clinique": {
+     "essais": 1,
+     "echecs": 0,
+     "recus": 19
+    }
+   },
+   "nouveaux": 43,
+   "fiches": 70,
+   "attente": 195,
+   "ia_erreur": ""
   }
  ],
  "alertes": {}

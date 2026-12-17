@@ -15090,5 +15090,49 @@
 "domaine": "Insect Science",
 "articles_par_an": 25,
 "maj": "2026-12-16"
+},
+"S4210213140": {
+"nom": "Open Medicine",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 2.41,
+"h_index": 53,
+"editeur": "De Gruyter Open",
+"domaine": "Cancer Research",
+"articles_par_an": 255,
+"maj": "2026-12-17"
+},
+"S2755932866": {
+"nom": "Reumatologia/Rheumatology",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 2.29,
+"h_index": 44,
+"editeur": "Termedia Publishing House",
+"domaine": "Rheumatology",
+"articles_par_an": 167,
+"maj": "2026-12-17"
+},
+"S2756160137": {
+"nom": "Perspectives in Surgery",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.51,
+"h_index": 12,
+"editeur": "Czech Medical Association of J. E. Purkyně",
+"domaine": "Chirurgie",
+"articles_par_an": 105,
+"maj": "2026-12-17"
+},
+"S4210217874": {
+"nom": "Česká a slovenská farmacie",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.86,
+"h_index": 17,
+"editeur": "Czech Medical Association of J. E. Purkyně",
+"domaine": "Pharmacy",
+"articles_par_an": 51,
+"maj": "2026-12-17"
 }
 }
