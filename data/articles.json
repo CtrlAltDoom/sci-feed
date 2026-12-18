@@ -31,7 +31,38 @@
 "sii"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Maltraitance infantile augmente le risque et la sévérité du SII de façon dose-réponse.",
+"type_etude": "cohorte",
+"design": [
+"longitudinale"
+],
+"population": "n=152 753 participants UK Biobank, dont 23 601 cas SII",
+"intervention": "maltraitance infantile, score de risque polygénique",
+"resultats_cles": [
+"Maltraitance émotionnelle, sexuelle, physique : dose-réponse avec risque SII",
+"Charge élevée + risque génétique élevé = susceptibilité maximale",
+"Aucune interaction maltraitance × génétique détectée"
+],
+"conclusion": "La maltraitance infantile est un facteur de risque dose-réponse du SII, indépendamment du risque génétique.",
+"limites": [
+"Observationnel",
+"Données déclaratives et dossiers médicaux"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 5,
+"pertinence_raison": "Lien maltraitance infantile–SII et sévérité des symptômes",
+"mots_cles_fr": [
+"maltraitance infantile",
+"syndrome de l'intestin irritable",
+"risque génétique"
+],
+"titre_court": "Maltraitance infantile et risque de SII",
+"conclusion_simple": "En pratique, explorer les maltraitances de l'enfance chez les patients SII aide à comprendre la sévérité des symptômes.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-18"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-18"
 },
@@ -133,7 +164,40 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Le liraglutide réduit les crises, les troubles cognitifs et les lésions hippocampiques induits par le PTZ chez le rat.",
+"type_etude": "expérimentale",
+"design": [
+"animal",
+"randomisé"
+],
+"population": "18 rats Sprague-Dawley (n=6/groupe)",
+"intervention": "Liraglutide (300 µg/kg) et PTZ (45 mg/kg) vs PTZ seul vs contrôle",
+"resultats_cles": [
+"Réduction de la sévérité des crises (médiane AUC 23.00 vs 30.25, p=0.0411).",
+"Amélioration des troubles cognitifs et des lésions hippocampiques.",
+"Modification coordonnée des signatures transcriptomiques, métaboliques et microbiennes."
+],
+"conclusion": "Le liraglutide atténue l'épilepsie induite et module l'axe intestin-cerveau, nécessitant d'autres études causales.",
+"limites": [
+"Étude animale exploratoire",
+"Pas de lien de causalité direct établi"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "correcte",
+"pertinence": 2,
+"pertinence_raison": "Explore l'axe intestin-cerveau mais cible l'épilepsie animale, peu en lien direct avec la psychogastroentérologie.",
+"mots_cles_fr": [
+"axe intestin-cerveau",
+"liraglutide",
+"hippocampe",
+"inflammation"
+],
+"titre_court": "Liraglutide et axe intestin-cerveau chez le rat",
+"conclusion_simple": "Le liraglutide protège contre les crises et troubles cognitifs chez le rongeur, ouvrant des pistes sur l'axe intestin-cerveau.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-18"
 },
@@ -227,7 +291,38 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Cartographie bibliométrique du microbiote et de la maladie d'Alzheimer, sans données cliniques.",
+"type_etude": "revue systématique",
+"design": [
+"recherche systématique"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Publications en augmentation de 2010 à 2025",
+"Chine et États-Unis principaux contributeurs",
+"Frontières : axe intestin-cerveau, acides gras à chaîne courte, thérapies ciblant le microbiote"
+],
+"conclusion": "Cette analyse bibliométrique recense les tendances de recherche sur le microbiote et Alzheimer sans évaluer l'efficacité clinique.",
+"limites": [
+"Analyse bibliométrique, pas d'essais cliniques",
+"Pas de synthèse de résultats cliniques"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Microbiote et Alzheimer, hors champ digestif fonctionnel",
+"mots_cles_fr": [
+"microbiote",
+"maladie d'Alzheimer",
+"axe intestin-cerveau"
+],
+"titre_court": "Microbiote et Alzheimer, revue bibliométrique",
+"conclusion_simple": "Cette cartographie ne donne pas de preuves cliniques pour les troubles digestifs fonctionnels.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-18"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-18"
 },
@@ -268,7 +363,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "La version arabe du questionnaire IBD-Control montre de solides qualités psychométriques pour évaluer le contrôle des MICI.",
+"type_etude": "validation psychométrique",
+"design": [
+"transversale",
+"multicentrique"
+],
+"population": "204 patients saoudiens adultes atteints de MICI (Crohn et rectocolite hémorragique)",
+"intervention": "Traduction et validation transculturelle de l'IBD-Control Questionnaire",
+"resultats_cles": [
+"Consistance interne élevée (Alpha de Cronbach = 0,842 pour l'global).",
+"Bonne validité convergente et discriminante (p < 0,001 selon la rémission).",
+"Excellente fiabilité test-retest (ICC = 0,86)."
+],
+"conclusion": "La version arabe de l'IBD-Control est valide et fiable pour évaluer le contrôle de la maladie par les patients.",
+"limites": [
+"Étude monoculturelle (Arabie Saoudite)"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Outil d'évaluation patient-centré pertinent pour le suivi des MICI en gastroentérologie.",
+"mots_cles_fr": [
+"MICI",
+"validation",
+"questionnaire",
+"qualité de vie"
+],
+"titre_court": "Validation de l'IBD-Control en arabe",
+"conclusion_simple": "Le questionnaire IBD-Control en arabe est un outil valide pour mesurer le contrôle des MICI.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-18"
 },
@@ -302,7 +429,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Protocole d'étude de cohorte prospective évaluant la sarcopénie, la qualité de vie et le microbiote dans la pancréatite aiguë.",
+"type_etude": "protocole",
+"design": [
+"multicentrique",
+"prospective",
+"longitudinale"
+],
+"population": "105 patients adultes souffrant de pancréatite aiguë modérément sévère ou sévère (Royaume-Uni)",
+"intervention": "Suivi longitudinal (admission, sortie, 6 et 12 mois) incluant imagerie IA, tests fonctionnels, microbiote et questionnaires psychologiques",
+"resultats_cles": [
+"Évaluation combinée de la sarcopénie par IA (DAFS Express) et force de préhension.",
+"Mesure des impacts psychologiques (PHQ-9, GAD-7) et de la qualité de vie."
+],
+"conclusion": "Cette étude permettra de préciser les trajectoires de sarcopénie et leurs liens avec le microbiote et la qualité de vie après une pancréatite aiguë.",
+"limites": [
+"Protocole d'étude, pas de résultats cliniques disponibles"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Intéresse l'axe intestin-cerveau, la dénutrition, le microbiote et les comorbidités anxiodépressives en gastroentérologie.",
+"mots_cles_fr": [
+"pancréatite aiguë",
+"sarcopénie",
+"microbiote intestinal",
+"qualité de vie"
+],
+"titre_court": "Protocole SARCOPANC : sarcopénie et pancréatite",
+"conclusion_simple": "Ce protocole étudiera l'évolution de la sarcopénie, du microbiote et de la santé mentale post-pancréatite.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-18"
 },
@@ -407,7 +566,39 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "La mécanosensation pharyngée lors de la déglutition active un circuit neuronal inhibant rapidement les neurones de la soif dans le cerveau.",
+"type_etude": "expérimentale",
+"design": [
+"modèle animal",
+"modélisation informatique"
+],
+"population": "Modèles animaux (rongeurs)",
+"intervention": "Dissociation des processus de consommation d'eau et stimulation pharyngée",
+"resultats_cles": [
+"Rôle crucial des mécanorécepteurs PIEZO2 dans la satiété en amont de l'absorption systémique.",
+"Circuit reliant le noyau du tractus solitaire, le parabrachial et l'aire préoptique médiane.",
+"Inhibition sélective des neurones de la soif lors de déglutitions rapprochées."
+],
+"conclusion": "Identifie un circuit pharynx-cerveau transformant la déglutition en satiété rapide de la soif.",
+"limites": [
+"Étude translationnelle animale"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "élevée",
+"pertinence": 2,
+"pertinence_raison": "Apporte des données fondamentales sur l'intéroception et les signaux digestifs primaires.",
+"mots_cles_fr": [
+"Intéroception",
+"Soif",
+"Déglutition",
+"Circuit neuronal"
+],
+"titre_court": "Circuit neuronal de la satiété de la soif",
+"conclusion_simple": "L'acte de déglutir envoie des signaux mécaniques au cerveau qui éteignent la sensation de soif avant même l'hydratation corporelle.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-18"
 },
@@ -449,7 +640,41 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "La réduction des symptômes somatiques est coordonnée avec l'amélioration anxiodépressive lors d'une auto-aide en ligne basée sur la pleine conscience.",
+"type_etude": "essai randomisé",
+"design": [
+"secondaires analyses",
+"essais randomisés contrôlés",
+"longitudinale"
+],
+"population": "302 patients (67,55 % de femmes) présentant des troubles émotionnels",
+"intervention": "Auto-aide en ligne basée sur la pleine conscience avec soutien d'un facilitateur + traitement habituel versus traitement habituel seul",
+"resultats_cles": [
+"Effets Groupe × Time significatifs en faveur de la pleine conscience.",
+"Modèles de croissance latente montrant des changements coordonnés entre symptômes somatiques et anxiodépressifs.",
+"Associations prospectives bidirectionnelles."
+],
+"conclusion": "Le changement des symptômes somatiques est coordonné avec les issues émotionnelles lors d'une intervention de pleine conscience.",
+"limites": [
+"Analyses secondaires",
+"Effets indirects spécifiques parfois non significatifs selon les modèles"
+],
+"niveau_preuve": 4,
+"qualite_methodo": "non évaluable",
+"pertinence": 5,
+"pertinence_raison": "Cible directe la somatisation, l'anxiété, la dépression et la pleine conscience (proche de l'hypnose et TCC).",
+"mots_cles_fr": [
+"pleine conscience",
+"symptômes somatiques",
+"anxiété",
+"dépression"
+],
+"titre_court": "Symptômes somatiques et pleine conscience en ligne",
+"conclusion_simple": "Réduire les symptômes somatiques s'associe à une amélioration de l'anxiété et de la dépression via la pleine conscience.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-18"
 },
@@ -482,7 +707,38 @@
 "sii"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Rétrospective de 150 cas ; stress résolu associé à 90,3 % de critère (OR 30,8).",
+"type_etude": "essai non randomisé",
+"design": [
+"retrospective"
+],
+"population": "150 cas de dysfonction intestinale fonctionnelle",
+"intervention": "Groupe B : approche psychologique (fixation d'objectifs, exploration de solutions) ; autres groupes : endoscopie, test H. pylori, traitement d'éradication",
+"resultats_cles": [
+"Groupe A (14 cas) : taux d'endoscopie plus élevé ; approches physiques standardes bénéfiques.",
+"Groupe C (31 cas) : taux d'antidépresseurs plus élevé ; 5 cas d'HP associé à gastrite.",
+"Groupe B (105 cas) : OR 30,8 pour stress résolu ; 90,3 % atteignent le critère ; 7 cas d'HP associé à gastrite ; solutions tierces ou plus plus réussies."
+],
+"conclusion": "Endoscopie et test H. pylori recommandés pour tous ; groupe C : attention à la dépression ; groupe B : soutien par coaching et approches centrées sur les solutions.",
+"limites": [
+"Étude rétrospective non randomisée",
+"Groupes descriptifs, sans comparateur commun"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Stress, dysfonction intestinale fonctionnelle, stratégies de gestion ; pertinent pour la pratique.",
+"mots_cles_fr": [
+"dysfonction intestinale fonctionnelle",
+"stress",
+"approches centrées sur les solutions"
+],
+"titre_court": "Stress et dysfonction intestinale fonctionnelle",
+"conclusion_simple": "En pratique, le stress résolu est le principal levier d'amélioration du critère de guérison, mais les tests d'endoscopie et de H. pylori restent recommandés pour tous.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-18"
+},
 "revue_oa": ""
 },
 {
@@ -517,7 +773,33 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Étude transversale de 1 783 adolescents ; négligence émotionnelle prédit problèmes interpersonnels via schéma d'autre-direction et alexithymie.",
+"type_etude": "transversale",
+"design": [],
+"population": "1 783 adolescents",
+"intervention": null,
+"resultats_cles": [
+"Corrélation positive significative entre négligence émotionnelle, problèmes interpersonnels, schéma d'autre-direction et alexithymie.",
+"Effet direct significatif de la négligence sur les problèmes interpersonnels.",
+"Chemin médian séquentiel : négligence -> schéma d'autre-direction -> alexithymie -> problèmes interpersonnels, significatif."
+],
+"conclusion": "La négligence émotionnelle de l'enfance est un facteur de risque important pour les problèmes interpersonnels des adolescents, via le schéma d'autre-direction et l'alexithymie.",
+"limites": [],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Négligence émotionnelle, alexithymie, problèmes interpersonnels chez adolescents ; pertinent pour la pratique.",
+"mots_cles_fr": [
+"négligence émotionnelle",
+"alexithymie",
+"médiation séquentielle"
+],
+"titre_court": "Négligence émotionnelle et alexithymie",
+"conclusion_simple": "La négligence émotionnelle de l'enfance est liée à des problèmes interpersonnels chez les adolescents par le biais de l'alexithymie.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-18"
+},
 "revue_oa": ""
 },
 {
@@ -549,7 +831,38 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Étude transversale de 124 étudiants ; la privation (non la menace) est liée à plus d'alexithymie et à moins de conscience émotionnelle.",
+"type_etude": "transversale",
+"design": [
+"tâches de performance"
+],
+"population": "124 étudiants",
+"intervention": null,
+"resultats_cles": [
+"La privation, mais pas la menace, associée à plus d'alexithymie (b=0,31, p=0,002).",
+"La privation associée à moins de conscience émotionnelle (b=-1,78, p=0,016) ; la menace associée à plus de conscience émotionnelle (b=1,82, p=0,036).",
+"Aucune association avec la granularité émotionnelle ; menace et alexithymie prédisent des symptômes internalisants plus élevés."
+],
+"conclusion": "La privation et la menace ont des impacts distincts sur l'expertise émotionnelle, et les mesures auto-évaluées et basées sur des tâches diffèrent.",
+"limites": [
+"Échantillon de 124 étudiants",
+"Mesures auto-évaluées et basées sur des tâches"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Adversité de l'enfance, alexithymie, conscience émotionnelle ; pertinent pour la pratique.",
+"mots_cles_fr": [
+"adversité de l'enfance",
+"alexithymie",
+"conscience émotionnelle"
+],
+"titre_court": "Adversité de l'enfance et expertise émotionnelle",
+"conclusion_simple": "La privation d'enfance est liée à plus d'alexithymie et à moins de conscience émotionnelle, tandis que la menace a des effets opposés.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-18"
+},
 "revue_oa": ""
 },
 {
@@ -582,7 +895,35 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Étude de 309 462 participants ; biais de perception de santé révèle risques cachés et améliore la prédiction.",
+"type_etude": "cohorte",
+"design": [
+"génome"
+],
+"population": "309 462 participants UK Biobank",
+"intervention": null,
+"resultats_cles": [
+"HPG associé à risques de mortalité all-cause et de 32/44 maladies, surtout COPD et diabète de type 2.",
+"Combiner HPG avec SRH améliore la prédiction 15 ans de maladie et mortalité.",
+"HPG persiste avec douleur et privation socio-économique ; 50 loci génétiques identifiés."
+],
+"conclusion": "Le biais de perception de santé révèle une hétérogénéité biologique et de risque sous-jacente, et améliore la prédiction de la maladie et de la mortalité.",
+"limites": [],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Perception de santé et risques biologiques ; utile pour l'évaluation clinique.",
+"mots_cles_fr": [
+"perception de santé",
+"biais HPG",
+"risques biologiques"
+],
+"titre_court": "Biais de perception de santé et risques",
+"conclusion_simple": "Le biais de perception de santé peut masquer des risques biologiques et améliorer la prédiction de la maladie et de la mortalité.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-18"
+},
 "revue_oa": ""
 },
 {
@@ -614,7 +955,40 @@
 "sii"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Prévalence du FM, IBS et ME/CFS varie selon l'âge et le sexe, surtout chez les femmes.",
+"type_etude": "transversale",
+"design": [
+"cross-sectional",
+"nonlinear",
+"population-based"
+],
+"population": "89,629 participants, 18-85 ans, population hollandaise",
+"intervention": null,
+"resultats_cles": [
+"FM prévalence 5.8%, IBS 5.4%, ME/CFS 2.8%",
+"Prévalence varie avec l'âge, femmes plus touchées (RR 2.2‑2.4)",
+"Modèles non linéaires révèlent patrons d'âge spécifiques"
+],
+"conclusion": "ME/CFS, FM and IBS sont fréquents aux Pays-Bas, surtout chez les femmes, avec des variations d'âge et de sexe.",
+"limites": [
+"données transversales",
+"IC large après 70 ans"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "élevée",
+"pertinence": 4,
+"pertinence_raison": "Donne des estimations de prévalence utiles pour la pratique clinique",
+"mots_cles_fr": [
+"prévalence",
+"ME/CFS",
+"fibromyalgie"
+],
+"titre_court": "Prévalence du ME/CFS, FM et IBS aux Pays-Bas",
+"conclusion_simple": "Ces troubles sont fréquents en néerlandais, surtout chez les femmes, avec des variations selon l'âge.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-18"
+},
 "revue_oa": "S200437886"
 },
 {
@@ -644,7 +1018,37 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Jeu de données transversale sur anxiété de santé chez adultes avec ou sans MICI.",
+"type_etude": "transversale",
+"design": [
+"transversale"
+],
+"population": "n=152 adultes à Porto Rico, dont 54 avec MICI et 98 sans",
+"intervention": null,
+"resultats_cles": [
+"Anxiété de santé comparée entre adultes avec et sans MICI",
+"Échantillon n=152 (54 MICI, 98 sans MICI)"
+],
+"conclusion": "Ce jeu de données permet d'analyser l'anxiété de santé chez les adultes avec ou sans maladie inflammatoire de l'intestin.",
+"limites": [
+"Accès aux fichiers participants restreint",
+"Aucun résultat statistique fourni"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Anxiété de santé et MICI, lien avec hypervigilance digestive",
+"mots_cles_fr": [
+"anxiété de santé",
+"maladie inflammatoire de l'intestin",
+"Porto Rico"
+],
+"titre_court": "Anxiété de santé chez adultes avec ou sans MICI",
+"conclusion_simple": "Ce jeu de données peut explorer l'anxiété de santé en MICI, mais ne donne aucun résultat clinique directement utilisable.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-18"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -673,7 +1077,40 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Voies interoceptives ascendantes (vague, tronc cérébral, cervelet) encodent les signaux de l'alimentation.",
+"type_etude": "expérimentale",
+"design": [
+"imagerie calcique",
+"électrophysiologie",
+"tractographie"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Asymétrie vagale : ganglion nodose gauche TRPV1+, droit CCK1R+",
+"Neurones NTS-VTA inhibés par CCK",
+"Récepteurs GLP-1 du cervelet modulent les cellules de Purkinje"
+],
+"conclusion": "Les voies interoceptives ascendantes encodent les signaux périphériques de l'alimentation et influencent le comportement alimentaire.",
+"limites": [
+"Recherche fondamentale non clinique",
+"Population non précisée, probablement animale"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Voies interoceptives et alimentation, recherche fondamentale éloignée",
+"mots_cles_fr": [
+"interoception",
+"nerf vague",
+"alimentation"
+],
+"titre_court": "Cerveau et interoception : vague, tronc, cervelet",
+"conclusion_simple": "Ces travaux fondamentaux sur l'interoception ne permettent pas encore de guider la pratique clinique en psychogastroentérologie.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-18"
+},
 "revue_oa": "S7407053376"
 },
 {
@@ -702,7 +1139,40 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Ce protocole de revue exploratoire vise à cartographier l'efficacité, la sécurité éthique et l'équité des IA en santé mentale des jeunes.",
+"type_etude": "protocole",
+"design": [
+"revue systématique",
+"JBI",
+"PRISMA-ScR"
+],
+"population": "Jeunes de moins de 25 ans (clinique, éducatif, numérique)",
+"intervention": "Interventions de santé mentale basées sur l'intelligence artificielle et agents conversationnels génératifs",
+"resultats_cles": [
+"Méthodologie rigoureuse alignée sur les directives PRISMA-ScR et JBI.",
+"Recherche systématique prévue dans 5 bases de données majeures.",
+"Synthèse narrative et visuelle attendue des résultats cliniques et éthiques."
+],
+"conclusion": "Cette revue établira une cartographie globale pour guider l'implémentation clinique et réglementaire des IA en santé mentale des jeunes.",
+"limites": [
+"Protocole d'étude sans résultats cliniques à ce stade"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Intérêt méthodologique pour l'e-santé, mais population cible jeune et champ large (IA générale).",
+"mots_cles_fr": [
+"intelligence artificielle",
+"santé mentale",
+"jeunes",
+"revue exploratoire"
+],
+"titre_court": "Protocole : IA et santé mentale des jeunes",
+"conclusion_simple": "Ce protocole pose les bases d'une future cartographie sur l'utilisation des agents conversationnels IA en santé mentale.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S7407050956"
 },
 {
@@ -1085,7 +1555,41 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "La transthyrétine hippocampique joue un rôle clé dans la résilience et l'adaptation de la barrière hémato-encéphalique face à l'inflammation intestinale.",
+"type_etude": "expérimentale",
+"design": [
+"animal",
+"in vitro",
+"transcriptomique"
+],
+"population": "Souris et cultures cellulaires (modèles murins d'inflammation intestinale et vieillissement)",
+"intervention": "Inflammation intestinale aiguë, vésicules extracellulaires bactériennes, transplantation de microbiote fécal (FMT) et manipulation de la TTR",
+"resultats_cles": [
+"L'inflammation intestinale induit une perméabilité transitoire de la BHE hippocampique suivie d'une récupération liée à la transthyrétine (TTR).",
+"La surexpression de la TTR atténue les fuites de la BHE, tandis que son invalidation augmente la vulnérabilité.",
+"Implication de la TTR dans la régulation microgliale et endothéliale."
+],
+"conclusion": "La transthyrétine est un composant fonctionnel de la réponse neurovasculaire adaptative au stress inflammatoire intestinal.",
+"limites": [
+"Modèle animal principalement",
+"Mécanismes cellulaires exacts à préciser chez l'humain"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Fort lien mécanistique entre inflammation intestinale, microbiote et perméabilité de la barrière hémato-encéphalique.",
+"mots_cles_fr": [
+"axe intestin-cerveau",
+"barrière hémato-encéphalique",
+"transthyrétine",
+"inflammation"
+],
+"titre_court": "Inflammation intestinale et barrière cérébrale",
+"conclusion_simple": "L'intestin enflammé influence la barrière cérébrale, la protéine TTR jouant un rôle protecteur clé dans cette communication neuro-intestinale.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-18"
 },
@@ -1225,7 +1729,40 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Un modèle hybride de deep learning optimisé par algorithme métaheuristique permet de détecter le TOC via l'EEG avec une haute précision.",
+"type_etude": "expérimentale",
+"design": [
+"validation croisée par sujet",
+"analyse d'ablation"
+],
+"population": "Jeu de données EEG public de patients souffrant de TOC",
+"intervention": "Cadre CNN-BiLSTM-Attention optimisé par algorithme Grasshopper (GOA) sur signaux EEG",
+"resultats_cles": [
+"Précision moyenne de 98.70% pour la détection du TOC.",
+"Validation croisée par sujet éliminant la fuite de données.",
+"Superiorité confirmée par rapport aux modèles de base conventionnels."
+],
+"conclusion": "L'approche proposée offre un outil informatique robuste et reproductible pour le diagnostic objectif et précoce du TOC.",
+"limites": [
+"Basé sur un jeu de données unique",
+"Nécessite une validation clinique externe"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Concerne le TOC (intérêt clinique), mais approche purement bio-informatique et EEG.",
+"mots_cles_fr": [
+"TOC",
+"EEG",
+"deep learning",
+"diagnostic"
+],
+"titre_court": "Détection du TOC par EEG et Deep Learning",
+"conclusion_simple": "Un nouveau modèle d'apprentissage profond sur EEG montre une excellente performance pour classifier le TOC, ouvrant la voie à des biomarqueurs objectifs.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": ""
 },
 {
@@ -1262,7 +1799,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "L'agitation auto-injurieuse sévère dans le TOC peut engendrer une rhabdomyolyse et une insuffisance rénale aiguë réversible.",
+"type_etude": "étude de cas",
+"design": [
+"rapport de cas clinique"
+],
+"population": "Un homme de 26 ans hospitalisé en psychiatrie avec un TOC sévère",
+"intervention": "Ziprasidone intramusculaire (20 mg) en traitement de pontage de courte durée et soins néphrologiques",
+"resultats_cles": [
+"Insuffisance rénale aiguë stade 3 KDIGO secondaire à des lésions musculaires par coups de tête répétés.",
+"Résolution de l'agitation sous ziprasidone permettant les soins de support.",
+"Récupération complète de la fonction rénale à J37."
+],
+"conclusion": "Une agitation auto-injurieuse sévère peut compliquer le TOC et causer une atteinte rénale aiguë ; une prise en charge multidisciplinaire est vitale.",
+"limites": [
+"Étude de cas unique (n=1)",
+"Généralisabilité limitée"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Illustration clinique rare d'un TOC sévère avec complications somatiques graves et prise en charge multidisciplinaire.",
+"mots_cles_fr": [
+"TOC",
+"insuffisance rénale aiguë",
+"agitation",
+"ziprasidone"
+],
+"titre_court": "TOC sévère, auto-agression et insuffisance rénale",
+"conclusion_simple": "Ce cas souligne le risque somatique grave (insuffisance rénale) lié aux comportements auto-agressifs dans le TOC, exigeant une vigilance multidisciplinaire.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S4306525896"
 },
 {
@@ -1458,7 +2027,28 @@
 "sii"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Analyse juridique du contentieux administratif et judiciaire de l'IBS/CBS au Brésil, sans lien avec la pratique clinique.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [],
+"conclusion": "La nouvelle systématique de l'IBS/CBS, bien que présentée comme simplification, soulève des questions juridiques et institutionnelles.",
+"limites": [],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Aucun lien avec la pratique clinique.",
+"mots_cles_fr": [
+"contentieux administratif",
+"droit fiscal"
+],
+"titre_court": "Contentieux administratif et judiciaire de l'IBS",
+"conclusion_simple": "Aucune implication pour la pratique clinique.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-18"
+},
 "revue_oa": "S5407056546"
 },
 {
@@ -1489,7 +2079,34 @@
 "sii"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Revue narrative explorant le Vataja Grahani ayurvédique et ses recoupements symptomatiques avec le syndrome de l'intestin irritable.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "Littérature ayurvédique et concepts contemporains du SII, sans intervention directe.",
+"resultats_cles": [
+"Recoupement des symptômes de ballonnement et troubles du transit avec le SII.",
+"Importance de l'Agni et du Vata Dosha dans la digestion."
+],
+"conclusion": "L'intégration de l'ayurvéda et de la médecine moderne peut soutenir la prise en charge individualisée.",
+"limites": [
+"Pas de revue systématique ni d'évaluation du risque de biais."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Éclairage culturel et alternatif sur les troubles fonctionnels intestinaux.",
+"mots_cles_fr": [
+"Ayurvéda",
+"Syndrome de l'intestin irritable",
+"Troubles fonctionnels intestinaux"
+],
+"titre_court": "Vataja Grahani et syndrome de l'intestin irritable",
+"conclusion_simple": "L'approche ayurvédique offre un cadre traditionnel des troubles digestifs sans équivalence diagnostique validée avec le SII.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -1611,7 +2228,40 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Le yogurt probiotique B. lactis C-2 améliore le sommeil et la santé émotionnelle chez les adultes en bonne santé.",
+"type_etude": "essai randomisé",
+"design": [
+"randomisé",
+"blank-control"
+],
+"population": "100 adultes en bonne santé avec troubles du sommeil ou intestinaux légers",
+"intervention": "yogurt probiotique quotidien vs aucun",
+"resultats_cles": [
+"qualité du sommeil améliorée",
+"sommeil profond accru, sieste diurne réduite",
+"augmentation B. lactis, SCFA et neurotransmetteurs, baisse cortisol"
+],
+"conclusion": "Consommation quotidienne de yogurt probiotique B. lactis C-2 améliore le sommeil et la santé émotionnelle chez les adultes en bonne santé via l'axe intestin‑cerveau.",
+"limites": [
+"échantillon limité à 100 adultes en bonne santé",
+"étude de courte durée (28 jours)"
+],
+"niveau_preuve": 4,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Étude sur probiotiques et sommeil, pertinence pour axe intestin‑cerveau",
+"mots_cles_fr": [
+"probiotiques",
+"sommeil",
+"axe intestin‑cerveau",
+"microbiote"
+],
+"titre_court": "Yogurt probiotique B. lactis C-2 chez adultes",
+"conclusion_simple": "Le yogurt probiotique B. lactis C-2 peut être proposé comme approche alimentaire pour améliorer le sommeil chez des adultes en bonne santé.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-18"
+},
 "revue_oa": "S4377196282"
 },
 {
@@ -1644,7 +2294,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Moins de notifications de suicidité stricte avec le vedolizumab comparé aux anti-TNF (notamment adalimumab) dans la MII.",
+"type_etude": "autre",
+"design": [
+"rétrospective",
+"pharmacovigilance",
+"contrôlée"
+],
+"population": "820 rapports de pharmacovigilance (FAERS) issus de 351 011 éligibles",
+"intervention": "vedolizumab versus inhibiteurs du TNF",
+"resultats_cles": [
+"aROR ajusté de 0,606 (IC 95% 0,476-0,772) pour le vedolizumab vs anti-TNF.",
+"Probabilités de notification modélisées de 1,600 vs 2,636 pour 1,000 rapports.",
+"Différences significatives entre anti-TNF (p = 1,55 x 10^-5)."
+],
+"conclusion": "La suicidité stricte a été notifiée moins souvent avec le vedolizumab qu'avec les anti-TNF, mais l'analyse ne prouve pas de lien de causalité.",
+"limites": [
+"Étude rétrospective de pharmacovigilance",
+"Pas de mesure d'incidence ou de risque clinique direct"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "correcte",
+"pertinence": 2,
+"pertinence_raison": "Comorbidités psychiatriques et MII, mais pharmacovigilance pure.",
+"mots_cles_fr": [
+"MII",
+"dépression",
+"suicidité",
+"biologiques"
+],
+"titre_court": "Suicidité et biothérapies dans les MII",
+"conclusion_simple": "Moins de notifications de suicidité avec le vedolizumab qu'avec les anti-TNF, sans preuve de causalité directe.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S132108250"
 },
 {
@@ -1673,7 +2357,40 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Synthèse des stratégies face à l'échec des biothérapies dans la maladie de Crohn, incluant optimisation, changement de classe et place de la chirurgie.",
+"type_etude": "revue narrative",
+"design": [
+"revue littérature",
+"guidelines"
+],
+"population": "Adultes avec maladie de Crohn",
+"intervention": "Optimisation, switch thérapeutique, chirurgie iléo-cæcale",
+"resultats_cles": [
+"Confirmation échec nécessaire (biomarqueurs/endoscopie)",
+"Switch de classe > switch intra-classe",
+"Chirurgie iléo-cæcale option valide si maladie limitée"
+],
+"conclusion": "L'échec thérapeutique nécessite une confirmation et une stratégie graduée, la chirurgie étant une option à discuter précocement.",
+"limites": [
+"Niveau de preuve faible à modéré",
+"Pas d'essai comparant chirurgie vs switch"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Crohn est une pathologie fréquente en psychogastroentérologie.",
+"mots_cles_fr": [
+"Crohn",
+"biothérapie",
+"chirurgie",
+"échec thérapeutique"
+],
+"titre_court": "Échec des biothérapies dans la maladie de Crohn",
+"conclusion_simple": "En cas d'échec des biothérapies, la chirurgie iléo-cæcale est une option thérapeutique à considérer au même titre que le changement de molécule.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -1713,7 +2430,40 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Une poche souple prête à l'emploi améliore la QV, réduit le temps d'alimentation et la tolérance digestive en nutrition entérale.",
+"type_etude": "essai non randomisé",
+"design": [
+"multicentrique",
+"ouvert",
+"avant-après"
+],
+"population": "25 adultes sous nutrition entérale par sonde (âge moyen 60 ans)",
+"intervention": "poche souple de nutrition entérale bolus (Nutrison Bolus Energy HP) pendant 28 jours",
+"resultats_cles": [
+"Amélioration de la QV de 13% (p < 0,001, d = 0,898).",
+"Réduction du temps d'alimentation de 14 minutes (p = 0,02).",
+"Augmentation des symptômes digestifs absents de 72% à 82% (p = 0,03)."
+],
+"conclusion": "Amélioration de la QV, du temps d'alimentation, de l'acceptabilité et de la tolérance digestive avec la nouvelle poche.",
+"limites": [
+"Étude ouverte sans groupe contrôle",
+"Faible effectif (n = 25)"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "faible",
+"pertinence": 2,
+"pertinence_raison": "Utile pour la prise en charge globale des patients avec troubles digestifs sévères/nutritifs.",
+"mots_cles_fr": [
+"nutrition entérale",
+"qualité de vie",
+"tolérance digestive"
+],
+"titre_court": "Poche souple de nutrition entérale et qualité de vie",
+"conclusion_simple": "Ce dispositif améliore la qualité de vie et la tolérance digestive, mais des études contrôlées manquent.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S2596909297"
 },
 {
@@ -1742,7 +2492,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Présentation de la déafférentation sacrée et stimulation radiculaire pour les troubles sphinctériens post-lésion médullaire.",
+"type_etude": "autre",
+"design": [
+"revue",
+"étude de cas"
+],
+"population": "Patients avec lésion médullaire",
+"intervention": "Stimulation radiculaire sacrée (technique Brindley)",
+"resultats_cles": [
+"Restauration possible vidange vésicale/anale",
+"Amélioration qualité de vie",
+"Réduction coûts gestion neurogène"
+],
+"conclusion": "La technique de Brindley permet de restaurer certaines fonctions sphinctériennes et sexuelles chez les blessés médullaires.",
+"limites": [
+"Données limitées",
+"Bénéfices économiques non quantifiés"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ de la psychogastroentérologie fonctionnelle.",
+"mots_cles_fr": [
+"Neurostimulation",
+"lésion médullaire",
+"troubles sphinctériens"
+],
+"titre_court": "Neurostimulation sacrée et lésion médullaire",
+"conclusion_simple": "Technique chirurgicale spécifique pour restaurer les fonctions sphinctériennes après une lésion médullaire.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S4306401291"
 },
 {
@@ -1774,7 +2556,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Revue narrative explorant l'axe climat-foie et la stéatose hépatique métabolique au Moyen-Orient et en Afrique du Nord.",
+"type_etude": "revue narrative",
+"design": [
+"revue de littérature"
+],
+"population": "Patients atteints de stéatose hépatique métabolique (MASLD) dans la région MENA, ou null",
+"intervention": "Analyse des facteurs environnementaux (chaleur, pollution, dysbiose, régime) et stratégies de 'hépatique verte'",
+"resultats_cles": [
+"Données essentiellement observationnelles et externes à la région.",
+"Conclusion causale prématurée nécessitant des cohortes prospectives.",
+"Proposition de stratégies de télé-hépatologie et évaluation non invasive."
+],
+"conclusion": "De nouvelles recherches prospectives sont nécessaires pour confirmer l'impact du climat sur la stéatose hépatique.",
+"limites": [
+"Études majoritairement observationnelles",
+"Données hors région MENA"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ direct de la psychogastroentérologie clinique.",
+"mots_cles_fr": [
+"climat",
+"foie",
+"MASLD",
+"MENA"
+],
+"titre_court": "Climat et stéatose hépatique dans la région MENA",
+"conclusion_simple": "Étude exploratoire non directement utile pour la pratique clinique en psychogastroentérologie.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S156266972"
 },
 {
@@ -1806,7 +2620,37 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Étude sur le cancer de la vessie comparant chimio-radiothérapie et chirurgie ; sans intérêt pour la pratique en psychogastroentérologie.",
+"type_etude": "essai non randomisé",
+"design": [
+"prospectif"
+],
+"population": "50 patients (cancer de la vessie)",
+"intervention": "Chimio-radiothérapie vs Chirurgie",
+"resultats_cles": [
+"Meilleure fonction urinaire avec chimio-radiothérapie (p<0.001)",
+"Fonction intestinale similaire entre groupes (p=0.5)"
+],
+"conclusion": "La chimio-radiothérapie permet une meilleure préservation vésicale sans différence de survie globale.",
+"limites": [
+"Petit échantillon",
+"Non randomisé"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "faible",
+"pertinence": 1,
+"pertinence_raison": "Hors champ clinique (oncologie urologique).",
+"mots_cles_fr": [
+"Cancer vessie",
+"Chimio-radiothérapie",
+"Fonction urinaire"
+],
+"titre_court": "Chimio-radiothérapie vs chirurgie cancer vessie",
+"conclusion_simple": "Étude oncologique sans application directe pour la prise en charge des troubles digestifs fonctionnels.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S4210178864"
 },
 {
@@ -1840,7 +2684,34 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Revue narrative sur le lichen scléreux soulignant l'intérêt d'une approche multidisciplinaire incluant la kinésithérapie pelvienne pour les douleurs secondaires.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "Patients atteints de lichen scléreux",
+"intervention": null,
+"resultats_cles": [
+"LS cause douleurs, dysfonctions sexuelles et troubles intestinaux",
+"Kiné pelvienne utile en complément pour les douleurs"
+],
+"conclusion": "Approche multidisciplinaire nécessaire pour gérer les impacts fonctionnels et psychosociaux du lichen scléreux.",
+"limites": [
+"Preuves limitées pour la kinésithérapie spécifique au LS"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Intérêt marginal pour les douleurs pelviennes chroniques, mais hors cœur de métier.",
+"mots_cles_fr": [
+"Lichen scléreux",
+"Douleur pelvienne",
+"Multidisciplinaire"
+],
+"titre_court": "Lichen scléreux : prise en charge multidisciplinaire",
+"conclusion_simple": "Le lichen scléreux nécessite une approche globale incluant la gestion des douleurs pelviennes, bien que les preuves restent limitées.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S7407153565"
 },
 {
@@ -2472,7 +3343,40 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Proposition théorique distinguant préparation motrice et prédiction émotionnelle identitaire dans l'expérience vécue.",
+"type_etude": "autre",
+"design": [
+"cadre théorique",
+"discussion neuroscientifique"
+],
+"population": null,
+"intervention": "Cadre perceptuel-éducatif IAMPR (Identity Awareness, Memory Perception, Redirect)",
+"resultats_cles": [
+"Distinction entre action motrice orientée et prédiction émotionnelle liée à l'identité.",
+"L'identité est un construit de survie basé sur la mémoire émotionnelle.",
+"La différenciation perceptive peut restaurer l'agence et réduire la réactivité."
+],
+"conclusion": "Le cadre IAMPR offre des prédictions testables sur la restauration de l'agence et la réduction de la réactivité émotionnelle.",
+"limites": [
+"Absence de données empiriques directes",
+"Modèle théorique nécessitant des validations"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Intéressant pour l'intéroception et la réactivité émotionnelle en TCC.",
+"mots_cles_fr": [
+"agence",
+"émotion",
+"neurosciences",
+"identité"
+],
+"titre_court": "Deux systèmes de décision et conscience pratique",
+"conclusion_simple": "Modèle théorique stimulant sur l'intéroception et l'identité, mais sans application clinique immédiate mesurée.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -2572,7 +3476,37 @@
 "hypnose"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Étude sociolinguistique analysant la construction du personnage de Samatoki dans Hypnosis Mic.",
+"type_etude": "transversale",
+"design": [
+"analyse qualitative",
+"approche sosiolinguistique"
+],
+"population": null,
+"intervention": "Analyse de 11 occurrences textuelles dans une chanson rap",
+"resultats_cles": [
+"Utilisation de prononciations et particules de type masculin-informel (danseigo).",
+"Construction de la persona par le contexte narratif et les formes linguales."
+],
+"conclusion": "La construction de l'identité fictive dépend de la forme linguale et du contexte narratif.",
+"limites": [
+"Échantillon textuel très restreint"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Aucun rapport avec la clinique ou la gastroentérologie.",
+"mots_cles_fr": [
+"linguistique",
+"persona",
+"Japon"
+],
+"titre_court": "Linguistique et persona dans Hypnosis Mic",
+"conclusion_simple": "Hors sujet pour la pratique clinique.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S4387281044"
 },
 {
@@ -2612,7 +3546,40 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Essai comparatif montrant une réduction de l'anxiété et de la dépression chez les aidants de patients cancéreux via TCC.",
+"type_etude": "essai non randomisé",
+"design": [
+"comparaison avec randomisation",
+"suivi pré-post",
+"modèles mixtes"
+],
+"population": "78 aidants de patients atteints de cancer (69 suivis)",
+"intervention": "10 à 12 séances de TCC en présentiel versus télémedecine",
+"resultats_cles": [
+"Baisse globale significative du PHQ-9 (-4,5 points, p < 0,001) et du GAD-7 (-4,4 points, p < 0,001).",
+"Réductions légèrement supérieures en présentiel, sans différence statistiquement significative ajustée au baseline."
+],
+"conclusion": "La TCC réduit la détresse psychologique des aidants, en présentiel comme en télé-médecine.",
+"limites": [
+"Effectif modeste",
+"Attrition de 9 participants"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "correcte",
+"pertinence": 4,
+"pertinence_raison": "Utile pour la prise en charge de l'anxiété et la TCC par téléconsultation.",
+"mots_cles_fr": [
+"TCC",
+"aidants",
+"anxiété",
+"dépression"
+],
+"titre_court": "TCC pour les aidants de patients oncologiques",
+"conclusion_simple": "La TCC en présentiel ou en visioconférence réduit efficacement l'anxiété et la dépression des aidants.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S9692511"
 },
 {
@@ -2643,7 +3610,39 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Étude rétrospective montrant l'effet d'une méditation de pleine conscience associée à une éducation sur l'anxiété et la dépression en radiothérapie.",
+"type_etude": "cohorte",
+"design": [
+"rétrospective",
+"non randomisée"
+],
+"population": "120 patients atteints d'un cancer de l'œsophage sous radiothérapie",
+"intervention": "Méditation de pleine conscience et éducation basée sur le coping vs soins de routine",
+"resultats_cles": [
+"Amélioration de l'anxiété et de la dépression dans le groupe observation.",
+"Modification favorable des stratégies de coping et de la qualité de vie."
+],
+"conclusion": "La combinaison de la pleine conscience et de l'éducation réduit l'anxiété et la dépression chez ces patients.",
+"limites": [
+"Design non randomisé rétrospectif",
+"Biais potentiels malgré la pondération par score de propension"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Intérêt de la pleine conscience sur la régulation émotionnelle face à la maladie.",
+"mots_cles_fr": [
+"Pleine conscience",
+"Cancer de l'œsophage",
+"Anxiété",
+"Dépression"
+],
+"titre_court": "Pleine conscience et éducation en oncologie",
+"conclusion_simple": "Associer pleine conscience et éducation pourrait atténuer l'anxiété et la dépression en radiothérapie.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S2764369821"
 },
 {
@@ -2672,7 +3671,39 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "La psychothérapie assistée par psilocybine montre des réductions rapides des symptômes dépressifs, avec des bénéfices durables mais des limites méthodologiques.",
+"type_etude": "revue narrative",
+"design": [
+"synthèse de la littérature (20"
+],
+"population": "Patients souffrant de trouble dépressif majeur, de dépression résistante ou de cancer avancé",
+"intervention": "Psychothérapie assistée par psilocybine (1 à 2 sessions à dose modérée à élevée)",
+"resultats_cles": [
+"Réductions rapides et cliniquement significatives des symptômes anxio-dépressifs.",
+"Mécanismes impliquant l'agonisme 5-HT2A, la plasticité synaptique et la modulation du réseau du mode par défaut.",
+"Bonne sécurité sous conditions contrôlées, malgré des risques de bad trips et d'idéation suicidaire dans les formes résistantes."
+],
+"conclusion": "La psilocybine offre des perspectives prometteuses dans la dépression, nécessitant de poursuivre les recherches malgré des limites méthodologiques actuelles.",
+"limites": [
+"Biais de publication",
+"Petits effectifs dans les études incluses"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Nouvelles approches psychothérapeutiques des états dépressifs sévères.",
+"mots_cles_fr": [
+"psilocybine",
+"dépression",
+"psychothérapie",
+"neuroplasticité"
+],
+"titre_court": "Psilocybine et dépression : revue narrative",
+"conclusion_simple": "La psychothérapie assistée par psilocybine induit des baisses rapides des symptômes dépressifs, mais les données restent préliminaires.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S4210191596"
 },
 {
@@ -2712,7 +3743,37 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Étude de cas montrant une réduction des envies d'opioïdes via DBS (VC/VS) chez une patiente TOC, indépendamment de l'amélioration des symptômes TOC.",
+"type_etude": "étude de cas",
+"design": [
+"suivi longitudinal"
+],
+"population": "1 femme (32 ans), TOC réfractaire + addiction opioïdes",
+"intervention": "DBS (VC/VS)",
+"resultats_cles": [
+"Corrélation temporelle entre stimulation DBS et réduction craving opioïdes",
+"Effet indépendant de la réponse TOC"
+],
+"conclusion": "La DBS du VC/VS pourrait moduler les circuits de l'addiction via des mécanismes distincts de ceux du TOC.",
+"limites": [
+"Étude de cas unique (n=1)"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Intérêt pour les mécanismes neurobiologiques des TOC et comorbidités addictives.",
+"mots_cles_fr": [
+"TOC",
+"DBS",
+"addiction",
+"craving"
+],
+"titre_court": "DBS, TOC et réduction du craving opioïde",
+"conclusion_simple": "La stimulation cérébrale profonde pour les TOC pourrait réduire les envies addictives via des circuits neuronaux distincts.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -2753,7 +3814,38 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Identification de biomarqueurs de réseau via sEEG prédisant la réponse à la DBS chez des patients TOC sévères.",
+"type_etude": "expérimentale",
+"design": [
+"sEEG",
+"stimulation aiguë"
+],
+"population": "3 patients avec TOC sévère",
+"intervention": "DBS, sEEG, stimulation électrique pulsée",
+"resultats_cles": [
+"Activité spectrale corrélée à l'état clinique",
+"Connectivité basale prédictive de la réponse à la DBS"
+],
+"conclusion": "La variabilité des résultats DBS dans le TOC reflète des différences d'intégrité des réseaux spécifiques au patient.",
+"limites": [
+"Très faible effectif (n=3)"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Compréhension des mécanismes neurobiologiques des TOC.",
+"mots_cles_fr": [
+"TOC",
+"DBS",
+"biomarqueurs",
+"sEEG"
+],
+"titre_court": "Biomarqueurs de réseau et réponse DBS au TOC",
+"conclusion_simple": "La réponse à la stimulation cérébrale profonde dans le TOC dépend de l'intégrité de réseaux neuronaux spécifiques au patient.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -2794,7 +3886,38 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Analyse de connectivité chez un patient non-répondeur à la capsulotomie, suggérant le rôle de la connectivité dACC dans l'échec.",
+"type_etude": "étude de cas",
+"design": [
+"imagerie tractographie",
+"sEEG"
+],
+"population": "1 homme (34 ans), non-répondeur capsulotomie",
+"intervention": "Analyse connectivité (IRM, sEEG)",
+"resultats_cles": [
+"Disruption OFC confirmée",
+"Persistance connectivité dACC associée à l'échec clinique"
+],
+"conclusion": "La persistance de la connectivité dACC après capsulotomie pourrait expliquer l'absence de réponse clinique.",
+"limites": [
+"Étude de cas unique (n=1)"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Intérêt pour les mécanismes de résistance aux traitements dans les TOC.",
+"mots_cles_fr": [
+"TOC",
+"capsulotomie",
+"connectivité",
+"échec thérapeutique"
+],
+"titre_court": "Échec de capsulotomie et connectivité TOC",
+"conclusion_simple": "L'échec de la capsulotomie dans le TOC pourrait être lié à une connectivité persistante au niveau du cortex cingulaire antérieur.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -2834,7 +3957,38 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Protocole d'essai randomisé contrôlé évaluant la faisabilité d'expositions en réalité virtuelle générées par IA pour les TOC.",
+"type_etude": "protocole",
+"design": [
+"randomisé contrôlé",
+"faisabilité",
+"en aveugle (évaluateurs)"
+],
+"population": "45 adultes présentant un TOC modéré à sévère",
+"intervention": "Exposition en réalité virtuelle via IA vs RV neutre vs stimuli sur écran",
+"resultats_cles": [
+"Évaluation des taux de recrutement, rétention et observance de l'exposition asynchrone."
+],
+"conclusion": "L'étude déterminera la faisabilité et l'acceptabilité d'une exposition VR pilotée par l'IA dans les TOC.",
+"limites": [
+"Étude de faisabilité en cours, pas encore de résultats cliniques."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Innovation technologique directe pour l'exposition dans les TOC.",
+"mots_cles_fr": [
+"TOC",
+"Réalité virtuelle",
+"Intelligence artificielle",
+"Exposition"
+],
+"titre_court": "RV et IA pour l'exposition dans les TOC",
+"conclusion_simple": "Ce protocole teste l'usage de la réalité virtuelle générée par IA pour moderniser l'exposition dans les TOC.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S2764511738"
 },
 {
@@ -2874,7 +4028,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "L'intégrité de la substance blanche basale, notamment du bras antérieur de la capsule interne (ALIC) droite, corrèle fortement avec la réponse clinique à la SCL (stimulation cérébrale profonde) dans les TOC résistants.",
+"type_etude": "cohorte",
+"design": [
+"longitudinale",
+"imagerie 3T"
+],
+"population": "12 patients avec TOC résistants au traitement",
+"intervention": "SCP (stimulation cérébrale profonde) et évaluation par Y-BOCS à ~18 mois",
+"resultats_cles": [
+"FA basale du bras antérieur de la capsule interne (ALIC) droite fortement corrélée à la réduction des scores Y-BOCS (rho=0,846).",
+"L'intégrité bilatérale de l'ALIC prédit la réponse au traitement."
+],
+"conclusion": "L'intégrité de la substance blanche prédit l'amélioration clinique après SCP, soutenant l'usage de biomarqueurs de diffusion.",
+"limites": [
+"Faible effectif (n=12)",
+"Absence de groupe contrôle"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "faible",
+"pertinence": 2,
+"pertinence_raison": "Hors champ direct de la psychogastroentérologie, cible les TOC sévères.",
+"mots_cles_fr": [
+"TOC",
+"stimulation cérébrale profonde",
+"substance blanche",
+"biomarqueur"
+],
+"titre_court": "Substance blanche et SCP dans les TOC résistants",
+"conclusion_simple": "L'intégrité de la substance blanche prédit la réponse à la stimulation cérébrale profonde dans les TOC, mais l'effectif est très restreint.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -2908,7 +4094,40 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "La SCP guidée par tractographie de l'ALIC induit une amélioration progressive et durable des TOC, avec 75 % de répondeurs à long terme malgré un délai d'action.",
+"type_etude": "cohorte",
+"design": [
+"longitudinale",
+"modèles mixtes linéaires"
+],
+"population": "25 patients souffrant de TOC réfractaires",
+"intervention": "SCP bilatérale de l'ALIC guidée par tractographie, suivi jusqu'à 42 mois",
+"resultats_cles": [
+"Amélioration rapide des Y-BOCS les 3 premiers mois (-2,37 pts/mois), puis lente mais soutenue.",
+"75 % des patients atteignent le seuil de répondeur (baisse ≥35 %) sur une période de 42 mois.",
+"Amélioration précoce de la dépression, retardée mais significative de l'anxiété."
+],
+"conclusion": "La SCP guidée par tractographie de l'ALIC offre un bénéfice clinique durable et progressif dans les TOC réfractaires.",
+"limites": [
+"Étude ouverte sans bras comparatif",
+"Variabilité interindividuelle marquée"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Thérapie invasive pour TOC sévères, éloignée de la pratique courante en psychogastro.",
+"mots_cles_fr": [
+"TOC",
+"SCP",
+"capsule interne",
+"suivi longitudinal"
+],
+"titre_court": "SCP de l'ALIC dans les TOC : suivi à long terme",
+"conclusion_simple": "La stimulation cérébrale profonde procure des bénéfices durables dans les TOC sévères, confirmant l'intérêt d'un suivi au long cours.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -2941,7 +4160,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "La capsulotomie antérieure au laser réduit significativement les symptômes obsessionnels-compulsifs et améliore notablement le statut professionnel (récupération fonctionnelle).",
+"type_etude": "cohorte",
+"design": [
+"rétrospective",
+"monocentrique"
+],
+"population": "47 patients consécutifs avec TOC réfractaires",
+"intervention": "Capsulotomie antérieure au laser guidée par IRM",
+"resultats_cles": [
+"Réduction moyenne du Y-BOCS de 32,3 à 19,0 (p < 0,001) ; 53,2 % de répondeurs.",
+"Augmentation de l'emploi de 25,5 % à 55,3 % après la chirurgie (p = 0,00012)."
+],
+"conclusion": "La capsulotomie au laser apporte une réduction symptomatique majeure et une vraie récupération fonctionnelle (emploi) dans les TOC réfractaires.",
+"limites": [
+"Design rétrospectif",
+"Absence de groupe témoin"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Chirurgie lourde des TOC, sans lien direct avec les troubles fonctionnels digestifs.",
+"mots_cles_fr": [
+"TOC",
+"capsulotomie laser",
+"insertion professionnelle",
+"chirurgie psychiatrique"
+],
+"titre_court": "Capsulotomie laser dans les TOC réfractaires",
+"conclusion_simple": "La capsulotomie au laser réduit les symptômes de TOC et favorise la reprise d'emploi, malgré un design rétrospectif.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -2982,7 +4233,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Une baisse rapide de la prédictibilité neurale après SCP prédit l'efficacité clinique future chez les patients souffrant de TOC résistants.",
+"type_etude": "cohorte",
+"design": [
+"enregistrements intracrâniens ",
+"modélisation autorégressive"
+],
+"population": "24 patients avec TOC sévères résistants",
+"intervention": "Stimulation cérébrale profonde (capsule ventrale/striatum ventral)",
+"resultats_cles": [
+"Baisse de la prédictibilité neurale (Delta R2) à 14 jours prédictive de l'amélioration (10/11 patients, p=4,77x10-3).",
+"Décalage circadien (acrophase) significativement plus important chez les répondeurs."
+],
+"conclusion": "La déstabilisation de la prédictibilité neurale par la SCP favorise la ré-entrainement circadien corrélé à la baisse des TOC.",
+"limites": [
+"Données incomplètes pour certains patients",
+"Effectif analysé restreint"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Étude neurophysiologique invasive très éloignée de la clinique quotidienne en gastroentérologie.",
+"mots_cles_fr": [
+"TOC",
+"SCP",
+"neurophysiologie",
+"rythme circadien"
+],
+"titre_court": "Marqueurs neuraux de réponse à la SCP dans les TOC",
+"conclusion_simple": "Des modifications électrophysiologiques précoces prédisent la réponse à la SCP dans les TOC, ouvrant des pistes neurophysiologiques.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -3012,7 +4295,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Les croyances parentales et les attentes sociétales exacerbent la détresse liée aux pensées intrusives de préjudice envers l'enfant dans le TOC périnatal.",
+"type_etude": "autre",
+"design": [
+"trois études",
+"questionnaires"
+],
+"population": "Mères et pères (période périnatale)",
+"intervention": "Évaluation des croyances obsessionnelles et des attitudes parentales (pas d'intervention thérapeutique)",
+"resultats_cles": [
+"Les attentes parentales et la peur d'être un 'mauvais parent' intensifient la détresse face aux pensées intrusives.",
+"Nécessité d'adresser les croyances parentales dans les prises en charge."
+],
+"conclusion": "Aborder les croyances parentales améliore l'inclusion et l'efficacité des traitements du TOC périnatal.",
+"limites": [
+"Méthodologie globale non détaillée dans l'abstract",
+"Études basées sur des auto-questionnaires"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Intéressant pour l'approche cognitive (TCC) des TOC, mais centré sur la période périnatale hors viscéral.",
+"mots_cles_fr": [
+"TOC périnatal",
+"parentalité",
+"croyances dysfonctionnelles",
+"pensées intrusives"
+],
+"titre_court": "Croyances parentales et TOC périnatal",
+"conclusion_simple": "Les exigences parentales amplifient la détresse du TOC périnatal, suggérant d'élargir les cibles cognitives en TCC.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S4306401157"
 },
 {
@@ -3048,7 +4363,41 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "La revue systématique et méta-analyse montre que la capsulotomie et la cingulotomie réduisent efficacement les TOC résistants, avec des profils d'effets secondaires distincts.",
+"type_etude": "méta-analyse",
+"design": [
+"revue systématique",
+"méta-analyse",
+"PRISMA"
+],
+"population": "Patients adultes avec TOC réfractaire",
+"intervention": "Chirurgie neuroablative (LITT, FUS, GK, RFA) ciblant le cingulum antérieur ou la capsule interne",
+"resultats_cles": [
+"Baisse moyenne du Y-BOCS d'environ 40% au dernier suivi",
+"Environ 60% de répondeurs",
+"Supériorité des capsulotomies sur les cingulotomies pour la réduction du Y-BOCS"
+],
+"conclusion": "La cingulotomie antérieure et la capsulotomie ventrale sont toutes deux des procédures neurochirurgicales efficaces pour les TOC réfractaires, avec des profils d'efficacité et d'effets secondaires propres.",
+"limites": [
+"Hétérogénéité des études incluses",
+"Variabilité des techniques neuroablatives"
+],
+"niveau_preuve": 5,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Concerne les formes ultra-sévères de TOC en échec thérapeutique, éloigné de la pratique psychologique courante.",
+"mots_cles_fr": [
+"TOC réfractaire",
+"neurochirurgie",
+"capsulotomie",
+"méta-analyse"
+],
+"titre_court": "Chirurgie des TOC résistants : méta-analyse",
+"conclusion_simple": "La neurochirurgie ablative offre un espoir pour les TOC résistants sévères, mais reste une option de dernier recours.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -3080,7 +4429,40 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Cette méta-analyse d'un seul bras montre que la capsulotomie bilatérale par ultrasons focalisés guidés par RM réduit durablement les symptômes des TOC réfractaires.",
+"type_etude": "méta-analyse",
+"design": [
+"méta-analyse d'un seul bras",
+"modèles à effets aléatoires"
+],
+"population": "36 adultes avec TOC réfractaire (N=21-26 selon les temps de suivi)",
+"intervention": "Capsulotomie antérieure bilatérale par ultrasons focalisés guidés par RM (MRgFUS)",
+"resultats_cles": [
+"Amélioration du Y-BOCS de -12,03 à 12 mois et -16,75 au dernier suivi",
+"Taux de réponse de 50% à 12 mois et 68% au dernier suivi",
+"Taux de rémission de 14% au dernier suivi"
+],
+"conclusion": "La capsulotomie bilatérale par MRgFUS est associée à une amélioration soutenue du Y-BOCS et à des taux de réponse croissants à long terme, malgré une hétérogénéité des effets indésirables.",
+"limites": [
+"Petite taille d'échantillon",
+"Hétérogénéité du reporting des effets indésirables"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Technique innovante mais invasive pour les TOC sévères résistants, hors champ psychothérapeutique direct.",
+"mots_cles_fr": [
+"TOC réfractaire",
+"ultrasons focalisés",
+"capsulotomie",
+"psychochirurgie"
+],
+"titre_court": "MRgFUS pour TOC résistant : méta-analyse",
+"conclusion_simple": "Les ultrasons focalisés montrent des résultats prometteurs à long terme dans les TOC résistants, nécessitant de grandes cohortes.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -3114,7 +4496,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "La tractographie différentielle avant montre qu'une déconnexion frontopolaire excessive caractérise l'absence de réponse à la LITT dans les TOC résistants.",
+"type_etude": "autre",
+"design": [
+"étude exploratoire",
+"imagerie par tenseur de diffus"
+],
+"population": "12 patients (6 répondeurs, 6 non-répondeurs) parmi une cohorte de 47 patients",
+"intervention": "Capsulotomie antérieure par thermothérapie interstitielle au laser (LITT)",
+"resultats_cles": [
+"Perte de connectivité structurelle frontopolaire spécifique chez les non-répondeurs",
+"Différences de connectivité sans modification du volume lésionnel global"
+],
+"conclusion": "Une déconnexion frontopolaire excessive peut contrecarrer le bénéfice thérapeutique, suggérant des circuits distincts entre répondeurs et non-répondeurs.",
+"limites": [
+"Très petit effectif (12 patients analysés)",
+"Caractère exploratoire"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "faible",
+"pertinence": 1,
+"pertinence_raison": "Recherche fondamentale en neuroimagerie chirurgicale des TOC, sans impact clinique direct en psychothérapie.",
+"mots_cles_fr": [
+"TOC",
+"tractographie",
+"LITT",
+"connectivité cérébrale"
+],
+"titre_court": "Connectivité et non-réponse à la LITT dans les TOC",
+"conclusion_simple": "La localisation des circuits déconnectés influence la réponse à la chirurgie des TOC, ouvrant la voie à une personnalisation.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -3151,7 +4565,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "L'enregistrement électrophysiologique peropératoire montre qu'une augmentation de l'activité dans la bande alpha est liée à la détresse aiguë des TOC lors de la DBS.",
+"type_etude": "autre",
+"design": [
+"enregistrements de champ local",
+"tâche de provocation de symptô"
+],
+"population": "3 patients souffrant de TOC sévère",
+"intervention": "Implantation d'électrodes de stimulation cérébrale profonde (DBS) dans la capsule ventrale / striatum ventral",
+"resultats_cles": [
+"Provoquer les symptômes augmente l'activité de la bande alpha (8-14 Hz)",
+"La puissance alpha covarie avec le niveau de détresse mesuré en continu"
+],
+"conclusion": "L'augmentation de l'activité de la bande alpha lors de l'expression des symptômes représente un marqueur neural candidat pour guider le ciblage de la DBS.",
+"limites": [
+"Effectif extrêmement réduit (3 patients)",
+"Données peropératoires aiguës"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "faible",
+"pertinence": 1,
+"pertinence_raison": "Étude électrophysiologique invasive très spécifique, sans lien direct avec la pratique clinique psychologique.",
+"mots_cles_fr": [
+"TOC",
+"stimulation cérébrale profonde",
+"électrophysiologie",
+"bande alpha"
+],
+"titre_court": "Corrélats électrophysiologiques de la détresse dans les TOC",
+"conclusion_simple": "L'activité alpha cérébrale locale reflète la détresse liée aux TOC et pourrait aider à optimiser la stimulation.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -3192,7 +4638,41 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "La tractographie individualisée montre que la stimulation des zones préfrontales supérieures par DBS est associée à une réponse clinique plus rapide dans les TOC.",
+"type_etude": "autre",
+"design": [
+"analyse de cohorte",
+"tractographie probabiliste",
+"modélisation du volume de tiss"
+],
+"population": "16 répondeurs cliniques (8 rapides, 8 lents) ayant reçu une DBS",
+"intervention": "Stimulation cérébrale profonde (DBS) de la capsule ventrale / striatum ventral",
+"resultats_cles": [
+"Contacts actifs plus supérieurs chez les répondeurs rapides",
+"Plus grande représentation du cortex frontal supérieur chez les répondeurs rapides",
+"Recrutement accru du cortex orbitofrontal chez les répondeurs lents"
+],
+"conclusion": "La variabilité de la position des électrodes affecte l'engagement préfrontal, les contacts supérieurs stimulant le cortex dorsolatéral et accélérant la réponse.",
+"limites": [
+"Petit effectif avec imagerie complète (11 patients)",
+"Étude observationnelle rétrospective"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Ciblage neurochirurgical de la DBS dans les TOC, sans rapport direct avec la prise en charge psychologique.",
+"mots_cles_fr": [
+"TOC",
+"stimulation cérébrale profonde",
+"tractographie",
+"cortex préfrontal"
+],
+"titre_court": "Connectivité préfrontale et rapidité de réponse à la DBS",
+"conclusion_simple": "Affiner le ciblage de la stimulation cérébrale vers le cortex frontal supérieur pourrait accélérer la guérison dans les TOC.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -3429,7 +4909,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Revue sur l'usage de la neurochirurgie fonctionnelle (DBS, tDCS) pour les comorbidités psychiatriques réfractaires dans l'autisme.",
+"type_etude": "revue narrative",
+"design": [
+"recherche structurée littératu"
+],
+"population": "Patients TSA avec comorbidités psychiatriques réfractaires (TOC, dépression, agressivité)",
+"intervention": "DBS, radiochirurgie gamma, tDCS",
+"resultats_cles": [
+"Réduction des comportements répétitifs et stéréotypés",
+"Amélioration des interactions sociales et qualité de vie",
+"Effets indésirables : infection, hémorragie, déficits cognitifs"
+],
+"conclusion": "La neurochirurgie fonctionnelle offre un bénéfice potentiel pour les symptômes sévères réfractaires, nécessitant une évaluation multidisciplinaire rigoureuse.",
+"limites": [
+"Hétérogénéité des études",
+"Besoin de plus de rigueur méthodologique"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Trop éloigné de la pratique clinique en psychogastroentérologie.",
+"mots_cles_fr": [
+"TSA",
+"neurochirurgie",
+"DBS",
+"comorbidités"
+],
+"titre_court": "Neurochirurgie fonctionnelle et autisme",
+"conclusion_simple": "La neurochirurgie fonctionnelle est une option potentielle pour les comorbidités psychiatriques sévères dans l'autisme, sous réserve d'évaluation.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -3470,7 +4982,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Étude exploratoire sur les changements d'activité neuronale (LFP) durant le sommeil profond après activation de la DBS.",
+"type_etude": "expérimentale",
+"design": [
+"monitoring 24-48h",
+"enregistrement LFP/EEG simulta"
+],
+"population": "2 patients (1 TOC, 1 TB)",
+"intervention": "Activation DBS",
+"resultats_cles": [
+"Changements de puissance delta/thêta/alpha/sigma post-DBS durant le sommeil profond",
+"Effets variables selon le diagnostic"
+],
+"conclusion": "Les shifts de puissance basse fréquence durant le sommeil pourraient refléter l'amélioration symptomatique post-DBS.",
+"limites": [
+"Effectif très faible (n=2)",
+"Étude exploratoire"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "faible",
+"pertinence": 1,
+"pertinence_raison": "Aucun lien avec la psychogastroentérologie.",
+"mots_cles_fr": [
+"DBS",
+"sommeil",
+"TOC",
+"activité neuronale"
+],
+"titre_court": "DBS et activité cérébrale durant le sommeil",
+"conclusion_simple": "L'activation de la DBS modifie l'activité cérébrale durant le sommeil profond, potentiellement corrélé à l'amélioration clinique.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -3502,7 +5046,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Modélisation théorique proposant des cibles neurochirurgicales combinées pour 'débloquer' les états psychiatriques pathologiques (TOC, dépression).",
+"type_etude": "expérimentale",
+"design": [
+"modélisation mathématique",
+"simulation de réseaux"
+],
+"population": "Données publiques de cohortes (dépression, TOC)",
+"intervention": "Simulation de perturbations (DBS) multi-nœuds vs mono-nœud",
+"resultats_cles": [
+"Les interventions multi-nœuds réduisent mieux les barrières énergétiques que la stimulation focale",
+"Réduction des bassins d'attraction pathologiques jusqu'à 55%"
+],
+"conclusion": "Les cibles combinées pourraient permettre des transitions d'état plus durables vers des états non pathologiques.",
+"limites": [
+"Modèle théorique",
+"Non testé cliniquement"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Purement théorique et neurochirurgical, sans application clinique directe.",
+"mots_cles_fr": [
+"modélisation",
+"DBS",
+"TOC",
+"dépression"
+],
+"titre_court": "Modèle théorique pour optimiser la DBS",
+"conclusion_simple": "Des cibles neurochirurgicales combinées pourraient être plus efficaces que la stimulation focale pour traiter les troubles résistants.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -3543,7 +5119,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Étude identifiant un lien entre la stimulation cérébrale profonde (DBS) et l'incontinence urinaire via la connectivité avec la substance grise périaqueducale.",
+"type_etude": "cas-témoins",
+"design": [
+"analyse de connectivité",
+"revue de paramètres"
+],
+"population": "25 patients (19 TOC, 5 TRD, 1 TB)",
+"intervention": "DBS (VC/VS)",
+"resultats_cles": [
+"Incontinence liée à une forte connectivité entre le volume activé (VTA) et la substance grise périaqueducale (PAG)",
+"Inhibition des afférences vers la PAG"
+],
+"conclusion": "L'incontinence est liée à l'inhibition des afférences vers la PAG, activant le centre mictionnel pontique.",
+"limites": [
+"Effectif limité",
+"Observationnelle"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "correcte",
+"pertinence": 3,
+"pertinence_raison": "Intéressant pour comprendre les effets secondaires autonomiques/viscéraux de la neuromodulation.",
+"mots_cles_fr": [
+"DBS",
+"miction",
+"effets secondaires",
+"connectivité"
+],
+"titre_court": "Effets secondaires urinaires de la DBS",
+"conclusion_simple": "La stimulation cérébrale profonde peut induire des troubles urinaires par activation involontaire de voies connectées au tronc cérébral.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -3651,7 +5259,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Confirmation que l'organisation topographique des fibres de la capsule interne antérieure est préservée chez les patients psychiatriques résistants.",
+"type_etude": "transversale",
+"design": [
+"imagerie pré-opératoire",
+"tractographie",
+"statistiques Wilcoxon"
+],
+"population": "18 TOC, 5 dépression",
+"intervention": "Imagerie, stimulation électrique (CCEP)",
+"resultats_cles": [
+"Organisation topographique préservée",
+"Cohérente avec les modèles sains (p<0.05)"
+],
+"conclusion": "La préservation de la topographie permet des stratégies de neuromodulation plus précises et individualisées.",
+"limites": [
+"Effectif restreint"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "correcte",
+"pertinence": 1,
+"pertinence_raison": "Trop technique/neurochirurgical, peu d'impact clinique pour le psychologue.",
+"mots_cles_fr": [
+"ALIC",
+"DBS",
+"TOC",
+"dépression"
+],
+"titre_court": "Topographie de la capsule interne",
+"conclusion_simple": "L'organisation des fibres cérébrales cibles de la DBS est stable chez les patients psychiatriques, facilitant une stimulation précise.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -3692,7 +5332,40 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "La stimulation cérébrale profonde (SCP) réduit significativement les idées suicidaires chez les patients répondeurs, de manière transdiagnostique.",
+"type_etude": "autre",
+"design": [
+"observationnel",
+"rétrospectif"
+],
+"population": "18 patients (10 TOC, 2 dépression bipolaire résistante, 6 dépression résistante)",
+"intervention": "SCP du complexe capsule ventrale/striatum ventral",
+"resultats_cles": [
+"8 patients présentaient des idées suicidaires élevées au départ, sans aggravation post-SCP.",
+"Chez les 5 répondeurs à la SCP, forte corrélation négative significative entre idées suicidaires et durée post-activation.",
+"La baisse des idées suicidaires précédait parfois l'amélioration des symptômes primaires."
+],
+"conclusion": "La SCP réduit les idées suicidaires indépendamment de l'indication psychiatrique primaire.",
+"limites": [
+"Faible effectif",
+"Absence de groupe contrôle randomisé"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "faible",
+"pertinence": 1,
+"pertinence_raison": "Hors champ direct de la psychogastroentérologie.",
+"mots_cles_fr": [
+"stimulation cérébrale profonde",
+"suicide",
+"dépression résistante",
+"TOC"
+],
+"titre_court": "SCP et risque suicidaire en psychiatrie",
+"conclusion_simple": "La stimulation cérébrale profonde pourrait réduire les idées suicidaires dans les troubles résistants, mais l'effectif est très restreint.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -3726,7 +5399,39 @@
 "sii"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Étude de cas qualitative proposant un modèle de gestion du waqf productif pour les internats islamiques.",
+"type_etude": "autre",
+"design": [
+"étude de cas unique",
+"entretiens semi-structurés",
+"triangulation"
+],
+"population": "Dirigeants de l'institution Al-Ihsan Waqf Nazhir et du pensionnat Riau, Indonésie",
+"intervention": "Gestion et diversification du waqf productif (modèle MIDWEP)",
+"resultats_cles": [
+"Diversification sur 5 axes (actifs, unités, investissement, levée de fonds, partenariats).",
+"Concentration des revenus sur le secteur minimarket (78,6%)."
+],
+"conclusion": "Le modèle MIDWEP oriente la gestion du waqf vers une gestion globale d'écosystème.",
+"limites": [
+"Étude de cas unique",
+"Généralisabilité limitée"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Gestion financière institutionnelle, sans lien avec la psychologie clinique.",
+"mots_cles_fr": [
+"waqf",
+"gestion",
+"éducation"
+],
+"titre_court": "Gestion du waqf productif en pensionnat",
+"conclusion_simple": "Sans intérêt pour la pratique clinique en psychogastroentérologie.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S5407055543"
 },
 {
@@ -3885,7 +5590,35 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Revue théorique sur le rôle des postbiotiques et psychobiotiques dans l'axe intestin-cerveau et la santé mentale.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "Analyse des mécanismes d'action des psychobiotiques et postbiotiques.",
+"resultats_cles": [
+"Action via neurotransmetteurs, barrière hémato-encéphalique et axe HPA.",
+"Atténuation du stress oxydatif et de la neuroinflammation."
+],
+"conclusion": "Les psychobiotiques et postbiotiques offrent un réel potentiel pour lier microbiote et santé mentale.",
+"limites": [
+"Spécificité de souche et défis réglementaires non résolus."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Lien direct entre microbiote, axe intestin-cerveau et troubles psy/digestifs.",
+"mots_cles_fr": [
+"Psychobiotiques",
+"Postbiotiques",
+"Axe intestin-cerveau",
+"Microbiote"
+],
+"titre_court": "Postbiotiques, psychobiotiques et axe intestin-cerveau",
+"conclusion_simple": "Les psychobiotiques et postbiotiques moduleraient l'axe intestin-cerveau avec un fort potentiel en santé mentale.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S4306463075",
 "libre_verifie": "2026-12-18"
 },
@@ -3984,7 +5717,40 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "CheckMATS est un questionnaire fiable et valide pour évaluer les aspects métacognitifs des compétences transférables.",
+"type_etude": "validation psychométrique",
+"design": [
+"transversale",
+"validation psychométrique",
+"échantillon diversifié"
+],
+"population": "1,243 participants, élèves de 31 établissements, différents stades éducatifs",
+"intervention": "CheckMATS administré",
+"resultats_cles": [
+"α interne 0.70‑0.88",
+"corrélations avec interoception, théorie de l'esprit",
+"versions adaptées à chaque stade éducatif"
+],
+"conclusion": "CheckMATS est un outil psychométrique fiable et valide pour évaluer les aspects métacognitifs des compétences transférables.",
+"limites": [
+"échantillon non aléatoire",
+"auto‑rapport"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "élevée",
+"pertinence": 5,
+"pertinence_raison": "Outil de métacognition utile en éducation et santé",
+"mots_cles_fr": [
+"méta‑cognition",
+"compétences transférables",
+"éducation"
+],
+"titre_court": "Outil d'évaluation des compétences transférables",
+"conclusion_simple": "CheckMATS offre une mesure fiable des aspects métacognitifs utiles en éducation et santé.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-18"
+},
 "revue_oa": "S4210222118"
 },
 {
@@ -4016,7 +5782,37 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "La MBSR réduit l'épuisement professionnel, le stress, l'anxiété et la dépression chez les professionnels de santé, tout en améliorant la résilience.",
+"type_etude": "revue systématique",
+"design": [
+"PRISMA",
+"recherche documentaire"
+],
+"population": "Professionnels de santé (10 études retenues sur 4004)",
+"intervention": "Mindfulness-Based Stress Reduction (MBSR) vs absence d'intervention ou liste d'attente",
+"resultats_cles": [
+"Réduction du burnout, notamment de l'épuisement émotionnel.",
+"Amélioration de la régulation émotionnelle, de la pleine conscience et de la résilience.",
+"Effets positifs observés en présentiel et en ligne."
+],
+"conclusion": "La MBSR est une intervention prometteuse pour réduire le burnout et améliorer la santé mentale des soignants.",
+"limites": [],
+"niveau_preuve": 5,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Intérêt direct pour la gestion du stress et la pleine conscience en clinique.",
+"mots_cles_fr": [
+"Pleine conscience",
+"Burnout",
+"Soignants",
+"Stress"
+],
+"titre_court": "MBSR et santé mentale des soignants",
+"conclusion_simple": "La MBSR réduit efficacement le stress et le burnout chez les soignants, que ce soit en présentiel ou en ligne.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S4387287981"
 },
 {
@@ -4048,7 +5844,36 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Revue systématique sur la phobie dentaire, ses prévalences et les stratégies de gestion (TCC, approche centrée patient).",
+"type_etude": "revue systématique",
+"design": [
+"revue de littérature"
+],
+"population": "Population générale (mondiale et Irak)",
+"intervention": null,
+"resultats_cles": [
+"Prévalence 3-20% (monde)",
+"TCC et sédation sont des stratégies efficaces"
+],
+"conclusion": "La compréhension des facteurs étiologiques est cruciale pour des interventions psychothérapeutiques efficaces.",
+"limites": [
+"Hétérogénéité des études incluses"
+],
+"niveau_preuve": 5,
+"qualite_methodo": "correcte",
+"pertinence": 3,
+"pertinence_raison": "Transposable aux phobies médicales/procédures digestives.",
+"mots_cles_fr": [
+"Phobie dentaire",
+"TCC",
+"Anxiété"
+],
+"titre_court": "Phobie dentaire : revue systématique",
+"conclusion_simple": "La TCC est une stratégie validée pour la phobie dentaire, transposable à d'autres phobies médicales ou procédures invasives.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S4210179676"
 },
 {
@@ -4080,7 +5905,38 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Revue critique sur l'autocompassion chez les étudiants et les interventions numériques, visant à concevoir un modèle de psychoéducation gamifié.",
+"type_etude": "revue narrative",
+"design": [
+"revue de littérature"
+],
+"population": "Étudiants universitaires",
+"intervention": "Interventions numériques d'autocompassion",
+"resultats_cles": [
+"Autocompassion corrélée à moins d'anxiété",
+"Interventions numériques efficaces mais taux d'abandon élevé"
+],
+"conclusion": "Besoin de tester des modèles de groupe gamifiés pour améliorer l'engagement dans l'autocompassion.",
+"limites": [
+"Faible certitude des preuves",
+"Pas de test de gamification"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "L'autocompassion est un outil clé en psychogastroentérologie ; pistes sur le format numérique/groupe.",
+"mots_cles_fr": [
+"Autocompassion",
+"Psychoéducation",
+"Numérique",
+"Étudiants"
+],
+"titre_court": "Autocompassion et interventions numériques",
+"conclusion_simple": "L'autocompassion aide à réduire l'anxiété, mais les outils numériques nécessitent un format engageant (groupe/gamification) pour limiter l'abandon.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S4404676652"
 },
 {
@@ -4111,7 +5967,39 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Cette revue décrit la plasticité de l'axe vagal gut‑brain programmée par l'overnutrition périnatale, avec des effets à long terme.",
+"type_etude": "revue narrative",
+"design": [
+"revue narrative",
+"synthèse de preuves"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"développement du vagal gut‑brain durant la période périnatale",
+"overnutrition précoce programme l'axe vagal",
+"effets cascades sur santé métabolique et comportementale"
+],
+"conclusion": "L'overnutrition périnatale modifie la plasticité de l'axe vagal gut‑brain, entraînant des conséquences à long terme sur le métabolisme et le comportement.",
+"limites": [
+"revue narrative, absence d'études primaires",
+"synthèse limitée aux articles disponibles"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Aide à comprendre les bases biologiques du SII et de l'obésité",
+"mots_cles_fr": [
+"axe vagal",
+"nutrition périnatale",
+"plasticité"
+],
+"titre_court": "Plasticité de l'axe vagal suite à l'overnutrition périnatale",
+"conclusion_simple": "L'overnutrition précoce altère la plasticité du vagal gut‑brain, impactant santé métabolique et comportementale.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-18"
+},
 "revue_oa": "S18747983"
 },
 {
@@ -4144,7 +6032,37 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Une réanalyse montre que la TCC n'a pas d'effet statistiquement significatif sur la dépression ou la manie dans le trouble bipolaire.",
+"type_etude": "revue narrative",
+"design": [
+"réanalyse de méta-analyse"
+],
+"population": null,
+"intervention": "TCC versus comparateurs de la méta-analyse initiale",
+"resultats_cles": [
+"Correction d'effect sizes aberrants extraits d'un RCT de 2010.",
+"Disparition de la significativité statistique pour la dépression et la manie."
+],
+"conclusion": "La TCC ne réduit pas significativement les symptômes dépressifs ou maniaques dans le trouble bipolaire.",
+"limites": [
+"Basé sur la correction d'une seule étude précédente"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ de la gastroentérologie et de la pratique clinique visée.",
+"mots_cles_fr": [
+"trouble bipolaire",
+"TCC",
+"méta-analyse",
+"dépression"
+],
+"titre_court": "TCC et trouble bipolaire : réanalyse",
+"conclusion_simple": "La TCC n'aurait pas d'effet significatif sur la dépression ou la manie dans le trouble bipolaire.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S4306401687"
 },
 {
@@ -4176,7 +6094,36 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Revue sur le bévacizumab dans le cancer ovarien avancé, soulignant son efficacité combinée et ses risques de toxicité.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "Patientes atteintes d'un cancer épithélial de l'ovaire de stade III et IV",
+"intervention": "Bévacizumab associé à la chimiothérapie et en maintenance",
+"resultats_cles": [
+"Amélioration de la survie sans progression et de la réponse tumorale.",
+"Risques notables : hypertension, protéinurie, complications thromboemboliques et gastro-intestinales."
+],
+"conclusion": "Le bévacizumab améliore les issues cliniques mais nécessite une sélection rigoureuse des patientes en raison de sa toxicité.",
+"limites": [
+"Revue narrative",
+"Étude observationnelle incluse de petite taille (n=25)"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Concerne l'oncologie gynécologique, sans lien direct avec la psychogastroentérologie.",
+"mots_cles_fr": [
+"bévacizumab",
+"cancer ovarien",
+"antioangiogénique",
+"qualité de vie"
+],
+"titre_court": "Bévacizumab dans le cancer ovarien avancé",
+"conclusion_simple": "Le bévacizumab est efficace dans le cancer ovarien avancé mais comporte des risques de toxicité importants.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S4210211302"
 },
 {
@@ -4205,7 +6152,37 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Mise à disposition de données et scripts R évaluant la pleine conscience, la flexibilité psychologique et le fonctionnement social dans la psychose.",
+"type_etude": "autre",
+"design": [
+"analyse secondaire de données",
+"transversale (baseline d'essai"
+],
+"population": "120 adultes souffrant de troubles du spectre psychotique",
+"intervention": "Mesures de la pleine conscience (MAAS), flexibilité (CompACT) et fonctionnement social (PSP).",
+"resultats_cles": [
+"Fourniture d'un jeu de données déidentifié et scripts de médiation et de réseaux."
+],
+"conclusion": "Partage de données reproductibles pour l'analyse des liens entre pleine conscience et psychose.",
+"limites": [
+"Données transversales issues de la baseline d'un essai."
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Données méthodologiques et statistiques sur la flexibilité psychologique.",
+"mots_cles_fr": [
+"Pleine conscience",
+"Flexibilité psychologique",
+"Psychose",
+"Méthodologie"
+],
+"titre_court": "Pleine conscience et psychose : données et analyses",
+"conclusion_simple": "Partage de données statistiques évaluant la pleine conscience et la flexibilité dans la psychose.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -4237,7 +6214,36 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Propose un cadre méthodologique pour valider le lien causal entre métabolites microbiens et neuro-inflammation/barrière hémato-encéphalique.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Nécessité de distinguer corrélation et causalité",
+"Importance des expériences de perturbation/sauvetage"
+],
+"conclusion": "Un cadre structuré est nécessaire pour identifier les médiateurs causaux microbiens et les cibles thérapeutiques.",
+"limites": [
+"Théorique",
+"Absence de données cliniques"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Fondamental pour comprendre les mécanismes biologiques sous-jacents aux troubles fonctionnels.",
+"mots_cles_fr": [
+"Axe intestin-cerveau",
+"Microbiote",
+"Neuro-inflammation",
+"Barrière hémato-encéphalique"
+],
+"titre_court": "Axe intestin-cerveau : cadre de validation causale",
+"conclusion_simple": "Cadre théorique pour mieux distinguer les mécanismes biologiques réels des simples corrélations dans l'axe intestin-cerveau.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-18"
 },
@@ -4269,7 +6275,40 @@
 "sii"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Le matching d'orientation sociale augmente la coopération et la synchronisation inter‑brain dans le jeu du prisonnier itéré.",
+"type_etude": "expérimentale",
+"design": [
+"hyperscanning",
+"prisoner's dilemma",
+"63 dyads"
+],
+"population": "63 dyades (pairs d'adultes)",
+"intervention": "exposition à l'iterated prisoner's dilemma",
+"resultats_cles": [
+"homogènes prosocial/proself coopèrent plus",
+"intention partagée plus élevée chez dyades homogènes",
+"synchronisation orbitofrontale plus grande chez dyades hétérogènes"
+],
+"conclusion": "Le matching d'orientation sociale favorise la coopération et la synchronisation inter‑brain, mais la synchronisation n'indique pas toujours plus de coopération.",
+"limites": [
+"échantillon limité à 63 dyades",
+"analyse post‑hoc, pas de groupe contrôle"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "élevée",
+"pertinence": 4,
+"pertinence_raison": "Étude de mécanismes de coopération utile en psychothérapie",
+"mots_cles_fr": [
+"orientation de valeur sociale",
+"coopération",
+"synchronisation inter‑brain"
+],
+"titre_court": "Matching de valeur sociale et coopération",
+"conclusion_simple": "Le matching d'orientation sociale améliore la coopération et la synchronisation, mais n'assure pas toujours plus de coopération.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-18"
+},
 "revue_oa": "S2898358376"
 },
 {
@@ -4309,7 +6348,40 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "La nutrition parentérale chez les patients atteints de cancer incurable s'accompagne d'une amélioration de certains symptômes de fatigue et de bien-être.",
+"type_etude": "cohorte",
+"design": [
+"multicentrique",
+"rétrospective"
+],
+"population": "507 patients atteints de cancer incurable (232 évalués par ESAS, 59 avec mesures répétées)",
+"intervention": "Nutrition parentérale (NP) de routine",
+"resultats_cles": [
+"Intensité des symptômes généralement modérée à l'initiation (perte d'appétit, fatigue).",
+"Amélioration significative de la fatigue, de la somnolence et du bien-être (p < 0,05).",
+"45 à 57 % des patients atteignent une amélioration cliniquement significative."
+],
+"conclusion": "Les intensités des symptômes étaient globalement modérées sous NP, avec des améliorations du bien-être.",
+"limites": [
+"Données rétrospectives",
+"Attrition importante sur les scores répétés"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Concerne la prise en charge symptomatique en oncologie avancée.",
+"mots_cles_fr": [
+"Nutrition parentérale",
+"Cancer",
+"Symptômes",
+"Qualité de vie"
+],
+"titre_court": "Nutrition parentérale et cancer incurable",
+"conclusion_simple": "La nutrition parentérale ne dégrade pas massivement la qualité de vie et peut améliorer certains symptômes chez ces patients.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S102860386",
 "libre_verifie": "2026-12-18"
 },
@@ -4452,7 +6524,37 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Cette étude qualitative identifie 8 thèmes clés sur l'expérience vécue de la hernie parostomiale et son impact psychologique.",
+"type_etude": "qualitative",
+"design": [
+"entretiens semi-dirigés"
+],
+"population": "21 patients porteurs d'une hernie parostomiale (24 à 87 ans)",
+"intervention": "Entretiens qualitatifs sur l'expérience de la hernie parostomiale",
+"resultats_cles": [
+"Huit thèmes identifiés incluant le sentiment de non-préparation, la culpabilité et l'impact sur la qualité de vie.",
+"Importance cruciale de la communication avec les soignants et de l'information sur les options de traitement."
+],
+"conclusion": "L'étude met en lumière l'impact psychologique de la hernie parostomiale et aide à améliorer la communication soignant-soigné.",
+"limites": [
+"Biais de recrutement via associations et réseaux sociaux"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "correcte",
+"pertinence": 2,
+"pertinence_raison": "Utile pour comprendre le vécu corporel des patients stomisés.",
+"mots_cles_fr": [
+"hernie parostomiale",
+"stomie",
+"qualité de vie",
+"étude qualitative"
+],
+"titre_court": "Vécu de la hernie parostomiale",
+"conclusion_simple": "L'exploration qualitative du vécu de la hernie parostomiale souligne l'importance d'un meilleur soutien psychologique et informatif.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-18"
 },
@@ -4493,7 +6595,41 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Une intervention graduée en médecine traditionnelle chinoise réduit efficacement l'insomnie, l'anxiété et la dépression en soins primaires.",
+"type_etude": "essai randomisé",
+"design": [
+"essai contrôlé randomisé",
+"en grappes",
+"en crossover"
+],
+"population": "788 adultes (âge moyen 45,1 ans, 76% de femmes) présentant des symptômes légers à modérés d'insomnie, dépression ou anxiété",
+"intervention": "Intervention graduée en médecine traditionnelle chinoise (herboristerie et psychothérapie) vs liste d'attente",
+"resultats_cles": [
+"Réduction significative de l'insomnie (différence moyenne -1,30, p < 0,001).",
+"Réduction significative de la dépression (différence moyenne -1,08, p < 0,001) et de l'anxiété (différence moyenne -0,89, p < 0,001).",
+"Taux d'adhésion global élevé (86,3%)."
+],
+"conclusion": "L'intervention graduée en médecine traditionnelle chinoise est sûre et efficace pour gérer l'insomnie et l'humeur en soins primaires.",
+"limites": [
+"Contexte culturel spécifique (Hong Kong)",
+"Observateurs non aveuglés"
+],
+"niveau_preuve": 4,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Intéressant pour la prise en charge globale de l'anxiété et de l'insomnie.",
+"mots_cles_fr": [
+"médecine traditionnelle chinoise",
+"insomnie",
+"anxiété",
+"dépression"
+],
+"titre_court": "Médecine chinoise pour l'insomnie et l'humeur",
+"conclusion_simple": "Une approche graduée combinant phytothérapie et psychothérapie diminue l'anxiété, la dépression et l'insomnie en soins primaires.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-18"
 },
@@ -4530,7 +6666,40 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Le sacubitril/valsartan améliore la fonction cardiaque, l'inflammation intestinale et l'axe intestin-cerveau chez la souris après infarctus.",
+"type_etude": "expérimentale",
+"design": [
+"étude animale",
+"modèle murin d'infarctus du my"
+],
+"population": "Souris soumises à un infarctus du myocarde",
+"intervention": "Administration de sacubitril/valsartan",
+"resultats_cles": [
+"Amélioration de la fonction cardiaque et réduction de la fibrose.",
+"Restauration partielle de l'intégrité intestinale, du microbiote et des acides gras à chaîne courte circulantes.",
+"Atténuation de la neuroinflammation hypothalamique et de l'hyperactivité sympathique."
+],
+"conclusion": "Les bénéfices multiorganes du sacubitril/valsartan impliquent une communication coordonnée entre l'intestin, le cerveau et le cœur.",
+"limites": [
+"Étude animale (souris)",
+"Transposition clinique directe impossible à ce stade"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Illustration animale directe de l'axe intestin-cerveau et de la régulation autonomique.",
+"mots_cles_fr": [
+"axe intestin-cerveau",
+"microbiote",
+"inflammation",
+"infarctus du myocarde"
+],
+"titre_court": "Sacubitril/valsartan et axe intestin-cerveau",
+"conclusion_simple": "Chez la souris, ce traitement cardiaque protège aussi la barrière intestinale et module l'inflammation cérébrale, illustrant l'axe intestin-cerveau.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S163931769",
 "libre_verifie": "2026-12-18"
 },
@@ -4635,7 +6804,37 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Les traitements novateurs à action rapide (kétamine, psychédéliques) et la neuromodulation offrent des pistes pour le TOC résistant en ciblant le stress.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "Patients souffrant de troubles obsessionnels-compulsifs (TOC) résistants",
+"intervention": "Interventions à action rapide (kétamine, psilocybine) et neuromodulation (rTMS, DBS)",
+"resultats_cles": [
+"Efficacité insuffisante des inhibiteurs de la sérotonic (ISRS) et TCC chez de nombreux patients.",
+"Implication du stress précoce et de l'axe corticotrope dans la physiopathologie du TOC.",
+"Résultats préliminaires encourageants mais hétérogènes pour les substances psychédéliques."
+],
+"conclusion": "Cette revue synthétise les données sur les traitements rapides et neuromodulatoires du TOC liés au stress.",
+"limites": [
+"Données répétées rares",
+"Résultats cliniques préliminaires et mixtes"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Éclairage neurobiologique sur le stress et la résistance aux thérapies.",
+"mots_cles_fr": [
+"TOC résistant",
+"Kétamine",
+"Neuromodulation",
+"Stress"
+],
+"titre_court": "Traitements novateurs du TOC résistant",
+"conclusion_simple": "Les interventions rapides et la neuromodulation ouvrent des perspectives pour les TOC résistants, malgré des données encore limitées.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S163345920",
 "libre_verifie": "2026-12-18"
 },
@@ -4671,7 +6870,37 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Le questionnaire turc de perception corporelle montre une excellente validité et fiabilité psychométriques.",
+"type_etude": "validation psychométrique",
+"design": [
+"cross-sectional",
+"test-retest",
+"adaptation"
+],
+"population": "295 participants, adults (mean age 32.15)",
+"intervention": "Turkish version of Body Perception Questionnaire",
+"resultats_cles": [
+"α interne .942 (excellent)",
+"ICC test-retest .608‑.802 (p<0.001)",
+"Structure factorielle 3 facteurs, 63.6% variance"
+],
+"conclusion": "Le questionnaire turc de Body Perception est valide et fiable pour évaluer la perception corporelle chez les adultes.",
+"limites": [],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Outil de perception corporelle utile pour évaluer IBS et anxiété",
+"mots_cles_fr": [
+"perception corporelle",
+"validité",
+"fiabilité"
+],
+"titre_court": "Questionnaire turc de perception corporelle",
+"conclusion_simple": "Le questionnaire turc de perception corporelle est fiable et valide pour évaluer la perception corporelle chez les adultes.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-18"
+},
 "revue_oa": "S99985186",
 "libre_verifie": "2026-12-18"
 },
@@ -4708,7 +6937,40 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Le cannabis est fréquemment consommé par les patients souffrant de troubles du comportement alimentaire, avec un bénéfice perçu dans les formes restrictives mais un risque de dépendance.",
+"type_etude": "transversale",
+"design": [
+"enquête déclarative",
+"analyse thématique"
+],
+"population": "5383 adultes avec troubles des conduites alimentaires (TCA) autodéclarés",
+"intervention": "Consommation de cannabis (comparaison utilisateurs vs non-utilisateurs)",
+"resultats_cles": [
+"56,1 % ont consommé du cannabis récemment (42,1 % quotidiennement).",
+"Perception d'amélioration des symptômes dans l'anorexie mentale et l'ARFID, mais pas dans l'hyperphagie (BED).",
+"18,4 % des consommateurs estiment avoir un problème avec le cannabis."
+],
+"conclusion": "Le cannabis est largement utilisé et perçu comme bénéfique dans les TCA restrictifs, mais pose des questions de dépendance.",
+"limites": [
+"Données déclaratives",
+"Biais de sélection via une enquête en ligne"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 5,
+"pertinence_raison": "Aborde l'ARFID, l'anorexie et les addictions associées aux TCA.",
+"mots_cles_fr": [
+"Cannabis",
+"Troubles du comportement alimentaire",
+"ARFID",
+"Anorexie"
+],
+"titre_court": "Consommation de cannabis dans les TCA",
+"conclusion_simple": "Le cannabis est jugé utile par certains patients souffrant d'ARFID ou d'anorexie, mais sa dépendance reste un risque préoccupant.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S4210234357",
 "libre_verifie": "2026-12-18"
 },
@@ -4745,7 +7007,38 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Suppression émotionnelle élevée chez patients leucémie aiguë MRD-positive, liée à l'alexithymie.",
+"type_etude": "transversale",
+"design": [
+"transversale"
+],
+"population": "n=139, patients leucémie aiguë MRD-positive sous chimiothérapie",
+"intervention": null,
+"resultats_cles": [
+"Âge, stade, rechute, assurance, contraintes sociales, alexithymie prédisent la suppression (P<0,001)",
+"Score moyen 31,07±4,85",
+"Corrélations : contraintes sociales r=0,609, alexithymie r=0,232 (P<0,01)"
+],
+"conclusion": "La suppression émotionnelle est marquée et associée à l'alexithymie et aux contraintes sociales chez ces patients.",
+"limites": [
+"Design transversale",
+"Pas de groupe contrôle"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Alexithymie et suppression émotionnelle, population oncologique éloignée",
+"mots_cles_fr": [
+"suppression émotionnelle",
+"alexithymie",
+"leucémie aiguë"
+],
+"titre_court": "Suppression émotionnelle en leucémie",
+"conclusion_simple": "Résultats suggèrent de dépister la suppression émotionnelle et l'alexithymie, sans application directe aux troubles digestifs.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-18"
+},
 "revue_oa": "S2764795583"
 },
 {
@@ -35001,7 +37294,40 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-12",
-"fiche": null,
+"fiche": {
+"verdict": "L'acupuncture régulatrice de l'esprit, en adjuvant de la venlafaxine, améliore la dépression post-AVC et la fonction neurologique chez les sujets âgés.",
+"type_etude": "essai randomisé",
+"design": [
+"monocentrique",
+"parallèle",
+"simple aveugle (évaluateur)"
+],
+"population": "114 patients âgés présentant une dépression post-AVC",
+"intervention": "Venlafaxine (150 mg/j) + acupuncture régulatrice de l'esprit (3 séances/semaine, 12 semaines) vs venlafaxine seule",
+"resultats_cles": [
+"Réduction significative des scores HAMD (semaines 4 à 24) et NIHSS (semaines 8 à 24) dans le groupe combiné.",
+"Augmentation de l'alpha-diversité et modification du microbiote fécal (hausse Firmicutes/Actinobacteria, baisse Bacteroidetes/Proteobacteria)."
+],
+"conclusion": "L'acupuncture en adjuvant améliore efficacement la dépression post-AVC et module le microbiote, avec une action plus précoce et durable.",
+"limites": [
+"Absence de mesure directe de la perméabilité intestinale et des cytokines.",
+"Mécanisme médié par le microbiote non prouvé formellement (corriliations non analysées)."
+],
+"niveau_preuve": 4,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "axe intestin-cerveau, dépression et prise en charge globale.",
+"mots_cles_fr": [
+"axe intestin-cerveau",
+"dépression post-AVC",
+"acupuncture",
+"microbiote"
+],
+"titre_court": "Acupuncture et dépression post-AVC chez l'âgé",
+"conclusion_simple": "L'acupuncture associée aux antidépresseurs améliore l'humeur et le microbiote post-AVC, mais son rôle causal direct reste à confirmer.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -56868,7 +59194,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-09",
-"fiche": null,
+"fiche": {
+"verdict": "Étude observationnelle sur la prévalence des effets indésirables de la chimiothérapie, incluant des symptômes digestifs fréquents (nausées, vomissements, diarrhées).",
+"type_etude": "cohorte",
+"design": [
+"prospective",
+"observationnelle"
+],
+"population": "150 patients adultes sous chimiothérapie",
+"intervention": null,
+"resultats_cles": [
+"58,67% des patients ont eu au moins 1 effet indésirable",
+"Nausées/vomissements (13,65%), fatigue (13,17%), diarrhées/douleurs abdo (10,73%)",
+"Causalité probable dans 74,4% des cas"
+],
+"conclusion": "Les effets indésirables de la chimiothérapie sont fréquents, principalement digestifs, et majoritairement de sévérité légère à modérée.",
+"limites": [
+"Étude monocentrique",
+"Données déclaratives"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Sujet oncologique éloigné de la pratique clinique en psychogastroentérologie fonctionnelle.",
+"mots_cles_fr": [
+"chimiothérapie",
+"effets indésirables",
+"symptômes digestifs"
+],
+"titre_court": "Effets indésirables digestifs de la chimiothérapie",
+"conclusion_simple": "Les symptômes digestifs sont fréquents sous chimiothérapie, mais cette étude n'apporte pas d'éléments sur la prise en charge psychologique.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -56970,7 +59328,40 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-09",
-"fiche": null,
+"fiche": {
+"verdict": "Étude montrant une discordance entre le contrôle biochimique et le ressenti patient dans l'acromégalie, soulignant l'importance des mesures rapportées par les patients.",
+"type_etude": "cohorte",
+"design": [
+"prospective",
+"observationnelle",
+"analyse post-hoc"
+],
+"population": "307 patients acromégales, 42 médecins",
+"intervention": null,
+"resultats_cles": [
+"Discordance marquée entre évaluation médecin/patient (κ=0,372)",
+"Contrôle biochimique ne reflète pas le fardeau symptomatique",
+"Octréotide oral associé à une réduction du fardeau gastro-intestinal"
+],
+"conclusion": "Le contrôle biochimique seul est insuffisant pour évaluer le fardeau symptomatique ; l'intégration de mesures rapportées par les patients est nécessaire.",
+"limites": [
+"Étude observationnelle",
+"Discordance médecin-patient"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Illustration de la discordance patient/médecin, très pertinente pour les troubles fonctionnels digestifs.",
+"mots_cles_fr": [
+"acromégalie",
+"qualité de vie",
+"mesures rapportées par les patients"
+],
+"titre_court": "Discordance patient-médecin dans l'acromégalie",
+"conclusion_simple": "Le ressenti du patient diffère souvent de l'évaluation clinique objective, justifiant l'usage d'échelles de qualité de vie en routine.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S4377196282"
 },
 {
@@ -57673,7 +60064,40 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-09",
-"fiche": null,
+"fiche": {
+"verdict": "Étude exploratoire utilisant l'analyse MST sur fNIRS pour caractériser les différences de connectivité cérébrale dans le TOC, la schizophrénie et la migraine.",
+"type_etude": "expérimentale",
+"design": [
+"tâche cognitive (Stroop)",
+"comparaison de groupes"
+],
+"population": "Patients (TOC, schizophrénie, migraine) et contrôles sains",
+"intervention": "Tâche de Stroop informatisée",
+"resultats_cles": [
+"Schizophrénie : réseau moins intégré",
+"TOC et schizophrénie : faible similarité intra-groupe",
+"Migraine : pas de différence robuste vs contrôles"
+],
+"conclusion": "Les métriques MST via fNIRS permettent de caractériser l'organisation cérébrale et les différences topologiques liées aux diagnostics.",
+"limites": [
+"Étude exploratoire",
+"Hétérogénéité des groupes"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Intérêt pour les mécanismes neurobiologiques du TOC et la connectivité cérébrale dans les troubles fonctionnels.",
+"mots_cles_fr": [
+"fNIRS",
+"TOC",
+"connectivité cérébrale",
+"MST"
+],
+"titre_court": "Connectivité cérébrale (fNIRS) et TOC",
+"conclusion_simple": "L'analyse de la connectivité cérébrale par fNIRS montre des spécificités dans le TOC, ouvrant des pistes pour mieux comprendre ces troubles.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-18"
+},
 "revue_oa": "S196734849"
 },
 {
