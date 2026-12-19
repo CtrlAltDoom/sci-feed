@@ -758,7 +758,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "Les adultes coeliaques rapportent une santé altérée et une charge accrue pour gérer leur régime sans gluten pendant la période de Noël.",
+"type_etude": "transversale",
+"design": [
+"en ligne",
+"rétrospectif",
+"comparaison par appariement"
+],
+"population": "493 adultes atteints de maladie cœliaque en Espagne",
+"intervention": "Évaluation rétrospective comparative entre la période de Noël et les 14 jours précédents",
+"resultats_cles": [
+"EQ VAS moyen plus bas à Noël : 68.1 vs 75.8 (p < 0.001)",
+"Scores EQ-5D-5L altérés dans toutes les dimensions (p ≤ 0.016)",
+"Augmentation du coût financier et de la charge temporelle (p < 0.001)"
+],
+"conclusion": "Les patients rapportent une santé plus pauvre et des difficultés accrues avec le régime sans gluten à Noël.",
+"limites": [
+"Design rétrospectif sujet aux biais de mémoire",
+"Outil d'adaptation non validé"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "faible",
+"pertinence": 3,
+"pertinence_raison": "Utile pour comprendre l'impact psychologique et social des restrictions alimentaires en période festive.",
+"mots_cles_fr": [
+"Maladie coeliaque",
+"Régime sans gluten",
+"Stress",
+"Qualité de vie"
+],
+"titre_court": "Régime sans gluten et fardeau de Noël",
+"conclusion_simple": "Les périodes festives augmentent le fardeau psychologique et perçu du régime sans gluten chez les coeliaques.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-19"
 },
@@ -799,7 +833,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "La vitamine B2 ciblée sur le colon module la composition du microbiote intestinal et augmente temporairement le butyrate fécal.",
+"type_etude": "essai randomisé",
+"design": [
+"double aveugle",
+"contre placebo",
+"12 semaines"
+],
+"population": "348 adultes âgés de 50 à 70 ans",
+"intervention": "Vitamine B2 ciblée sur le colon (1.4, 10, 75 mg/jour) vs placebo pendant 12 semaines",
+"resultats_cles": [
+"Modification de l'abondance de taxons microbiens (notamment Allochristensenella et Lachnospiraceae)",
+"Augmentation du butyrate fécal à 75 mg/jour à la semaine 4 (p ≤ 0.05)",
+"Aucun effet indésirable notable ni modification des marqueurs inflammatoires"
+],
+"conclusion": "La vitamine B2 ciblée module le microbiote intestinal et augmente transitoirement le butyrate, sans effet inflammatoire.",
+"limites": [
+"Analyses exploratoires multiples",
+"Pas d'effet clinique mesuré sur les symptômes digestifs"
+],
+"niveau_preuve": 4,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Permet de comprendre le lien entre modulation ciblée du microbiote et métabolites coliques.",
+"mots_cles_fr": [
+"Microbiote intestinal",
+"Vitamine B2",
+"Butyrate",
+"Essai contrôlé"
+],
+"titre_court": "Vitamine B2 colique et microbiote intestinal",
+"conclusion_simple": "La supplémentation ciblée en vitamine B2 modifie la composition du microbiote et accroît le butyrate fécal.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-19"
 },
@@ -833,7 +901,40 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "La supplémentation en probiotiques ou synbiotiques est associée à une réduction significative du score de handicap dans la sclérose en plaques.",
+"type_etude": "méta-analyse",
+"design": [
+"revue systématique",
+"dose-réponse",
+"modèle à effets fixes"
+],
+"population": "Patients atteints de sclérose en plaques (essais contrôlés randomisés inclus)",
+"intervention": "Supplémentation par probiotiques ou synbiotiques vs comparateur",
+"resultats_cles": [
+"Réduction significative du score EDSS (WMD : -1.853, p < 0.001)",
+"Aucun effet significatif sur la santé mentale mesurée par le GHQ (p = 0.95)"
+],
+"conclusion": "Les probiotiques et synbiotiques réduisent significativement le handicap clinique mesuré par l'EDSS dans la sclérose en plaques.",
+"limites": [
+"Hétérogénéité potentielle des études",
+"Absence d'effet sur les scores de santé mentale"
+],
+"niveau_preuve": 5,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Intérêt indirect pour l'axe intestin-cerveau, mais population spécifique (sclérose en plaques).",
+"mots_cles_fr": [
+"Probiotiques",
+"Synbiotiques",
+"Sclérose en plaques",
+"Axe intestin-cerveau"
+],
+"titre_court": "Probiotiques et sclérose en plaques",
+"conclusion_simple": "Les probiotiques pourraient réduire le handicap physique dans la sclérose en plaques sans effet clair sur la santé mentale.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-19"
 },
@@ -872,7 +973,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "Des peptides de caséine de yak présentent des activités antidiabétiques et antidépressives in vitro.",
+"type_etude": "expérimentale",
+"design": [
+"in vitro",
+"modèle cellulaire",
+"analyse peptidomique"
+],
+"population": "Modèle cellulaire HT22 induit par corticostérone et glucose",
+"intervention": "Hydrolysat de caséine de yak et peptides purifiés (LPYPY et FPGP)",
+"resultats_cles": [
+"Identification de 1079 peptides par LC-MS/MS",
+"Réduction des niveaux de corticostérone et des cytokines pro-inflammatoires (TNF-α, IL-6) (p < 0.05)",
+"Amélioration de la consommation de glucose cellulaire"
+],
+"conclusion": "Les peptides dérivés de la caséine de yak atténuent les effets du stress cellulaire et du glucose élevé in vitro.",
+"limites": [
+"Étude purement in vitro",
+"Absence de validation in vivo ou chez l'humain"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Recherche fondamentale préclinique sans application clinique directe en psychogastroentérologie.",
+"mots_cles_fr": [
+"Peptides bioactifs",
+"Diabète",
+"Dépression",
+"Modèle cellulaire"
+],
+"titre_court": "Peptides de caséine de yak et double effet",
+"conclusion_simple": "Des peptides extraits de caséine de yak montrent un potentiel bifonctionnel antidiabétique et antidépresseur in vitro.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-19"
 },
@@ -909,7 +1044,38 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "Le rémimazolam offre une efficacité sédative comparable au propofol en endoscopie digestive, mais avec un profil de sécurité supérieur et moins d'effets indésirables.",
+"type_etude": "méta-analyse",
+"design": [
+"essais contrôlés randomisés"
+],
+"population": "2062 patients adultes",
+"intervention": "Rémimazolam versus propofol pour endoscopie digestive",
+"resultats_cles": [
+"Efficacité sédative comparable (RR 0,98)",
+"Temps d'induction plus long pour le rémimazolam",
+"Moins d'hypotension, de dépression respiratoire et de douleur au point d'injection"
+],
+"conclusion": "Le rémimazolam a une efficacité sédative comparable mais un meilleur profil de sécurité que le propofol.",
+"limites": [
+"Hétérogénéité possible des études incluses"
+],
+"niveau_preuve": 5,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ clinique (anesthésiologie, endoscopie).",
+"mots_cles_fr": [
+"rémimazolam",
+"propofol",
+"sédation",
+"endoscopie"
+],
+"titre_court": "Rémimazolam vs propofol en endoscopie digestive",
+"conclusion_simple": "Le rémimazolam présente un meilleur profil de tolérance que le propofol pour une sédation en endoscopie.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-19"
 },
@@ -950,7 +1116,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "Une étude pilote suggère la faisabilité et des bénéfices cliniques préliminaires de la psilocybine pour l'usage à risquent d'alcool.",
+"type_etude": "essai non randomisé",
+"design": [
+"ouvert",
+"pilote",
+"prospectif"
+],
+"population": "20 participants à risque de trouble lié à l'usage d'alcool",
+"intervention": "Séances individuelles et de groupe de champignons à psilocybine",
+"resultats_cles": [
+"Diminution de la fréquence et quantité de consommation d'alcool à 6 mois",
+"Effets indésirables digestifs ou émotionnels chez 6 participants",
+"Amélioration transitoire de la santé mentale"
+],
+"conclusion": "Les services de psilocybine étaient faisables et associés à des améliorations, mais nécessitent des essais contrôlés.",
+"limites": [
+"Petite cohorte",
+"Absence de groupe contrôle"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "faible",
+"pertinence": 2,
+"pertinence_raison": "Intéressant pour les addictions, mais hors cœur de pratique de psychogastroentérologie.",
+"mots_cles_fr": [
+"psilocybine",
+"alcool",
+"étude pilote",
+"addiction"
+],
+"titre_court": "Psilocybine et usage d'alcool",
+"conclusion_simple": "Des essais contrôlés restent nécessaires pour confirmer l'efficacité de la psilocybine dans l'addiction à l'alcool.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-19"
 },
@@ -990,7 +1190,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "Le colulintide induit une perte de poids dose-dépendante mais entraîne des effets indésirables psychiatriques et gastro-intestinales marqués.",
+"type_etude": "essai randomisé",
+"design": [
+"contre placebo",
+"escalade de dose",
+"phase 1"
+],
+"population": "Participants sains, en surpoids ou obèses (effectifs totaux : 48, 113 et 45)",
+"intervention": "Colulintide sous-cutané hebdomadaire versus placebo",
+"resultats_cles": [
+"Perte de poids jusqu'à 9,5 % versus placebo",
+"Effets indésirables gastro-intestinaux et psychiatriques dose-dépendants",
+"Hypercortisolisme et modification du turnover osseux"
+],
+"conclusion": "Le colulintide montre une perte de poids mais des toxicités gastro-intestinales et psychiatriques notables.",
+"limites": [
+"Durée courte (10 à 12 semaines)",
+"Effets secondaires sévères observés"
+],
+"niveau_preuve": 4,
+"qualite_methodo": "correcte",
+"pertinence": 2,
+"pertinence_raison": "Traitement pharmacologique de l'obésité induisant des effets digestifs, sans lien direct avec la psychothérapie.",
+"mots_cles_fr": [
+"obésité",
+"perte de poids",
+"effets secondaires",
+"essais cliniques"
+],
+"titre_court": "Colulintide pour la gestion du poids",
+"conclusion_simple": "Le colulintide fait perdre du poids mais provoque d'importants effets secondaires digestifs et psychiatriques.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-19"
 },
@@ -1106,7 +1340,40 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "Les effets indésirables des traitements du TDAH chez l'enfant majorent significativement l'utilisation des ressources de santé et les coûts.",
+"type_etude": "cohorte",
+"design": [
+"rétrospectif",
+"appariement par score de prope"
+],
+"population": "30 160 patients pédiatriques traités pour TDAH",
+"intervention": "Comparaison entre patients avec ou sans effets indésirables liés aux traitements du TDAH",
+"resultats_cles": [
+"Prévalence des effets indésirables : 39,3%",
+"Surcoûts importants en cas d'effets indésirables (ex. douleur abdominale haute, anxiété)",
+"Association limitée avec l'observance thérapeutique"
+],
+"conclusion": "Les effets indésirables du TDAH augmentent les coûts de santé, soulignant la nécessité de mieux les gérer.",
+"limites": [
+"Données administratives de santé",
+"Biais de confusion résiduel possible"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "correcte",
+"pertinence": 2,
+"pertinence_raison": "Concerne le TDAH pédiatrique et l'impact économique, peu direct pour la clinique adulte ou la psychogastro.",
+"mots_cles_fr": [
+"TDAH",
+"enfants",
+"effets indésirables",
+"coûts de santé"
+],
+"titre_court": "Coûts des effets indésirables du TDAH pédiatrique",
+"conclusion_simple": "Les effets indésirables des traitements du TDAH pédiatrique alourdissent les coûts de santé.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-19"
 },
@@ -1210,7 +1477,41 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "L'ajout de modules ESTAIR ciblant les troubles de l'auto-organisation réduit significativement les symptômes de SSPT complexe chez des vétérans résistants.",
+"type_etude": "essai non randomisé",
+"design": [
+"ouvert",
+"comparatif non randomisé",
+"suivi à 12 semaines"
+],
+"population": "90 vétérans de guerre croტის avec SSPT complexe",
+"intervention": "Modules ESTAIR en groupe + traitement habituel (TAU) versus TAU seul",
+"resultats_cles": [
+"Amélioration significative des symptômes totaux de SSPT complexe et d'auto-organisation (p < 0,01)",
+"Faible taux d'abandon et bonne observance",
+"Pas d'effet significatif sur la dépression ou l'anxiété secondaires"
+],
+"conclusion": "Les modules ESTAIR en groupe sont faisables et réduisent les symptômes de SSPT complexe.",
+"limites": [
+"Absence de randomisation",
+"Échantillon exclusivement masculin"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Intéressant pour la régulation émotionnelle, l'auto-organisation et les approches de groupe TCC.",
+"mots_cles_fr": [
+"SSPT complexe",
+"régulation émotionnelle",
+"vétérans",
+"thérapie de groupe"
+],
+"titre_court": "Modules ESTAIR pour le SSPT complexe",
+"conclusion_simple": "Des modules ciblés sur l'auto-organisation réduisent les symptômes de SSPT complexe en thérapie de groupe.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "S4306402454",
 "libre_verifie": "2026-12-19"
 },
@@ -1359,7 +1660,36 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "Une revue systématique montre que le forage arthroscopique antérograde ou rétrograde des lésions d'ostéochondrite disséquante juvénile du genou donne des résultats similaires.",
+"type_etude": "revue systématique",
+"design": [
+"revue systématique"
+],
+"population": "297 patients immatures (312 lésions, âge moyen 12,7 ans)",
+"intervention": "Forage arthroscopique antérograde vs rétrograde",
+"resultats_cles": [
+"Taux de guérison radiographique globale : 65 % à 100 %",
+"Pas de différence significative de guérison, complications ou réopérations entre les techniques (p > 0,05)"
+],
+"conclusion": "Le forage antérograde et rétrograde montrent des issues similaires pour les lésions stables d'ostéochondrite disséquante du genou chez l'enfant.",
+"limites": [
+"Niveau de preuve global faible (études de niveau II et IV)"
+],
+"niveau_preuve": 5,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ de la psychogastroentérologie.",
+"mots_cles_fr": [
+"genou",
+"chirurgie",
+"pédiatrie"
+],
+"titre_court": "Forage pour ostéochondrite disséquante du genou",
+"conclusion_simple": "Les deux techniques de forage arthroscopique montrent des résultats similaires pour cette pathologie orthopédique.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-19"
 },
@@ -1481,7 +1811,40 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "Étude préliminaire sur MicroColon, microbiote et aliments fermentés.",
+"type_etude": "expérimentale",
+"design": [
+"ex vivo",
+"MicroColon",
+"metagenomique"
+],
+"population": "10 adultes en bonne santé",
+"intervention": "aliments fermentés",
+"resultats_cles": [
+"Les aliments fermentés modulent le microbiote et le métabolisme, de façon dépendante du produit et du donneur.",
+"Production de SCFAs, GABA et métabolites dérivés de la tryptophan augmentée.",
+"Taxa spécifiques au produit et espèces butyrateproduantes enrichies."
+],
+"conclusion": "L'approche digestion-MicroColon permet de mieux évaluer les effets des aliments fermentés et de générer des hypothèses mécanistiques.",
+"limites": [
+"préliminaire (preprint)",
+"effectif limité (10 donneurs)"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "MicroColon, microbiote, aliments fermentés; lien avec le système nerveux et l'intéroception.",
+"mots_cles_fr": [
+"MicroColon",
+"microbiote",
+"aliments fermentés"
+],
+"titre_court": "MicroColon et aliments fermentés",
+"conclusion_simple": "L'outil MicroColon permet d'étudier les effets des aliments fermentés et de générer des hypothèses.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-19"
+},
 "revue_oa": ""
 },
 {
@@ -1648,7 +2011,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "Un programme d'autonomisation mené par des infirmières réduit la sévérité de la dyspepsie et améliore la qualité de vie liée à la santé.",
+"type_etude": "essai randomisé",
+"design": [
+"deux bras",
+"parallèle",
+"1:1"
+],
+"population": "150 adultes de 20 à 65 ans avec infection à H. pylori confirmée et dyspepsie",
+"intervention": "Programme d'autonomisation de 6 semaines guidé par infirmière + soins standard vs soins standard seuls",
+"resultats_cles": [
+"Score SF-LDQ diminué à 6 semaines : 9.0 vs 15.0 (différence -6.0, p < 0.001)",
+"Dyspepsie sévère : 26.7% vs 80.0% (risque relatif 0.33, p < 0.001)",
+"Amélioration de tous les domaines du SF-36 (p < 0.001)"
+],
+"conclusion": "Un programme d'autonomisation infirmière associé aux soins standard réduit la sévérité de la dyspepsie et améliore la qualité de vie.",
+"limites": [
+"Absence d'aveuglement des participants et évaluateurs",
+"Monocentrique et suivi court"
+],
+"niveau_preuve": 4,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Intérêt fort pour la prise en charge psycho-éducative des troubles fonctionnels digestifs.",
+"mots_cles_fr": [
+"Dyspepsie",
+"H. pylori",
+"Éducation thérapeutique",
+"Qualité de vie"
+],
+"titre_court": "Programme infirmière et dyspepsie post-H. pylori",
+"conclusion_simple": "Un accompagnement éducatif infirmier structuré pourrait réduire la sévérité de la dyspepsie et améliorer la qualité de vie.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "S5407053636"
 },
 {
@@ -2493,7 +2890,39 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "Une thérapie traditionnelle modifie le microbiote intestinal et les lipides, atténuant les comportements migraineux chez le rat.",
+"type_etude": "autre",
+"design": [
+"expérimentale",
+"contre modèle animal"
+],
+"population": "Rats Sprague-Dawley mâles (modèle de migraine induite par nitroglycérine)",
+"intervention": "Thérapie mongole Zhennaoshu (MMZT) vs flunarizine vs modèle seul",
+"resultats_cles": [
+"MMZT réduit l'hypersensibilité mécanique et thermique et supprime CGRP/c-FOS.",
+"Remodélisation du microbiote (Akkermansiaceae, etc.) et régulation du métabolisme lipidique."
+],
+"conclusion": "L'effet anti-migraineux de la MMZT implique l'axe intestin-cerveau via un remodelage métabolique et lipidique et une baisse de la neuroinflammation.",
+"limites": [
+"Étude animale (translatabilité limitée à l'humain)",
+"Spécificité de la médecine traditionnelle"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "correcte",
+"pertinence": 2,
+"pertinence_raison": "Intéressant pour l'axe intestin-cerveau, mais appliqué à un modèle animal de migraine (hors SII).",
+"mots_cles_fr": [
+"axe intestin-cerveau",
+"migraine",
+"microbiote",
+"métabolismique"
+],
+"titre_court": "Axe intestin-cerveau et migraine chez le rat",
+"conclusion_simple": "Une thérapie externe atténue la migraine chez le rat en modulant le microbiote et les métabolites lipidiques intestinaux-cérébraux.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "S2484704948"
 },
 {
@@ -2850,7 +3279,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "La supplémentation en Lactiplantibacillus plantarum IMC 510 réduit les comportements anxiodépressifs induits par un régime obésogène chez le rat.",
+"type_etude": "autre",
+"design": [
+"expérimentale",
+"contre placebo"
+],
+"population": "Rats Sprague-Dawley mâles soumis à un régime cafétéria",
+"intervention": "Supplémentation en Lactiplantibacillus plantarum IMC 510 pendant 84 jours vs régime cafétéria seul",
+"resultats_cles": [
+"Le régime obésogène induit des comportements anxiodépressifs et un phénotype obèse.",
+"Le probiotique atténue ces altérations comportementales et module des gènes monoaminergiques préfrontaux."
+],
+"conclusion": "L. plantarum IMC 510 atténue les troubles anxiodépressifs liés à l'obésité induite par l'alimentation, via une modulation potentielle de la signalisation monoaminergique.",
+"limites": [
+"Étude animale uniquement",
+"Pas d'évaluation histologique humaine"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "correcte",
+"pertinence": 3,
+"pertinence_raison": "Lien microbiote-anxiété-dépression en lien avec la psychogastroentérologie, bien que sur modèle animal.",
+"mots_cles_fr": [
+"probiotiques",
+"anxiété",
+"dépression",
+"régime obésogène"
+],
+"titre_court": "Probiotiques et anxiété/dépression chez le rat obèse",
+"conclusion_simple": "Un probiotique spécifique atténue l'anxiété et la dépression induites par la malbouffe chez le rat, modulant le système nerveux central.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "S110785341"
 },
 {
@@ -4234,7 +4695,31 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "Chapitre sur la colère de la santé, le dégoût, la maladie et les suggestions thérapeutiques.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [],
+"conclusion": "Le chapitre conclut par des suggestions thérapeutiques.",
+"limites": [
+"Aucune donnée empirique."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Dégout, anxiété de santé, évitement et traitement; pertinent pour hypnothérapie et TCC.",
+"mots_cles_fr": [
+"dégout",
+"anxiété de santé",
+"évitement"
+],
+"titre_court": "Dégout et anxiété de santé",
+"conclusion_simple": "La colère de la santé et le dégoût sont discutés avec des suggestions thérapeutiques, sans donnée empirique.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-19"
+},
 "revue_oa": "S4306462995",
 "libre_verifie": "2026-12-19"
 },
@@ -4265,7 +4750,34 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "Le dégoût évolue d'un réflexe de survie (protection contre les pathogènes) vers des domaines abstraits via apprentissage social et conditionnement évaluatif.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Le dégoût précoce protège de l'ingestion de substances nocives.",
+"L'apprentissage vicariant et le conditionnement formel étendent le dégoût à de nouveaux stimuli.",
+"Ces mécanismes contribuent aux TOC de contamination, phobies et troubles des conduites alimentaires."
+],
+"conclusion": "Comprendre l'acquisition et le maintien du dégoût permet d'identifier des cibles cognitives pour la prévention et les interventions thérapeutiques.",
+"limites": [],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Utile pour comprendre le dégoût et la contamination dans les TOC et TCA.",
+"mots_cles_fr": [
+"dégoût",
+"contamination",
+"conditionnement",
+"TOC"
+],
+"titre_court": "Acquisition et maintien du dégoût",
+"conclusion_simple": "Le dégoût s'apprend et s'entretient, alimentant phobies, TOC et TCA, offrant des cibles thérapeutiques.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "S4306462995",
 "libre_verifie": "2026-12-19"
 },
@@ -4298,7 +4810,31 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "Chapitre sur les biais cognitifs du dégoût, attention, mémoire et traitement en thérapies.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [],
+"conclusion": "La compréhension des biais cognitifs du dégoût peut informer la compréhension et le traitement des réponses à la dégoût.",
+"limites": [
+"Aucune donnée empirique."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Biais cognitifs du dégoût, attention et mémoire; liés à TOC, TSPT et thérapies.",
+"mots_cles_fr": [
+"biais cognitifs",
+"dégout",
+"mémoire"
+],
+"titre_court": "Biais cognitifs du dégoût",
+"conclusion_simple": "Les biais du dégoût sur attention et mémoire peuvent aider à comprendre et traiter les réponses à la dégoût.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-19"
+},
 "revue_oa": "S4306462995",
 "libre_verifie": "2026-12-19"
 },
@@ -4331,7 +4867,34 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "Ce chapitre détaille les troubles de santé mentale du post-partum et l'approche multidisciplinaire, incluant la physiothérapie.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "Femmes en période post-partum",
+"intervention": "Dépistage, évaluation et prise en charge multidisciplinaire intégrée",
+"resultats_cles": [
+"Examen de divers troubles (dépression, anxieux, TOC, psychose)",
+"Rôle clé de la physiothérapie et de l'activation comportementale"
+],
+"conclusion": "Une prise en charge intégrée et centrée sur la personne améliore le bien-être maternel.",
+"limites": [
+"Données théoriques de chapitre d'ouvrage"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Intérêt partiel pour les TOC et l'anxiété, mais contexte obstétrical éloigné de la gastro.",
+"mots_cles_fr": [
+"post-partum",
+"santé mentale",
+"TOC"
+],
+"titre_court": "Santé mentale et post-partum",
+"conclusion_simple": "Une approche multidisciplinaire est essentielle pour les troubles psychologiques du post-partum.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "S4306463409",
 "libre_verifie": "2026-12-19"
 },
@@ -4369,7 +4932,39 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "Chez l'adolescent opéré du rachis, la TCD post-opératoire améliore l'interférence de la douleur chronique à 3 et 6 mois.",
+"type_etude": "essai randomisé",
+"design": [
+"factoriel",
+"multicentrique"
+],
+"population": "430 adolescents (âge moyen 15.1 ans, 72% de filles) opérés d'une fusion spinale",
+"intervention": "TCC numérique vs éducation numérique à des phases pré et post-opératoires",
+"resultats_cles": [
+"Amélioration supérieure de l'interférence de la douleur à 3 mois (Δ = -0.70, IC 95% [-1.26, -0.14], P = 0.04) pour le groupe éducation puis TCC.",
+"Taux de douleur post-chirurgicale chronique faibles (3%-10%)."
+],
+"conclusion": "L'inclusion d'une éducation numérique et de TCC améliore la gestion de la douleur et réduit le risque de douleur chronique.",
+"limites": [
+"Effets secondaires ou secondaires non significatifs",
+"Améliorations infimes de la dépression et du sommeil nécessitant d'autres recherches"
+],
+"niveau_preuve": 4,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Intéressant pour l'approche TCC numérique de la douleur chronique, mais population chirurgicale.",
+"mots_cles_fr": [
+"TCC",
+"douleur chronique",
+"adolescents",
+"intervention numérique"
+],
+"titre_court": "TCC numérique pour douleur post-chirurgicale",
+"conclusion_simple": "La TCC numérique post-opératoire réduit l'interférence de la douleur chronique chez l'adolescent.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-19"
 },
@@ -4404,7 +4999,35 @@
 "sii"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "Revue systématique sur neuromodulateurs pour troubles du cerveau-gut chez l'enfant et l'adolescent.",
+"type_etude": "revue systématique",
+"design": [
+"systématique",
+"enregistrement rétrospectif"
+],
+"population": "patients <21 ans avec DGBI",
+"intervention": "neuromodulateurs centraux et périphériques",
+"resultats_cles": [],
+"conclusion": "Aucune conclusion n'est fournie dans l'abstract.",
+"limites": [
+"enregistrement rétrospectif",
+"screening indépendant en cours"
+],
+"niveau_preuve": 5,
+"qualite_methodo": "non évaluable",
+"pertinence": 5,
+"pertinence_raison": "Neuromodulateurs pour DGBI chez l'enfant et l'adolescent; pertinent en psychogastroentérologie.",
+"mots_cles_fr": [
+"neuromodulateurs",
+"DGBI",
+"enfants adolescents"
+],
+"titre_court": "Neuromodulateurs pour enfants et adolescents",
+"conclusion_simple": "Des neuromodulateurs sont étudiés pour les troubles du cerveau-gut chez l'enfant et l'adolescent, mais sans résultats.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-19"
+},
 "revue_oa": "S7407050956"
 },
 {
@@ -4896,7 +5519,36 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null
+"fiche": {
+"verdict": "Associer postbiotique VMK223 et extrait de feuille OsteoCaf cible l'axe intestin-hormone-os pour la ménopause.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "Femmes en période péri et post-ménopausique (littérature préclinique et clinique)",
+"intervention": "Complément alimentaire Selentra HP (VMK223 + OsteoCaf) vs absence ou substituts",
+"resultats_cles": [
+"VMK223 augmente les œstrogènes circulants, réduit le cortisol et l'inflammation, et soutient la barrière intestinale.",
+"OsteoCaf influence la différenciation ostéoblastique et freine la résorption osseuse."
+],
+"conclusion": "Cette approche combinée offre une alternative mécaniste cohérente pour traiter les dysfonctionnements intestinaux, immunitaires et squelettiques de la ménopause.",
+"limites": [
+"Synthèse narrative sans méta-analyse quantitative",
+"Nécessite des essais contrôlés prospectifs"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Lien direct axe intestin-cerveau, barrière intestinale et inflammation en ménopause.",
+"mots_cles_fr": [
+"ménopause",
+"axe intestin-cerveau",
+"santé osseuse",
+"postbiotique"
+],
+"titre_court": "Axe intestin-hormone-os en ménopause",
+"conclusion_simple": "Associer postbiotique et extrait végétal cible l'axe intestin-os ménopausique, à confirmer par des essais.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+}
 },
 {
 "id": "doi:10.62347/yves6615",
@@ -4926,7 +5578,37 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "Étude comparant thrombolyse d'urgence et consultation pour AVC, avec gains de délai et de durée.",
+"type_etude": "essai non randomisé",
+"design": [
+"non randomisé"
+],
+"population": "232 patients avec AVC ischémique aigu",
+"intervention": "thérapie thrombolyse; consultation thrombolyse",
+"resultats_cles": [
+"Le DNT, le délai CT et le délai CT-thérapie sont significativement plus courts dans le groupe urgents (P 0.05).",
+"Efficacité totale et bons pronostics (mRS≤2) à 3 mois: supérieurs; NIHSS et mRS: inférieurs (P<0.05).",
+"Durée moyenne d'hospitalisation significativement plus courte (11.5±3.2 vs 15.8±4.1 jours, P<0.05)."
+],
+"conclusion": "La thrombolyse d'urgence optimise le parcours, raccourcit le DNT et la durée d'hospitalisation, sans différence de sécurité.",
+"limites": [
+"étude non randomisée"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Thrombolyse d'urgence pour AVC; sans lien avec la pratique du lecteur.",
+"mots_cles_fr": [
+"thrombolyse",
+"AVC",
+"durée d'hospitalisation"
+],
+"titre_court": "Thrombolyse d'urgence vs consultation",
+"conclusion_simple": "La thrombolyse d'urgence améliore le parcours, raccourcit les délais et la durée, sans différence de sécurité.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-19"
+},
 "revue_oa": "S25983388"
 },
 {
@@ -10376,7 +11058,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "L'intégration de mesures comportementales aux signaux neuronaux améliore la prédiction des symptômes de TOC par neurostimulation.",
+"type_etude": "essai non randomisé",
+"design": [
+"étude pilote",
+"longitudinale"
+],
+"population": "9 patients souffrant de TOC sévère résistant aux traitements",
+"intervention": "Enregistrements intracrâniens (VC/VS et cortex orbitofrontal) pendant exposition (ERP) et entretiens",
+"resultats_cles": [
+"Les caractéristiques du cortex orbitofrontal corrèlent plus fortement avec les symptômes que le VC/VS seul (p<10-5).",
+"L'apprentissage contrastif guidé par le comportement prédit avec précision la détresse et l'amélioration (Pearson R: 0.73, p<10-5)."
+],
+"conclusion": "L'entraînement neuronal couplé au comportement améliore le décodage des symptômes pour de futurs neurostimulateurs en boucle fermée.",
+"limites": [
+"Faible effectif (n=9)",
+"Étude ouverte sans groupe contrôle"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Technique de pointe en neurostimulation pour TOC résistants, peu direct pour la clinique courante.",
+"mots_cles_fr": [
+"TOC",
+"neurostimulation",
+"décodage neural",
+"comportement"
+],
+"titre_court": "Décodage neural des symptômes de TOC",
+"conclusion_simple": "Associer données neurales et comportementales affine le suivi par neurostimulation des TOC résistants.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -10417,7 +11131,38 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "Les variations de puissance delta dans le striatum et le cortex orbitofrontal marquent la détresse aiguë dans les TOC.",
+"type_etude": "essai non randomisé",
+"design": [
+"longitudinale"
+],
+"population": "8 patients avec TOC sévère (implantés VC/VS), dont 5 avec électrodes sur le cortex orbitofrontal",
+"intervention": "Tâche d'images provocatrices de TOC avant et jusqu'à 16 mois après activation de la DBS",
+"resultats_cles": [
+"Les images provocatrices augmentent significativement la détresse et la puissance delta VC/VS (1-4 Hz) avant DBS (p<0.05).",
+"Baisse significative de la détresse au dernier suivi post-DBS (p<0.05) et atténuation des variations de puissance delta."
+],
+"conclusion": "Les variations de puissance delta dans le VC/VS et le cortex orbitofrontal constituent un biomarqueur de la détresse des TOC modulé par la DBS.",
+"limites": [
+"Faible effectif (n=8 puis n=5)",
+"Absence de groupe témoin aveugle"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Biomarqueurs neuronaux de la détresse dans les TOC, intérêt clinique indirect.",
+"mots_cles_fr": [
+"TOC",
+"biomarqueur",
+"bande delta",
+"DBS"
+],
+"titre_court": "Puissance delta et détresse dans les TOC",
+"conclusion_simple": "Les modifications de puissance delta cérébrale signalent la détresse des TOC et réagissent à la stimulation.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -10458,7 +11203,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "L'activité low-gamma du cortex orbitofrontal antéromédial corrèle avec les symptômes de TOC et diminue sous stimulation des ganglions de la base.",
+"type_etude": "autre",
+"design": [
+"ouvert",
+"pilote"
+],
+"population": "3 patients avec TOC pharmacorésistant",
+"intervention": "STN/DBS et sEEG lors de tâches de provocation de symptômes",
+"resultats_cles": [
+"Puissance low-gamma amOFC augmentée lors des symptômes (p<0.05).",
+"Stimulation NAc-VeP réduit la détresse de 33.3% (p=0.013) et diminue le low-gamma."
+],
+"conclusion": "L'activité low-gamma de l'amOFC est un biomarqueur potentiel de l'état symptomatique du TOC modulable par neuromodulation.",
+"limites": [
+"Très petit effectif (n=3)",
+"Absence de groupe contrôle aveugle"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "faible",
+"pertinence": 2,
+"pertinence_raison": "Neuromodulation et neurophysiologie des TOC, éloigné de la pratique psychologique courante.",
+"mots_cles_fr": [
+"TOC",
+"cortex orbitofrontal",
+"neuromodulation",
+"biomarqueur"
+],
+"titre_court": "OFC et stimulation cérébrale profonde dans le TOC",
+"conclusion_simple": "Le signal low-gamma orbitofrontal reflète l'intensité des TOC et est modifiable par stimulation cérébrale, ouvrant la voie à des thérapies ciblées.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -10499,7 +11276,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "La stimulation de la capsule ventrale et du striatum ventral améliore le contrôle cognitif et augmente l'activité delta dans l'OFC.",
+"type_etude": "autre",
+"design": [
+"ouvert",
+"longitudinale"
+],
+"population": "8 patients avec TOC (dont 4 avec sEEG en sus)",
+"intervention": "Stimulation cérébrale profonde (DBS) VC/VS et tâche MSIT (contrôle cognitif)",
+"resultats_cles": [
+"Temps de réaction significativement plus rapides pour les essais incongruents après DBS (p=0.0097).",
+"Augmentation de la puissance delta (1-4 Hz) dans l'OFC latéral après DBS corrélée à l'amélioration (p<0.0001)."
+],
+"conclusion": "La DBS VC/VS améliore le contrôle cognitif dans le TOC, associé à une modulation des ondes delta frontales.",
+"limites": [
+"Faible effectif (n=8)",
+"Pas de groupe contrôle sham"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "faible",
+"pertinence": 2,
+"pertinence_raison": "Compréhension neurobiologique du contrôle cognitif et des TOC, peu direct pour la clinique.",
+"mots_cles_fr": [
+"contrôle cognitif",
+"DBS",
+"TOC",
+"ondes delta"
+],
+"titre_court": "DBS VC/VS et contrôle cognitif dans les TOC",
+"conclusion_simple": "La stimulation cérébrale profonde améliore le contrôle cognitif et module l'activité delta frontale chez les patients TOC.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -10540,7 +11349,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-18",
-"fiche": null,
+"fiche": {
+"verdict": "La majorité des régions cérébrales présente une modulation circadienne de l'activité oscillatoire, impactant la conception des neurostimulations.",
+"type_etude": "autre",
+"design": [
+"transversale",
+"multicentrique"
+],
+"population": "21 patients épileptiques avec enregistrements sEEG",
+"intervention": "Enregistrements LFP continus (4-11 jours) et modélisation cosinor",
+"resultats_cles": [
+"92.6% des canaux intracrâniens montrent un rythme circadien significatif (p<0.001).",
+"Forte modulation circadienne de la bande delta (97% des canaux), pic global vers 3h et 14h."
+],
+"conclusion": "Une rythmicité circadienne globale influence l'ensemble des bandes de fréquence, ce qui nécessite d'être intégré dans les neurostimulations adaptatives.",
+"limites": [
+"Population épileptique",
+"Variabilité interindividuelle"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "correcte",
+"pertinence": 1,
+"pertinence_raison": "Fondamental neurophysiologique très éloigné de la psychothérapie des troubles fonctionnels.",
+"mots_cles_fr": [
+"rythme circadien",
+"oscillations neurales",
+"sEEG",
+"neuromodulation"
+],
+"titre_court": "Rythmes circadiens des oscillations cérébrales humaines",
+"conclusion_simple": "L'activité cérébrale oscille selon un rythme circadien généralisé, devant être pris en compte dans les thérapies par neuromodulation.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "S115742856",
 "libre_verifie": "2026-12-18"
 },
@@ -36364,7 +37205,36 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-12",
-"fiche": null,
+"fiche": {
+"verdict": "Un rapport de cas décrit une perforation aortique iatrogène rare lors d'une fermeture percutanée de l'auricule gauche.",
+"type_etude": "étude de cas",
+"design": [
+"rapport de cas"
+],
+"population": "Patiente de 79 ans avec fibrillation auriculaire",
+"intervention": "Procédure percutanée de fermeture de l'auricule gauche compliquée",
+"resultats_cles": [
+"Perforation iatrogène de l'aorte ascendante traitée par chirurgie cardiaque d'urgence",
+"Sortie de l'hôpital malgré des suites respiratoires complexes"
+],
+"conclusion": "Ce cas illustre la gestion d'une complication rare et pose la question de la responsabilité médico-légale.",
+"limites": [
+"Étude de cas unique"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ de la psychogastroentérologie.",
+"mots_cles_fr": [
+"cardiologie",
+"complication",
+"chirurgie"
+],
+"titre_court": "Perforation aortique en cardiologie interventionnelle",
+"conclusion_simple": "Les complications vasculaires rares des procédures cardiaques nécessitent une prise en charge urgente.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "S4306525036",
 "libre_verifie": "2026-12-12"
 },
@@ -39031,7 +39901,37 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-12",
-"fiche": null,
+"fiche": {
+"verdict": "Ce chapitre détaille l'axe intestin-cerveau et l'implication de la dysbiose du microbiote dans les maladies neurodégénératives comme Parkinson et Alzheimer.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Communication bidirectionnelle microbiote-SNC via voies vagales, immunitaires et endocrines.",
+"Implication de la dysbiose intestinale dans l'apparition des maladies neurodégénératives (Alzheimer, Parkinson).",
+"Nécessité d'identifier les mécanismes pour développer de nouvelles thérapies."
+],
+"conclusion": "Le microbiote intestinal joue un rôle clé dans les troubles du système nerveux central et ouvre des perspectives thérapeutiques.",
+"limites": [
+"Absence de données empiriques originales",
+"Revue générale non systématique"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Lien axe intestin-cerveau, mais orienté neurodégénérescence plutôt que troubles fonctionnels intestinaux.",
+"mots_cles_fr": [
+"axe intestin-cerveau",
+"microbiote",
+"maladies neurodégénératives",
+"système nerveux entérique"
+],
+"titre_court": "Microbiote et maladies neurodégénératives",
+"conclusion_simple": "Le microbiote intestinal influence le système nerveux, mais ce texte théorique n'apporte pas de données cliniques directes.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "S4306463075",
 "libre_verifie": "2026-12-12"
 },
@@ -60803,7 +61703,36 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-09",
-"fiche": null,
+"fiche": {
+"verdict": "Cette description taxonomique identifie une nouvelle espèce de gastéropode d'eau douce en Nouvelle-Calédonie.",
+"type_etude": "autre",
+"design": [
+"description anatomique"
+],
+"population": "5 spécimens (3 adultes, 2 juvéniles)",
+"intervention": null,
+"resultats_cles": [
+"Description morphologique de Heterocyclus angustus sp. nov.",
+"Espèce rare identifiée dans le Grand Lac, Nouvelle-Calédonie."
+],
+"conclusion": "Heterocyclus angustus est une nouvelle espèce endémique caractérisée par une coquille étroite et des traits anatomiques spécifiques.",
+"limites": [
+"Données anatomiques incomplètes en raison du petit nombre de spécimens"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ clinique et psychogastroentérologie.",
+"mots_cles_fr": [
+"taxonomie",
+"mollusque",
+"Nouvelle-Calédonie"
+],
+"titre_court": "Nouvelle espèce de gastéropode en Nouvelle-Calédonie",
+"conclusion_simple": "Étude zoologique sans rapport avec la pratique clinique en psychogastroentérologie.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -64273,7 +65202,35 @@
 "sii"
 ],
 "ajoute_le": "2026-12-09",
-"fiche": null,
+"fiche": {
+"verdict": "Cette étude de physique théorique modélise la diffusion d'électrons sur le carbone 12 incluant l'excitation explicite du delta.",
+"type_etude": "expérimentale",
+"design": [
+"modélisation théorique"
+],
+"population": "Noyaux de carbone 12 (/${}^{12}$C)",
+"intervention": "Calculs théoriques de diffusion inclusive d'électrons",
+"resultats_cles": [
+"Le modèle de base à un corps reproduit 86-97% de la section efficace mesurée au pic quasi-élastique",
+"Déficits expliqués par les courants à deux corps"
+],
+"conclusion": "L'excitation explicite du delta améliore la compréhension de la diffusion d'électrons sur le carbone 12.",
+"limites": [
+"Absence de courants à deux corps dans la base"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ de la psychogastroentérologie.",
+"mots_cles_fr": [
+"physique nucléaire",
+"diffusion d'électrons"
+],
+"titre_court": "Diffusion d'électrons sur le carbone 12",
+"conclusion_simple": "La modélisation de l'excitation du delta précise la diffusion d'électrons nucléaire.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "S4306400194"
 },
 {
@@ -85692,7 +86649,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-05",
-"fiche": null,
+"fiche": {
+"verdict": "Une étude pilote suggère une hypométhylation du gène FKBP5 chez les hommes souffrant de TOC, liée au système de stress (axe HPA).",
+"type_etude": "transversale",
+"design": [
+"sex-stratified",
+"contrôles sains"
+],
+"population": "52 patients avec TOC et 82 contrôles sains",
+"intervention": "Comparaison de la méthylation de l'ADN de FKBP5 et test de suppression à la dexaméthasone",
+"resultats_cles": [
+"Méthylation de FKBP5 significativement plus basse chez les hommes avec TOC (p = 0,028)",
+"Pas d'interaction globale significative diagnostic × sexe (p = 0,173)"
+],
+"conclusion": "Ces résultats soulignent le rôle de la régulation épigénétique de FKBP5 dans le TOC chez les hommes.",
+"limites": [
+"Atténuation après ajustement antidépresseurs",
+"Échantillon restreint"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "correcte",
+"pertinence": 3,
+"pertinence_raison": "Intérêt direct pour les TOC et la régulation du stress (axe HPA).",
+"mots_cles_fr": [
+"TOC",
+"épigénétique",
+"axe HPA",
+"FKBP5"
+],
+"titre_court": "Méthylation de FKBP5 et TOC selon le sexe",
+"conclusion_simple": "Des altérations épigénétiques du gène du stress FKBP5 sont observées chez les hommes souffrant de TOC.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-19"
+},
 "revue_oa": "S81924583",
 "libre_verifie": "2026-12-05"
 },
