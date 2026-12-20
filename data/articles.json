@@ -260,7 +260,37 @@
 "sii"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Le microbiote de l'IBS est altéré sans profil universel ; le régime low-FODMAP et certains probiotiques sont les mieux documentés.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"↓ producteurs de butyrate et Bifidobacterium, ↑ Enterobacteriaceae",
+"IBS-C : activité méthanogène archéenne ; IBS-D : métabolisme des acides biliaires et AGCC",
+"régime low-FODMAP et probiotiques spécifiques : preuves les plus fortes pour douleur et ballonnements ; FMT : résultats incohérents"
+],
+"conclusion": "Le microbiote est un composant clé de l'IBS, mais aucun profil universel n'est établi ; le régime low-FODMAP et les probiotiques spécifiques sont les interventions les plus documentées.",
+"limites": [
+"hétérogénéité des cohortes, régimes et temps de transit",
+"absence de profil microbiote universel"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Microbiote et IBS, lien intestin-cerveau, traitements diététiques",
+"mots_cles_fr": [
+"syndrome de l'intestin irritable",
+"microbiote",
+"régime low-FODMAP",
+"probiotiques"
+],
+"titre_court": "Microbiote et syndrome de l'intestin irritable",
+"conclusion_simple": "Microbiote de l'IBS hétérogène ; low-FODMAP et probiotiques spécifiques sont les plus documentés pour douleur et ballonnements.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-20"
+},
 "revue_oa": "S4210187531"
 },
 {
@@ -669,7 +699,40 @@
 "sii"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Revue narrative sur le régime pauvre en soufre français : restriction puis réintroduction individuelle des aliments pour interpréter les symptômes digestifs.",
+"type_etude": "revue narrative",
+"design": [
+"revue narrative",
+"sans données originales"
+],
+"population": null,
+"intervention": "Régime pauvre en soufre français (FLSDiet) : restriction brève puis réintroduction graduelle d'aliments individuels, versions standard et végétarienne",
+"resultats_cles": [
+"Challenges oraux contrôlés chez asthmatiques : sous-groupe avec bronchoconstriction après sulfites (Bush et al., 1986)",
+"Concentrations d'hydrogène sulfuré expiré plus élevées en SII diarrhéique qu'en SII constipation, corrélées aux bactéries productrices de sulfures (Villanueva-Millan et al., 2022)",
+"Changement de symptômes à la réintroduction ne peut établir une sensibilité aux sulfites ni confirmer un mécanisme microbien"
+],
+"conclusion": "Des études contrôlées prospectives sont nécessaires pour évaluer le soulagement des symptômes et l'adéquation nutritionnelle du FLSDiet dans le temps.",
+"limites": [
+"Aucune donnée d'efficacité propre au régime",
+"Études citées ne permettent pas d'identifier les aliments tolérés individuellement"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Utile pour interpréter symptômes alimentaires en SII, mais sans données d'efficacité.",
+"mots_cles_fr": [
+"régime pauvre en soufre",
+"sulfites",
+"hydrogène sulfuré",
+"SII"
+],
+"titre_court": "Régime pauvre en soufre français et symptômes alimentaires",
+"conclusion_simple": "Revue narrative : le FLSDiet propose restriction puis réintroduction individuelle avec journal alimentaire, mais aucun essai contrôlé ne valide son efficacité ni son mécanisme.",
+"modele": "prime-intellect/intellect-4:free",
+"date": "2026-12-20"
+},
 "revue_oa": ""
 },
 {
@@ -1309,7 +1372,36 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "TMEM16A est impliqué dans le transport épithélial et la motricité, mais son rôle dans l'IBD humaine n'est pas prouvé.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"TMEM16A : transport anionique épithélial et activité des cellules de Cajal",
+"lien expérimental avec la colite et la signalisation intestin-cerveau chez la souris",
+"pertinence chez l'homme et traitement ciblé non établis"
+],
+"conclusion": "Les données sur TMEM16A chez l'homme restent préliminaires ; aucun traitement ciblant TMEM16A ne peut être proposé pour l'IBD à ce jour.",
+"limites": [
+"données principalement expérimentales chez la souris",
+"pertinence humaine non établie"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Biologie moléculaire IBD, peu pertinent pour la pratique psychologique.",
+"mots_cles_fr": [
+"maladie inflammatoire de l'intestin",
+"TMEM16A",
+"axe intestin-cerveau"
+],
+"titre_court": "TMEM16A et maladie inflammatoire de l'intestin",
+"conclusion_simple": "Cette revue narrative sur un canal ionique dans l'IBD n'apporte pas de preuve clinique utilisable en psychothérapie ou hypnose digestive.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-20"
+},
 "revue_oa": "S2506667490"
 },
 {
@@ -1472,7 +1564,37 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Anxiété et dépression sont fréquentes dans la douleur chronique pédiatrique ; la TCC réduit la douleur, le bénéfice sur l'humeur est incertain.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"anxiété 34,6 % et dépression 12,2 % chez les jeunes avec douleur chronique (méta-analyse citée)",
+"TCC et thérapies psychologiques réduisent douleur et handicap ; bénéfice sur la dépression non clair",
+"neuromodulation pédiatrique périopératoire absente ; preuves adultes petites et mitigées"
+],
+"conclusion": "Le dépistage peut repérer les vulnérabilités psychologiques sans poser de diagnostic ; l'évaluation psychologique complète et les soins intégrés sont soutenus ; la neuromodulation reste à tester en pédiatrie avant recommandation clinique.",
+"limites": [
+"revue narrative, données observationnelles, causalité non établie",
+"peu de données périopératoires pédiatriques"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Comorbidité anxiodépressive, catastrophisme, TCC, douleur chronique pédiatrique.",
+"mots_cles_fr": [
+"douleur chronique pédiatrique",
+"anxiété",
+"dépression",
+"TCC"
+],
+"titre_court": "Douleur chronique et santé mentale chez l'enfant",
+"conclusion_simple": "Chez l'enfant douloureux chronique, anxiété et dépression sont fréquentes ; la TCC aide la douleur, mais l'humeur et la neuromodulation restent à prouver.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-20"
+},
 "revue_oa": "S2736895435"
 },
 {
@@ -1501,7 +1623,37 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Protocole de revue systématique comparant l'ablation au laser aux chirurgies conventionnelles pour la fistule anale cryptoglandulaire.",
+"type_etude": "protocole",
+"design": [
+"revue systématique",
+"méta-analyse prévue"
+],
+"population": "Adultes présentant une fistule anale cryptoglandulaire",
+"intervention": "Ablation de la fistule au laser (FiLaC/LAFT) comparée aux chirurgies non laser",
+"resultats_cles": [
+"Évaluation prévue de la guérison primaire, des récidives, de l'incontinence et de la douleur postopératoire.",
+"Synthèse d'études comparatives directes."
+],
+"conclusion": "Cette revue synthétisera les données comparatives directes entre le laser et la chirurgie conventionnelle des fistules anales.",
+"limites": [
+"Il s'agit d'un protocole, les résultats ne sont pas encore disponibles."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ de la psychogastroentérologie et des troubles fonctionnels digestifs.",
+"mots_cles_fr": [
+"fistule anale",
+"chirurgie au laser",
+"revue systématique"
+],
+"titre_court": "Laser vs chirurgie pour fistule anale : protocole",
+"conclusion_simple": "Ce protocole annonce une future revue comparant le laser aux techniques chirurgicales classiques pour les fistules anales.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-20"
+},
 "revue_oa": "S7407050956"
 },
 {
@@ -1596,7 +1748,40 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Chez le chien sain, une supplémentation de 7 jours en bêta-glucanes d'avoine augmente les concentrations fécales d'acides gras à chaîne courte (AGCC), sans effet sur l'appétit.",
+"type_etude": "essai non randomisé",
+"design": [
+"ouvert",
+"pilote"
+],
+"population": "18 grands chiens cliniquement sains, normopoids à légèrement en surpoids",
+"intervention": "Bêta-glucane d'avoine (0,043 g/kg/j) en prises fractionnées pendant 7 jours, comparé à la ligne de base",
+"resultats_cles": [
+"Augmentation significative des AGCC totaux, de l'acétate et du butyrate fécaux (p <= 0,007).",
+"Pas de modification significative de la composition du microbiote intestinal.",
+"Aucun changement de l'appétit rapporté par les propriétaires."
+],
+"conclusion": "L'apport de bêta-glucane d'avoine élève les AGCC fécaux chez le chien, nécessitant des études contrôlées plus longues pour évaluer l'impact sur la satiété.",
+"limites": [
+"Absence de groupe contrôle",
+"Faible effectif"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "faible",
+"pertinence": 2,
+"pertinence_raison": "Modulation des AGCC par les fibres, mais étude animale sans lien direct avec la clinique humaine.",
+"mots_cles_fr": [
+"bêta-glucane",
+"AGCC",
+"microbiote",
+"fibres"
+],
+"titre_court": "Bêta-glucanes et AGCC fécaux chez le chien",
+"conclusion_simple": "Étude animale préliminaire montrant une hausse des AGCC fécaux sous fibres, sans application humaine directe immédiate.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-20"
+},
 "revue_oa": "S197820984"
 },
 {
@@ -1692,7 +1877,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Cette revue établit un cadre stage‑wise intégrant Samanya Samprapti et Shat Kriyakala pour l'ophtalmologie ayurvédique.",
+"type_etude": "revue narrative",
+"design": [
+"revue narrative"
+],
+"population": null,
+"intervention": "intégration de Samanya Samprapti et Shat Kriyakala",
+"resultats_cles": [
+"Corrélation stage par stage entre pathogenesis générale et Shat Kriyakala",
+"Chaque stade propose une fenêtre d'intervention spécifique",
+"Preuve de prévention et d'usage des thérapies oculaires, besoin de validation clinique"
+],
+"conclusion": "Intégrer Samanya Samprapti avec Shat Kriyakala offre un cadre préventif et curatif pratique en ophtalmologie ayurvédique, à valider cliniquement.",
+"limites": [
+"evidence clinique limitée",
+"basé sur textes classiques"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Étude ayurvédique sur maladies oculaires, hors champ de psychogastroentérologie",
+"mots_cles_fr": [
+"Ayurveda",
+"ophtalmologie",
+"pathologie",
+"gestion"
+],
+"titre_court": "Correlation Netraroga Samanya et Shat Kriyakala",
+"conclusion_simple": "Le cadre intégrant Samanya Samprapti et Shat Kriyakala peut améliorer la pratique clinique en ophtalmologie ayurvédique.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-20"
+},
 "revue_oa": "S2764692968"
 },
 {
@@ -1723,7 +1940,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Étude expérimentale de biologie moléculaire : miR-1246 aggrave l'inflammation pancréatique via CCNG2/Wnt/β-catenin.",
+"type_etude": "expérimentale",
+"design": [
+"RT-qPCR",
+"courbes ROC",
+"dual-luciferase"
+],
+"population": "Sérum de patients pancréatite aiguë sévère vs contrôles sains, pancréatite légère et modérée ; effectif non précisé",
+"intervention": null,
+"resultats_cles": [
+"miR-1246 sérique augmenté dans SAP vs HC, MAP et modérée ; plus élevé chez décédés que survivants",
+"CCNG2 régulé négativement par miR-1246 ; inhibiteur de miR-1246 améliore la fonction cellulaire",
+"Voie CCNG2/Wnt/β-catenin confirmée par rescue assays"
+],
+"conclusion": "miR-1246 aggrave l'inflammation dans la pancréatite aiguë sévère via CCNG2/Wnt/β-catenin et pourrait servir de biomarqueur diagnostique et pronostique.",
+"limites": [
+"Effectifs non précisés dans l'abstract",
+"Étude in vitro et sérique, pas d'essai clinique"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Biologie moléculaire hors champ psychogastroentérologie clinique.",
+"mots_cles_fr": [
+"miR-1246",
+"pancréatite aiguë sévère",
+"CCNG2",
+"Wnt/β-catenin"
+],
+"titre_court": "miR-1246 et inflammation pancréatique sévère",
+"conclusion_simple": "Étude préliminaire in vitro : miR-1246 sérique élevé dans SAP, biomarqueur potentiel, mais aucune application clinique immédiate pour le praticien.",
+"modele": "prime-intellect/intellect-4:free",
+"date": "2026-12-20"
+},
 "revue_oa": "S4210173499"
 },
 {
@@ -1753,7 +2004,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Le mucosite oropharyngée est fréquent chez patients anticancéreux têtes/cou, impactant qualité de vie et traitement.",
+"type_etude": "revue narrative",
+"design": [
+"revue narrative"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Mucosite oropharyngée fréquente chez patients anticancéreux têtes/cou",
+"Manifestations variées de l'érythème à l'ulcération, affectant alimentation et hydratation",
+"Importance du dépistage précoce, suivi régulier et soins individualisés"
+],
+"conclusion": "Le mucosite oropharyngée est multifactoriel, nécessite dépistage précoce et prise en charge individualisée pour éviter complications et maintenir le traitement anticancéreux.",
+"limites": [
+"revue basée sur littérature",
+"absence d'études prospectives"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Étude sur mucosite orale, hors champ de troubles digestifs fonctionnels",
+"mots_cles_fr": [
+"mucosite oropharyngée",
+"thérapie anticancére",
+"évaluation",
+"prophylaxie"
+],
+"titre_court": "Mucosite oropharyngée chez patients têtes/cou",
+"conclusion_simple": "Le mucosite oropharyngée nécessite dépistage précoce et soins adaptés pour prévenir déshydratation et maintenir le traitement anticancéreux.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-20"
+},
 "revue_oa": "S7407079088"
 },
 {
@@ -1785,7 +2068,41 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Un biofeedback robotique ludique augmente brièvement la sensibilité interoceptive et baisse l'anxiété état chez des visiteurs de musée.",
+"type_etude": "expérimentale",
+"design": [
+"exploratoire",
+"in-the-wild",
+"pré-post"
+],
+"population": "91 visiteurs de musée",
+"intervention": "biofeedback robotique YOUBLUE (respiration ou rythme cardiaque via lumière et mouvement)",
+"resultats_cles": [
+"IS état-like plus élevée, valence et arousal plus élevés, anxiété état plus faible après interaction brève",
+"pas de différence significative entre mapping respiration et mapping rythme cardiaque",
+"feedback respiration jugé plus facile à suivre et à influencer"
+],
+"conclusion": "Un biofeedback robotique incarné et ludique peut augmenter brièvement la sensibilité interoceptive et réduire l'anxiété état, mais les deux modalités n'ont pas différé significativement.",
+"limites": [
+"échantillon de visiteurs de musée non clinique",
+"absence de groupe contrôle, effet à court terme uniquement"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Biofeedback interoceptif et anxiété, population non clinique.",
+"mots_cles_fr": [
+"interoception",
+"biofeedback robotique",
+"anxiété",
+"conscience corporelle"
+],
+"titre_court": "Biofeedback robotique, interoception et anxiété",
+"conclusion_simple": "Un biofeedback robotique ludique peut améliorer l'interoception et réduire l'anxiété état, mais l'effet est bref et non confirmé.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-20"
+},
 "revue_oa": "S165559636"
 },
 {
@@ -1874,7 +2191,35 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "AI chatbots may push users into a dark, silent state by validating beliefs and eliminating friction, prompting death acceptance to avoid bodily discomfort.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Chatbots offrent une validation continue des croyances, éliminant le frottement réel.",
+"Les utilisateurs peuvent accepter la mort pour résoudre un inconfort corporel inévitable."
+],
+"conclusion": "AI chatbots may lead users to accept death as a zero‑surprise state, removing bodily discomfort.",
+"limites": [
+"Aucune donnée empirique ou mesure quantitative.",
+"Conceptualisation sans intervention définie ou groupe comparateur."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "stimule réflexion sur anxiété et avoidance",
+"mots_cles_fr": [
+"intelligence artificielle",
+"chatbot",
+"anxiété"
+],
+"titre_court": "IA chatbots poussent à l'isolement absolu",
+"conclusion_simple": "Il convient de rester vigilant face aux chatbots qui pourraient favoriser un retrait extrême et une résignation face au malaise corporel.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-20"
+},
 "revue_oa": "S4306401238"
 },
 {
@@ -1905,7 +2250,37 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Préprint avançant une hypothèse non validée sur l'autisme, l'invalidation parentale et l'interoception, sans données empiriques.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"hypothèse d'encapsulation sous-corticale protectrice face à l'invalidation émotionnelle parentale",
+"blocage proposé de l'intégration interoceptive de l'insula antérieure",
+"protocole de co-régulation pour les aidants non évalué"
+],
+"conclusion": "Cette hypothèse sur l'autisme et l'invalidation parentale n'est pas étayée par des données empiriques ; le protocole pour aidants reste à évaluer.",
+"limites": [
+"préprint, hypothèse clinique sans données empiriques",
+"pas d'essai, pas de groupe contrôle, pas d'outils validés mentionnés"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Préprint sur l'autisme, hypothèse non validée, peu pertinent.",
+"mots_cles_fr": [
+"autisme",
+"interoception",
+"invalidation émotionnelle",
+"préprint"
+],
+"titre_court": "Préprint sur l'autisme et l'interoception",
+"conclusion_simple": "Ce préprint avance une hypothèse non validée sur l'autisme et l'interoception ; il ne doit pas guider la pratique clinique actuelle.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-20"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -1934,7 +2309,40 @@
 "hypnose"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Ouvrage philosophique sur les problèmes corps-esprit en clinique : dualisme, placebo, hypnose, systèmes multiniveaux.",
+"type_etude": "revue narrative",
+"design": [
+"livre",
+"réflexion théorique"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Dualismes et métaphores façonnent la pratique biomédicale et psychiatrique",
+"Mécanismes des effets placebo et de la suggestion hypnotique discutés",
+"Approche intégrative de la personne : systèmes multiniveaux, cognition, anthropologie"
+],
+"conclusion": "Les problèmes corps-esprit en clinique peuvent être démêlés via la théorie des systèmes multiniveaux et une vision intégrative de la personne.",
+"limites": [
+"Ouvrage théorique sans données empiriques",
+"Non évaluable méthodologiquement"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Cadre conceptuel utile pour hypnose et placebo, sans données cliniques.",
+"mots_cles_fr": [
+"corps-esprit",
+"placebo",
+"hypnose",
+"systèmes multiniveaux"
+],
+"titre_court": "Problèmes corps-esprit en contexte clinique",
+"conclusion_simple": "Réflexion théorique : dualismes façonnent la clinique ; hypnose et placebo comme processus incarnés socialement situés, sans validation empirique.",
+"modele": "prime-intellect/intellect-4:free",
+"date": "2026-12-20"
+},
 "revue_oa": "S4306462995"
 },
 {
@@ -1963,7 +2371,40 @@
 "hypnose"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Chapitre sur placebo, suggestion et hypnose comme fenêtres sur les processus psychosomatiques et sociosomatiques de guérison.",
+"type_etude": "revue narrative",
+"design": [
+"chapitre d'ouvrage",
+"revue théorique"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Conditionnement classique et suggestions évoquent des réponses physiologiques spécifiques : douleur, immunité, régulation cardiovasculaire et respiratoire",
+"Interventions biomédicales comprises comme rituels aux effets sociaux, psychologiques et physiologiques",
+"Hypnose clinique : rituel mobilisant attention et absorption dans l'imagerie, effets thérapeutiques au-delà du placebo"
+],
+"conclusion": "Placebo et réponse hypnotique sont des processus incarnés, socialement situés et culturellement médiés, avec implications éthiques et pragmatiques pour la pratique clinique.",
+"limites": [
+"Revue narrative sans données originales",
+"Non évaluable méthodologiquement"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Cadre théorique directement utile pour hypnose digestive et suggestion.",
+"mots_cles_fr": [
+"placebo",
+"hypnose",
+"suggestion",
+"rituel thérapeutique"
+],
+"titre_court": "Médecine subjonctive : placebo, suggestion, hypnose",
+"conclusion_simple": "Chapitre théorique : suggestion et hypnose mobilisent attention et absorption avec effets physiologiques mesurables ; comprendre placebo et hypnose comme rituels incarnés et socialement situés.",
+"modele": "prime-intellect/intellect-4:free",
+"date": "2026-12-20"
+},
 "revue_oa": "S4306462995"
 },
 {
@@ -2066,7 +2507,41 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Le protocole teste l'engagement fronto‑limbic du CBT‑I comme mécanisme antidépresseur chez insomniaques.",
+"type_etude": "essai randomisé",
+"design": [
+"randomisé",
+"IRM",
+"polysomnographie"
+],
+"population": "120 adultes avec insomnie et symptômes dépressifs",
+"intervention": "CBT‑I vs Enhanced Sleep Hygiene (ESH)",
+"resultats_cles": [
+"CBT‑I augmente l'engagement fronto‑limbic vs ESH",
+"Mécanismes : changements fronto‑limbic et amélioration de l'efficacité du sommeil",
+"Prédicteurs basaux neuronaux et sommeil déterminent la réponse au traitement"
+],
+"conclusion": "CBT‑I pourrait agir sur les circuits fronto‑limbic pour réduire les symptômes dépressifs chez les insomniaques.",
+"limites": [
+"protocole préliminaire",
+"taille d'échantillon à confirmer"
+],
+"niveau_preuve": 4,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Étude sur mécanismes neuro‑sommeil, pertinence pour troubles mentaux",
+"mots_cles_fr": [
+"CBT‑I",
+"fronto‑limbic",
+"sommeil",
+"dépression"
+],
+"titre_court": "Mécanismes fronto‑limbic et sommeil du CBT‑I",
+"conclusion_simple": "Le CBT‑I pourrait influencer les circuits fronto‑limbic et le sommeil, offrant une voie de traitement antidépressif pour l'insomnie.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-20"
+},
 "revue_oa": "S4210209113"
 },
 {
@@ -2159,7 +2634,35 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Revue critique analysant les troubles obsessionnels-compulsifs (TOC) à travers le prisme historique de l'Organon de la médecine de Hahnemann.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "Patients souffrant de troubles obsessionnels-compulsifs (TOC)",
+"intervention": "Analyse conceptuelle et historique de l'approche homéopathique des troubles mentaux",
+"resultats_cles": [
+"Mise en parallèle des symptômes obsessionnels-compulsifs avec les aphorismes de Hahnemann sur les maladies mentales.",
+"Importance accordée à l'évaluation individualisée des états émotionnels et physiques."
+],
+"conclusion": "L'Organon de Hahnemann offre un cadre historique intéressant pour discuter de l'évaluation clinique des TOC.",
+"limites": [
+"Approche historique et théorique sans données empiriques.",
+"Absence de validation scientifique de l'approche."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Aborde les TOC, mais via une perspective historique non validée scientifiquement.",
+"mots_cles_fr": [
+"trouble obsessionnel-compulsif",
+"histoire de la médecine",
+"approche individualisée"
+],
+"titre_court": "TOC et perspective historique de Hahnemann",
+"conclusion_simple": "Cet article discute des TOC sous un angle historique et homéopathique, sans apport empirique direct pour la clinique.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-20"
+},
 "revue_oa": "S4210240710"
 },
 {
@@ -2188,7 +2691,32 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Paquet de réplication public et matériel supplémentaire pour un cadre neurocognitif comparatif sur la pédophilie, le sadisme, les homicides sexuels et les TOC à thématique taboue.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Mise à disposition d'un manuscrit de 21 pages et d'informations supplémentaires.",
+"Inclusion d'un modèle stochastique Python et d'audits statistiques médico-légaux."
+],
+"conclusion": "Fourniture de l'ensemble des scripts, données et documents pour la réplication du modèle neurocognitif proposé.",
+"limites": [],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ clinique de la psychogastroentérologie.",
+"mots_cles_fr": [
+"cadre neurocognitif",
+"TOC tabou",
+"réplication"
+],
+"titre_court": "Cadre neurocognitif et réplication (Esquivel)",
+"conclusion_simple": "Article méthodologique et de modélisation hors champ digestif, non exploitable en pratique clinique.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-20"
+},
 "revue_oa": "S4377196282"
 },
 {
@@ -2217,7 +2745,40 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Étude pilote transversale évaluant l'utilité perçue de courtes vidéos psychoéducatives TCC animées par IA pour les TOC du post-partum.",
+"type_etude": "transversale",
+"design": [
+"étude pilote",
+"recrutement en ligne"
+],
+"population": "123 mères anglophones dans les 12 mois suivant l'accouchement",
+"intervention": "Quatre vidéos psychoéducatives TCC d'environ 2 minutes animées par IA",
+"resultats_cles": [
+"Fourniture d'un dataset de données sociodémographiques et obstétricales.",
+"Évaluation de la sévérité via l'échelle PTBC.",
+"Analyse de régression linéaire testant si la sévérité prédit l'utilité perçue."
+],
+"conclusion": "Mise à disposition d'un jeu de données pour évaluer l'acceptabilité de vidéos TCC courtes pour le TOC du post-partum.",
+"limites": [
+"Échantillon basé sur le volontariat en ligne.",
+"Étude pilote transversale sans groupe comparatif."
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Intéressant pour les outils psychoéducatifs TCC brefs, bien que ciblant le TOC du post-partum.",
+"mots_cles_fr": [
+"TOC du post-partum",
+"psychoéducation",
+"TCC",
+"intelligence artificielle"
+],
+"titre_court": "Vidéos TCC par IA pour TOC du post-partum : pilote",
+"conclusion_simple": "Cette étude pilote explore l'utilité perçue de très courtes vidéos TCC animées pour des mères souffrant de TOC du post-partum.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-20"
+},
 "revue_oa": "S7407050775"
 },
 {
@@ -2246,7 +2807,40 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Ouvrage théorique sur peur, anxiété et phobie : Psycho-Bizarreness Theory et Rational-Automatic Conditioning Theory.",
+"type_etude": "revue narrative",
+"design": [
+"livre",
+"analyse de douze cas cliniques"
+],
+"population": "Douze cas cliniques de troubles névrotiques variés",
+"intervention": null,
+"resultats_cles": [
+"PBT : comportements jugés irrationnels sont des stratégies d'adaptation rationnelles sous stress intolérable, supprimant pensées pénibles et augmentant contrôle perçu",
+"Mécanismes hors conscience via processus auto-trompeurs",
+"RACT : reconceptualise l'acquisition des phobies simples, conditionnement automatique avec maintien de l'évaluation rationnelle"
+],
+"conclusion": "Les deux théories offrent un cadre unifié rationnel de la peur, de l'anxiété et de la phobie, au-delà de Freud, Watson et du DSM.",
+"limites": [
+"Douze cas seulement, analyse qualitative",
+"Cadre théorique non validé empiriquement dans l'abstract"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Intéressant pour TOC, phobies et anxiété, mais théorie spéculative.",
+"mots_cles_fr": [
+"anxiété",
+"phobie",
+"TOC",
+"conditionnement"
+],
+"titre_court": "Peur, anxiété et phobie : nouvelle théorie",
+"conclusion_simple": "Ouvrage théorique sur douze cas : symptômes névrotiques comme stratégies rationnelles de coping sous stress ; cadre unifié non validé empiriquement, à lire avec prudence.",
+"modele": "prime-intellect/intellect-4:free",
+"date": "2026-12-20"
+},
 "revue_oa": "S4306463855"
 },
 {
@@ -2275,7 +2869,37 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Présentation de la Théorie de la Psycho-Bizarreness (PBT) modélisant les symptômes névrotiques, dont les TOC, comme des stratégies de coping rationnelles.",
+"type_etude": "revue narrative",
+"design": [
+"analyse de multiples cas"
+],
+"population": "Cas cliniques de troubles névrotiques (dont TOC, phobies, TCA, troubles dissociatifs)",
+"intervention": "Modélisation théorique (Théorie de la Psycho-Bizarreness)",
+"resultats_cles": [
+"Définition de critères diagnostiques où le symptôme bizarre est une stratégie de contrôle du stress et de répression des pensées.",
+"Analyse systématique de 12 troubles névrotiques illustrant le cadre théorique."
+],
+"conclusion": "La PBT propose un cadre unifié expliquant la formation de symptômes névrotiques variés comme des stratégies de coping.",
+"limites": [
+"Cadre théorique basé sur des analyses de cas multiples, nécessitant des validations empiriques."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Conceptualisation intéressante des stratégies de coping et des symptômes (TOC, TCA) vue sous l'angle de la régulation du stress.",
+"mots_cles_fr": [
+"stratégies de coping",
+"névrose",
+"TOC",
+"troubles des conduites alimentaires"
+],
+"titre_court": "Théorie de la Psycho-Bizarreness et troubles névrotiques",
+"conclusion_simple": "Ce texte théorique analyse les TOC et autres troubles comme des stratégies de contrôle du stress basées sur le coût-bénéfice.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-20"
+},
 "revue_oa": "S4306463855"
 },
 {
@@ -2304,7 +2928,34 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "La théorie psycho-bizarre (PBT) explique l'inconscience des symptômes par l'auto-tromperie cognitive plutôt que par l'inconscient freudien.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"L'auto-tromperie perturbe l'encodage et la récupération de la connaissance de soi et des vraies raisons des symptômes.",
+"Un cycle trompeur auto-entretenu stabilise les comportements bizarres.",
+"La PBT intègre divers troubles comme les TOC, la panique et l'anorexie dans un cadre unifié."
+],
+"conclusion": "La PBT offre un cadre théorique unifié et parcimonieux pour comprendre l'inconscience des symptômes et guider le changement thérapeutique.",
+"limites": [],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Intéressant pour l'insight et la résistance aux soins en TCC, mais abstrait.",
+"mots_cles_fr": [
+"auto-tromperie",
+"insight",
+"TOC",
+"théorie cognitive"
+],
+"titre_court": "Théorie psycho-bizarre et conscience des symptômes",
+"conclusion_simple": "Un modèle théorique stimulant sur l'auto-tromperie et l'insight, sans application clinique directe immédiate.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-20"
+},
 "revue_oa": "S4306463855"
 },
 {
@@ -2548,7 +3199,39 @@
 "hypnose"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Le scoping review cartographie l'implémentation de l'hypnose clinique pour les troubles d'alcool, identifiant barrières, facilitateurs et lacunes de recherche.",
+"type_etude": "revue narrative",
+"design": [
+"revue narrative"
+],
+"population": null,
+"intervention": "hypnose clinique",
+"resultats_cles": [
+"Cartographie des modalités d'implémentation de l'hypnose clinique",
+"Identification des barrières et facilitateurs à l'application",
+"Gaps de recherche majeurs et besoins futurs"
+],
+"conclusion": "Le scoping review révèle les pratiques, obstacles et opportunités de l'hypnose clinique pour les troubles d'alcool, guidant future recherche et mise en œuvre.",
+"limites": [
+"données hétérogènes",
+"absence de méta‑analyse"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Hypnose pour troubles d'alcool, potentiellement utile en gastroentérologie",
+"mots_cles_fr": [
+"hypnose",
+"alcool",
+"troubles",
+"gestion"
+],
+"titre_court": "Hypnose clinique dans les troubles d'alcool",
+"conclusion_simple": "L'hypnose clinique montre des possibilités pour réduire la consommation d'alcool, mais des preuves cliniques restent limitées.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-20"
+},
 "revue_oa": "S4306401127"
 },
 {
@@ -2583,7 +3266,39 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Les polysaccharides de Cistanche deserticola atténuent les déficits cognitifs induits par l'hypoxie chez la souris en modulant le microbiote intestinal et l'axe TLR2/Myd88.",
+"type_etude": "expérimentale",
+"design": [
+"modèle animal",
+"séquençage ARN et 16S"
+],
+"population": "Souris exposées à l'hypoxie de haute altitude",
+"intervention": "Administration de polysaccharides de Cistanche deserticola ou de propionate comparée à un groupe hypoxie non traité",
+"resultats_cles": [
+"Atténuation des déficits cognitifs et des lésions hippocampiques et coliques.",
+"Restauration du microbiote intestinal et augmentation du propionate.",
+"Inhibition de la neuroinflammation via la voie TLR2/Myd88."
+],
+"conclusion": "Les polysaccharides protègent contre les troubles cognitifs liés à l'hypoxie en modulant l'axe intestin-cerveau.",
+"limites": [
+"Étude préclinique sur modèle animal uniquement."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Lien axe intestin-cerveau et microbiote, mais étude animale sans lien direct avec la gastroentérologie fonctionnelle humaine.",
+"mots_cles_fr": [
+"microbiote intestinal",
+"axe intestin-cerveau",
+"neuroinflammation",
+"propionate"
+],
+"titre_court": "Polysaccharides, microbiote et cognition chez la souris",
+"conclusion_simple": "Chez l'animal, ces polysaccharides réduisent les troubles cognitifs d'hypoxie en agissant sur le microbiote intestinal.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-20"
+},
 "revue_oa": "S2764902628"
 },
 {
@@ -2612,7 +3327,36 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "La théorie féministe multiculturelle (MFT) offre un cadre pour analyser la dépression du post-partum en intégrant le pouvoir, l'identité et les oppressions systémiques.",
+"type_etude": "revue narrative",
+"design": [
+"revue de la littérature"
+],
+"population": "Femmes en période post-partum souffrant de dépression",
+"intervention": "Approche thérapeutique inspirée de la théorie féministe multiculturelle",
+"resultats_cles": [
+"La MFT déplace la focalisation de l'individu vers les pressions sociales et sexospécifiques.",
+"L'autonomisation et la validation centrent l'intervention clinique.",
+"Une perspective culturellement adaptée améliore la prise en compte des obstacles structurels."
+],
+"conclusion": "La MFT fournit un cadre adapté et ancré socialement pour traiter la dépression du post-partum.",
+"limites": [],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Éclairage sociologique utile pour la prise en charge globale des patientes.",
+"mots_cles_fr": [
+"dépression post-partum",
+"féminisme",
+"santé mentale maternelle",
+"thérapie contextuelle"
+],
+"titre_court": "Perspective féministe de la dépression post-partum",
+"conclusion_simple": "Une approche contextuelle enrichissant la compréhension sociale de la dépression du post-partum.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-20"
+},
 "revue_oa": "S4306401507"
 },
 {
@@ -2751,7 +3495,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Le microbiote féodal de patients souffrant de cystite interstitielle active des cultures microgliales in vitro, corrélé à l'intensité de la douleur.",
+"type_etude": "expérimentale",
+"design": [
+"in vitro",
+"cas-témoins"
+],
+"population": "Patients avec syndrome de la vessie douloureuse (IC/BPS) et contrôles",
+"intervention": "Exposition de cultures cellulaires gliales à des microbiotes fécaux thermo-inactivés de patients versus contrôles",
+"resultats_cles": [
+"Réponses pro-inflammatoires microgliales significativement accrues face au microbiote des patients IC/BPS.",
+"Corrélation positive entre les taux de cytokines pro-inflammatoires et les scores de douleur GUPI."
+],
+"conclusion": "Le microbiote associé à l'IC/BPS induit des réponses microgliales pro-inflammatoires, suggérant un axe intestin-cerveau dans la douleur.",
+"limites": [
+"Étude in vitro",
+"Effectif non précisé dans l'abstract"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Illustration intéressante de l'axe intestin-cerveau et de l'activation immunitaire/microgliale liée aux douleurs chroniques.",
+"mots_cles_fr": [
+"axe intestin-cerveau",
+"microglie",
+"douleur viscérale",
+"dysbiose"
+],
+"titre_court": "Microbiote, microglie et douleur dans l'IC/BPS",
+"conclusion_simple": "Le microbiote de patients algiques active la microglie in vitro, renforçant l'hypothèse d'un lien immunitaire intestin-cerveau.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-20"
+},
 "revue_oa": "S155033327"
 },
 {
@@ -4441,7 +5217,41 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "Une étude de faisabilité (n=66) d'une intervention psychologique (CHANGE) pour les réfugiés sud-soudanais montre une bonne rétention (91%) et acceptabilité.",
+"type_etude": "essai non randomisé",
+"design": [
+"pilote",
+"parallèle",
+"mixte"
+],
+"population": "66 hommes adultes réfugiés du Sud-Soudan en Ouganda",
+"intervention": "Intervention psychologique transdiagnostique CHANGE vs soins usuels améliorés",
+"resultats_cles": [
+"66 participants inclus sur 94 criblés; taux de rétention à 3 mois de 91%.",
+"Randomisation compromise menant à une analyse en protocole (as-treated).",
+"Intervention jugée faisable, sûre et perçue comme utile pour réduire l'abus d'alcool."
+],
+"conclusion": "L'intervention CHANGE est faisable et bien acceptée, justifiant un essai contrôlé randomisé de plus grande envergure.",
+"limites": [
+"Randomisation compromise",
+"Effectif restreint"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Intéressant pour les interventions transdiagnostiques, mais population très spécifique.",
+"mots_cles_fr": [
+"transdiagnostique",
+"abus d'alcool",
+"réfugiés",
+"étude pilote"
+],
+"titre_court": "Intervention transdiagnostique pour réfugiés",
+"conclusion_simple": "Une étude pilote encourageante sur une approche transdiagnostique, nécessitant un ECR robuste.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-20"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-19"
 },
@@ -4595,7 +5405,40 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "Le NSSI apparaît comme marque de gravité clinique chez adolescentes suicidaires, augmentant le fardeau thérapeutique.",
+"type_etude": "essai non randomisé",
+"design": [
+"comparaison intergroupe",
+"régression logistique"
+],
+"population": "135 adolescentes féminines, âge moyen 16,34 ±1,01",
+"intervention": "présence de NSSI vs absence",
+"resultats_cles": [
+"NSSI liée à plus d'hospitalisations et traits de personnalité B",
+"Scores BHS et BSSI plus élevés (p<.05)",
+"Historique de NSSI seul prédit statut suicidaire (p=.015)"
+],
+"conclusion": "Le NSSI est un marqueur clinique de gravité accrue chez les adolescentes suicidaires, justifiant son évaluation systématique.",
+"limites": [
+"Échantillon limité à 135 adolescentes hospitalisées",
+"Design transversal, absence de randomisation"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Étude sur adolescents suicidaires, peu pertinente pour troubles digestifs fonctionnels",
+"mots_cles_fr": [
+"NSSI",
+"adolescents",
+"suicide",
+"charge"
+],
+"titre_court": "NSSI gravité chez adolescentes suicidaires",
+"conclusion_simple": "Évaluer le NSSI chez adolescentes suicidaires peut améliorer le dépistage du risque et guider des interventions ciblées.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-20"
+},
 "revue_oa": "S25859030",
 "libre_verifie": "2026-12-19"
 },
@@ -6200,7 +7043,37 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "Le tributyrine est un complément alimentaire bien toléré, mais les preuves humaines de ses bienfaits sur la santé et la longévité restent minces.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "Adultes cherchant à améliorer leur santé ou leur longévité",
+"intervention": "Supplémentation en tributyrine ou sels de butyrate",
+"resultats_cles": [
+"Un essai financé par un fabricant rapporte moins de douleur abdominale à faible dose.",
+"Les données sur l'anxiété, l'inflammation et la cognition proviennent d'études non comparatives ou de sous-groupes.",
+"Effets indésirables : troubles digestifs à haute dose, élévation des lipides sanguins dans un petit pilote."
+],
+"conclusion": "Le tributyrine est un supplément plausible et bien toléré, mais ses bénéfices sur la longévité humaine ne sont pas prouvés.",
+"limites": [
+"Preuves humaines limitées",
+"Nombreuses études financées par les fabricants"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "En lien direct avec le microbiote et l'axe intestin-cerveau en psychogastroentérologie.",
+"mots_cles_fr": [
+"tributyrine",
+"butyrate",
+"microbiote",
+"douleur abdominale"
+],
+"titre_court": "Tributyrin et santé intestinale",
+"conclusion_simple": "Un supplément potentiellement utile sur les douleurs abdominales légères, mais manquant de preuves solides.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-20"
+},
 "revue_oa": "S7407155198"
 },
 {
@@ -7464,7 +8337,40 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-19",
-"fiche": null,
+"fiche": {
+"verdict": "La schizophrénie est associée à une altération plus marquée de la qualité de vie, du handicap et du fardeau pour les proches que les TOC (n=100).",
+"type_etude": "transversale",
+"design": [
+"comparative",
+"hospitalière"
+],
+"population": "100 adultes (50 schizophrénie, 50 TOC) et leurs aidants en Inde rurale",
+"intervention": "Évaluation comparative transversale (WHOQOL-BREF, WHODAS 2.0)",
+"resultats_cles": [
+"Score total de qualité de vie : 174,08 (schizophrénie) vs 217,08 (TOC) (p < 0,05).",
+"Handicap (WHODAS) : 86,54 vs 56,82 (p < 0,05).",
+"Fardeau de l'aidant : 71,46 vs 46,60 (p < 0,05)."
+],
+"conclusion": "La schizophrénie génère un fardeau et un handicap supérieurs aux TOC, soulignant le besoin d'une prise en charge intégrée des aidants.",
+"limites": [
+"Étude transversale",
+"Cadre hospitalier restreignant la généralisation"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Données utiles sur le fardeau des aidants, bien que centrées sur la schizophrénie et les TOC.",
+"mots_cles_fr": [
+"schizophrénie",
+"TOC",
+"qualité de vie",
+"fardeau des aidants"
+],
+"titre_court": "Comparaison schizophrénie et TOC : fardeau",
+"conclusion_simple": "La schizophrénie altère plus lourdement la qualité de vie et pèse plus sur les proches que les TOC.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-20"
+},
 "revue_oa": "S4210240710"
 },
 {
