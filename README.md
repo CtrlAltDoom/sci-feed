@@ -1,4 +1,8 @@
-# Veille scientifique
+# SciFeed : veille scientifique
+
+> **Ceci est le moteur partagé de SciFeed.** Il ne fait aucune veille lui-même : chacun en crée sa propre copie
+> (« Use this template »), avec ses propres thèmes, et reçoit ensuite les nouveautés du moteur par une demande de
+> fusion hebdomadaire, à accepter ou non. Installation : <https://ctrlaltdoom.github.io/scifeed/installer.html>
 
 Agrégateur de publications scientifiques, gratuit et open source, avec une **fiche de lecture IA** sous chaque titre : le verdict en une phrase, le type d'étude, l'effectif, les résultats clés, le niveau de preuve, la qualité méthodologique et la pertinence pour votre pratique.
 
@@ -14,26 +18,24 @@ Agrégateur de publications scientifiques, gratuit et open source, avec une **fi
 
 ## Installation (environ 15 minutes, depuis un ordinateur)
 
-### 1. Créer le dépôt GitHub
-1. Créez un compte sur <https://github.com> si vous n'en avez pas.
-2. Cliquez sur **New repository** et nommez-le par exemple `veille`. Choisissez **Public**, condition pour que la page web soit gratuite.
-3. Sur la page du dépôt, cliquez sur **uploading an existing file** et glissez-y **tout le contenu** du dossier décompressé, y compris le dossier caché `.github`.
-   *Sur Mac, appuyez sur Cmd + Maj + . dans le Finder pour afficher les fichiers cachés.*
-   Cliquez ensuite sur **Commit changes**.
+**Pas à pas, avec des boutons qui ouvrent la bonne page déjà remplie :** <https://ctrlaltdoom.github.io/scifeed/installer.html>
 
-### 2. Obtenir une clé IA gratuite (OpenRouter)
-1. Créez un compte sur <https://openrouter.ai>, puis allez dans **Keys** et cliquez sur **Create key**. Copiez la clé.
-2. Dans votre dépôt GitHub, allez dans **Settings → Secrets and variables → Actions → New repository secret**.
-   - Name : `LLM_API_KEY`
-   - Secret : collez la clé.
+**Avec un assistant IA** (Claude Code ou équivalent) : écrivez-lui « Installe-moi SciFeed en suivant
+https://github.com/CtrlAltDoom/scifeed/blob/main/INSTALLER.md ». Il fait tout, et vous ne collez vous-même que vos clés.
 
-### 3. Activer la page web
-Dans **Settings → Pages**, réglez **Source** sur **GitHub Actions**.
-
-### 4. Premier lancement
-Allez dans l'onglet **Actions**, cliquez sur **Veille quotidienne**, puis sur **Run workflow**. Comptez 5 à 15 minutes.
-Votre page sera ensuite à l'adresse `https://VOTRE-PSEUDO.github.io/veille/`.
-Sur le téléphone, ouvrez-la puis choisissez **Installer l'application** (ou **Ajouter à l'écran d'accueil**) : elle s'ouvre alors comme une appli, avec son icône, et reste consultable hors connexion.
+En résumé :
+1. **Créer sa veille** à partir du modèle (**Use this template**), en **Public** (condition de la gratuité du site).
+2. **Activer le site** : Settings → Pages → Source : **GitHub Actions**.
+3. **Clé IA gratuite** (Google AI Studio) dans le secret `GEMINI_API_KEY` (Settings → Secrets and variables → Actions).
+4. **Coffre privé** : un dépôt **privé** `sci-feed-donnees`, et une clé « fine-grained » limitée à ce seul dépôt
+   (droit *Contents : Read and write*, sans expiration) dans le secret `DONNEES_TOKEN`.
+5. **Démarrer ma veille** (onglet Actions, écrire `OUI`) : la copie repart à vide, à votre nom, sans les thèmes ni les
+   articles de la veille d'origine, puis la première collecte se lance.
+6. **Recevoir les mises à jour** : Settings → Actions → General → cocher « Allow GitHub Actions to create and approve pull requests ».
+   Chaque lundi, s'il y a du nouveau dans le moteur, une demande de fusion apparaît (onglet Pull requests) : « Merge » l'applique,
+   sans toucher à `config.yaml` ni à `data/`.
+7. **Ouvrir son site** (`https://VOTRE-PSEUDO.github.io/sci-feed/`) : l'écran d'accueil demande vos thèmes de recherche
+   et vos mots-clés de tri, et vous y connectez le coffre. Sur le téléphone, **Installer l'application**.
 
 Ensuite, tout se met à jour seul chaque matin.
 
@@ -58,7 +60,9 @@ Tout se règle dans **`config.yaml`**. Sur GitHub, ouvrez le fichier, cliquez su
 
 **Dans l'appli elle-même** (Filtres → Personnaliser), chaque lecteur peut, pour lui seul : donner un raccourci à chaque puce (« Anx »), masquer les puces qu'il n'utilise pas, et exporter/importer ses lus, favoris et réglages pour passer d'un appareil à l'autre.
 
-**Ajouter ses propres sujets** (Filtres → Tout afficher → « ＋ Ajouter un sujet », ou Réglages → Sujets) : un nom et quelques mots-clés en anglais (`mot*` pour toutes les fins de mot). Le sujet filtre tout de suite les articles déjà collectés (titre, abstract, mots-clés). Si l'appareil est synchronisé avec le gist de la collecte (secret `SYNC_GIST_ID`), la collecte de la nuit cherche aussi ces mots-clés dans PubMed, Europe PMC, OpenAlex et ClinicalTrials.gov (`veille/sujets.py` ; 12 sujets et 25 mots-clés par sujet au plus). « ✎ Modifier les sujets » masque ou remet une puce, et modifie ou supprime un sujet.
+**Ajouter ses propres sujets** (Filtres → Tout afficher → « ＋ Ajouter un sujet », ou Réglages → Sujets) : un nom et quelques mots-clés en anglais (`mot*` pour toutes les fins de mot). Le sujet filtre tout de suite les articles déjà collectés (titre, abstract, mots-clés). Si l'appareil est connecté au coffre privé (secret `DONNEES_TOKEN` aussi dans la veille), la collecte de la nuit cherche aussi ces mots-clés dans PubMed, Europe PMC, OpenAlex et ClinicalTrials.gov (`veille/sujets.py` ; 12 sujets et 25 mots-clés par sujet au plus). « ✎ Modifier les sujets » masque ou remet une puce, et modifie ou supprime un sujet.
+
+**Ajouter ses propres mots-clés de tri** (Filtres → Tout afficher → « ＋ Ajouter un mot-clé ») : même principe, mais rien n'est cherché en plus : le mot-clé repère et filtre, parmi les articles de vos thèmes, ceux qui en parlent (ex. « Enfants : child*, adolescen*, pediatric »). Il reste dans l'appli et le coffre, jamais sur le site public.
 - **Revues** : ajoutez une ligne `nom` + `url` dans `sources.rss.flux`. Pour trouver l'URL, cherchez l'icône RSS sur le site de la revue.
 - **Flux non filtrés** (blogs, actualités) : utilisez `sources.rss.flux_libres`.
 - **Profil du lecteur** : `ia.profil_lecteur` sert à noter la pertinence pour vous.
@@ -80,13 +84,15 @@ Réglages dans la section `notifications` de `config.yaml` : nombre, format (une
 
 **Réveil externe** (facultatif, plus ponctuel que GitHub) : sur [cron-job.org](https://cron-job.org) (gratuit), une tâche quotidienne vers 3 h qui envoie un `POST` à `https://api.github.com/repos/<vous>/<dépôt>/actions/workflows/veille.yml/dispatches`, avec l'en-tête `Authorization: Bearer <jeton GitHub à droits « Actions : écriture »>` et le corps `{"ref":"main","inputs":{"si_pas_fait":"true"}}`. Si la collecte du jour est déjà faite, rien ne se passe.
 
-**Ne pas être notifié de ce qu'on a déjà vu** (facultatif) : si la synchronisation entre appareils est activée dans l'appli, ajoutez le secret `SYNC_GIST_ID` avec l'identifiant de votre gist (la fin de son adresse `gist.github.com/…/IDENTIFIANT`). Les articles lus, favoris ou masqués dans l'appli ne sont alors plus notifiés.
+**Ne pas être notifié de ce qu'on a déjà vu** : avec le coffre privé (secret `DONNEES_TOKEN`), les articles lus, favoris ou masqués dans l'appli ne sont plus notifiés.
 
 **Résumé de la semaine** : le dimanche matin, une notification de plus (sans bandeau) liste les 10 articles les plus marquants des 7 derniers jours. Réglages dans `notifications.hebdo`.
 
-**Favoris jamais effacés** : la base efface les articles de plus de `conserver_jours` (180 jours), sauf vos favoris (secret `SYNC_GIST_ID`). Au moindre doute (gist injoignable, appli sans aucun favori), rien n'est effacé ce jour-là. Copie de secours facultative : créez un jeton GitHub (classique) avec le seul droit « gist » et mettez-le dans le secret `GIST_TOKEN`. Chaque nuit, vos favoris, avec leur fiche complète, sont alors recopiés dans un gist secret à part (« scifeed-favoris-secours.json », créé automatiquement), jamais dans le dépôt public. Un favori disparu de la base y est remis depuis cette copie.
+**Favoris jamais effacés** : la base efface les articles de plus de `conserver_jours` (180 jours), sauf vos favoris, lus dans le coffre privé (secret `DONNEES_TOKEN`). Chaque nuit, vos favoris, avec leur fiche complète, sont aussi recopiés dans le coffre (`favoris-secours.json`) : un favori disparu de la base y est remis, et l'historique du coffre garde toutes les versions passées. Au moindre doute (coffre injoignable, appli sans aucun favori), rien n'est effacé ce jour-là.
 
-**Favoris rétractés** : chaque jour, vos favoris sont revérifiés (OpenAlex, qui reprend la base Retraction Watch). Si l'un d'eux est rétracté, il est marqué « RÉTRACTÉ » dans l'appli et une notification vous prévient. Nécessite le secret `SYNC_GIST_ID`.
+**Coffre privé** : un dépôt GitHub **privé** (par défaut `<vous>/sci-feed-donnees` ; autre nom possible avec la variable `COFFRE`), lisible seulement avec votre clé. La clé « fine-grained » n'ouvre que ce dépôt. Les anciennes installations par gists (`SYNC_GIST_ID`, `GIST_TOKEN`) fonctionnent toujours ; en connectant le coffre dans l'appli, le contenu du gist y est recopié automatiquement, et la collecte reprend l'ancienne copie de secours. Les gists peuvent ensuite être supprimés à la main.
+
+**Favoris rétractés** : chaque jour, vos favoris sont revérifiés (OpenAlex, qui reprend la base Retraction Watch). Si l'un d'eux est rétracté, il est marqué « RÉTRACTÉ » dans l'appli et une notification vous prévient. Nécessite le coffre privé (secret `DONNEES_TOKEN`).
 
 **Alertes de santé** : sur le même canal, une notification « ⚠️ SciFeed » prévient si une source est en panne plusieurs jours de suite, si l'IA ne rédige plus de fiches, si plus aucun article n'arrive, si la tâche quotidienne n'a pas tourné ou a échoué. Une notification « ✅ » suit quand tout est réparé. Réglages dans la section `sante`.
 

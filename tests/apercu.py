@@ -1,6 +1,8 @@
 """Génère site/index.html autonome avec des EXEMPLES FICTIFS, pour voir l'interface sans réseau."""
 import datetime as dt
+from pathlib import Path
 from veille import core, site
+EXEMPLE = Path(__file__).resolve().parent / "config_exemple.yaml"   # thèmes d'exemple (le config.yaml du moteur est vide)
 
 j = core.aujourd_hui()
 J = lambda n: (j - dt.timedelta(days=n)).isoformat()
@@ -37,6 +39,6 @@ articles = [
      essai_registre=True, nct="NCT00000000"),
  art(6, "[Exemple fictif] Exposure-based therapy for ARFID: a pilot study", ["arfid_toc"], J(2)),
 ]
-cfg = core.charger_config()
+cfg = core.charger_config(EXEMPLE)
 cfg["titre"] = "Aperçu — exemples fictifs"
 site.construire(cfg, inline=True, articles=articles)

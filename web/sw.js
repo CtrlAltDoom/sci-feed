@@ -1,7 +1,10 @@
 /* Service worker : l'appli s'ouvre même hors connexion.
    Tout passe par le réseau d'abord (toujours la dernière version : page, style et données
    cohérents entre eux) ; le cache ne sert que si le réseau ne répond pas. */
-const CACHE = "veille-v22";
+const VERSION = "veille-v24";
+// un cache par site (plusieurs SciFeed peuvent partager un domaine : compte.github.io/sci-feed/, /scifeed/…)
+const DOSSIER = new URL(self.registration.scope).pathname;
+const CACHE = VERSION + ":" + DOSSIER;
 const COQUILLE = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "logo.png", "icone-192.png", "favicon-64.png"];
 
 self.addEventListener("install", (e) => {
@@ -9,7 +12,7 @@ self.addEventListener("install", (e) => {
 });
 
 self.addEventListener("activate", (e) => {
-  e.waitUntil(caches.keys().then((cles) => Promise.all(cles.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+  e.waitUntil(caches.keys().then((cles) => Promise.all(cles.filter((k) => k !== CACHE && (k.endsWith(":" + DOSSIER) || !k.includes(":"))).map((k) => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 
