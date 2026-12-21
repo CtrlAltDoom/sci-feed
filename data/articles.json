@@ -1,5 +1,1974 @@
 [
 {
+"id": "doi:10.1515/revneuro-2026-0160",
+"titre": "The brain-gut-bone axis in depression, diabetes mellitus, and their co-occurrence: a possible avenue for future therapeutic research?",
+"resume": "Depression and diabetes mellitus (DM) represent highly prevalent chronic disorders with an increasing global incidence. Growing evidence indicates that depression is associated with an elevated risk of developing type 2 diabetes mellitus (T2DM). In turn, depressive disorders occur at an approximately twofold higher rate among individuals with T2DM than in the general population. Furthermore, both conditions are linked to an increased susceptibility to osteoporosis. The coexistence of depression and DM has been widely investigated due to their overlapping genetic, lifestyle, and psychosocial determinants. Recent findings have highlighted the significant involvement of the brain-gut-bone axis in the pathophysiology of these disorders. Consequently, therapeutic strategies designed to preserve homeostasis within this axis, encompassing gut microbiota modulation via targeted probiotics, prebiotics, and dietary interventions; regulation of neural signaling through pharmacological, neurotrophic, or bioelectronic approaches; and preservation of skeletal health via exercise and physical activity, may slow the progression of depression, DM, and osteoporosis. Importantly, the level of clinical evidence varies substantially among these approaches, with some representing established components of care and others remaining experimental for these conditions. Therefore, this review aims to comprehensively characterize depression, DM, and their coexistence within the framework of the brain-gut-bone axis.",
+"auteurs": [
+"Kiskova-Simkova T",
+"Simkova P",
+"Simko P",
+"Jaszcza K",
+"Martiniakova M",
+"Omelka R",
+"Capcarova M",
+"Karaman M"
+],
+"revue": "Reviews in the neurosciences",
+"date": "2026-12-21",
+"doi": "10.1515/revneuro-2026-0160",
+"pmid": "43215083",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43215083/",
+"url_libre": "https://doi.org/10.1515/revneuro-2026-0160",
+"types": [
+"Review"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex",
+"pubmed"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-21",
+"fiche": {
+"verdict": "Revue explorant les mécanismes biologiques partagés de l'axe intestin-cerveau-os reliant dépression, diabète de type 2 et ostéoporose.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "Modulation du microbiote, régulation neuronale, activité physique",
+"resultats_cles": [
+"La dépression double le risque de diabète de type 2 et augmente la susceptibilité à l'ostéoporose",
+"Rôle physiopathologique commun suspecté de l'axe intestin-cerveau-os",
+"Pistes thérapeutiques diverses (probiotiques, prébiotiques, neurostimulation), au niveau de preuve très hétérogène"
+],
+"conclusion": "L'axe cerveau-intestin-os constitue un cadre conceptuel intégratif reliant dépression, diabète et ostéoporose, ouvrant des pistes de recherche thérapeutique.",
+"limites": [
+"Absence de méthodologie systématique",
+"Recommandations thérapeutiques très spéculatives"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "faible",
+"pertinence": 1,
+"pertinence_raison": "Discussion théorique générale sans application clinique directe en psychogastroentérologie.",
+"mots_cles_fr": [
+"axe intestin-cerveau",
+"dépression",
+"diabète",
+"ostéoporose"
+],
+"titre_court": "Axe intestin-cerveau-os : dépression et diabète",
+"conclusion_simple": "Un cadre théorique reliant dépression, métabolisme et os par l'axe intestin-cerveau, sans retombée clinique immédiate démontrée.",
+"modele": "gemini-3.8-flash",
+"date": "2026-12-21"
+},
+"revue_oa": "S15160710"
+},
+{
+"id": "doi:10.3748/wjg.122108",
+"titre": "Sleep quality, treatment burden, and quality of life in patients with inflammatory bowel disease: A cross-sectional study",
+"resume": "BACKGROUND The management of inflammatory bowel disease (IBD) requires balancing a patient’s treatment workload with his physical and psychological coping capacity. However, the synergistic impact of treatment burden and sleep disturbance on the quality of life (QoL) remains ill-defined in clinical gastroenterology practice. AIM To determine the associations of sleep quality and treatment burden with QoL in IBD. METHODS This cross-sectional study enrolled 158 patients with IBD at a tertiary hospital in China between December, 2023 and June, 2024. Participants completed the IBD Questionnaire, the Pittsburgh Sleep Quality Index, and the Treatment Burden Questionnaire. Descriptive statistics, Spearman’s correlation, and multiple linear regression analysis were utilized to identify the independent predictors of QoL. RESULTS Overall, 34.81% of the participants reported poor QoL, and 61.39% (n = 97) experienced poor sleep quality. The mean treatment burden score was 39.81 ± 30.54. Multiple linear regression analysis revealed that a higher treatment burden (β = -0.287, P < 0.001), poorer sleep quality (β = -0.286, P < 0.001), and a higher number of hospitalizations in the past year (β = -0.162, P = 0.025) were independent predictors of lower QoL. These modifiable clinical variables collectively explained 25.4% of the variance in the overall QoL scores. CONCLUSION High treatment burden and poor sleep quality correlate with lower QoL in patients with IBD, suggesting that managing sleep and treatment-related stressors may optimize patient outcomes.",
+"auteurs": [
+"Xiao-Ran Wang",
+"Nan Zhang",
+"Bei Li",
+"Qiao-Mei Zhang",
+"Mu-Ran Li",
+"Hongwen Ma"
+],
+"revue": "World Journal of Gastroenterology",
+"date": "2026-12-21",
+"doi": "10.3748/wjg.122108",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.3748/wjg.122108",
+"url_libre": "https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&typeid=2&id=122108&filepath=8E31D0401EB18CD6271A9142AB7E05E32C2D78245DC639896103AFE1A10DBCDA2195F865897459C4",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-21",
+"fiche": {
+"verdict": "Un fardeau de traitement élevé et un mauvais sommeil sont des prédicteurs indépendants majeurs d'une altération de la qualité de vie dans les MICI.",
+"type_etude": "transversale",
+"design": [
+"monocentrique"
+],
+"population": "158 patients atteints de MICI (Chine)",
+"intervention": null,
+"resultats_cles": [
+"61,39 % des patients rapportent un sommeil de mauvaise qualité",
+"Fardeau du traitement (β = -0,287, p < 0,001) et sommeil (β = -0,286, p < 0,001) prédisent une moindre QdV",
+"Le modèle incluant les hospitalisations explique 25,4 % de la variance de QdV"
+],
+"conclusion": "La prise en charge du sommeil et du fardeau thérapeutique pourrait optimiser la qualité de vie des patients MICI.",
+"limites": [
+"Design transversal (pas de causalité)",
+"Échantillon monocentrique modeste (n=158)"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Cibles modifiables fréquentes en psychogastroentérologie (sommeil, détresse liée aux soins).",
+"mots_cles_fr": [
+"MICI",
+"qualité de vie",
+"sommeil",
+"fardeau thérapeutique"
+],
+"titre_court": "Sommeil, fardeau des soins et QdV dans les MICI",
+"conclusion_simple": "Le sommeil et le poids perçu des traitements altèrent fortement la qualité de vie dans les MICI, constituant des cibles utiles en TCC.",
+"modele": "gemini-3.8-flash",
+"date": "2026-12-21"
+},
+"revue_oa": "S181459644"
+},
+{
+"id": "doi:10.1016/j.jep.2026.122827",
+"titre": "Baicalein ameliorates IBS-D via the intestinal PPARγ-LXRα/β-AREG axis to maintain epithelial homeostasis",
+"resume": "ETHNOPHARMACOLOGICAL RELEVANCE: Scutellaria baicalensis Georgi (family Lamiaceae), commonly known as Huang Qin, is a medicinal herb whose dried root has been traditionally used in traditional Chinese medicine for clearing heat and drying dampness, purging fire and detoxification, and for treating damp-heat dysentery, diarrhea and other intestinal disorders. Baicalein, a major bioactive flavonoid in S. baicalensis, has demonstrated therapeutic efficacy in preclinical models of diarrhea-predominant irritable bowel syndrome (IBS-D). However, the precise mechanism by which baicalein acts on the intestinal epithelium remains incompletely characterized, and its low oral bioavailability suggests that its therapeutic effects may involve local actions within the intestinal tract. These considerations provide the ethnopharmacological rationale for investigating baicalein as an intestinal epithelial targeting agent in IBS-D. AIM OF THE STUDY: This study aimed to determine whether baicalein ameliorates IBS-D from a novel perspective by directly targeting intestinal epithelial PPARγ to remodel epithelial homeostasis and restore barrier integrity, and to define the mechanisms responsible. MATERIALS AND METHODS: Therapeutic effects were evaluated in an IBS-D rat model through behavioral tests, histopathological examination, and in vivo intestinal permeability assays. Untargeted metabolomics and metagenomics were performed to profile systemic metabolic and gut microbial alterations. A mouse colonic organoid model of IBS-D was innovatively established to assess the direct regulation of epithelial proliferation, apoptosis, and barrier function by baicalein. Molecular docking, luciferase reporter assays, cellular thermal shift assay (CETSA) and drug affinity responsive target stability (DARTS) were employed to validate PPARγ as a direct binding target; RT-qPCR and Western blotting were used to decipher the downstream repair mechanisms. RESULTS: Baicalein significantly alleviated diarrheal symptoms, visceral hypersensitivity, and comorbid depressive-like behaviors in IBS-D rats, while restoring colonic barrier integrity, reducing epithelial permeability, and reversing gut microbiota dysbiosis and metabolic disturbances. Mechanistically, baicalein directly bound to and activated intestinal PPARγ, which in turn initiated the LXRα/β-AREG axis. The secreted AREG engaged EGFR and induced its phosphorylation, promoting epithelial proliferation and suppressing apoptosis. CONCLUSIONS: These findings demonstrate that baicalein ameliorates IBS-D by activating the intestinal PPARγ-LXRα/β-AREG pathway to maintain epithelial homeostasis, providing a modern pharmacological rationale for the traditional use of S. baicalensis in treating diarrhea-related disorders.",
+"auteurs": [
+"Ji HY",
+"Wang R",
+"Ding C",
+"Du K",
+"Liu X",
+"Diao J",
+"Zhang W",
+"Ma X",
+"Du Y",
+"Zhao Y"
+],
+"revue": "Journal of ethnopharmacology",
+"date": "2026-12-20",
+"doi": "10.1016/j.jep.2026.122827",
+"pmid": "43218036",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43218036/",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psy_digestif",
+"psychogastro",
+"sii"
+],
+"ajoute_le": "2026-12-21",
+"fiche": {
+"verdict": "La baicaléine réduit les symptômes diarrhéiques, l'hypersensibilité viscérale et l'anxiété/dépression chez le rat SII-D via l'axe épithélial PPARγ-LXRα/β-AREG.",
+"type_etude": "expérimentale",
+"design": [
+"modèle animal",
+"organoïdes"
+],
+"population": "Rats modèles de SII-D et organoïdes coliques de souris",
+"intervention": "Administration de baicaléine (flavonoïde de Scutellaria baicalensis)",
+"resultats_cles": [
+"Réduction de la diarrhée, de l'hypersensibilité viscérale et des comportements dépressifs",
+"Restauration de la perméabilité épithéliale et de la dysbiose fécale",
+"Activation ciblée du récepteur PPARγ épithélial stimulant la voie LXRα/β-AREG"
+],
+"conclusion": "La baicaléine restaure l'homéostasie épithéliale dans le SII-D en ciblant directement PPARγ.",
+"limites": [
+"Données purement précliniques (animales et cellulaires)"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Mécanisme biologique d'hypersensibilité viscérale dans le SII-D mais purement préclinique.",
+"mots_cles_fr": [
+"SII-D",
+"hypersensibilité viscérale",
+"perméabilité intestinale",
+"baicaléine"
+],
+"titre_court": "Action de la baicaléine dans le SII-D animal",
+"conclusion_simple": "Résultats précliniques intéressants sur l'axe intestin-cerveau et la barrière colique, sans application clinique directe immédiate.",
+"modele": "gemini-3.8-flash",
+"date": "2026-12-21"
+},
+"revue_oa": "",
+"libre_verifie": "2026-12-21"
+},
+{
+"id": "doi:10.1016/j.pnpbp.2026.112066",
+"titre": "From dysbiosis to disease modification: Triangulating causal evidence for the gut microbiome in Alzheimer's disease, Parkinson's disease, and amyotrophic lateral sclerosis",
+"resume": "Although gut microbiome alterations are increasingly implicated in neurodegenerative disorders, distinguishing causal microbial contributions from downstream disease-associated changes remains a major challenge. This critical narrative review aims to evaluate the strength of causal evidence linking the gut microbiome to Parkinson's disease (PD), Alzheimer's disease (AD), and amyotrophic lateral sclerosis (ALS), while distinguishing potential disease drivers, context-dependent modifiers, and secondary correlates. Unlike reviews primarily organized around microbial associations or gut-brain signaling pathways, we apply a cross-disease evidence-triangulation framework encompassing eight domains: reproducible association, temporal precedence, mechanistic specificity, experimental transfer, rescue or reversibility, human genetic inference, biological target engagement, and randomized neurological outcomes. Particular emphasis is placed on identifying discordance between experimental findings, human observational evidence, and clinical intervention results. PD demonstrates the most extensive convergence of evidence, including prodromal microbial alterations, experimental modulation of α-synuclein-related phenotypes, and defined microbial effects on levodopa metabolism; however, clinical intervention outcomes remain inconsistent. In AD, reproducible microbial and metabolic associations are supported by mechanistic plausibility, but temporal and interventional evidence remains insufficient to establish disease modification. ALS presents compelling preclinical microbial-metabolic mechanisms despite limited human evidence and no demonstrated functional benefit in a randomized trial of fecal microbiota transplantation. Collectively, these findings support a disease- and stage-dependent modifier model rather than a universal microbiome-driven origin of neurodegeneration. Future investigations should integrate longitudinal functional multi-omics, mechanistically informed patient stratification, and trials that connect microbial target engagement to sustained neurological benefit.",
+"auteurs": [
+"Abuhassan Q",
+"Oriquat G",
+"Ali WM",
+"Baamer RF",
+"Muglan JA",
+"Salih RM",
+"Eiada AA",
+"Akhmedov A"
+],
+"revue": "Progress in neuro-psychopharmacology & biological psychiatry",
+"date": "2026-12-20",
+"doi": "10.1016/j.pnpbp.2026.112066",
+"pmid": "43217959",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43217959/",
+"url_libre": "",
+"types": [
+"Review"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psychogastro"
+],
+"ajoute_le": "2026-12-21",
+"fiche": null,
+"revue_oa": "",
+"libre_verifie": "2026-12-21"
+},
+{
+"id": "doi:10.1016/j.jad.2026.122898",
+"titre": "Brief self-compassion writing reduces adolescent anxiety with gender-specific effects: A randomized controlled trial",
+"resume": "BACKGROUND: Self-compassion interventions have shown promise for reducing anxiety in adults, yet their effectiveness and mechanisms in adolescent populations remain understudied. This study examined whether a brief self-compassion writing intervention reduces state anxiety in adolescents and explored underlying mechanisms using natural language processing (NLP). METHODS: In a randomized controlled trial, 722 adolescents aged 10-16 were randomized to a self-compassion writing intervention or an active control writing task. Pre- and post-intervention measures included state anxiety, trait anxiety, state self-compassion, and affect. Gender was examined as a moderator. Exploratory analyses using dictionary-based emotional vocabulary indices and Bidirectional Encoder Representations from Transformers (BERT) examined emotional language patterns in participants' writing. RESULTS: Of 722 randomized participants, 571 completed the intervention and compliance check (n = 293 self-compassion; n = 278 control). The self-compassion writing intervention significantly increased state self-compassion and reduced state anxiety, but did not change trait anxiety. The indirect effect via changes in state self-compassion differed significantly by gender and was significant among females but not males. Exploratory analyses showed the self-compassion group used more emotional vocabulary, particularly in mindfulness and common humanity texts. Increased use of negative emotional vocabulary within common humanity writing mediated improvements in state self-compassion for both genders. CONCLUSIONS: Brief self-compassion writing may reduce state anxiety in adolescents, with stronger effects among females. Facilitating emotional expression within a context of common humanity appears associated with self-compassion gains. Further research is needed to examine whether these effects persist beyond the immediate post-intervention assessment.",
+"auteurs": [
+"Qiu Y",
+"Peng J",
+"Peng Q",
+"Dou H",
+"Liu J",
+"Zhang W",
+"He C",
+"Li H",
+"Lei Y"
+],
+"revue": "Journal of affective disorders",
+"date": "2026-12-20",
+"doi": "10.1016/j.jad.2026.122898",
+"pmid": "43218025",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43218025/",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psychotherapies"
+],
+"ajoute_le": "2026-12-21",
+"fiche": null,
+"revue_oa": "",
+"libre_verifie": "2026-12-21"
+},
+{
+"id": "doi:10.1016/j.fitote.2026.107612",
+"titre": "Xi-Feng-Hua-Shi-formula improves intestinal barrier function in rats with diarrhea-predominant irritable bowel syndrome by modulating MEK/ERK signaling pathway",
+"resume": "Xi-Feng-Hua-Shi-Formula (XFHSF) is a traditional Chinese herbal prescription used to treat diarrhea-predominant irritable bowel syndrome (IBS-D) with unclear mechanism and chemical composition. In this study, we undertook a comprehensive profiling of the ingredients present in XFHSF, as well as the components absorbed into the colon, jejunum and blood, using UPLC-Q-TOF-MS/MS technology. A total of 101 chemical ingredients were determined in XFHSF, while 42, 58, and 26 prototype components were identified in the colon, jejunum and blood. Network pharmacology analysis of the intestinal components suggested that the MAPK signaling pathway may be the main pathway mediating the effects of XFHSF. After treatment with XFHSF, body weight increased in IBS-D rats, whereas fecal moisture content, diarrhea score, rate of dilute stool, and AWR score decreased compared with the model group. In addition, the levels of IL-6, D-Lactic Acid, and DAO in the plasma of rats treated with XFHSF were decreased. The IL-1β, TNF-α and Claudin2 expression were elevated in the model group but decreased following treatment with XFHSF. The ZO-1 and Occludin expression were decreased in the model group but elevated following treatment with XFHSF. Furthermore, XFHSF improved colonic mucosal barrier damage in IBS-D rats by inhibiting the expression of p-MEK1/2 and p-ERK1/2. These results indicated that XFHSF can reduce the inflammatory response, repair damage to tight junctions in the intestinal epithelium, and alleviate symptoms in rats with IBS-D. These effects may be mediated through the MEK/ERK signaling pathway.",
+"auteurs": [
+"Xu X",
+"Zhu S",
+"Zuo Y",
+"Wang Y",
+"Qian X",
+"Wang Y",
+"Li H"
+],
+"revue": "Fitoterapia",
+"date": "2026-12-19",
+"doi": "10.1016/j.fitote.2026.107612",
+"pmid": "43216695",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43216695/",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"sii"
+],
+"ajoute_le": "2026-12-21",
+"fiche": null,
+"revue_oa": "S44811770",
+"libre_verifie": "2026-12-21"
+},
+{
+"id": "doi:10.1016/j.bbi.2026.107349",
+"titre": "Psychobiotics for anxiety and depressive symptoms in adults: a systematic review and meta-analysis of randomized controlled trials with a synthesis of microbial, metabolic and immune outcomes",
+"resume": "BACKGROUND: The microbiota-gut-brain axis has emerged as a promising therapeutic target for anxiety and depressive disorders. However, whether clinical improvement is primarily associated with changes in gut microbial composition or with microbial functional pathways remains unclear. METHODS: We conducted a PROSPERO-registered systematic review (CRD420251133882) of randomized controlled trials evaluating probiotics, prebiotics, synbiotics or postbiotics in adults reporting validated anxiety and/or depressive outcomes synthesizing both clinical and biological evidence. A random-effects meta-analysis was restricted to trials in which anxiety and/or depressive symptoms were predefined primary outcomes, and certainty of evidence was rated with GRADE. RESULTS: Forty-six randomized controlled trials met the inclusion criteria, including 27 eligible for quantitative synthesis. Psychobiotics may slightly reduce anxiety symptoms (Hedges' g = - 0.43, 95% CI - 0.73 to - 0.12; low certainty), corresponding to about 1.5 HADS-A points, close to a published minimal important difference, whereas evidence for depressive symptoms was very uncertain (g = - 0.29, 95% CI - 0.60 to 0.01; very low certainty). Heterogeneity was substantial and unexplained by population, intervention type, instrument or duration. Across studies with biological analyses, changes in microbial metabolites and inflammatory markers were reported more often than consistent compositional changes, but were inconsistently related to clinical improvement. CONCLUSIONS: Psychobiotic interventions may exert modest beneficial effects on anxiety symptoms, whereas effects on depressive symptoms remain uncertain. The hypothesis that treatment response depends on microbial function rather than taxonomic changes is plausible but not yet established. Future adequately powered trials should integrate metabolomic analyses and standardized psychiatric outcome measures.",
+"auteurs": [
+"Schleifer C",
+"Bonnet JB"
+],
+"revue": "Brain, behavior, and immunity",
+"date": "2026-12-19",
+"doi": "10.1016/j.bbi.2026.107349",
+"pmid": "43216746",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43216746/",
+"url_libre": "https://doi.org/10.1016/j.bbi.2026.107349",
+"types": [
+"Review"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psy_digestif",
+"psychogastro"
+],
+"ajoute_le": "2026-12-21",
+"fiche": {
+"verdict": "La revue et méta-analyse indiquent des effets légers sur l'anxiété, mais des effets très incertains sur la dépression.",
+"type_etude": "méta-analyse",
+"design": [
+"systématique",
+"méta-analyse à effets aléatoir"
+],
+"population": "adultes ; 46 essais randomisés, dont 27 pour synthèse quantitative",
+"intervention": "probiotiques, prébiotiques, synbiotiques ou postbiotiques",
+"resultats_cles": [
+"Psychobiotiques réduisent légèrement les symptômes d'anxiété (Hedges' g = -0.43, IC 95% -0.73 à -0.12 ; faible certitude), soit environ 1,5 points HADS-A.",
+"Preuves sur les symptômes dépressifs très incertaines (g = -0.29, IC 95% -0.60 à -0.01 ; très faible certitude).",
+"Hétérogénéité substantielle ; changements de métabolites microbiens et marqueurs inflammatoires rapportés plus souvent que changements de composition, sans relation cohérente avec l'amélioration clinique."
+],
+"conclusion": "Les interventions psychobiotiques peuvent avoir des effets bénéfiques modestes sur les symptômes d'anxiété, mais les effets sur la dépression restent incertains.",
+"limites": [
+"Hétérogénéité substantielle et non expliquée.",
+"Preuves biologiques incohérentes avec l'amélioration clinique."
+],
+"niveau_preuve": 5,
+"qualite_methodo": "non évaluable",
+"pertinence": 5,
+"pertinence_raison": "Intérêt pour anxiété, dépression, axis intestin-gut cerveau et interventions biologiques.",
+"mots_cles_fr": [
+"psychobiotiques",
+"anxiété",
+"dépression",
+"microbiome"
+],
+"titre_court": "Psychobiotiques pour anxiété et dépression",
+"conclusion_simple": "Les psychobiotiques peuvent modérément réduire les symptômes d'anxiété, mais leurs effets sur la dépression sont incertains.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-21"
+},
+"revue_oa": "S102243518",
+"libre_verifie": "2026-12-21"
+},
+{
+"id": "doi:10.1155/cris/6262276",
+"titre": "Elective Cholecystectomy in Vascular Ehlers-Danlos Syndrome: Multidisciplinary Shared Decision-Making and an Individualized Robotic Approach",
+"resume": "BACKGROUND: Vascular Ehlers-Danlos syndrome (vEDS) is characterized by arterial and hollow-viscus fragility, making elective abdominal surgery unusually hazardous. Evidence guiding elective biliary surgery in this population is limited, and no evidence establishes a disease-specific advantage of robotic surgery. CASE PRESENTATION: A 46-year-old woman with genetically confirmed vEDS and prior iliac, vertebral, and renal artery dissections developed right upper-quadrant and flank pain that had occurred intermittently for years but became persistent over several months and remained present despite a bland, low-fat diet and treatment of gastroesophageal reflux. Ultrasonography showed possible gallbladder adenomyomatosis versus an adherent calculus without acute cholecystitis. Cholecystokinin-stimulated hepatobiliary scintigraphy (HIDA) demonstrated gallbladder filling, a reduced ejection fraction of 30% (laboratory reference >35%), and mild reproduction of abdominal cramping. Because these findings were supportive rather than definitive, the surgical team discussed continued observation, gastroenterology reassessment, ursodeoxycholic acid, gut-brain neuromodulation, promotility therapy, and dietary management. The patient understood that surgery might not relieve her symptoms and that observation was unlikely to result in an imminent gallbladder emergency, but persistent daily pain substantially affected her quality of life. After discussion with her vascular and vEDS/cardiology teams, she elected planned surgery at a tertiary center with vascular rescue capability. Robotic-assisted laparoscopic cholecystectomy was completed without recognized intraoperative complication, and pathology showed mild chronic cholecystitis. Eleven days later, she was evaluated for abdominal pain and apparent hematochezia; imaging and examination identified no operative complication or gastrointestinal bleeding. At 15-day follow-up, she no longer required analgesics, tolerated oral intake, and had normalized bowel function. CONCLUSION: In selected patients with vEDS, elective cholecystectomy may be considered only after proportional diagnostic scrutiny, explicit assessment of lower-risk alternatives, multidisciplinary contingency planning, and shared decision-making.",
+"auteurs": [
+"Logeman AJ",
+"Buesing KL",
+"Terzian WH"
+],
+"revue": "Case reports in surgery",
+"date": "2026-12-19",
+"doi": "10.1155/cris/6262276",
+"pmid": "43217328",
+"pmcid": "PMC13887092",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43217328/",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887092/",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-21",
+"fiche": null,
+"revue_oa": "S2756424783"
+},
+{
+"id": "doi:10.1016/j.schres.2026.12.013",
+"titre": "Different clinical and temporal correlates of self-reported bodily perception and heartbeat-counting performance in schizophrenia",
+"resume": "BACKGROUND: Self-report measures of bodily perception and heartbeat-counting tasks are both used in interoception research, but they may reflect different clinical and task-related influences. We examined their association patterns in schizophrenia. METHODS: Ninety-six patients with schizophrenia and 53 healthy controls (HC) completed three Body Perception Questionnaire (BPQ) subscales and a heartbeat-counting task (HCT). A matched time-estimation task was included as an accompanying behavioral measure. Group comparisons adjusted for age, sex, and education. Within-patient associations were examined using partial correlations with false discovery rate correction. Additional analyses examined time estimation, medication exposure, influential observations, and conventional HCT scoring. RESULTS: Compared with HC, patients showed lower body awareness, stress response, HCT performance, and time-estimation accuracy, whereas autonomic reactivity did not differ. BPQ subscales showed several associations with depressive and anxiety symptoms, whereas HCT performance was not associated with clinical symptom scores after false discovery rate correction. HCT performance was associated with time-estimation accuracy within patients (partial r = 0.382, 95% CI 0.192 to 0.544, p < 0.001). The HCT group difference remained after adjustment for time-estimation accuracy (B = 0.160, 95% CI 0.056 to 0.265, p = 0.003). CONCLUSIONS: BPQ and HCT showed different association patterns in schizophrenia, but these findings do not establish distinct constructs. Because reference heartbeat counts were estimated from end-of-interval pulse-rate readings rather than continuous recordings, HCT findings should be interpreted as task performance, not direct evidence of interoceptive accuracy. Measurement characteristics and symptom-content overlap should also be considered.",
+"auteurs": [
+"Gao R",
+"Fan M",
+"Liu Z",
+"Wei A",
+"Sun S",
+"Luan P",
+"He X"
+],
+"revue": "Schizophrenia research",
+"date": "2026-12-19",
+"doi": "10.1016/j.schres.2026.12.013",
+"pmid": "43216294",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43216294/",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"alexithymie"
+],
+"ajoute_le": "2026-12-21",
+"fiche": {
+"verdict": "Le BPQ et le HCT montrent des associations différentes dans la schizophrénie, sans établir des construits distincts.",
+"type_etude": "transversale",
+"design": [],
+"population": "96 patients avec schizophrénie et 53 contrôles sains",
+"intervention": null,
+"resultats_cles": [
+"Patients montrent des scores plus bas de conscience corporelle, de réponse au stress, de performance HCT et de précision de l'estimation du temps qu'HC ; réactivité autonome différente.",
+"Les sous-échelles du BPQ sont associées à des symptômes dépressifs et d'anxiété ; la performance HCT n'est pas associée aux scores de symptômes après correction FDR.",
+"La performance HCT est associée à la précision de l'estimation du temps (r = 0.382, IC 95% 0.192 à 0.544, p < 0.001) ; le groupe reste significatif après ajustement (B = 0.160, IC 95% 0.056 à 0.265, p = 0.003)."
+],
+"conclusion": "BPQ et HCT montrent des schémas d'association différents dans la schizophrénie, mais ces résultats ne établissent pas des construits distincts.",
+"limites": [
+"Les comptes de battements de référence sont estimés à partir de lectures de rythme de pouls par intervalles plutôt que d'enregistrements continus.",
+"Chevauchement entre contenu des symptômes et mesures."
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Intérêt pour l'intéroception, les symptômes anxio-dépressifs et les mesures de perception corporelle.",
+"mots_cles_fr": [
+"intéroception",
+"schizophrénie",
+"perception corporelle",
+"HCT"
+],
+"titre_court": "Perception corporelle et HCT en schizophrénie",
+"conclusion_simple": "Le BPQ et le HCT diffèrent dans la schizophrénie, mais ils ne permettent pas encore de conclure à des construits distincts.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-21"
+},
+"revue_oa": "S144105592",
+"libre_verifie": "2026-12-21"
+},
+{
+"id": "doi:10.1016/j.jpain.2026.107030",
+"titre": "Psychological flexibility as a process underlying clinical improvement in psychological interventions for chronic pain: A systematic review and meta-analysis",
+"resume": "Psychological flexibility is a key process in psychological interventions for chronic pain, yet longitudinal evidence on its role as a mediator of outcomes has not been synthesized. This systematic review with meta-analysis addressed this gap by synthesizing longitudinal mediation studies of psychological interventions for chronic pain in adults (≥18 years) that evaluated psychological flexibility as a process underlying clinical outcomes. Searches were conducted in MEDLINE, PsycINFO, Scopus, Web of Science, and CENTRAL from inception to January 2026. Twenty-three studies (3,971 participants) were included in the narrative synthesis and nine in meta-analyses of longitudinal between-group indirect effects. Meta-analyses were conducted using random-effects models, and risk of bias and certainty of evidence were assessed. Narrative synthesis suggested generally consistent indirect effects across outcome domains. Meta-analyses showed significant indirect effects of psychological flexibility on disability (k = 9; IE = 2.24, 95% CI 0.36 to 4.11), pain intensity (k = 3; IE = 0.39, 95% CI 0.07 to 0.71), and psychological distress (k = 6; IE = 1.33, 95% CI 0.60 to 2.06), but not on depression (k = 3), anxiety (k = 3), or quality of life (k = 3). Heterogeneity was substantial across outcomes, with variability in mediation design, timing, and analytic approaches. Risk of bias was high, and certainty of evidence ranged from very low to moderate. These findings provide preliminary evidence that changes in psychological flexibility are associated with treatment-related improvements. However, they highlight the need for stronger between-group mediation studies and intensive longitudinal approaches to examine individual-level processes. PROSPERO: CRD420251267952. PERSPECTIVE: Psychological flexibility is often considered a key process in psychological interventions for chronic pain, but evidence from longitudinal mediation studies has not been systematically synthesized. This review provides preliminary evidence that changes in psychological flexibility are associated with improvements in disability, pain intensity, and psychological distress, although certainty was very low to moderate and risk of bias was high in most trials. More rigorous longitudinal mediation studies are needed to clarify when and how this process is linked to clinical improvement.",
+"auteurs": [
+"Sanabria-Mazo JP",
+"Rodríguez-Freire C",
+"Royuela-Colomer E",
+"Selva-Olid A",
+"Sundström F",
+"McCracken LM",
+"Luciano JV"
+],
+"revue": "The journal of pain",
+"date": "2026-12-19",
+"doi": "10.1016/j.jpain.2026.107030",
+"pmid": "43216794",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43216794/",
+"url_libre": "",
+"types": [
+"Review"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psychotherapies"
+],
+"ajoute_le": "2026-12-21",
+"fiche": {
+"verdict": "La flexibilité psychologique médie l'amélioration de l'incapacité, de la détresse et de la douleur dans la douleur chronique, mais avec un niveau de certitude faible.",
+"type_etude": "méta-analyse",
+"design": [
+"revue systématique",
+"longitudinale"
+],
+"population": "23 études (n = 3 971 adultes avec douleur chronique)",
+"intervention": "Interventions psychologiques (médiation évaluée : flexibilité psychologique) vs comparateurs",
+"resultats_cles": [
+"Effet indirect significatif sur incapacité (k=9; IE=2,24 [0,36-4,11]), intensité douloureuse (k=3; IE=0,39 [0,07-0,71]) et détresse (k=6; IE=1,33 [0,60-2,06])",
+"Aucun effet indirect significatif sur dépression, anxiété ou qualité de vie (k=3 pour chacun)",
+"Hétérogénéité substantielle et risque de biais élevé dans la plupart des études"
+],
+"conclusion": "La flexibilité psychologique est associée aux améliorations cliniques, mais des études de médiation plus rigoureuses sont requises.",
+"limites": [
+"Risque de biais élevé et certitude très basse à modérée",
+"Forte hétérogénéité des plans de médiation et du timing"
+],
+"niveau_preuve": 4,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Valide le ciblage de la flexibilité psychologique (ACT/TCC) dans la douleur chronique.",
+"mots_cles_fr": [
+"flexibilité psychologique",
+"douleur chronique",
+"médiation",
+"TCC"
+],
+"titre_court": "Flexibilité psychologique et douleur chronique",
+"conclusion_simple": "Cibler la flexibilité psychologique semble réduire l'incapacité et la douleur, mais les preuves méthodologiques restent encore fragiles.",
+"modele": "gemini-3.8-flash",
+"date": "2026-12-21"
+},
+"revue_oa": "S194302669",
+"libre_verifie": "2026-12-21"
+},
+{
+"id": "doi:10.1080/13854046.2026.2779815",
+"titre": "The contributions of depressive symptoms and neuropsychological performance to predicting return-to-work after uncomplicated mild traumatic brain injury",
+"resume": "ObjectiveWe sought to examine whether individual cognitive domains or total cognitive performance provided greater predictive utility for return-to-work (RTW) status among patients in the chronic phase of recovery following uncomplicated mild traumatic brain injury (mTBI). This was evaluated using cognitive variables alone (Aim 1) and after accounting for psychological symptoms (Aim 2). We also examined whether occupational cognitive demand (OCD) moderated the association between neuropsychological performance and RTW (Aim 3). Method: Archival data were obtained from a sample of patients (n = 102; Mage = 43.14; 52.9% female) who sustained an uncomplicated mTBI. Neuropsychological measures included five cognitive domain composite scores and the total screening index from the Neuropsychological Assessment Battery-Screening Module (S‑NAB). Binomial logistic regression models examined Aims 1 and 2, and moderated regression analyses examined Aim 3. Results: Participants who did not RTW demonstrated lower attention and OCD scores, alongside higher depression scores than those who RTW (Cohen's ds = -0.42 - 0.73). Higher attention was associated with increased odds of RTW (OR = 1.02, p = .045), but this association was no longer significant after accounting for psychological symptoms. Total screening index was not predictive of RTW. Depressive symptoms predicted RTW independent of cognitive performance and anxiety symptoms (ORs = 0.93, ps = .008-.017). OCD scores did not moderate the relationship between neuropsychological performance and RTW status. Conclusions: Findings have theoretical and clinical implications for understanding RTW following uncomplicated mTBI, supporting consideration of post-injury psychological factors, particularly depressive symptoms, alongside pre-injury OCD when conceptualizing vocational recovery.",
+"auteurs": [
+"Hamzai HV",
+"Marawi T",
+"Rahimi A",
+"Wong E",
+"Mascarenhas M",
+"Sekely A",
+"Zakzanis KK"
+],
+"revue": "The Clinical neuropsychologist",
+"date": "2026-12-19",
+"doi": "10.1080/13854046.2026.2779815",
+"pmid": "43216117",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43216117/",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex",
+"pubmed"
+],
+"themes": [
+"arfid_toc"
+],
+"ajoute_le": "2026-12-21",
+"fiche": {
+"verdict": "Les symptômes dépressifs prédisent l'échec de reprise du travail après un traumatisme crânien léger, indépendamment des performances cognitives et de l'anxiété.",
+"type_etude": "cohorte",
+"design": [
+"rétrospective"
+],
+"population": "102 patients en phase chronique de traumatisme crânien léger non compliqué (âge moyen 43,14 ans ; 52,9% femmes)",
+"intervention": "Évaluation neuropsychologique (S-NAB) et symptômes psychologiques",
+"resultats_cles": [
+"Non-reprise associée à une baisse de l'attention et des exigences cognitives de l'emploi, et à une dépression accrue (d = -0,42 à 0,73)",
+"L'effet prédictif de l'attention sur la reprise s'annule après ajustement sur les symptômes psychologiques",
+"La dépression prédit le non-retour au travail indépendamment de la cognition et de l'anxiété (OR = 0,93, p = 0,008-0,017)"
+],
+"conclusion": "Les symptômes dépressifs constituent un facteur prédictif déterminant du retour à l'emploi après un traumatisme crânien léger, devant les mesures cognitives.",
+"limites": [
+"Données d'archives rétrospectives",
+"Effectif modeste (n=102)"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Sujet hors champ de la psychogastroentérologie (traumatisme crânien, neuropsychologie du travail).",
+"mots_cles_fr": [
+"traumatisme crânien",
+"dépression",
+"cognition",
+"retour au travail"
+],
+"titre_court": "Dépression et reprise du travail après TC léger",
+"conclusion_simple": "Après un traumatisme crânien léger, la dépression entrave davantage la reprise du travail que les troubles cognitifs objectifs.",
+"modele": "gemini-3.8-flash",
+"date": "2026-12-21"
+},
+"revue_oa": "S25741891",
+"libre_verifie": "2026-12-21"
+},
+{
+"id": "doi:10.9734/sajrm/2026/v20i12555",
+"titre": "Probiotics and Intestinal Health: From Microbial Interactions to Therapeutic Potential",
+"resume": "Probiotics are live microorganisms that confer health benefits on the host when administered in adequate amounts. Their contribution to intestinal health involves complex interactions with resident gut microorganisms, intestinal epithelial cells and the host immune system. This review examines the biological mechanisms underlying probiotic activity, their therapeutic potential and recent developments in gut microbiome research. Probiotic microorganisms, particularly members of the genera Lactobacillus, Bifidobacterium and Saccharomyces, contribute to intestinal homeostasis through competitive exclusion of pathogens, antimicrobial compound production, regulation of microbial metabolism and modulation of immune responses. Microbial metabolites, including short-chain fatty acids, support intestinal epithelial integrity and participate in inflammatory and metabolic regulation. Probiotics may also strengthen epithelial tight junctions, stimulate mucus production and influence mucosal immune responses. Their potential therapeutic applications include the management of irritable bowel syndrome, inflammatory bowel disease and antibiotic-associated diarrhoea. However, therapeutic outcomes depend on microbial strain, dosage, viability, formulation and individual host characteristics. Advances in metagenomics, metabolomics, multi-omics technologies and artificial intelligence provide opportunities to improve understanding of host–microbiota interactions and develop targeted microbiome-based interventions. Emerging approaches, including precision probiotics, synbiotics and personalised nutrition, may further support intestinal health. Nevertheless, further clinical investigations are necessary to establish strain-specific efficacy, long-term safety and the conditions required for sustained therapeutic benefits. Integrating mechanistic evidence with clinical findings may facilitate the development of targeted, evidence-based probiotic interventions.",
+"auteurs": [
+"M. C. Ajay Kumar",
+"M. Padma",
+"Gangapogu Bunny Sindhu",
+"Mukthavaram Pallavi",
+"Vaskula Soundarya",
+"Vasudevan Ranganathan"
+],
+"revue": "South Asian Journal of Research in Microbiology",
+"date": "2026-12-19",
+"doi": "10.9734/sajrm/2026/v20i12555",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.9734/sajrm/2026/v20i12555",
+"url_libre": "https://doi.org/10.9734/sajrm/2026/v20i12555",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"sii"
+],
+"ajoute_le": "2026-12-21",
+"fiche": {
+"verdict": "Revue narrative générale résumant les mécanismes intestinaux des probiotiques et leurs applications potentielles (SII, MICI), dépendamment des souches.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Actions via exclusion compétitive, acides gras à chaîne courte et intégrité de la barrière épithéliale",
+"Applications thérapeutiques potentielles incluant le SII et les diarrhées post-antibiotiques",
+"Efficacité fortement dépendante des souches, des doses et de l'hôte"
+],
+"conclusion": "Des recherches cliniques restent nécessaires pour établir l'efficacité souche-spécifique et la sécurité à long terme des probiotiques.",
+"limites": [
+"Revue narrative théorique sans méthodologie systématique",
+"Absence de données quantitatives cliniques"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Contexte biologique utile sur le microbiote/SII, mais sans apport clinique pratique.",
+"mots_cles_fr": [
+"probiotiques",
+"microbiote",
+"syndrome intestin irritable"
+],
+"titre_court": "Probiotiques et santé intestinale",
+"conclusion_simple": "Les probiotiques présentent des mécanismes d'action prometteurs pour le confort digestif, mais leur effet dépend strictement de la souche.",
+"modele": "gemini-3.8-flash",
+"date": "2026-12-21"
+},
+"revue_oa": "S4210237940"
+},
+{
+"id": "doi:10.62792/ut.amb.v11.i21-22.p3448",
+"titre": "GASTROESOPHAGEAL REFLUX DISEASE AND COW’S MILK PROTEIN ALLERGY DIAGNOSTIC OVERLAP AND CLINICAL IMPLICATIONS: A CASE REPORT",
+"resume": "Cow's milk protein allergy is an adverse immune reaction to proteins found in cow's milk, primarily casein (α1, α2, β and κ-casein) and whey proteins (α-lactalbumin and β-lactoglobulin), affecting artificially fed, breastfed and mixed-fed infants. The immunological mechanisms involved lead to diverse clinical presentations, most commonly affecting the digestive, respiratory, and integumentary systems. Current evidence suggests that the development of CMPA is likely influenced by a combination of genetic, environmental and other related factors, contributing to the onset of allergic diseases. Cow’s milk protein allergy (CMPA) and gastroesophageal reflux disease (GERD) may manifest with similar symptoms in infants making the diagnosis challenging. While immediate reaction to cow’s milk protein indicate CMPA, regurgitation, vomiting, crying, fussiness, poor appetite, sleep disturbances have been reported in both CMPA and GERD and in other conditions such as functional gastrointestinal disorders, eosinophilic esophagitis, anatomic abnormalities, metabolic and neurological diseases. We present a case report of a 13-months old female, with atopic dermatitis and gastrointestinal symptoms since two months of age. Clinical presentation was followed by atopic dermatitis, changes in stools, irritability, vomiting. We performed blood test analysis, total and specific immunoglobulin E (IgE), cow’s milk protein elimination diet and an oral food challenge test (OFC). Тhe clinical presentation, specific and total IgE results, improvement in gastrointestinal and cutaneous symptoms after diet elimination and recurrence of symptoms after OFC test confirmed the diagnosis. The treatment included cow’s milk protein elimination, an extensively hydrolysed formula, symptomatic treatment, emollient creams and baths.",
+"auteurs": [
+"Sara DENKOVA"
+],
+"revue": "Acta Medica Balkanika",
+"date": "2026-12-19",
+"doi": "10.62792/ut.amb.v11.i21-22.p3448",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.62792/ut.amb.v11.i21-22.p3448",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"sii"
+],
+"ajoute_le": "2026-12-21",
+"fiche": {
+"verdict": "Rapport de cas pédiatrique illustrant le chevauchement symptomatique entre reflux gastro-œsophagien et allergie aux protéines de lait de vache.",
+"type_etude": "étude de cas",
+"design": [],
+"population": "1 nourrisson fille de 13 mois",
+"intervention": "Régime d'éviction des protéines de lait de vache puis test de provocation orale",
+"resultats_cles": [
+"Symptômes digestifs (vomissements, irritabilité) et dermatite atopique résolus après éviction du lait",
+"Récidive des symptômes lors du test de provocation orale",
+"Diagnostic d'allergie aux protéines de lait de vache confirmé"
+],
+"conclusion": "L'allergie au lait de vache peut mimer le reflux ou un trouble fonctionnel chez le nourrisson, nécessitant des tests d'éviction.",
+"limites": [
+"Cas clinique unique",
+"Population pédiatrique très jeune (13 mois)"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Cas pédiatrique d'allergie alimentaire, très éloigné de la patientèle adulte/TCC ciblée.",
+"mots_cles_fr": [
+"RGO",
+"allergie lait de vache",
+"pédiatrie"
+],
+"titre_court": "RGO et allergie au lait chez l'enfant",
+"conclusion_simple": "Chez le jeune enfant, des symptômes de reflux peuvent masquer une allergie au lait de vache nécessitant une démarche d'éviction.",
+"modele": "gemini-3.8-flash",
+"date": "2026-12-21"
+},
+"revue_oa": "S4404669400",
+"libre_verifie": "2026-12-21"
+},
+{
+"id": "doi:10.70773/revistatopicos/797568894",
+"titre": "OS IMPACTOS DA REFORMA TRIBUTÁRIA NO SIMPLES NACIONAL: DESAFIOS E OPORTUNIDADES PARA MICRO E PEQUENAS EMPRESAS",
+"resume": "A Emenda Constitucional nº 132/2023 estabeleceu uma nova estrutura para a tributação do consumo no Brasil, posteriormente regulamentada pela Lei Complementar nº 214/2025, com destaque para a instituição do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS). Nesse contexto, o presente estudo tem como objetivo analisar os impactos da Reforma Tributária sobre o Simples Nacional. A pesquisa caracteriza-se como qualitativa e descritiva, desenvolvida por meio de procedimentos bibliográficos e documentais, com fundamento na legislação tributária, doutrina especializada e produção científica relacionada ao tema. A análise contempla aspectos como não cumulatividade, creditamento, formação de preços, custos de conformidade, adaptação tecnológica e possibilidade de apuração regular do IBS e da CBS pelos optantes do Simples Nacional. Os resultados demonstram que os efeitos da Reforma não serão uniformes, pois dependem do setor de atuação, da estrutura de custos, do perfil dos clientes e da posição ocupada pela empresa na cadeia econômica. Entre os principais desafios destacam-se a necessidade de adequação dos controles fiscais, os custos de adaptação e o planejamento da forma de recolhimento dos novos tributos. Em contrapartida, a simplificação do sistema e a maior transparência tributária apresentam-se como oportunidades para o ambiente empresarial. Conclui-se que a preparação contábil, tecnológica e tributária será fundamental para que as micro e pequenas empresas possam enfrentar o período de transição e adequar suas decisões ao novo modelo de tributação.",
+"auteurs": [
+"Edson Caldeira Sena",
+"J. F. V. Silva"
+],
+"revue": "Revista Tópicos",
+"date": "2026-12-19",
+"doi": "10.70773/revistatopicos/797568894",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.70773/revistatopicos/797568894",
+"url_libre": "https://revistatopicos.com.br/generate/pdf_zenodo/pub_797568894.pdf",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"sii"
+],
+"ajoute_le": "2026-12-21",
+"fiche": {
+"verdict": "Analyse juridique et documentaire des répercussions de la réforme fiscale brésilienne sur les petites et moyennes entreprises.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Impact hétérogène de la réforme fiscale selon le secteur et la structure de coûts",
+"Défis accrus d'adaptation technologique et de conformité comptable"
+],
+"conclusion": "La préparation comptable et technologique sera essentielle pour la transition des petites entreprises face à la réforme fiscale.",
+"limites": [
+"Domaine totalement hors santé"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors sujet total : droit et fiscalité des entreprises.",
+"mots_cles_fr": [
+"fiscalité",
+"entreprises",
+"Brésil"
+],
+"titre_court": "Réforme fiscale brésilienne et PME",
+"conclusion_simple": "Étude juridique hors champ médical portant sur l'impact des réformes fiscales sur les petites entreprises.",
+"modele": "gemini-3.8-flash",
+"date": "2026-12-21"
+},
+"revue_oa": "S4404661896"
+},
+{
+"id": "doi:10.70773/revistatopicos/797390154",
+"titre": "ENTRE A SIMPLIFICAÇÃO E A ENCRIPTAÇÃO: OS PARADOXOS DA REFORMA TRIBUTÁRIA BRASILEIRA À LUZ DA TEORIA DA ENCRIPTAÇÃO DO PODER",
+"resume": "A necessidade de simplificação das normas tributárias brasileiras é um dos pilares da reforma tributária promovida pela Emenda Constitucional (EC) nº 132/2023. Assim, com o objetivo de permitir o protagonismo da simplificação, a EC nº 132/2023 trouxe em seu contexto o princípio da simplicidade como garantidor. Para dar forma a esse princípio, foram instituídos novos tributos inspirados no Imposto sobre Valor Agregado (IVA) e para adequar a nova tributação à realidade brasileira, foi criado o IVA-Dual, constituído pela Contribuição sobre Bens e Serviços (CBS) e pelo Imposto sobre Bens e Serviços (IBS), além do Imposto Seletivo, com vistas a desestimular o consumo de bens e serviços prejudiciais à saúde ou ao meio ambiente. Entretanto, a adoção desse modelo suscita questionamentos sobre a efetiva compreensão e cumprimento pelos contribuintes. Nesse sentido, a partir da Teoria da Encriptação do Poder (Sanín-Restrepo e Araújo, 2020), o objeto do presente artigo é investigar se a reforma tributária representa um processo de desencriptação do Sistema Tributário Nacional ou se promove a substituição da forma atual por uma nova modalidade de encriptação normativa. Ao final, conclui-se que embora a reforma tributária promovida pela EC nº 132/2023 possa efetivamente reduzir a complexidade normativa e promover maior uniformidade na tributação sobre o consumo, a introdução de novos mecanismos de operacionalização pode deslocar a complexidade do plano normativo para as dimensões interpretativa e operacional.",
+"auteurs": [
+"Karen Angela Deodato",
+"Patrícia Campolina Vilas Boas"
+],
+"revue": "Revista Tópicos",
+"date": "2026-12-19",
+"doi": "10.70773/revistatopicos/797390154",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.70773/revistatopicos/797390154",
+"url_libre": "https://revistatopicos.com.br/generate/pdf_zenodo/pub_797390154.pdf",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"sii"
+],
+"ajoute_le": "2026-12-21",
+"fiche": {
+"verdict": "Analyse théorique en sciences juridiques évaluant la complexité normative et opérationnelle de la nouvelle fiscalité brésilienne.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Création d'une TVA double et d'une taxe sélective",
+"Risque de déplacer la complexité juridique vers des défis d'interprétation et d'application"
+],
+"conclusion": "La réforme fiscale risque de substituer la complexité normative par une complexité opérationnelle.",
+"limites": [
+"Domaine non médical"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors sujet total : droit fiscal.",
+"mots_cles_fr": [
+"droit fiscal",
+"théorie du pouvoir",
+"Brésil"
+],
+"titre_court": "Complexité de la réforme fiscale brésilienne",
+"conclusion_simple": "Article théorique juridique sans aucun lien avec la psychologie ou la gastroentérologie.",
+"modele": "gemini-3.8-flash",
+"date": "2026-12-21"
+},
+"revue_oa": "S4404661896"
+},
+{
+"id": "doi:10.1186/s12951-026-05364-4",
+"titre": "Lacticaseibacillus paracasei-derived extracellular vesicles alleviate colitis and related cognitive impairment via the gut microbiota-indole-3-propionate-aryl hydrocarbon receptor signaling axis",
+"resume": "Ulcerative colitis is a chronic inflammatory bowel disease with systemic manifestations, and its associated cognitive dysfunction is tightly linked to gut-brain axis dysfunction. Although probiotic therapy has emerged as a promising intervention strategy, the mechanisms in mitigating neuropsychiatric comorbidities remain unclear. Here, we investigated the therapeutic efficacy of Lacticaseibacillus paracasei -derived extracellular vesicles (LPEVs) against dextran sulfate sodium (DSS)-induced colitis and related cognitive impairment. We first verified the favorable biocompatibility and biosafety of LPEVs. And we demonstrated that LPEVs alleviated the intestinal injury and behavioral disorders induced by DSS in mice. LPEVs reduced neuronal damage and neuroinflammation, and inhibited microglial activation and astrocyte loss. Moreover, LPEVs modulated the gut microbiota, promoted tryptophan metabolism, and increased the production of indole-3-propionate (IPA). Further antibiotic and fecal microbiota transplantation treatment confirmed that LPEVs exert the protective effects in a gut microbiota-dependent manner. Both IPA administration and cerebral organoid models further demonstrated that IPA mediated neuroprotection via activating the aryl hydrocarbon receptor (AhR). The regulatory role of AhR in LPEVs-mediated gut–brain axis homeostasis was additionally validated using AhR antagonists. Collectively, LPEVs exert beneficial effects by regulating the microbiota and IPA, including activating the AhR signaling pathway in the hippocampus, alleviating neuronal damage and neuroinflammation, inhibiting oxidative stress and NLRP3 inflammasome activation, and ultimately improving colitis and cognitive dysfunction.",
+"auteurs": [
+"Hao Wu",
+"Yu-Han Qiao",
+"Mi-mi Pang",
+"Pan-miao Liu",
+"Zhu Wei-he",
+"Yuan-xin Bai",
+"Shao-qiong Zhang",
+"Yu-gang Diao",
+"Jian-jun Yang"
+],
+"revue": "Journal of Nanobiotechnology",
+"date": "2026-12-19",
+"doi": "10.1186/s12951-026-05364-4",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.1186/s12951-026-05364-4",
+"url_libre": "https://doi.org/10.1186/s12951-026-05364-4",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychogastro"
+],
+"ajoute_le": "2026-12-21",
+"fiche": null,
+"revue_oa": "S41231013"
+},
+{
+"id": "doi:10.62487/saimsarad5d43a29",
+"titre": "Sleeve Gastrectomy vs. Roux-en-Y Gastric Bypass for Obesity: Scoping Review with ☸️SAIMSARA",
+"resume": "leeve gastrectomy (SG) and Roux-en-Y gastric bypass (RYGB) are established bariatric procedures with distinct long-term effectiveness, metabolic benefits, and complication profiles. This SAIMSARA-assisted scoping review retrieved 5,919 PubMed records, incorporating 3,855 publications, including 3,151 original research reports, 176 randomized controlled trial reports, and 2,477 cohort studies, with 712 references cited in the manuscript. RYGB generally demonstrated greater long-term weight loss, metabolic improvement, and reflux control. At 10 years, median excess weight loss was 50.7% after RYGB versus 43.5% after SG, hypertension remission was 24% versus 8%, and esophagitis prevalence was 7% versus 31%. In a diabetes-focused randomized trial, five-year diabetes remission reached 50% versus 20%, respectively, while symptomatic postprandial hypoglycemia occurred in 28% versus 2%. Large observational cohorts associated SG with lower postoperative morbidity, healthcare utilization, and reintervention rates, although randomized perioperative evidence showed no statistically significant difference in serious adverse events (1.7% versus 2.7%, SG versus RYGB). Five-year observational data indicated higher surgical revision rates after SG (2.91% versus 1.46%). Both procedures carried nutritional and skeletal risks, with greater total hip bone mineral density loss after RYGB at 36 months (14% versus 9%) in one prospective study. Quality of life improved following both procedures without consistent evidence of superiority. Additional evidence addressed gastrointestinal physiology, hormonal regulation, gut microbiota, cardiovascular outcomes, reproductive health, weight recurrence, adjunctive pharmacotherapy, and healthcare economics. Evidence heterogeneity, observational predominance, overlapping cohorts, indirect comparisons, and the absence of formal risk-of-bias assessment limit definitive comparative conclusions. Overall, RYGB generally offers greater weight-loss durability, metabolic effectiveness, and reflux control, whereas SG may offer advantages in procedural safety and selected nutritional outcomes. Individualized procedure selection, lifelong nutritional surveillance, and multidisciplinary follow-up remain essential.",
+"auteurs": [
+"SAIMSARA"
+],
+"revue": "SAIMSARA Journal",
+"date": "2026-12-19",
+"doi": "10.62487/saimsarad5d43a29",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.62487/saimsarad5d43a29",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-21",
+"fiche": null,
+"revue_oa": "S7407053708",
+"libre_verifie": "2026-12-21"
+},
+{
+"id": "doi:10.1186/s12885-026-17429-6",
+"titre": "Machine learning models for predicting the risk of early adverse outcomes following neoadjuvant therapy in patients with rectal cancer: a two-center cohort study",
+"resume": "Rectal cancer is one of the most prevalent gastrointestinal cancers worldwide. Although surgery following neoadjuvant therapy is the mainstay of treatment, patients remain at high risk of serious postoperative complications, early recurrence, and death—termed “early adverse outcomes (EAO)”—which impair quality of life and long-term prognosis. A predictive model for EAO could support exploratory postoperative risk stratification. This two-center retrospective cohort study used electronic medical records and follow-up data from two large tertiary hospitals in China. Clinical, pathological, and laboratory data from 621 patients were randomly split into training and internal test sets (7:3). Twelve machine learning (ML) prediction models were constructed. Discrimination was assessed using the area under the receiver operating characteristic curve (AUC), and calibration using the Brier score (BS) and calibration plots. SHAP was used for interpretability and variable importance. Overall, 93 patients (15.0%) developed EAO between the day-10 landmark and 12 months after surgery. The multilayer perceptron (MLP) was selected from among the twelve candidate models on the basis of its internal-test performance (ROC-AUC 0.85, 95% CI 0.77–0.93; PR-AUC 0.64, 95% CI 0.45–0.81). Because the internal test set was used for this selection, these estimates are optimistically biased. The Brier score improved to 0.092 (95% CI, 0.060–0.125) after Platt scaling recalibration, though calibration remained imperfect (intercept − 0.81; slope 0.78). In external validation, the ROC-AUC was 0.78 (95% CI, 0.69–0.87) and the PR-AUC 0.40; calibration was initially poor (Brier score 0.151; slope 3.15; O/E ratio 0.50) and improved after recalibration (slope 0.69; O/E ratio 1.22). Decision-curve analysis showed a positive decision-curve net benefit across low-to-moderate risk thresholds. Ten variables were incorporated into the MLP model; the most important were pathological T stage (pT), clinical T stage (cT), lymphovascular invasion, and pathological N stage (pN). This study developed an interpretable ML model identifying patients at elevated risk of early adverse outcomes within 12 months of rectal cancer surgery, providing a basis for exploratory postoperative risk stratification. Prospective studies are needed to determine whether model-guided management improves outcomes.",
+"auteurs": [
+"Xiaotong Yue",
+"Guanjun Zhang",
+"Hui Cao",
+"Xiangyu Zhao",
+"Randi Dong",
+"Yuqi Sun",
+"Xingqi Zhang",
+"Yanbing Zhou"
+],
+"revue": "BMC Cancer",
+"date": "2026-12-19",
+"doi": "10.1186/s12885-026-17429-6",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.1186/s12885-026-17429-6",
+"url_libre": "https://doi.org/10.1186/s12885-026-17429-6",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-21",
+"fiche": {
+"verdict": "Un modèle de machine learning identifie le risque d'événements indésirables précoces postopératoires à 12 mois dans le cancer rectal.",
+"type_etude": "cohorte",
+"design": [
+"rétrospective",
+"multicentrique"
+],
+"population": "621 patients atteints d'un cancer du rectum traités par thérapie néoadjuvante et chirurgie",
+"intervention": "Modèles de machine learning prédictifs (variables cliniques, anatomo-pathologiques et biologiques)",
+"resultats_cles": [
+"15,0% (93/621) de survenue d'événements indésirables précoces postopératoires",
+"Modèle MLP retenu : ROC-AUC 0,85 en test interne, 0,78 (IC 95% 0,69-0,87) en validation externe",
+"Prédicteurs principaux : stades pT, cT, pN et emboles vasculolymphatiques"
+],
+"conclusion": "Un réseau de neurones multicouches permet de stratifier le risque de complications ou récidive précoce post-chirurgie du cancer rectal.",
+"limites": [
+"Étude rétrospective",
+"Calibration imparfaite du modèle après validation externe"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Modélisation oncologique chirurgicale sans lien avec la pratique psychothérapeutique.",
+"mots_cles_fr": [
+"cancer rectal",
+"machine learning",
+"complications chirurgicales",
+"pronostic"
+],
+"titre_court": "Machine learning et pronostic du cancer rectal",
+"conclusion_simple": "Des algorithmes identifient les patients à risque d'événements graves post-chirurgie rectale, nécessitant confirmation prospective.",
+"modele": "gemini-3.8-flash",
+"date": "2026-12-21"
+},
+"revue_oa": "S192926780"
+},
+{
+"id": "doi:10.62487/saimsara70524d3f",
+"titre": "Tirzepatide — Efficacy, Safety, Mechanisms and Implementation: Scoping Review with ☸️SAIMSARA",
+"resume": "This scoping review maps evidence on tirzepatide, a dual glucose-dependent insulinotropic polypeptide and glucagon-like peptide-1 receptor agonist, across therapeutic efficacy, biological mechanisms, organ-specific outcomes, safety, patient experience, and healthcare implementation. A PubMed search completed on December 11, 2026, identified 2,912 publications, of which 2,094 were included, comprising 1,117 original research records and 977 non-original publications; 364 references are cited in the manuscript. Randomized trials demonstrated substantial weight reduction at 72 weeks (−20.9% with tirzepatide 15 mg versus −3.1% with placebo in SURMOUNT-1; −20.2% versus −13.7% with semaglutide in SURMOUNT-5) and improved glycemic control (HbA1c reduction of 2.30 versus 1.86 percentage points with tirzepatide 15 mg versus semaglutide 1 mg in SURPASS-2). SURPASS-CVOT demonstrated noninferiority, but not superiority, to dulaglutide for major adverse cardiovascular events (HR 0.92; 95.3% CI 0.83–1.01). In obesity-related heart failure with preserved ejection fraction, tirzepatide reduced the composite of cardiovascular death or worsening heart failure versus placebo (HR 0.62; 95% CI 0.41–0.95), primarily through fewer worsening heart failure events. Prespecified exploratory analyses of SURPASS-CVOT showed fewer composite major kidney events versus dulaglutide (HR 0.77; 95% CI 0.68–0.88). In the phase 2 SYNERGY-NASH trial, resolution of metabolic dysfunction-associated steatohepatitis without worsening fibrosis occurred in 44–62% versus 10% with placebo. In the two SURMOUNT-OSA trials, placebo-adjusted reductions in apnea–hypopnea index at 52 weeks were 20.0 and 23.8 events per hour. Mechanistic and preclinical evidence suggests improvements in insulin sensitivity, pancreatic β-cell function, lipid metabolism, and inflammatory pathways, with additional organ-protective hypotheses requiring clinical confirmation. Gastrointestinal adverse events occurred in 27.8–72.8% of tirzepatide-treated participants across SURMOUNT-1–4. Improvements in physical functioning and quality of life were reported, while treatment discontinuation, weight regain after withdrawal, costs, and healthcare access remain challenges. Tirzepatide demonstrates substantial metabolic efficacy and expanding evidence of multisystem benefits; however, heterogeneous designs, overlapping cohorts, observational confounding, and descriptive direction-of-effect mapping limit broader causal conclusions. Long-term safety, organ-specific outcomes, maintenance strategies, comparative effectiveness, and equitable access remain research priorities.",
+"auteurs": [
+"SAIMSARA"
+],
+"revue": "SAIMSARA Journal",
+"date": "2026-12-19",
+"doi": "10.62487/saimsara70524d3f",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.62487/saimsara70524d3f",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-21",
+"fiche": null,
+"revue_oa": "S7407053708",
+"libre_verifie": "2026-12-21"
+},
+{
+"id": "doi:10.1159/pps/aemag031",
+"titre": "Fully Automated Smartphone-Delivered Cognitive Behavioral Therapy for Obsessive-Compulsive Disorder: A Multicenter Assessor-Blinded Randomized Clinical Trial",
+"resume": "Introduction Obsessive–compulsive disorder (OCD) causes substantial disability. However, access to evidence-based psychological treatment remains limited. Digital interventions can improve scalability; however, few randomized trials have evaluated fully automated programs. We evaluated the efficacy of a fully automated smartphone-delivered cognitive behavioral therapy (CBT) program for adults with OCD. Methods In this assessor- blinded randomized controlled trial, adults aged ≥18 years with OCD were randomly assigned (1:1) to 8 weeks of smartphone CBT plus treatment as usual (TAU) or TAU with a waitlist (WL+TAU). The intervention comprised 21 video-based sessions involving psychoeducation, self-monitoring, and exposure and response prevention, without therapist support. The primary outcome was the clinician-rated Yale–Brown Obsessive Compulsive Scale (Y-BOCS) at week 8. Results Eighty participants were randomized (intervention, n=39; control, n=41). At week 8, participants receiving smartphone CBT showed greater reductions in Y-BOCS scores than did those receiving WL+TAU (standardized mean difference −0.70 [95% confidence interval, −1.11 to −0.28]). Remission (Y-BOCS ≤12; 35.9% vs 14.6%; p=.03) was more frequent and symptom worsening less frequent (9.1% vs 29.3%; p=.04) in the intervention group; response (≥35% reduction; 35.9% vs 17.1%; p=.06) did not differ significantly. Regarding acceptability, 15 (38.5%) participants completed ≥ 80% of sessions, and 19 (48.7%) failed to complete 50% of sessions. Self-reported OCD and depressive symptoms also improved significantly. Conclusion Fully automated smartphone-delivered CBT significantly reduced OCD symptom severity compared with WL+TAU. Such interventions may offer a scalable approach to narrowing the OCD treatment gap, particularly where psychotherapy resources or access to mental health services are limited.",
+"auteurs": [
+"Hissei Imai",
+"Yan Luo",
+"Satoshi Funada",
+"Hideaki Mitsuya",
+"Hidehiko Mitsuya",
+"Yasuo Yoshihara",
+"Yu Hayasaka",
+"Yayoi Hiraoka",
+"Kiyoshi Murakami",
+"Toko Takamatsu",
+"Kunitaka Matsuishi",
+"Haruko Fukushima"
+],
+"revue": "Psychotherapy and Psychosomatics",
+"date": "2026-12-19",
+"doi": "10.1159/pps/aemag031",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.1159/pps/aemag031",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"arfid_toc",
+"psychotherapies"
+],
+"ajoute_le": "2026-12-21",
+"fiche": null,
+"revue_oa": "S184803288",
+"libre_verifie": "2026-12-21"
+},
+{
+"id": "doi:10.82901/nemar.nm001230",
+"titre": "Gruendler2009: EEG Obsessive-Compulsive Disorder Estimation Dataset with Flanker Task",
+"resume": "Continuous EEG recorded with a Neuroscan system during a flanker task from 46 participants, collected to study error-related negativity (ERN) amplitude as a function of obsessive-compulsive symptoms. The deposit is a BIDS derivative in which the original Neuroscan CNT recordings were converted to BrainVision format, and includes both unprocessed recordings and recordings previously preprocessed in Neuroscan.",
+"auteurs": [
+"Theo O.J. Gründler",
+"James F Cavanagh",
+"Christina M. Figueroa",
+"Michael J. Frank",
+"J. J. B. Allen"
+],
+"revue": "UC San Diego",
+"date": "2026-12-19",
+"doi": "10.82901/nemar.nm001230",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.82901/nemar.nm001230",
+"url_libre": "https://doi.org/10.82901/nemar.nm001230",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"arfid_toc"
+],
+"ajoute_le": "2026-12-21",
+"fiche": null,
+"revue_oa": "S7407050887"
+},
+{
+"id": "doi:10.7759/cureus.121370",
+"titre": "Diet and Gut Microbiome Interventions Versus Placebo, Usual Care, or Active Comparators for Bowel and Neurological Outcomes in Parkinson and Alzheimer Disease: A Narrative Review",
+"resume": "In adults with Parkinson disease or Alzheimer disease, do dietary or gut microbiome interventions improve bowel symptoms, motor function, cognition, or daily function compared with placebo, usual care, or an active treatment? This narrative review distinguished controlled treatment studies from prevention cohorts, observational studies, and experiments. We examined allocation, masking, comparators, missing outcomes, and selective reporting and reassessed the clinical conclusions after setting aside abstract-only evidence. A separate, reproducible PubMed search for probiotics and constipation in Parkinson disease identified 13 records, of which six met the eligibility criteria. In the three trials with accessible methods and outcome tables, the tested preparations increased bowel frequency over six to eight weeks. Different bowel measures and methods of handling withdrawals precluded a reliable common estimate. A probiotic trial found no benefit on its primary anxiety outcome, and trials of faecal microbiota transplantation reported conflicting motor results. In Alzheimer dementia, small samples, active comparators, and conflicting doses in two reports from the same registered trial limit conclusions about probiotics. In a small ketogenic diet crossover trial, daily function and quality of life favoured the diet, while cognition did not differ significantly. Adequate nutrition and relief of documented gastrointestinal symptoms remain the immediate clinical priorities. Whether changing the gut microbiome slows neurodegeneration remains unknown.",
+"auteurs": [
+"Biswas K",
+"Sen SS"
+],
+"revue": "Cureus",
+"date": "2026-12-18",
+"doi": "10.7759/cureus.121370",
+"pmid": "43214363",
+"pmcid": "PMC13882998",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43214363/",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13882998/",
+"types": [
+"Review"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psy_digestif",
+"psychogastro"
+],
+"ajoute_le": "2026-12-21",
+"fiche": {
+"verdict": "Les probiotiques améliorent la fréquence des selles dans Parkinson mais manquent de preuves sur l'anxiété, la motricité et l'évolution neurodégénérative.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "Adultes atteints de la maladie de Parkinson ou d'Alzheimer",
+"intervention": "Interventions diététiques ou sur le microbiote (probiotiques, TMF, régime cétogène) vs placebo/soins usuels",
+"resultats_cles": [
+"3 essais chez Parkinson montrent une augmentation de la fréquence des selles sous probiotiques à 6-8 semaines",
+"Absence de bénéfice d'un probiotique sur l'anxiété (critère principal) et résultats moteurs discordants pour la TMF",
+"Preuves très limitées dans Alzheimer : effectifs réduits et posologies contradictoires"
+],
+"conclusion": "La nutrition et le soulagement des symptômes digestifs restent prioritaires ; l'impact des modifications du microbiote sur la neurodégénérescence demeure inconnu.",
+"limites": [
+"Hétérogénéité des mesures de transit",
+"Revue narrative et petits effectifs dans les études incluses"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Focus neurodégénératif éloigné du cœur de pratique, mais données intéressantes sur transit et anxiété.",
+"mots_cles_fr": [
+"axe intestin-cerveau",
+"Parkinson",
+"probiotiques",
+"constipation"
+],
+"titre_court": "Microbiote et diététique dans Parkinson et Alzheimer",
+"conclusion_simple": "Les probiotiques améliorent la constipation liée à Parkinson, mais n'ont pas montré d'efficacité sur l'anxiété ou le déclin moteur.",
+"modele": "gemini-3.8-flash",
+"date": "2026-12-21"
+},
+"revue_oa": "S2738950867"
+},
+{
+"id": "doi:10.4253/wjge.131243",
+"titre": "When endoscopy cannot wait: Gastrointestinal endoscopy during pregnancy safety, sedation, and practical decision-making",
+"resume": "Gastrointestinal endoscopy during pregnancy is a challenging clinical practice that requires balancing procedural exposure against the consequences of untreated maternal disease. Pregnancy alone should not prevent clinically necessary investigation or treatment, although elective procedures should usually await delivery. Available evidence is predominantly observational and cannot reliably separate procedural effects from disease severity, treatment selection, or gestational factors. This narrative review critically examines indications, maternal physiology, sedation, fetal assessment, upper and lower gastrointestinal endoscopy, endoscopic ultrasound, and therapeutic endoscopic retrograde cholangiopancreatography. It addresses variceal screening and bleeding, intestinal ultrasound for established inflammatory bowel disease, and the limited evidence for capsule endoscopy during pregnancy. Particular attention is given to radiation optimization, the limitations of fluoroscopy-free techniques, contemporary shielding advice, and gestationdependent considerations in post-procedural pancreatitis prevention. An authorproposed framework categorizes presentations as emergency, urgent/time-sensitive, or elective without imposing unsupported universal time thresholds. Procedurespecific pathways and a before-during-after checklist translate available guidance into practical decisions while identifying when maternal-fetal medicine, obstetric anesthesia, advanced endoscopy, or medical physics input is required. The central objective is not exposure avoidance at any cost, but timely, effective maternal care with proportionate fetal risk reduction. Consequently, prospective registries with standardized maternal, neonatal, and longer-term offspring outcomes are needed to improve counseling and procedural practice.",
+"auteurs": [
+"Ahmed S Abdelmoaty",
+"Mohamed Emara",
+"Osama Kamal Raslan",
+"Ahmed S Mohamed",
+"Shaker Wagih Shaltout",
+"Shady Muhamed Hassan",
+"Ramy I Elhendawy",
+"Rukhsana Nasim",
+"Eman S. Abdelkhalek",
+"Hend E. Ebada"
+],
+"revue": "World Journal of Gastrointestinal Endoscopy",
+"date": "2026-12-18",
+"doi": "10.4253/wjge.131243",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.4253/wjge.131243",
+"url_libre": "https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&typeid=2&id=131243&filepath=8E31D0401EB18CD6271A9142AB7E05E38427E280545311D954BDD0D432F186CB950CCECF2BD36E7D",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-21",
+"fiche": null,
+"revue_oa": "S139417868"
+},
+{
+"id": "doi:10.37616/2212-5043.1548",
+"titre": "Clinical and Multimodality Imaging Features of Takotsubo Syndrome Among Patients With Nonobstructive Coronary Arteries: A Retrospective Comparative Study",
+"resume": "Objectives: To describe the detailed clinical profile of Takotsubo syndrome and compare selected clinical characteristics and multimodality imaging findings with those of myocarditis and myocardial injury with nonobstructive coronary arteries. Methods: This retrospective single-center study used available medical records from 2017–2023. It included 14 patients with Takotsubo syndrome, 17 with myocarditis, and 11 with myocardial injury with nonobstructive coronary arteries, all with documented coronary angiography and cardiac magnetic resonance. Exploratory comparisons used nonparametric and exact tests. Cohort observations were integrated into a diagnostic pathway based on the InterTAK framework. Results: Median ages were 71, 47, and 63 years across the three respective groups (overall p < 0.001); women accounted for 12/14, 6/17, and 3/11 (p = 0.005). In Takotsubo syndrome, 13/14 had an identifiable stress trigger. Physical or mixed stress contexts included cataract surgery, small-bowel obstruction, and the immediate postpartum period. Hypertension was reported in 7/14 and depression or anxiety in 3/14. Median admission troponin was 42 [interquartile range 21–59] times the upper reference limit. Mean admission and follow-up left ventricular ejection fractions were 36.9% and 55.9% in Takotsubo syndrome (paired p < 0.001), 55.8% and 56.4% in myocarditis, and 42.5% and 44.5% in the myocardial injury with nonobstructive coronary arteries group. In Takotsubo syndrome, magnetic resonance findings included mid-apical ballooning in 12/14, regional hyperintensity on edema-sensitive imaging in 14/14, no reported early or late gadolinium enhancement or first-pass perfusion defect, and an apical thrombus in one patient. The recorded median interval to magnetic resonance was 7 days. Late enhancement was recorded in all 17 patients with myocarditis and all 11 patients in the myocardial injury with nonobstructive coronary arteries group; early enhancement was recorded in 17/17 and 3/11, respectively. Conclusions: In this small cohort, Takotsubo syndrome was characterized by frequent stress triggers, an increase in mean left ventricular ejection fraction on follow-up, and regional hyperintensity on edema-sensitive imaging without reported late enhancement. These findings illustrate the complementary contribution of clinical assessment, echocardiography, and cardiac magnetic resonance to etiologic evaluation after an acute coronary syndrome-like presentation.",
+"auteurs": [
+"Oumayma ELKHABOTE",
+"Nawal Doghmi",
+"Mohamed Cherti"
+],
+"revue": "Journal of the Saudi Heart Association",
+"date": "2026-12-18",
+"doi": "10.37616/2212-5043.1548",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.37616/2212-5043.1548",
+"url_libre": "https://www.j-saudi-heart.com/cgi/viewcontent.cgi?article=1548&context=jsha",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-21",
+"fiche": null,
+"revue_oa": "S106233407"
+},
+{
+"id": "doi:10.2196/preprints.119892",
+"titre": "Immediate and follow-up effects of a live online Mindfulness-Based Cognitive Therapy for Life intervention for healthcare students: A Randomized Controlled Trial (Preprint)",
+"resume": "BACKGROUND Healthcare students represent a population at heightened risk for psychological distress, including symptoms of stress, anxiety, depression, and burnout. Mindfulness-based interventions (MBIs) have emerged as promising approaches for early preventive interventions targeting mental health and promoting well-being in healthcare students. OBJECTIVE The primary objective of this randomized controlled trial was to evaluate the immediate and 9-month follow-up effects of a live online-delivered mindfulness-based intervention (Mindfulness-based Cognitive Therapy for Life – MBCT-L) on perceived stress and prosocial skills compared with a waiting list control condition. Secondary objectives were to examine its effects on mindfulness-related psychological processes (mindfulness skills, compassion for self and others, psychological flexibility, cognitive fusion, and repetitive negative thinking), psychological well-being and resilience, mental health symptoms (anxiety, depression, ADHD symptoms, and insomnia), and satisfaction with studies. METHODS Participants were recruited during an in-person visit. The outcomes were measured by self-report questionnaires at three times: at baseline (T0), after 3 months (T1), and at 9-month follow-up (T2). A sample of 161 healthcare students in psychology, medicine, pharmaceutical sciences, or allied health professions was included. Participants were randomized to the intervention group (9-week live online-delivered intervention) or the waiting list group. The main intervention analysis consisted of 2 × 2 and 2 x 3 multilevel ANOVAs of Group × Time for each of the primary and secondary outcome variables. RESULTS Compared to the waiting-list control group, the MBCT-L intervention group did not produce significant short-term or long-term effects on perceived stress (d = -.11, p = .33) or prosocial behavior (helping: d = .09, p = .35; caring: d = .12, p .23). However, the intervention was associated with significant short-term improvements in several mindfulness-related psychological processes targeted by MBCT-L, including mindfulness skills (d = .53, p < .001), self-compassion (d = .43, p < .001; d = .28, p = .009), psychological flexibility (d = -.27, p < .005), cognitive fusion (d = -.39, p < .001), and perseverative thinking (d = -.21, p = .05). Effects on compassion toward oneself persisted over time. CONCLUSIONS Although MBCT-L did not improve perceived stress or prosocial behavior compared with a wait-list control condition, it produced significant improvements in several mindfulness-related psychological processes, including mindfulness skills, self-compassion, psychological flexibility, cognitive fusion, and perseverative thinking. Self-compassion improvements were maintained over time, suggesting that compassion may be a particularly durable outcome of mindfulness training in healthcare students. These findings highlight a distinction between improvements in psychological processes targeted by MBCT-L and the absence of measurable changes in the primary clinical outcomes. Further research is needed to determine whether these process-level improvements translate into meaningful benefits for mental health, academic functioning, and interpersonal behavior. CLINICALTRIAL Trial Registration: ClinicalTrials",
+"auteurs": [
+"Françoise Jermann",
+"Claire Holman",
+"Ben Meuleman",
+"Mariana Magnus Smith",
+"Hélène Richard-Lepouriel",
+"Béatrice Weber",
+"Guido Bondolfi",
+"Serge L. Rudaz",
+"Camille Piguet"
+],
+"revue": "",
+"date": "2026-12-18",
+"doi": "10.2196/preprints.119892",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.2196/preprints.119892",
+"url_libre": "",
+"types": [
+"preprint"
+],
+"preprint": true,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychotherapies"
+],
+"ajoute_le": "2026-12-21",
+"fiche": null,
+"revue_oa": "",
+"libre_verifie": "2026-12-21"
+},
+{
+"id": "doi:10.56238/levv17n67-111",
+"titre": "DEPRESSION IN PATIENTS WITH HEART FAILURE: ANTIDEPRESSANT EFFICACY AND CARDIOVASCULAR SAFETY",
+"resume": "Background: Depression in heart failure is associated with impaired quality of life and adverse clinical outcomes, but an adverse prognostic association does not establish that antidepressant treatment improves cardiovascular prognosis. Objective: To evaluate antidepressant efficacy, cardiovascular tolerability, and the role of integrated psychological treatment in adults with heart failure. Methods: This critical narrative review used targeted web-assisted searches to identify PubMed-indexed randomized trials, primary safety studies, and professional guidance. Searches were completed on December 15, 2026; no original meta-analysis was performed. Results: SADHART-CHF and MOOD-HF did not demonstrate superiority of sertraline or escitalopram over placebo for depressive symptoms in their respective heart-failure populations, and neither established cardiovascular benefit. More recent comparative-effectiveness research supports meaningful symptom improvement within organized depression care, while behavioral activation, cognitive behavioral therapy, and collaborative care provide clinically relevant alternatives or complements. Safety assessment must extend beyond short-term trial tolerability to corrected QT interval, electrolyte disturbances, bleeding with anticoagulants, orthostatic effects, and interactions. Evidence is concentrated in heart failure with reduced ejection fraction, limiting extrapolation to other phenotypes. Conclusions: Antidepressants should not be prescribed as disease-modifying heart-failure therapy. Treatment of a confirmed depressive disorder should be individualized, with explicit goals, shared selection of pharmacological or psychological care, and coordinated cardiovascular monitoring. Evidence against routine antidepressant prescribing in unselected heart-failure populations should not be interpreted as a reason to leave severe depression untreated.",
+"auteurs": [
+"Assucena Lima Lucas",
+"Gustavo Augusto Gioppato",
+"I.L.B. Neto",
+"Ana Luisa Tomborelli Saia",
+"Giulia Pignato Wiltemburg Alves",
+"Yasmin Pedrosa Mechoullam",
+"Tiago Andrade Hage Fialho",
+"Luize de Azevedo Martins Pereira"
+],
+"revue": "LUMEN ET VIRTUS",
+"date": "2026-12-18",
+"doi": "10.56238/levv17n67-111",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.56238/levv17n67-111",
+"url_libre": "https://periodicos.newsciencepubl.com/LEV/article/download/15820/16207",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychotherapies"
+],
+"ajoute_le": "2026-12-21",
+"fiche": null,
+"revue_oa": "S2738405246"
+},
+{
+"id": "doi:10.2196/preprints.119715",
+"titre": "The Value of Dietary EMA Experience in Chronic Diseases for Just-in-Time Dietary Interventions in Inflammatory Bowel Disease: A Scoping Review (Preprint)",
+"resume": "BACKGROUND Inflammatory bowel disease (IBD) is a chronic, nonspecific inflammatory condition of unknown etiology that affects the gastrointestinal tract; it primarily includes Crohn's Disease (CD) and Ulcerative Colitis (UC). In recent years, the incidence of IBD in China has shown a significant upward trend, and it has become one of the major chronic disease burdens among gastrointestinal disorders[1,2]. The core clinical manifestations of IBD include abdominal pain, diarrhea, blood in the stool, and intestinal dysfunction. The course of the disease often alternates between active and remission phases. Because these symptoms are highly unpredictable, they not only impair patients’ physical functioning but also affect their psychosocial well-being and quality of life[3]. Dietary behavior is one of the most complex and challenging aspects of self-management for patients with IBD. Dietary decision-making must meet basic nutritional needs, but it is also highly susceptible to immediate symptom fluctuations, disease activity, food-related fears, and social contexts[4]. Studies have shown that approximately 70% of IBD patients actively restrict or adjust their diets, but these adjustments are often based on personal experience rather than evidence[5,6]. Widespread food avoidance increases the risk of malnutrition, while diet-related anxiety and social restrictions further impair quality of life and reinforce depressive symptoms[4]. However, traditional retrospective dietary surveys and food frequency questionnaires struggle to capture the dynamic relationship between dietary exposure and intestinal responses. They also cannot identify the preceding triggers of dietary lapses in real-life situations, thereby limiting the timeliness and individualization of existing dietary interventions. Ecological momentary assessment (EMA) repeatedly captures individuals’ momentary states and behaviors in natural settings, offering a new perspective on dietary behavior in chronic disease management[7]. Compared with traditional retrospective measures, EMA reduces recall bias. By using time- or event-based triggers, it precisely captures the emotional states, environmental cues, and physiological sensations present when dietary behaviors occur, thereby helping identify high-risk moments for behavioral lapses[8,9] . EMA-driven ecological momentary interventions (EMIs) and just-in-time adaptive interventions (JITAIs) further combine real-time assessment with tailored intervention delivery, providing support matched to patients’ momentary needs when they are at high risk[10]. This paradigm has been applied in people with overweight/obesity[11,12] , eating disorders[13,14], and type 2 diabetes. Its framework offers useful guidance for developing precise and timely dietary interventions for IBD, particularly in identifying triggers, designing sampling strategies, and timing intervention delivery [15,16]. However, EMA research in IBD has largely focused on the real-time assessment of symptoms such as mood disturbances, fatigue, and abdominal pain. The dynamic associations between dietary behavior and intestinal symptoms remain underexplored, and direct evidence for developing IBD-specific just-in-time interventions is lacking. Therefore, this scoping review systematically synthesizes the current application of EMA-EMI in dietary behavior management among people with chronic diseases. It focuses on methodological features, trigger mechanisms, and intervention effects. Furthermore, it examines the implications of existing evidence for developing just-in-time dietary interventions for patients with IBD, aiming to provide an evidence base and methodological guidance for future IBD-specific EMA-EMI programs. OBJECTIVE Objective: To systematically review the current application of ecological momentary assessment (EMA) and EMA-driven just-in-time interventions in dietary behavior management among patients with chronic diseases, and to explore the implications of existing evidence for developing just-in-time dietary behavior intervention programs for inflammatory bowel disease (IBD). METHODS Methods: PubMed, Web of Science, Scopus, CINAHL, the Cochrane Library, China National Knowledge Infrastructure (CNKI), and Wanfang Database were systematically searched from inception to March 2026. Two researchers independently screened the literature and extracted data. Evidence was integrated using a scoping review framework. RESULTS Results: A total of 56 articles were included, covering populations such as overweight/obesity, eating disorders, type 2 diabetes, and irritable bowel syndrome. The study designs were mainly longitudinal observational studies and feasibility intervention studies. Negative emotions, food cravings, and stress were consistently identified across diseases as high-risk triggers of dietary behavior. Mixed sampling combining time-based and event-based triggers was the most commonly used EMA implementation. Predictive models have gradually evolved from rule-based threshold methods to machine learning models. In addition, the multimodal integration of EMA and wearable devices is shifting intervention trigger mechanisms from active self-reporting toward passive sensing. Currently, there is a lack of direct EMA-based dietary management studies in the field of IBD; however, studies in patients with intestinal stomas suggest that dynamic associations between dietary behavior and intestinal symptoms can be identified by EMA. CONCLUSIONS Conclusion: EMA has the advantages of real-time and ecological assessment. Existing evidence provides a basis for developing IBD-specific just-in-time intervention programs in terms of trigger condition design, sampling strategies, intervention timing, and outcome indicator selection. Future research should use IBD symptom fluctuations, emotional risk, and deviations in dietary behavior as core trigger conditions, develop IBD-specific intervention programs, and verify their feasibility, acceptability, and preliminary effects. CLINICALTRIAL DOI: 10.17605/OSF.IO/E7FR9)",
+"auteurs": [
+"Yeming Xu",
+"Caiping Song",
+"Xiuyan Qiu",
+"Wei He",
+"Hui Chen",
+"Jingrui Qu",
+"Shengjia Xu"
+],
+"revue": "",
+"date": "2026-12-17",
+"doi": "10.2196/preprints.119715",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.2196/preprints.119715",
+"url_libre": "",
+"types": [
+"preprint"
+],
+"preprint": true,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif",
+"sii"
+],
+"ajoute_le": "2026-12-21",
+"fiche": {
+"verdict": "La revue systématique synthétise l'application de l'EMA-EMI dans la gestion alimentaire chez les maladies chroniques et ses implications pour l'IBD.",
+"type_etude": "revue systématique",
+"design": [],
+"population": "patients atteints de maladies chroniques (notamment la maladie inflammatoire chronique de l'intestin)",
+"intervention": "EMA et EMI/JITI (interventions écologiques momentanées / just-in-time adaptatives)",
+"resultats_cles": [
+"L'EMA est utilisée pour la gestion des comportements alimentaires chez les maladies chroniques ; elle capture les états et comportements momentanés, réduit les biais de rappel et identifie les moments à risque.",
+"Les recherches d'EMA dans l'IBD portent surtout sur l'évaluation en temps réel des symptômes (humeur, fatigue, douleur abdominale) ; les liens dynamiques entre alimentation et symptômes intestinaux restent sous-explorés.",
+"Le paradigme EMA-EMI/JITI offre un cadre pour identifier les déclencheurs, concevoir les stratégies d'échantillonnage et timing l'intervention dans l'IBD."
+],
+"conclusion": "La revue systématique synthétise l'application de l'EMA-EMI dans la gestion alimentaire chez les maladies chroniques et examine les implications pour les interventions JITI en maladie inflammatoire chronique de l'intestin.",
+"limites": [
+"Recherche d'EMA dans l'IBD ciblée sur l'évaluation en temps réel des symptômes ; liens dynamiques sous-explorés.",
+"Préprint ; revue systématique."
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 5,
+"pertinence_raison": "Intérêt pour les maladies inflammatoires chroniques, l'alimentation, les symptômes intestinaux et les interventions just-in-time.",
+"mots_cles_fr": [
+"EMA",
+"IBD",
+"just-in-time",
+"diète"
+],
+"titre_court": "EMA et JITI pour maladies chroniques",
+"conclusion_simple": "L'EMA peut aider à identifier les moments à risque de l'alimentation dans les maladies chroniques, mais des preuves pour l'IBD manquent.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-21"
+},
+"revue_oa": "",
+"libre_verifie": "2026-12-21"
+},
+{
+"id": "doi:10.1177/11786469261517010",
+"titre": "Stool and Urinary Tryptophan Metabolites in Children With Autism: An Exploratory Case-Control Study",
+"resume": "BACKGROUND: Autism spectrum disorder (ASD) is a neurodevelopmental condition in which gut-brain-axis research has highlighted tryptophan metabolism as a link between gut microbes and the host. Tryptophan is metabolized by host enzymes and by gut bacteria, which convert it into indole derivatives. Most pediatric studies have examined a single matrix, so whether stool and urinary tryptophan metabolites change together is unclear. We therefore compared both matrices in the same children. METHODS: In this exploratory, cross-sectional case-control study, tryptophan metabolites were quantified by LC-MS/MS in stool and creatinine-normalized spot urine from 70 children with ASD and 70 age-matched typically developing controls. Analyses used nonparametric tests with false-discovery-rate control, three stool normalizations, covariate adjustment, and cross-validated receiver operating characteristic analysis. RESULTS: Stool indole-3-acetic acid and tryptophan were higher in children with ASD, and both differences withstood multiple-testing correction, all three normalizations, and adjustment for age, sex, and creatinine. No urinary metabolite, metabolite ratio, or age- or sex-stratified comparison survived correction. Stool markers discriminated only moderately, and stool and urinary pools were essentially uncorrelated, placing the clearest difference in the gut lumen rather than in systemic excretion. CONCLUSION: Here we show that stool indole-3-acetic acid and tryptophan are modestly elevated in children with ASD, whereas no urinary metabolite differed after multiple-testing correction. Because luminal and systemic tryptophan pools appear largely separate, the choice of sample matrix matters for gut-brain-axis studies. These hypothesis-generating findings require replication in larger, sex-balanced cohorts with microbiome and dietary data and do not support diagnostic use.",
+"auteurs": [
+"Osredkar J",
+"Godnov U",
+"Jekovec Vrhovšek M",
+"Fabjan T",
+"Osredkar D",
+"Vidova V",
+"Price EJ",
+"Avguštin G",
+"Kumer K"
+],
+"revue": "International journal of tryptophan research : IJTR",
+"date": "2026-12-16",
+"doi": "10.1177/11786469261517010",
+"pmid": "43214061",
+"pmcid": "PMC13882212",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43214061/",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13882212/",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psychogastro"
+],
+"ajoute_le": "2026-12-21",
+"fiche": {
+"verdict": "Élévation modeste du tryptophane et de l'acide indole-3-acétique fécaux chez les enfants autistes, sans anomalies urinaires correspondantes retrouvées.",
+"type_etude": "cas-témoins",
+"design": [
+"transversale",
+"exploratoire"
+],
+"population": "70 enfants TSA et 70 témoins appariés sur l'âge",
+"intervention": "Dosage LC-MS/MS des métabolites du tryptophane (selles et urines)",
+"resultats_cles": [
+"Élévation significative du tryptophane et de l'acide indole-3-acétique fécal chez les TSA",
+"Aucune différence urinaire significative après correction",
+"Absence de corrélation entre les pools fécal et urinaire"
+],
+"conclusion": "Les anomalies du tryptophane se situent dans la lumière intestinale plutôt qu'au niveau systémique dans le TSA.",
+"limites": [
+"Pouvoir discriminant modeste",
+"Absence de données diététiques et microbiote"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Axe microbiote-intestin-cerveau exploré, mais centré pédiatrie/TSA sans lien direct TCC/SII.",
+"mots_cles_fr": [
+"autisme",
+"tryptophane",
+"axe intestin-cerveau",
+"métabolomique"
+],
+"titre_court": "Métabolites du tryptophane et autisme infantile",
+"conclusion_simple": "Des anomalies fécales du tryptophane sont observées dans le TSA sans reflet urinaire, soulignant la complexité de l'axe microbiote-cerveau.",
+"modele": "gemini-3.8-flash",
+"date": "2026-12-21"
+},
+"revue_oa": "S4210200015"
+},
+{
+"id": "doi:10.2147/dddt.s640781",
+"titre": "Antidepressant Potential of Panax ginseng C.A. Meyer: A Review of Bioactive Constituents, Gut-Brain Axis Regulation, Neuroinflammation, Nanodelivery, and Safety",
+"resume": "Depression is heterogeneous, and Panax ginseng C.A. Meyer has been investigated in preclinical models and limited clinical studies. This review evaluates whole-ginseng preparations, defined ginseng-derived constituents, and multi-herb formulas across monoaminergic signaling, BDNF/TrkB-associated plasticity, gut-brain interactions, neuroinflammation, nanodelivery, and safety. Most mechanistic evidence is preclinical. Limited clinical reports include adjunctive Korean red ginseng studies and a Phase 2 trial of 20(S)-protopanaxadiol; these interventions are distinct and do not establish the efficacy of unstandardized ginseng products. Interpretation is constrained by heterogeneous preparations and models, incomplete pharmacokinetic data, and difficulty assigning formula-level effects to ginseng. Depression-specific trials, direct target validation, standardized products, and systematic safety assessment are needed.",
+"auteurs": [
+"Yao F",
+"Yao Y",
+"Shi T",
+"Yang J",
+"Zou W"
+],
+"revue": "Drug design, development and therapy",
+"date": "2026-12-15",
+"doi": "10.2147/dddt.s640781",
+"pmid": "43217545",
+"pmcid": "PMC13888338",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43217545/",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13888338/",
+"types": [
+"Review"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psy_digestif",
+"psychogastro"
+],
+"ajoute_le": "2026-12-21",
+"fiche": {
+"verdict": "La revue évalue le potentiel antidépresseur du Panax ginseng, mais les preuves cliniques restent limitées et hétérogènes.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "modèles précliniques ; études cliniques limitées (Phase 2 de 20(S)-protopanaxadiol)",
+"intervention": "Panax ginseng C.A. Meyer, constituants dérivés, formules multi-herbes",
+"resultats_cles": [
+"La plupart des preuves mécanistiques sont précliniques.",
+"Études cliniques limitées : études adjonctives de Korean red ginseng et essai de phase 2 de 20(S)-protopanaxadiol.",
+"Les interventions étudiées sont distinctes et n'établissent pas l'efficacité des produits ginseng non standardisés."
+],
+"conclusion": "La revue évalue le potentiel antidépresseur du Panax ginseng, mais les preuves cliniques sont limitées et hétérogènes.",
+"limites": [
+"Hétérogénéité des préparations et modèles ; données pharmacocinétiques incomplètes.",
+"Aucune validation cible, produits standardisés, essais spécifiques à la dépression."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Intérêt pour la dépression, l'axe intestin-cerveau et les limites des preuves cliniques.",
+"mots_cles_fr": [
+"Panax ginseng",
+"dépression",
+"gut-brain",
+"préclinique"
+],
+"titre_court": "Panax ginseng et potentiel antidépresseur",
+"conclusion_simple": "Le Panax ginseng montre un potentiel antidépresseur, mais les études cliniques sont trop limitées pour conclure à son efficacité.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-21"
+},
+"revue_oa": "S2496126384"
+},
+{
+"id": "doi:10.1177/17588359261511586",
+"titre": "Quality-adjusted progression-free survival and quality-adjusted time without symptoms of disease or toxicity: Results from the randomized PRIMA/ENGOT-OV26/GOG-3012 final analysis",
+"resume": "BACKGROUND: In the randomized PRIMA/ENGOT-OV26/GOG-3012 (NCT02655016) trial, niraparib first-line maintenance (1LM) significantly extended progression-free survival (PFS) versus placebo in patients with advanced ovarian cancer that responded to first-line platinum-based chemotherapy. Primary analysis results (follow-up, 13.8 months) demonstrated improvements in quality-adjusted PFS (QA-PFS) and quality-adjusted time without symptoms of disease or toxicity (Q-TWiST) with niraparib versus placebo. OBJECTIVES: To report the updated QA-PFS and Q-TWiST analyses from the PRIMA final analysis (cutoff date: April 8, 2024; 6.2 years of follow-up). DESIGN: Post hoc analysis. METHODS: Patients (N = 733) were randomized 2:1 to niraparib (n = 487) or placebo (n = 246) 1LM. QA-PFS was defined as the PFS of patients adjusted for their health-related quality of life (HRQOL) before disease progression, measured using index scores from the EuroQol 5-Dimension 5-Level questionnaire. Q-TWiST evaluated the time patients spent without symptomatic grade ≥2 adverse events (fatigue/asthenia, nausea, vomiting, abdominal pain, and abdominal bloating) before disease progression adjusted for their HRQOL. Analyses used data collected up to the last date of PFS assessment. RESULTS: Restricted mean QA-PFS was longer with niraparib than placebo in the overall population (mean gain 7.9 [95% confidence interval: 4.7-11.4] months). Restricted mean gains with niraparib for Q-TWiST were 9.0 (95% confidence interval: 5.4-13.4) months for the overall population. Compared with the primary analysis, QA-PFS gains were extended a further 3.8 months for the overall population; Q-TWiST gains were extended 5.5 months. QA-PFS and Q-TWiST gains were also observed in the homologous recombination-deficient and -proficient populations. CONCLUSION: In the PRIMA final analysis, niraparib 1LM was associated with gains in QA-PFS and Q-TWiST versus placebo across populations. These findings demonstrate that the niraparib PFS benefit was maintained even when evaluated using integrated HRQOL and toxicity assessments that capture both the quantity and quality of progression-free time.",
+"auteurs": [
+"Denys H",
+"Chase DM",
+"Búrdalo BP",
+"Hietanen S",
+"Thomes Pepin JA",
+"Lorusso D",
+"O'Cearbhaill RE",
+"Joly F",
+"DiSilvestro P",
+"Harter P",
+"Chambers SK",
+"Yubero-Esteban A"
+],
+"revue": "Therapeutic advances in medical oncology",
+"date": "2026-12-15",
+"doi": "10.1177/17588359261511586",
+"pmid": "43214071",
+"pmcid": "PMC13882209",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43214071/",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13882209/",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-21",
+"fiche": null,
+"revue_oa": "S41085503"
+},
+{
+"id": "doi:10.1177/20552076261496477",
+"titre": "Clinician perspectives on a stepped-care internet cognitive-behavioural therapy model of care",
+"resume": "OBJECTIVE: Evidence regarding clinicians' experiences of implementing stepped-care internet cognitive behavioural therapy (ICBT) for youth is limited. Guided by Proctor et al.'s implementation outcomes framework, this study explored clinicians' perspectives on implementing the BRAVE Stepped-Care ICBT program, including its acceptability, appropriateness, barriers, facilitators, and implications for routine practice. METHODS: Six clinicians involved in two randomised controlled trials evaluating BRAVE Stepped-Care ICBT program participated in semi-structured interviews. Interviews explored clinicians' experiences implementing the stepped-care model and were analysed using deductive reflexive thematic analysis. Descriptive satisfaction ratings of clinician support modality were also collected. RESULTS: Clinicians viewed the BRAVE Stepped-Care model as an acceptable and potentially resource-efficient approach to delivering ICBT for youth anxiety by directing clinicians support to young people with greater clinical need. Challenges included the self-directed phase, transitioning young people to clinician support, and support modality preferences. Clinicians also emphasised the importance of therapeutic relationships, parental involvement, and program flexibility. CONCLUSIONS: Clinicians perceived the BRAVE Stepped-Care ICBT program as a promising model of care for youth anxiety while identifying implementation challenges that may influence successful delivery. They also perceived that some young people, particularly those with generalised anxiety disorder or greater clinical complexity, may benefit from earlier or more intensive therapist support.",
+"auteurs": [
+"Ford M",
+"March S"
+],
+"revue": "Digital health",
+"date": "2026-12-12",
+"doi": "10.1177/20552076261496477",
+"pmid": "43217148",
+"pmcid": "PMC13886417",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43217148/",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13886417/",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psychotherapies"
+],
+"ajoute_le": "2026-12-21",
+"fiche": null,
+"revue_oa": "S4210188408"
+},
+{
+"id": "doi:10.1016/j.jpsychires.2026.12.034",
+"titre": "Differential associations of obsessive-compulsive personality disorder traits with the effectiveness of selective serotonin reuptake inhibitors and group cognitive behavior therapy in unmedicated obsessive-compulsive disorder",
+"resume": "BACKGROUND: Obsessive-compulsive personality disorder (OCPD) traits are common in patients with obsessive-compulsive disorder (OCD). However, their associations with OCD treatment outcomes remain unclear. Clarifying the relationship between OCPD traits and treatment response is important for understanding their clinical significance in OCD. This study aimed to investigate whether OCPD traits were associated with the effectiveness of selective serotonin reuptake inhibitors (SSRIs) and group cognitive behavioral therapy (GCBT) in unmedicated OCD patients. METHODS: A total of 109 unmedicated patients with OCD were included. Among them, 58 received 12 weeks of SSRIs, while 51 underwent a 12-week GCBT program. We investigated whether OCPD traits were associated with the effectiveness of treatments for OCD. RESULTS: Both SSRIs and GCBT significantly reduced Yale-Brown Obsessive-Compulsive Scale (Y-BOCS) total scores. A greater number of OCPD traits was associated with less symptom improvement in the SSRI group, whereas no significant association was observed in the GCBT group. Specifically, hypermorality exhibited a treatment-specific association with SSRI treatment, while rigidity/stubbornness and inability to discard exhibited treatment-general associations across the two interventions. Linear regression analyses indicated that each one-point increase in OCPD traits corresponded to a 4.2-percentage-point decrease in the Y-BOCS total score reduction rate for SSRIs. CONCLUSIONS: OCPD traits, particularly hypermorality, may serve as potential treatment-specific predictors of SSRI response in OCD. These findings highlight the importance of considering OCPD traits when planning OCD treatment and warrant further investigation in future research and clinical practice.",
+"auteurs": [
+"Zhang C",
+"Gao R",
+"Zhang Z",
+"Muhetaer M",
+"Chen Y",
+"Cao X",
+"Ho RTH",
+"Fan Q"
+],
+"revue": "Journal of psychiatric research",
+"date": "2026-12-12",
+"doi": "10.1016/j.jpsychires.2026.12.034",
+"pmid": "43216478",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43216478/",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"arfid_toc"
+],
+"ajoute_le": "2026-12-21",
+"fiche": null,
+"revue_oa": "S160879026",
+"libre_verifie": "2026-12-21"
+},
+{
+"id": "doi:10.1016/j.conctc.2026.101721",
+"titre": "Blended Care Versus Usual Care in the Treatment of Depression in General Practice: Lessons Learned from a Terminated Randomised Controlled Trial",
+"resume": "BACKGROUND: To facilitate non-pharmacological treatment for depression in primary care, we evaluated the (cost-)effectiveness of the blended online psychological intervention Act and Feel in a pragmatic non-inferiority randomised trial. METHODS: The BLENded care for Depressive symptoms IN General practice (BLENDING) trial was conducted in Dutch primary care (2016-2019) among adults with depression requiring a subsequent treatment step after initial management. The target sample comprised 38 GPs and 302 patients. Patients were individually randomised to Act and Feel or care as usual. The primary outcome was depressive symptom reduction. Recruitment strategies included close collaboration with practices, support in identifying eligible patients, reminder systems, reduced data-collection burden, and improved operationalisation of eligibility criteria. Barriers to inclusion were assessed through semi-structured GP interviews and a survey. RESULTS: The trial was terminated early because of insufficient recruitment, and no outcome analyses were performed. At termination, 54 GPs-most working with a General Practice Mental Health Professional (GP-MHP)-and 32 patients had been enrolled. Only nine GPs recruited at rates consistent with sample size estimates. Although most GPs and GP-MHPs considered the study relevant and were motivated to participate, barriers included unclear communication and responsibilities between GPs and GP-MHPs in providing mental health care, difficulty identifying eligible patients due to low incidence and operational challenges in eligibility criteria, and reluctance to randomise patients to non-preferred treatments. CONCLUSION: Despite extensive preparation and recruitment support, substantial under-recruitment occurred. Easily applicable eligibility criteria, clear role delineation among health professionals, and cluster randomisation or alternative designs particularly when strong treatment preferences exist, may improve feasibility in similar studies.",
+"auteurs": [
+"Blanker MH",
+"Wouters H",
+"van Valen E",
+"Bockting CLH",
+"Burger H"
+],
+"revue": "Contemporary clinical trials communications",
+"date": "2026-12-05",
+"doi": "10.1016/j.conctc.2026.101721",
+"pmid": "43214576",
+"pmcid": "PMC13883539",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43214576/",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13883539/",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psychotherapies"
+],
+"ajoute_le": "2026-12-21",
+"fiche": null,
+"revue_oa": "S2764819467"
+},
+{
+"id": "doi:10.1111/nmo.70524",
+"titre": "Systematic Evaluation of Myoelectrical Biomarkers of Gastric Neuromuscular Function",
+"resume": "Gastric neuromuscular dysfunction is an important cause of chronic gastroduodenal symptoms, including in gastroparesis, functional dyspepsia, and chronic nausea and vomiting syndromes. A substantial subset of patients across this spectrum demonstrates interstitial cell of Cajal (ICC) depletion and/or vagal disorders. Gastric dysrhythmia can emerge as a result of ICC loss, or alternatively as a consequence of mechanical stressors or pharmacological agents that impact slow waves; and elevated frequencies are associated with vagal pathology. Gastric electrical abnormalities are therefore hypothesized to be an actionable biomarker of gastric neuromuscular functions; however, no systematic plausibility analysis for this clinicopathological correlation has been presented. Here, we systematically evaluate gastric electrical activity as a putative pathophysiological marker in chronic gastroduodenal disorders using Grading of Recommendations Assessment, Development, and Evaluation (GRADE)-based evaluation of the consensus 'Plausibility Criteria', integrating clinical evidence spanning multiple experimental and clinical modalities. GRADE assessment yielded a plausibility score of 10/15, offering supportive evidence that gastric electrical abnormalities are highly prevalent in these patient cohorts, being well correlated with symptom severity, inducible by physiological stressors, and representing a contributor to the pathophysiology of chronic gastroduodenal symptoms. On this basis, a substantive evidence base supports gastric electrical abnormalities as a plausible pathophysiological contributor to clinical gastric disorders and their symptom expression.",
+"auteurs": [
+"Varghese C",
+"Sebaratnam G",
+"Andrews CN",
+"Gharibans AA",
+"O'Grady G"
+],
+"revue": "Neurogastroenterology and motility",
+"date": "2026-12-01",
+"doi": "10.1111/nmo.70524",
+"pmid": "43217816",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43217816/",
+"url_libre": "",
+"types": [
+"Review"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"sii"
+],
+"ajoute_le": "2026-12-21",
+"fiche": null,
+"revue_oa": "",
+"libre_verifie": "2026-12-21"
+},
+{
+"id": "doi:10.1002/alz71970_009433",
+"titre": "Abstract Supplement: Public Health",
+"resume": "Late-life psychoaffective factors (e.g. high anxiety, depression, loneliness, or low well-being and optimism) are modifiable contributors to Alzheimer's disease (AD) risk. The Medit-Ageing model proposes that mindfulness- and compassion-based meditation exerts a dual impact, reducing negative psychoaffective burden and strengthening positive resources through attentional, deconstructive and constructive mechanisms. With longer and more intensive practice, these effects are hypothesized to extend from proximal psychoaffective targets to more distal outcomes such as cognition, brain structure and function, and biomarkers of aging. We present two Inserm-sponsored randomized controlled trials. SCD-Well tested an 8-week meditation program versus health education in 147 older adults with subjective cognitive decline. Age-Well combined a cross-sectional study of 25 expert meditators and an 18-month three-arm (meditation, foreign-language training, passive control) trial in 137 cognitively unimpaired adults with rich behavioral, blood, sleep and neuroimaging assessments. Novel analyses include dynamic functional connectivity, AI-based \"brain age\" models and mediation analyses linking psychoaffective change to brain markers. Across trials, meditation consistently improved psychological outcomes such as well-being, quality of life, compassion, socio-emotional regulation and attention, relative to active and passive controls. Anxiety and cognitive performance improved similarly across intervention arms. Effects were modest (trends) on brain function (perfusion and dynamic functional connectivity), while we found no effects on brain structure, NfL or telomere length, although individual response was related to telomere change. In expert meditators, long-term meditation was associated with a younger brain-age index and more resilient connectivity. Moreover, the dual impact of meditation in reducing negative psychological outcomes and reinforcing positive ones was confirmed, and mediation analyses highlighted the respective roles of attentional, constructive and deconstructive mechanisms. These trials show that contemplative training is feasible in late life and reliably improves key psychoaffective targets, with more nuanced effects on cognition and brain/biological markers. The overall pattern supports core predictions of the Medit-Ageing model (dual impact and a graded cascade from proximal to more outcomes), and highlights potential mechanisms linking psychoaffective change to brain function. While the data encourage continued development of meditation-based interventions within prevention frameworks, additional adequately powered studies are required to determine the magnitude and clinical significance of distal effects.",
+"auteurs": [
+"Wang X",
+"Samieri C",
+"Allen NB",
+"Stephen JJ",
+"Peterson EA",
+"Zmora R",
+"Scholtens D",
+"Sedaghat S",
+"Giorgio K",
+"Seshadri S",
+"Satizabal CL",
+"Himali JJ"
+],
+"revue": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+"date": "2026-12-01",
+"doi": "10.1002/alz71970_009433",
+"pmid": "43215584",
+"pmcid": "PMC13888139",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43215584/",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13888139/",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"arfid_toc",
+"psychogastro",
+"psychotherapies",
+"sii"
+],
+"ajoute_le": "2026-12-21",
+"fiche": {
+"verdict": "Deux essais randomisés montrent que la méditation améliore le bien-être et la qualité de vie en vieillissement tardif, avec des effets cérébraux limités et préliminaires.",
+"type_etude": "méthodes mixtes",
+"design": [
+"essai randomisé",
+"comparaison santé éducative",
+"étude transversale"
+],
+"population": "147 adultes plus âgés avec déclin cognitif subjectif ; 25 experts méditants ; 137 adultes cognitivement sans déficit",
+"intervention": "programme de méditation de 8 semaines vs éducation santé ; méditation vs entraînement linguistique étrangère vs contrôle passif ; méditation de longue pratique chez experts",
+"resultats_cles": [
+"Amélioration du bien-être, de la qualité de vie, de la compassion, de la régulation socio-émotionnelle et de l'attention.",
+"Effets modests (tendances) sur la fonction cérébrale (perfusion, connectivité fonctionnelle dynamique) ; aucun effet sur la structure cérébrale, NfL ou longueur des télomères.",
+"En experts, méditation de longue pratique associée à un cerveau index plus jeune et à une connectivité plus résiliente."
+],
+"conclusion": "Les essais montrent que le training contemplatif est réalisable en vieillissement tardif et améliore les cibles psychoaffectives clés, avec des effets plus nuancés sur cognition et marqueurs cérébraux/biomarkers.",
+"limites": [
+"Effets modests (tendances) sur la fonction cérébrale ; aucun effet sur la structure cérébrale, NfL ou télomères.",
+"Effets individuels liés au changement de télomères ; études supplémentaires nécessaires pour la magnitude et la signification clinique des effets distaux."
+],
+"niveau_preuve": 4,
+"qualite_methodo": "non évaluable",
+"pertinence": 5,
+"pertinence_raison": "Intérêt pour méditation, anxiété, dépression, hypervigilance, autocompassion et mécanismes psychoaffectifs.",
+"mots_cles_fr": [
+"méditation",
+"anxiété",
+"dépression",
+"psychoaffectif"
+],
+"titre_court": "Méditation et psychoaffectifs chez adultes âgés",
+"conclusion_simple": "La méditation améliore le bien-être et la qualité de vie, mais les effets cérébraux restent limités et préliminaires.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-21"
+},
+"revue_oa": "S108427512"
+},
+{
+"id": "doi:10.1177/20552076261508264",
+"titre": "Development and validation of an interpretable deep neural survival network model for incident hypertension risk prediction: A large population-based retrospective cohort study",
+"resume": "Objective: Hypertension is a major risk factor for cardiovascular morbidity and mortality. This study aimed to develop and validate a regionally adapted risk prediction model for incident hypertension based on routinely collected clinical indicators. Methods: Health examination data from adults in Xinjiang, China (2017-2024) were used to predict incident hypertension at 1, 3, 5, and 6 years. Participants were randomly divided into training, internal validation, and test sets at a 6:2:2 ratio. External validation was performed using the China Health and Retirement Longitudinal Study (CHARLS) cohort. Univariate Cox regression combined with least absolute shrinkage and selection operator (LASSO) regression was used for feature selection. Four risk prediction models were constructed: Cox proportional hazards regression, LightGBM, XGBoost, and DeepSurv. Risk stratification was based on the optimal risk score cutoff. Shapley Additive exPlanations (SHAP) analysis was used to enhance model interpretability. Results: A total of 5,987,930 participants were included. Feature selection identified 12 core predictive features, with the top five being age, systolic blood pressure, body mass index, sex, and diastolic blood pressure. After comprehensive evaluation, DeepSurv was selected as the optimal model. In the test set, its C-index was 0.7691 (95% CI: 0.7675-0.7708), Integrated Time-AUC was 0.8001 (95% CI: 0.7990-0.8011), and Integrated Brier score (IBS) was 0.1102 (95% CI: 0.1095-0.1109). The CHARLS analysis evaluated a retrained 10-variable model, and its C-index was 0.6353, Integrated Time-AUC was 0.6622, and IBS was 0.1487, indicating a marked decrease compared with the internal test set. The medium- and high-risk groups had hazard ratios (HRs) of 4.46 (95% CI: 4.42-4.49) and 9.53 (95% CI: 9.44-9.62) compared with the low-risk group. Conclusions: This study developed a regionally adapted DeepSurv model for hypertension risk prediction and stratification. Future validation in more external cohorts and scenario-specific prospective studies are required to confirm its generalizability.",
+"auteurs": [
+"Yimingniyazi B",
+"Han D",
+"Zhu Q",
+"Yao L",
+"Heizhati M",
+"Hong J",
+"Wu T",
+"Tayier R",
+"Liu X",
+"Li N"
+],
+"revue": "Digital health",
+"date": "2026-11-25",
+"doi": "10.1177/20552076261508264",
+"pmid": "43217205",
+"pmcid": "PMC13886451",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43217205/",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13886451/",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"sii"
+],
+"ajoute_le": "2026-12-21",
+"fiche": {
+"verdict": "Développement d'un modèle d'apprentissage profond pour prédire l'incidence de l'hypertension artérielle, avec une transférabilité externe limitée.",
+"type_etude": "cohorte",
+"design": [
+"rétrospective",
+"validation externe"
+],
+"population": "5 987 930 adultes (Xinjiang, Chine) + cohorte CHARLS",
+"intervention": null,
+"resultats_cles": [
+"DeepSurv sélectionné : C-index test = 0,7691 (IC 95 % : 0,7675-0,7708)",
+"Baisse nette de performance en validation externe : C-index = 0,6353",
+"Top 5 prédicteurs : âge, PAS, IMC, sexe, PAD"
+],
+"conclusion": "Le modèle DeepSurv stratifie le risque d'HTA mais nécessite d'autres validations externes prospectives.",
+"limites": [
+"Forte perte de discrimination sur la cohorte externe",
+"Données rétrospectives"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ de la psychogastroentérologie et des approches psychothérapeutiques.",
+"mots_cles_fr": [
+"hypertension",
+"apprentissage profond",
+"prédiction de risque"
+],
+"titre_court": "Prédiction du risque d'HTA par deep learning",
+"conclusion_simple": "Un modèle prédictif d'hypertension montre des performances réduites hors de sa population d'origine, sans application en santé digestive.",
+"modele": "gemini-3.8-flash",
+"date": "2026-12-21"
+},
+"revue_oa": "S4210188408"
+},
+{
+"id": "doi:10.1016/j.seminoncol.2026.152587",
+"titre": "Physical and emotional symptoms in adults with cancer and pre-existing mental illness: identifying symptom clusters and associations with clinical and sociodemographic factors",
+"resume": "BACKGROUND: Adults with cancer and a pre-existing mental illness (PMI) represent a high-risk population with more complex clinical presentations and poorer outcomes compared with adults without PMI. Understanding symptom clusters and associated factors among this population may guide integrated strategies to reduce disparities in cancer care. METHODS: This population-based retrospective cohort study included 1,562 adults diagnosed with cancer and a PMI in Alberta with common solid tumors. Patient-reported outcomes (PROs) derived from the Edmonton Symptom Assessment System-revised (ESAS‑r) were analyzed. Hierarchical cluster analysis was performed to identify symptom clusters overall and, in exploratory analyses, by cancer type. Poisson regression models with robust variance estimated sociodemographic and clinical associations with total, physical, and emotional symptom burden. RESULTS: Three symptom clusters emerged: affective (anxiety, depression, and wellbeing); gastrointestinal-pain (lack of appetite, nausea, and pain); and fatigue-breathlessness (shortness of breath, drowsiness, and tiredness). In exploratory analyses by cancer type, the affective cluster was largely reproduced, whereas physical clusters differed. In addition, absence of multimorbidity (β = -2.94, 95% CI -4.87 to -1.00, p = 0.003) and early-stage disease (β = -8.19, 95% CI -10.12 to -6.25, p < 0.001) were associated with lower total symptom burden. Early-stage cancer was associated with lower physical symptom prevalence (PR range: 0.54-0.92, all p < 0.05) and emotional symptoms (PR=0.81-0.88, all p ≤ 0.001). Female sex (PR=1.19 for anxiety, p=0.001) and urban residence (PR=1.12-1.14 for depression/anxiety, p<0.05) were linked to a higher prevalence of emotional symptoms. CONCLUSIONS: Adults with cancer and PMI exhibited distinct patterns of symptoms. Lower symptom burden was observed among those with early‑stage disease and without multimorbidity. These findings highlight the need for integrated, patient-centered models that incorporate both oncological and psychosocial support, tailored to symptom groups.",
+"auteurs": [
+"Tavares VDO",
+"Cheung WY",
+"Cuthbert C"
+],
+"revue": "Seminars in oncology",
+"date": "2026-11-20",
+"doi": "10.1016/j.seminoncol.2026.152587",
+"pmid": "43216460",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43216460/",
+"url_libre": "https://www.sciencedirect.com/science/article/pii/S0093775426001314/pdf",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-21",
+"fiche": null,
+"revue_oa": "S77180905",
+"libre_verifie": "2026-12-21"
+},
+{
+"id": "doi:10.1177/20552076261494070",
+"titre": "Effectiveness and cost-effectiveness of videoconference and supported self-help mindfulness-based cognitive therapy (MBCT) for recurrent depression in the Spanish national health system: Protocol of the BECOME randomised controlled trial",
+"resume": "OBJECTIVE: To evaluate the clinical and cost-effectiveness of two delivery formats of mindfulness-based cognitive therapy (MBCT)-(i) MBCT delivered through eight videoconference group sessions (group MBCT), and (ii) MBCT delivered through a self-help manual plus three low-intensity videoconference group sessions (supported MBCT self-help)-when added to treatment as usual (TAU), compared with TAU alone, in patients with recurrent depression. We will examine predictors, moderators, and psychological mechanisms of change. METHODS: Multicentre, superiority randomised controlled trial with assessments at baseline, post-intervention, and 6- and 12-month follow-ups. Patients (n=342) with recurrent depression, either in an acute episode or remission, will be recruited from Spanish NHS centres and randomly assigned to group MBCT, supported MBCT self-help, or TAU. Primary outcome: transition from remission to relapse/recurrence over 12 months (DSM-5-TR), analysed within a continuous-time multi-state model to evaluate longer-term trajectories. Secondary outcomes: transitions from acute depression to remission, depressive symptoms, well-being, quality of life, costs, and quality-adjusted life years. Process measures: mindfulness, affectivity, and self-compassion. The primary analysis will follow the intention-to-treat principle and continuous-time multi-state modelling to estimate transition-specific hazard ratios. Secondary outcomes and moderators will be analysed using regression-based approaches. Cost-effectiveness and cost-utility analyses will be conducted from healthcare system and societal perspectives, alongside mediation analyses. Participant experiences will be evaluated using qualitative methods. CONCLUSIONS: This study will inform the integration of MBCT into routine mental healthcare in Spain for recurrent depression. Comparing the two delivery formats will provide evidence on effectiveness, cost-effectiveness, scalability, and efficient resource allocation.",
+"auteurs": [
+"Montero-Marin J",
+"Navarrete J",
+"Feliu-Soler A",
+"Prado-Abril J",
+"Pérez-Aranda A",
+"Royuela-Colomer E",
+"Aguilar-Ortiz S",
+"Garriz M",
+"Elices M",
+"Castaño-Asins JR",
+"Martínez-Rubio D",
+"Cortés L"
+],
+"revue": "Digital health",
+"date": "2026-11-02",
+"doi": "10.1177/20552076261494070",
+"pmid": "43214230",
+"pmcid": "PMC13882631",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43214230/",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13882631/",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psychotherapies"
+],
+"ajoute_le": "2026-12-21",
+"fiche": {
+"verdict": "Protocole d'un ECR évaluant l'efficacité clinique et médico-économique de deux formats de MBCT en distanciel pour la dépression récurrente.",
+"type_etude": "protocole",
+"design": [
+"randomisé contrôlé",
+"multicentrique",
+"supériorité"
+],
+"population": "342 patients avec dépression récurrente prévus (Espagne)",
+"intervention": "MBCT en visioconférence de groupe ou MBCT auto-assistance guidée vs soins usuels (TAU)",
+"resultats_cles": [
+"Critère principal : transition rémission-rechute sur 12 mois (DSM-5-TR)",
+"Processus évalués : pleine conscience, affectivité, autocompassion",
+"Analyses coût-efficacité et coût-utilité prévues"
+],
+"conclusion": "L'essai éclairera l'intégration et le format optimal de la MBCT dans le système de santé public.",
+"limites": [
+"Aucun résultat disponible (protocole)"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Formats MBCT à distance et autocompassion transférables aux troubles émotionnels chroniques.",
+"mots_cles_fr": [
+"MBCT",
+"dépression",
+"visioconférence",
+"autocompassion"
+],
+"titre_court": "Protocole MBCT à distance pour dépression",
+"conclusion_simple": "Protocole évaluant la thérapie cognitive basée sur la pleine conscience à distance, pertinent pour adapter des formats de groupe virtuels.",
+"modele": "gemini-3.8-flash",
+"date": "2026-12-21"
+},
+"revue_oa": "S4210188408"
+},
+{
+"id": "t:uncertaintyintheextractionoftheprimarydichotomousoutcomemayaffecttheconclusiononfecalmicrobiotatransplantationforirritablebowelsyndrome",
+"titre": "Uncertainty in the Extraction of the Primary Dichotomous Outcome May Affect the Conclusion on Fecal Microbiota Transplantation for Irritable Bowel Syndrome",
+"resume": "Publication date: Available online 27 November 2026 Source: Gastroenterology Author(s): Shufa Tan, Shuwen Ning, Chen Xu",
+"auteurs": [],
+"revue": "Gastroenterology",
+"date": "",
+"doi": "",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://www.sciencedirect.com/science/article/pii/S0016508526078686?dgcid=rss_sd_all",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"rss"
+],
+"themes": [
+"sii"
+],
+"ajoute_le": "2026-12-21",
+"fiche": null
+},
+{
 "id": "doi:10.5662/wjm.125124",
 "titre": "Using metaphors to modify the cognitive-attentional syndrome across psychiatric disorders: Clinical applications of metacognitive therapy",
 "resume": "Metacognitive therapy (MCT) conceptualizes persistent psychological distress maintained by maladaptive cognitive regulation, and captured in the cognitive-attentional syndrome (CAS). Across psychiatric disorders, the CAS includes perseverative thinking, threat monitoring, maladaptive coping strategies, and dysfunctional metacognitive beliefs. Metaphors are widely leveraged in psychotherapy, but their psychiatric application is frequently intuitive and insufficiently linked to a defined maintaining mechanism. This narrative clinical minireview proposes a novel formulation-led framework for selecting metaphors based on the dominant CAS process rather than on diagnosis. It arranges metaphor use around repetitive negative thinking, threat monitoring, self-focused attention, interoceptive vigilance, maladaptive coping, positive and negative metacognitive beliefs, and deficits in metacognitive regulation. Each metaphor is tied to direct MCT intervention, including detached mindfulness, the attention training technique, worry postponement, intentional non-response, attentional disengagement, or metacognitive planning. The framework also sets out fidelity and safety rules. Metaphor work should be deferred temporarily when impaired reality testing, formal thought disorder, destabilizing dissociation, or an acute high-risk state blocks shared meaning or requires stabilization. Cautious use should be considered in stable psychotic-spectrum or dissociative presentations when interpretation can be checked, and the image does not heighten threat or detachment. Metaphors are framed as adjunctive clinical scaffolds rather than freestanding therapeutic agents. The proposed framework does not claim additional efficacy or independent neural effects, but offers a clinically testable method for selecting, applying, adapting, and simultaneously discontinuing metaphors while preserving MCT fidelity.",
@@ -10,17 +1979,20 @@
 "revue": "World Journal of Methodology",
 "date": "2026-12-20",
 "doi": "10.5662/wjm.125124",
-"pmid": "",
-"pmcid": "",
+"pmid": "43214250",
+"pmcid": "PMC13882769",
 "nct": "",
 "url": "https://doi.org/10.5662/wjm.125124",
 "url_libre": "https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&typeid=2&id=125124&filepath=8E31D0401EB18CD6271A9142AB7E05E38E2B990F3748423A9E90A06774D38653FD1345B518645962",
-"types": [],
+"types": [
+"Review"
+],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "alexithymie"
@@ -119,7 +2091,7 @@
 "date": "2026-12-18",
 "doi": "10.1007/s00423-026-04414-7",
 "pmid": "43212324",
-"pmcid": "",
+"pmcid": "PMC13886046",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43212324/",
 "url_libre": "https://doi.org/10.1007/s00423-026-04414-7",
@@ -177,8 +2149,18 @@
 "titre": "Comparing dimensions of interoception in epilepsy and functional non-epileptic seizures",
 "resume": "Abstract Objectives: Interoception encompasses the perception, integration and interpretation of internal bodily signals. Alterations in interoception have been demonstrated in people with functional/dissociative seizures (FS), but relatively little is known about interoception in epilepsy. We compared multiple dimensions of interoception in people with epileptic seizures (ES), FS and healthy controls (HC). We hypothesised that people with ES would exhibit alterations in interoception compared with HC, and that metacognitive interoceptive awareness would differ between ES and FS groups. Methods: Thirty-seven participants with FS, 48 with ES and 34 HC completed measures of (1) interoceptive accuracy, assessed using a heartbeat tracking task (HTT) and heartbeat discrimination task (HDT); (2) interoceptive sensibility, assessed using the Body Perception Questionnaire; and (3) metacognitive interoceptive awareness, assessed through the correspondence between trial-by-trial confidence ratings and objective interoceptive task performance. Results: Both ES and FS groups demonstrated significantly elevated interoceptive sensibility and reduced HTT accuracy compared with HC, with no significant differences between the clinical groups on these measures. Whilst HDT accuracy did not differ significantly between groups, metacognitive interoceptive awareness on the HDT was significantly lower in FS than ES (mean 0.50 vs 0.60, p = 0.005), surviving correction for multiple comparisons. The association between HDT awareness and diagnostic group persisted after accounting for anxiety and depression (p = 0.009). Conclusions: People with epilepsy and functional seizures exhibit similarities in subjective bodily experiences and cardiac interoceptive task performance, but differ in their metacognitive appraisal of interoceptive information on the HDT. These findings highlight the importance of distinguishing bodily perception from the ability to evaluate the reliability of that perception. Further investigation of these dimensions may advance our understanding of seizure perception and reporting in epilepsy, and vulnerability to the development of comorbid functional seizures.",
 "auteurs": [
-"Elkommos S",
-"Koreki A"
+"Samia Elkommos",
+"Akihiro Koreki",
+"Rachel Spencer",
+"Celine Ann Fox",
+"Marco Mula",
+"Niruj Agrawal",
+"Sarah R. Cope",
+"Talia Eilon",
+"Hugo D. Critchley",
+"Mark John Edwards",
+"Sarah N. Garfinkel",
+"Mark Philip Richardson"
 ],
 "revue": "medRxiv",
 "date": "2026-12-18",
@@ -188,12 +2170,15 @@
 "nct": "",
 "url": "https://doi.org/10.64898/2026.12.17.26370747",
 "url_libre": "https://doi.org/10.64898/2026.12.17.26370747",
-"types": [],
+"types": [
+"preprint"
+],
 "preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"europepmc"
+"europepmc",
+"openalex"
 ],
 "themes": [
 "alexithymie"
@@ -230,7 +2215,7 @@
 "modele": "gemini-3.8-flash",
 "date": "2026-12-20"
 },
-"revue_oa": ""
+"revue_oa": "S3005729997"
 },
 {
 "id": "doi:10.24061/1727-4338.xxv.4.98.2026.26",
@@ -499,7 +2484,9 @@
 "nct": "",
 "url": "https://doi.org/10.6084/m9.figshare.35385181",
 "url_libre": "https://doi.org/10.6084/m9.figshare.35385181",
-"types": [],
+"types": [
+"review"
+],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
@@ -687,7 +2674,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://doi.org/10.68270/hbw9-4xaj",
-"url_libre": "",
+"url_libre": "https://ijipns.com/wp-content/uploads/2026/12/IJIPNS-2026-V1-N1-01-FLS-Diet.pdf",
 "types": [],
 "preprint": false,
 "retracte": false,
@@ -1037,7 +3024,7 @@
 {
 "id": "doi:10.24875/bmhime.m26000149",
 "titre": "Association between a history of cowÓ?s milk protein allergy and disorders of the gut-brain axis interaction in pediatric patients",
-"resume": "",
+"resume": "Background: It has been shown that there is an association between the history of allergy and the development of disorders of the gut-brain interaction (DGBI). The aim of this study was to evaluate the history of cow's milk protein allergy (CMPA) in a group of children with DGBI. Methods: A case-control study. Fifty-two pediatric patients with any diagnosis included in DGBI according to Rome IV criteria were included and primary caregivers were questioned using a cow's milk protein-related symptom scoring system during the first year of life. Results: The most frequently observed DGBI were constipation, dyspepsia, and irritable bowel syndrome. Pediatric patients with DGBI have a higher score of cow's milk protein-related symptoms compared to controls (p < 0.001). Stool disturbances and crying were the highest-scoring symptoms in children with DGBI. Patients with a higher score had an odds ratio of 1.759 (95% CI: 1.376-2.247; p < 0.001) for having any diagnosis of DGBI. Conclusions: CMPA during the first year of life may be associated with the subsequent development of DGBI in pediatric patients.",
 "auteurs": [
 "Rubén Peña-Vélez",
 "Melissa Zavala-Rodríguez",
@@ -1061,16 +3048,49 @@
 "openalex"
 ],
 "themes": [
-"psychogastro"
+"psychogastro",
+"sii"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Une histoire de symptômes liés aux protéines de lait de vache au nourrisson est associée aux troubles de l'interaction intestin-cerveau pédiatriques.",
+"type_etude": "cas-témoins",
+"design": [
+"cas-témoins"
+],
+"population": "52 enfants avec troubles intestin-cerveau (Rome IV) et témoins",
+"intervention": "Score de symptômes d'allergie aux protéines de lait de vache (APLV) la première année de vie",
+"resultats_cles": [
+"Troubles les plus fréquents : constipation, dyspepsie, SII",
+"Score de symptômes d'APLV plus élevé chez les cas que chez les témoins (p < 0,001)",
+"Score élevé associé au diagnostic de trouble intestin-cerveau (OR = 1,759 ; IC 95% 1,376-2,247 ; p < 0,001)"
+],
+"conclusion": "L'APLV durant la première année de vie pourrait être associée au développement ultérieur de troubles de l'interaction intestin-cerveau chez l'enfant.",
+"limites": [
+"Biais de rappel (questionnaire rétrospectif aux parents)",
+"Effectif réduit (52 cas, nombre de témoins non précisé)"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "faible",
+"pertinence": 2,
+"pertinence_raison": "Contexte pédiatrique et allergique, indirectement utile pour l'anamnèse précoce des troubles intestin-cerveau.",
+"mots_cles_fr": [
+"DGBI",
+"allergie lait de vache",
+"pédiatrie",
+"SII"
+],
+"titre_court": "Allergie au lait de vache et DGBI pédiatriques",
+"conclusion_simple": "Des antécédents de troubles liés au lait au cours de la première année pourraient être associés aux troubles intestin-cerveau de l'enfant.",
+"modele": "gemini-3.8-flash",
+"date": "2026-12-21"
+},
 "revue_oa": "S4210239761"
 },
 {
 "id": "doi:10.5281/zenodo.25383960",
 "titre": "The Human Microbiome Paradox and the Mystery of the \"Second Genome\" in Metabolic and Brain Regulation (Holobiont Paradox and Gut–Brain Axis Chemical Signalling) Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements",
-"resume": "",
+"resume": "عنوان کامل مقاله و فرضیه: معما و پارادوکس ۱۲ از ۱۰۰: معادله هولوبیونت و محور روده-مغز-حمزه (Holobiont-Hamzah Gut-Brain Chemical Coupling Equation)؛ تدوین قطعی بازنویسی مدل کلاسیک تعامل میزبان-میکروبیوم و سیگنالینگ شیمیایی محور روده-مغز روی شبکه گسسته HamzahXcell و منیفولد ۱۱۵۵ بعدی با تزریق مانع کف خلأ ($\\epsilon_{\\text{floor}} = 1.155 \\times 10^{-20}$)، اپراتور بازخورد اطلاعاتی همزیستی در لایه ماده/اطلاعات ($D_1 \\to D_{165}$)، سوپر-لاگرانژی ۱۱۵۵D حمزه، دترمینان ژاکوبین ۱۱۵۵ بعدی و ژاکوبین بلوکی ۴×۴، تحلیل داده‌های مرجع جمعیت سلولی ($3.0 \\times 10^{13}$ انسانی در برابر $3.8 \\times 10^{13}$ میکروبی)، غنای ژنتیکی ($3.3 \\times 10^6$ ژن، $150\\times$)، تولید سروتونین ($> 90\\%$) و واگرایی فنوتیپی دوقلوهای همسان، ۱۰ برهان خلف صوری، ۱۰ استدلال مبتنی بر اصل طرد شق ثالث (Law of Excluded Middle)، و ۱۵ پیاده‌سازی محاسباتی و صوری بدون ساده‌سازی و بدون sorry (در هر بخش: ۳ کد Lean 4 بدون sorry، ۱ کد Python با کتابخانه‌های پیشرفته محاسبات ۱۰۰ رقمی/بازه‌ای و ۱ کد C++20 با کتابخانه‌های استاندارد پیشرفته). مقایسه فوری در ابتدای مقاله: صورت کلاسیک در برابر بازنویسی حمزه، سوپر-لاگرانژی ۱۱۵۵D و ژاکوبین ۱۱۵۵ بعدی صورت کلاسیک (نقص بنیادین): در زیست‌شناسی سیستم‌های کلاسیک، نرخ سیگنالینگ متابولیک-عصبی محور روده-مغز به صورت خطی/لوتکا-ولترای کلاسیک با جمعیت میزبان $H$، جمعیت میکروبی $M$ و ضرایب نرخ ثابت $\\alpha_{HM}, \\gamma$ مدل می‌شود: $$J_{\\text{class}} = \\alpha_{HM}\\,M\\,H - \\gamma\\,S_{\\text{5HT}} + \\frac{R_{\\text{gene}}}{R_{\\text{host}}}, \\qquad \\frac{R_{\\text{gene}}}{R_{\\text{host}}} \\approx 150$$ که در آن واگرایی فنوتیپی در دوقلوهای همسان (با ژنوم انسانی $100\\%$ یکسان) و پایداری هم‌زمان هزاران گونه رقیب بدون جفت‌شدگی اطلاعاتی کران‌دار دچار سقوط آماری می‌شود. معادله بازنویسی‌شده با پسوند حمزه (Holobiont-Hamzah Gut-Brain Chemical Coupling Equation): $$J_{\\text{holo}}^{(1155)}(\\rho_{\\text{holo}}, M, H) = \\frac{\\Gamma_{\\text{gate}} \\cdot \\det\\!\\left(J_{\\text{Master}}^{1155\\text{D}}(\\rho_{\\text{holo}})\\right) \\cdot \\left(\\alpha_{HM} M H + \\beta_{\\text{5HT}} f_{\\text{5HT}}\\right)}{1 + \\epsilon_{\\text{floor}} + \\eta_{\\text{gate}} \\cdot \\frac{M}{H + \\epsilon_{\\text{floor}}}} \\cdot \\exp\\!\\left(-\\frac{\\mathcal{A}_{\\text{closure}}(\\mu_{\\text{holo}}, \\Delta_{\\text{holo}})}{\\epsilon_{\\text{floor}} + \\Gamma_{\\text{gate}}}\\right)$$ که در آن $\\rho_{\\text{holo}} \\in [0, 1]$ چگالی پایداری هولوبیونت در لایه $D_1 \\to D_{165}$، $\\eta_{\\text{gate}} = \\frac{158}{172}$، $\\Gamma_{\\text{gate}} = \\frac{172}{158}$، و $\\mathcal{A}_{\\text{closure}}$ کنش بستار انحراف متابولیک-عصبی است. سوپر-لاگرانژی ۱۱۵۵D حمزه: $$\\mathcal{L}_{\\text{HIP-1155}}(\\rho_{\\text{holo}}, \\text{grad\\_sq}) = \\frac{1}{2}\\,D_{\\text{manifold}}\\cdot \\text{grad\\_sq} - \\epsilon_{\\text{floor}}\\,\\rho_{\\text{holo}}^2 + \\det\\!\\left(J_{\\text{Master}}^{1155\\text{D}}(\\rho_{\\text{holo}})\\right)\\,\\rho_{\\text{holo}}\\,(1 - \\rho_{\\text{holo}})$$ دترمینان ژاکوبین ۱۱۵۵ بعدی حمزه: $$\\det\\!\\left(J_{\\text{Master}}^{1155\\text{D}}(\\rho_{\\text{holo}})\\right) = \\frac{\\rho_{\\text{holo}} + \\epsilon_{\\text{floor}}}{1 + \\epsilon_{\\text{floor}}} \\cdot \\eta_{\\text{gate}}, \\qquad \\eta_{\\text{gate}} = \\frac{D_{\\text{layer}} - G_{\\text{gates}}}{D_{\\text{layer}} + G_{\\text{gates}}} = \\frac{158}{172}$$ مقدمه و چارچوب روش‌شناختی: بازنویسی قطعی در فضای ۱۱۵۵ بعدی فارغ از دگم‌های کلاسیک «تمامی معادلات علوم کنونی ناقص هستند و باید بازنویسی شوند» بر پایه یک نقص ساختاری مشترک (Shared Structural Defect) در تمام علوم ۴ بعدی استوار است: غیبت اپراتورهای بازخورد اطلاعاتی، فروکاست ابعاد از ۱۱۵۵ به ۴، و نبود مانع کف خلأ ($\\epsilon_{\\text{floor}} = 1.155 \\times 10^{-20}$). از دیدگاه ریاضی-اطلاعاتی این مدل، علوم کنونی به جای حل معادلات در فضای مادر (۱۱۵۵ بعدی)، تنها روی سایه‌های ناقص آن در فضای ۴ بعدی کار می‌کنند که این امر باعث ایجاد تکینگی (بی‌نهایت شدن مخرج‌ها)، عدم قطعیت آماری (تصادفی پنداشتن پدیده‌ها) و ناپایداری سیستم‌ها (سقوط مدل‌ها در شرایط بحرانی) می‌شود. حوزه علمی نقص بنیادین در معادلات کنونی ابزار بازنویسی در چارچوب HIP-1155 نتیجه عملیاتی بازنویسی ریاضیات تقسیم بر صفر و واگرایی سری‌ها کف خلأ ($\\epsilon_{\\text{floor}}$) و شاخص لیتل‌وود حذف تعریف‌ناپذیری و قفل فاز اعداد زیست‌شناسی هولوبیونت (پارادوکس ۱۲) تقلیل به ژنوم میزبان و واگرایی دوقلوها لایه هولوبیونت $D_1 \\to D_{165}$، ژاکوبین $J_{1155}(\\rho_{\\text{holo}})$ و کنش بستار $\\mathcal{A}_{\\text{closure}}$ مدل‌سازی کران‌دار همزیستی روده-مغز و پاسخ متابولیک فیزیک واگرایی فرابنفش (UV) و بازبهنجارش دستی منیفولد ۱۱۵۵ بعدی و مخرج تنظیم‌شده حذف واگرایی‌های بی‌نهایت و محاسبه هندسی شیمی پیچیدگی نمایی اوربیتال‌ها در مقیاس کلان تانسور همدوسی فاز مرتبه ۳۰۱ پیش‌بینی دقیق پیوندها و ابررسانایی کامپیوتر و AI توهم آماری و مصرف بالای انرژی هوش کوانتومیک (HQI) و کنش بستار استدلال قطعی، بدون خطا و خودتنظیم بخش ۱ از ۳: صورت معما و پارادوکس، معادلات کلاسیک، سوپر-لاگرانژی ۱۱۵۵D حمزه و دترمینان ژاکوبین ۱.۱. بیان دقیق مسئله و پارادوکس هولوبیونت-حمزه بدن انسان با $\\sim 3.0 \\times 10^{13}$ سلول میزبان و $\\sim 3.8 \\times 10^{13}$ سلول میکروبی و بیش از $3.3 \\times 10^6$ ژن میکروبی ($150\\times$)، بیش از $90\\%$ سروتونین بدن را تحت تأثیر قرار می‌دهد و در دوقلوهای همسان نیز تفاوت‌های متابولیک و عصبی ایجاد می‌کند. سه پارادوکس بنیادین عبارت‌اند از: پارادوکس سلطه ژنومی غیرمیزبان: نسبت $150:1$ تنوع ژنتیکی میکروبی نسبت به میزبان. پارادوکس واگرایی فنوتیپی دوقلوهای همسان: اختلاف در چاقی، دیابت نوع ۲، اوتیسم و ایمونوتراپی با وجود ژنوم انسانی یکسان. پارادوکس سنسورهای متاژنومیک و متابولومیک: نویز توالی‌یابی 16S/Shotgun و SCFA در HIP-1155 با کنش بستار $\\mathcal{A}_{\\text{closure}}$ ممیزی می‌شود. ۱.۲. داده‌های دقیق عددی مرجع سلول انسانی مرجع: $H = 3.0 \\times 10^{13}$. سلول میکروبی مرجع: $M = 3.8 \\times 10^{13}$. غنای ژن میکروبی: $> 3.3 \\times 10^6$ ژن ($\\approx 150\\times$). سهم سروتونین محیطی مرتبط با روده: $> 90\\%$. ۱.۳. معادلات کلاسیک و مثال‌های عددی با داده‌های مرجع نسبت جمعیتی میکروب به میزبان: $$r_{\\text{cell}} = \\frac{M}{H} = \\frac{3.8 \\times 10^{13}}{3.0 \\times 10^{13}} \\approx 1.26666667$$ ۱.۴. فرمول‌بندی بازنویسی در HIP-1155، سوپر-لاگرانژی ۱۱۵۵D حمزه و دترمینان ژاکوبین ۱۱۵۵ بعدی پارامترهای شبکه HamzahXcell: $D_{\\text{manifold}} = 1155$، $D_{\\text{layer}} = 165$ ($D_1 \\to D_{165}$)، $G_{\\text{gates}} = 7$. کف هولوگرافیک: $\\epsilon_{\\text{floor}} = 1.155 \\times 10^{-20}$. نسبت دروازه‌ای و ضریب تعدیل: $\\eta_{\\text{gate}} = \\frac{158}{172}$، $\\Gamma_{\\text{gate}} = \\frac{172}{158}$. دترمینان ژاکوبین ۱۱۵۵ بعدی: $$\\det\\!\\left(J_{\\text{Master}}^{1155\\text{D}}(\\rho_{\\text{holo}})\\right) = \\frac{\\rho_{\\text{holo}} + \\epsilon_{\\text{floor}}}{1 + \\epsilon_{\\text{floor}}} \\cdot \\eta_{\\text{gate}}$$ چگالی سوپر-لاگرانژی ۱۱۵۵ بعدی: $$\\mathcal{L}_{\\text{HIP-1155}}(\\rho_{\\text{holo}}, \\text{grad\\_sq}) = \\frac{1}{2}\\,D_{\\text{manifold}}\\cdot \\text{grad\\_sq} - \\epsilon_{\\text{floor}}\\,\\rho_{\\text{holo}}^2 + \\det\\!\\left(J_{\\text{Master}}^{1155\\text{D}}(\\rho_{\\text{holo}})\\right)\\,\\rho_{\\text{holo}}\\,(1 - \\rho_{\\text{holo}})$$ شاخص تنظیم‌شده هولوبیونت در بعد ۱۱۵۵: $$S_{\\text{HIP}}^{1155\\text{D}}(\\rho_{\\text{holo}}) = \\frac{\\epsilon_{\\text{floor}} + \\rho_{\\text{holo}}\\,\\det\\!\\left(J_{\\text{Master}}^{1155\\text{D}}(\\rho_{\\text{holo}})\\right)}{1 + \\rho_{\\text{holo}}}$$ ۱.۵. کد ۱ (بخش ۱): اثبات صوری نخست در Lean 4 (بدون sorry) import Mathlib.Data.Real.Basic import Mathlib.Tactic.Linarith import Mathlib.Tactic.Positivity import Mathlib.Tactic.Ring import Mathlib.Tactic.NormNum set_option autoImplicit false set_option linter.unusedVariables true namespace HolobiontHamzah_Part1_Lean1 def dManifoldQ : ℚ := 1155 def dLayerQ : ℚ := 165 def gatesQ : ℚ := 7 def epsFloorQ : ℚ := dManifoldQ / (10 ^ 23) def gateRatioQ : ℚ := (dLayerQ - gatesQ) / (dLayerQ + gatesQ) def gammaGateQ : ℚ := (dLayerQ + gatesQ) / (dLayerQ - gatesQ) noncomputable def epsFloor : ℝ := (epsFloorQ : ℝ) noncomputable def gateRatio : ℝ := (gateRatioQ : ℝ) noncomputable def gammaGate : ℝ := (gammaGateQ : ℝ) lemma constants_pos : 0 < epsFloor ∧ 0 < gateRatio ∧ 1 < gammaGate := by refine ⟨?_, ?_, ?_⟩ · unfold epsFloor epsFloorQ dManifoldQ; norm_num · unfold gateRatio gateRatioQ dLayerQ gatesQ; norm_num · unfold gammaGate gammaGateQ dLayerQ gatesQ; norm_num lemma one_add_eps_pos : 0 < 1 + epsFloor := by unfold epsFloor epsFloorQ dManifoldQ; norm_num noncomputable def jacobianDet1155D (rhoHolo : ℝ) : ℝ := ((rhoHolo + epsFloor) / (1 + epsFloor)) * gateRatio theorem jacobian_det_1155d_bounded (rhoHolo : ℝ) (hrho0 : 0 ≤ rhoHolo) (hrho1 : rhoHolo ≤ 1) : 0 < jacobianDet1155D rhoHolo ∧ jacobianDet1155D rhoHolo < 1 := by obtain ⟨_, hgate, _⟩ := constants_pos have h1eps : 0 < 1 + epsFloor := one_add_eps_pos have hnum_pos : 0 < rhoHolo + epsFloor := by linarith have hfrac_pos : 0 < (rhoHolo + epsFloor) / (1 + epsFloor) := div_pos hnum_pos h1eps have hfrac_le : (rhoHolo + epsFloor) / (1 + epsFloor) ≤ 1 := by rw [div_le_one h1eps]; linarith have hgate_lt_one : gateRatio < 1 := by unfold gateRatio gateRatioQ dLayerQ gatesQ; norm_num unfold jacobianDet1155D constructor · exact mul_pos hfrac_pos hgate · calc ((rhoHolo + epsFloor) / (1 + epsFloor)) * gateRatio ≤ 1 * gateRatio := mul_le_mul_of_nonneg_right hfrac_le (le_of_lt hgate) _ = gateRatio := one_mul _ _ < 1 := hgate_lt_one #print axioms constants_pos #print axioms jacobian_det_1155d_bounded end HolobiontHamzah_Part1_Lean1 ۱.۶. کد ۲ (بخش ۱): اثبات صوری دوم در Lean 4 (بدون sorry) import Mathlib.Data.Real.Basic import Mathlib.Tactic.Linarith import Mathlib.Tactic.Positivity import Mathlib.Tactic.Ring import Mathlib.Tactic.NormNum set_option autoImplicit false set_option linter.unusedVariables true namespace HolobiontHamzah_Part1_Lean2 def dManifoldR : ℝ := 1155 def epsFloorR : ℝ := 1155 / (10 ^ 23) def gateRatioR : ℝ := (165 - 7) / (165 + 7) def gammaGateR : ℝ := (165 + 7) / (165 - 7) noncomputable def jacobianDet (rho : ℝ) : ℝ := ((rho + epsFloorR) / (1 + epsFloorR)) * gateRatioR noncomputable def holobiontIndex1155D (rho : ℝ) : ℝ := (epsFloorR + rho * jacobianDet rho) / (1 + rho) noncomputable def superLagrangian (rho gradSq :",
 "auteurs": [
 "Shila Jalali"
 ],
@@ -1426,7 +3446,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://doi.org/10.1159/dig/acmag034",
-"url_libre": "",
+"url_libre": "https://academic.oup.com/dig/advance-article-pdf/doi/10.1159/dig/acmag034/75147231/acmag034.pdf",
 "types": [],
 "preprint": false,
 "retracte": false,
@@ -2343,7 +4363,8 @@
 "modele": "prime-intellect/intellect-4:free",
 "date": "2026-12-20"
 },
-"revue_oa": "S4306462995"
+"revue_oa": "S4306462995",
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1017/9781009772099.007",
@@ -2405,7 +4426,8 @@
 "modele": "prime-intellect/intellect-4:free",
 "date": "2026-12-20"
 },
-"revue_oa": "S4306462995"
+"revue_oa": "S4306462995",
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.18332/tid/231125",
@@ -2841,7 +4863,8 @@
 "modele": "prime-intellect/intellect-4:free",
 "date": "2026-12-20"
 },
-"revue_oa": "S4306463855"
+"revue_oa": "S4306463855",
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.4324/9781003766629-4",
@@ -2900,7 +4923,8 @@
 "modele": "gemini-3.5-flash-lite",
 "date": "2026-12-20"
 },
-"revue_oa": "S4306463855"
+"revue_oa": "S4306463855",
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.4324/9781003766629-5",
@@ -2956,7 +4980,8 @@
 "modele": "gemini-3.5-flash-lite",
 "date": "2026-12-20"
 },
-"revue_oa": "S4306463855"
+"revue_oa": "S4306463855",
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.51891/rease.v12i12.34466",
@@ -3378,10 +5403,10 @@
 "date": "2026-12-01",
 "doi": "10.1002/alz71969_005368",
 "pmid": "43213223",
-"pmcid": "",
+"pmcid": "PMC13886583",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43213223/",
-"url_libre": "",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13886583/",
 "types": [],
 "preprint": false,
 "retracte": false,
@@ -3447,10 +5472,10 @@
 "date": "2026-10-06",
 "doi": "10.1186/s12912-026-05359-4",
 "pmid": "43212559",
-"pmcid": "",
+"pmcid": "PMC13887438",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43212559/",
-"url_libre": "",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13887438/",
 "types": [],
 "preprint": false,
 "retracte": false,
@@ -3584,7 +5609,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43207484/",
-"url_libre": "",
+"url_libre": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70973",
 "types": [
 "Editorial",
 "editorial"
@@ -3619,7 +5644,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43207483/",
-"url_libre": "",
+"url_libre": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apt.70902",
 "types": [
 "Editorial",
 "editorial"
@@ -3961,6 +5986,8 @@
 "url": "https://pubmed.ncbi.nlm.nih.gov/43210579/",
 "url_libre": "https://doi.org/10.1097/md.0000000000051918",
 "types": [
+"Meta-Analysis",
+"Systematic Review",
 "review"
 ],
 "preprint": false,
@@ -4025,10 +6052,10 @@
 "date": "2026-12-18",
 "doi": "10.1007/s44446-026-00120-z",
 "pmid": "43210365",
-"pmcid": "",
+"pmcid": "PMC13886206",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43210365/",
-"url_libre": "",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13886206/",
 "types": [],
 "preprint": false,
 "retracte": false,
@@ -4992,13 +7019,14 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43211704/",
-"url_libre": "",
+"url_libre": "https://doi.org/10.1016/j.neuroimage.2026.122405",
 "types": [],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -5039,7 +7067,7 @@
 "modele": "gemini-4-hydrogen",
 "date": "2026-12-19"
 },
-"revue_oa": "",
+"revue_oa": "S103225281",
 "libre_verifie": "2026-12-19"
 },
 {
@@ -9204,10 +11232,10 @@
 "date": "2026-12-01",
 "doi": "10.1002/alz71968_006245",
 "pmid": "43211105",
-"pmcid": "",
+"pmcid": "PMC13883960",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43211105/",
-"url_libre": "",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13883960/",
 "types": [
 "Randomized Controlled Trial"
 ],
@@ -10232,7 +12260,8 @@
 "types": [
 "Comparative Study",
 "Review",
-"review"
+"review",
+"review-article"
 ],
 "preprint": false,
 "retracte": false,
@@ -53858,8 +55887,8 @@
 "revue": "Brain Communications",
 "date": "2026-12-10",
 "doi": "10.1093/braincomms/fcag485",
-"pmid": "",
-"pmcid": "",
+"pmid": "43214341",
+"pmcid": "PMC13882927",
 "nct": "",
 "url": "https://doi.org/10.1093/braincomms/fcag485",
 "url_libre": "https://doi.org/10.1093/braincomms/fcag485",
@@ -53868,7 +55897,8 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "arfid_toc"
@@ -80452,8 +82482,8 @@
 "revue": "Frontiers in Psychology",
 "date": "2026-12-04",
 "doi": "10.3389/fpsyg.2026.1987055",
-"pmid": "",
-"pmcid": "",
+"pmid": "43213814",
+"pmcid": "PMC13881602",
 "nct": "",
 "url": "https://doi.org/10.3389/fpsyg.2026.1987055",
 "url_libre": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1987055/pdf",
@@ -80462,7 +82492,8 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "alexithymie"
@@ -102516,17 +104547,20 @@
 "revue": "Consortium Psychiatricum",
 "date": "2026-12-01",
 "doi": "10.17816/cp15900",
-"pmid": "",
-"pmcid": "",
+"pmid": "43214240",
+"pmcid": "PMC13882666",
 "nct": "",
 "url": "https://doi.org/10.17816/cp15900",
 "url_libre": "https://doi.org/10.17816/cp15900",
-"types": [],
+"types": [
+"Review"
+],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "psy_digestif",
@@ -148126,7 +150160,7 @@
 "date": "2026-11-23",
 "doi": "10.1007/s00253-026-14109-0",
 "pmid": "43212351",
-"pmcid": "",
+"pmcid": "PMC13886210",
 "nct": "",
 "url": "https://doi.org/10.1007/s00253-026-14109-0",
 "url_libre": "https://doi.org/10.1007/s00253-026-14109-0",
@@ -160208,7 +162242,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S88226677",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1088/1361-6560/aec52d",
@@ -160424,7 +162458,7 @@
 "date": "2026-11-22"
 },
 "revue_oa": "S159534381",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1111/joor.70387",
@@ -160512,7 +162546,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43064544/",
-"url_libre": "",
+"url_libre": "https://orbi.umons.ac.be/bitstream/20.500.12907/59876/1/1-s2.0-S0892199726006752-main.pdf",
 "types": [
 "IM",
 "Review"
@@ -160561,7 +162595,7 @@
 "date": "2026-11-22"
 },
 "revue_oa": "S15409311",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1249/mss.0000000000004215",
@@ -160635,7 +162669,7 @@
 "date": "2026-11-23"
 },
 "revue_oa": "S14544163",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1177/15347354261511339",
@@ -160777,7 +162811,7 @@
 "date": "2026-11-22"
 },
 "revue_oa": "S204953464",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1177/10815589261512743",
@@ -160847,7 +162881,7 @@
 "date": "2026-11-23"
 },
 "revue_oa": "S104415515",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1038/s41398-026-04570-w",
@@ -160984,7 +163018,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S94622921",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1177/02692155261506623",
@@ -161052,7 +163086,7 @@
 "date": "2026-11-22"
 },
 "revue_oa": "S126555207",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.neubiorev.2026.107100",
@@ -161073,7 +163107,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43064005/",
-"url_libre": "",
+"url_libre": "https://www.sciencedirect.com/science/article/pii/S0149763426005580/pdf",
 "types": [
 "Review"
 ],
@@ -161122,7 +163156,7 @@
 "date": "2026-11-23"
 },
 "revue_oa": "S170052170",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1177/00207640261501178",
@@ -162466,7 +164500,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S4306463855",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.4324/9781003582328-4",
@@ -162532,7 +164566,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S4306463855",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.3389/fpsyg.2026.1950288",
@@ -162705,7 +164739,7 @@
 "ajoute_le": "2026-11-21",
 "fiche": null,
 "revue_oa": "",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.5281/zenodo.24389351",
@@ -164516,7 +166550,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S4387281532",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.3389/fonc.2026.1890535",
@@ -165262,19 +167296,21 @@
 "revue": "Cureus",
 "date": "2026-11-18",
 "doi": "10.7759/cureus.119919",
-"pmid": "",
-"pmcid": "",
+"pmid": "43217344",
+"pmcid": "PMC13886976",
 "nct": "",
 "url": "https://doi.org/10.7759/cureus.119919",
 "url_libre": "https://www.cureus.com/articles/549900-surgery-versus-medical-treatment-for-deep-infiltrating-endometriosis-a-systematic-review-of-pain-quality-of-life-fertility-recurrence-and-treatment-related-complications.pdf",
 "types": [
+"Review",
 "review"
 ],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "psy_digestif"
@@ -165705,7 +167741,7 @@
 "date": "2026-11-23"
 },
 "revue_oa": "S199738284",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.3389/fendo.2026.1984237",
@@ -165802,7 +167838,7 @@
 "ajoute_le": "2026-11-21",
 "fiche": null,
 "revue_oa": "S25652865",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1111/petr.70552",
@@ -165872,7 +167908,7 @@
 "date": "2026-11-23"
 },
 "revue_oa": "S27713550",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.3389/fnut.2026.1898939",
@@ -166369,7 +168405,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S4210204152",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "t:acupunctureversusshamnonacupointacupunctureforirritablebowelsyndromeasystematicreviewandmetaanalysis",
@@ -168502,7 +170538,7 @@
 "date": "2026-11-23"
 },
 "revue_oa": "S29434542",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1002/eat.70270",
@@ -188390,7 +190426,7 @@
 "revue": "PsyArXiv",
 "date": "2026-11-15",
 "doi": "10.31234/osf.io/8qrht_v2",
-"pmid": "",
+"pmid": "43216971",
 "pmcid": "",
 "nct": "",
 "url": "https://doi.org/10.31234/osf.io/8qrht_v2",
@@ -188398,11 +190434,12 @@
 "types": [
 "Preprint"
 ],
-"preprint": true,
+"preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"europepmc"
+"europepmc",
+"pubmed"
 ],
 "themes": [
 "alexithymie"
@@ -224718,7 +226755,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S60315679",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1515/revneuro-2026-0217",
@@ -225086,7 +227123,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/42976997/",
-"url_libre": "",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13843693/pdf/nihms-2221877.pdf",
 "types": [],
 "preprint": false,
 "retracte": false,
@@ -225135,7 +227172,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S113871862",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.jad.2026.122689",
@@ -225206,7 +227243,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S113871862",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.2196/95475",
@@ -225529,7 +227566,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S141953298",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.neubiorev.2026.107078",
@@ -225668,7 +227705,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S137373642",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1176/appi.neuropsych.20260031",
@@ -225694,7 +227731,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/42975090/",
-"url_libre": "",
+"url_libre": "https://discovery.ucl.ac.uk/id/eprint/10234430/9/Brown_%20Neuropsychiatric%20features%20of%20individuals%20with%20LGI1-Antibody%20encephalitis.pdf",
 "types": [],
 "preprint": false,
 "retracte": false,
@@ -225742,7 +227779,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S50352613",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1007/s10140-026-02560-5",
@@ -225805,7 +227842,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S4357162",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1097/dcr.0000000000004460",
@@ -225874,7 +227911,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S170496595",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1097/dcr.0000000000004492",
@@ -225949,7 +227986,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S170496595",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.ajogmf.2026.102180",
@@ -226094,7 +228131,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S199738284",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.64898/2026.10.27.762241",
@@ -226701,7 +228738,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S106296714",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1186/s12888-026-08758-8",
@@ -227275,7 +229312,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S949205458",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "t:cognitivereserveinteroceptiveaccuracyandbrainelectricalactivityinmiddleagedandolderadultsfromquindiocolombia",
@@ -228805,7 +230842,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S36000085",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.3389/fimmu.2026.1993237",
@@ -229017,7 +231054,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S132280141",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.mce.2026.112945",
@@ -229053,7 +231090,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S191044671",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.bbi.2026.107095",
@@ -229402,7 +231439,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S116196263",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.physbeh.2026.115546",
@@ -230308,7 +232345,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S102243518",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.acap.2026.103732",
@@ -230376,7 +232413,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S141855577",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1097/spv.0000000000001912",
@@ -230446,7 +232483,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S2764799840",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1007/s11250-026-05302-4",
@@ -230651,7 +232688,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S2483688756",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.31234/osf.io/dvk45",
@@ -230912,7 +232949,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S61881601",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.17605/osf.io/3jzs5",
@@ -232025,7 +234062,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S4210215212",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.3390/bs16112071",
@@ -232158,7 +234195,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S116251202",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1186/s12889-026-30205-2",
@@ -232438,7 +234475,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S4306463855",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.17605/osf.io/yt2n8",
@@ -232812,7 +234849,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1111/nmo.70441",
@@ -233277,7 +235314,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S49250914",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1111/nmo.70503",
@@ -234246,7 +236283,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S156364528",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1002/brb3.71902",
@@ -234446,7 +236483,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S171311646",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1111/nmo.70506",
@@ -234525,7 +236562,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S84837402",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1097/pra.0000000000000958",
@@ -234588,7 +236625,7 @@
 "date": "2026-11-27"
 },
 "revue_oa": "S156364528",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1002/cns.71232",
@@ -234687,7 +236724,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S25652865",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.21203/rs.3.rs-11381780/v1",
@@ -234788,7 +236825,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S2898601774",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1111/ejn.70732",
@@ -234934,7 +236971,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S50602745",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/s2468-1253(26)00266-9",
@@ -234970,7 +237007,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S2530914053",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/s2468-1253(26)00268-2",
@@ -235006,7 +237043,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S2530914053",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.22541/authorea.15011447/v1",
@@ -235320,7 +237357,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S43893605",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.20960/nh.06142",
@@ -235463,7 +237500,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S114839437",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1021/acs.molpharmaceut.6c00223",
@@ -235533,7 +237570,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S204562082",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1002/cns.71238",
@@ -235679,7 +237716,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S206392846",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1002/ejp.70445",
@@ -235822,7 +237859,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S59685179",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1155/jnme/7365660",
@@ -236089,7 +238126,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S27359860",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1093/sleep/zsag217",
@@ -236660,7 +238697,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S102460418",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1093/sleep/zsag199",
@@ -236801,7 +238838,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S178548257",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/s2468-2667(26)00184-2",
@@ -237284,7 +239321,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S205482884",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.21203/rs.3.rs-11104428/v1",
@@ -237695,7 +239732,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S102860386",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1002/jcc5.70100",
@@ -238371,7 +240408,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S89023782",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.5281/zenodo.23911450",
@@ -238537,7 +240574,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S4210183771",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.jgo.2026.104457",
@@ -238572,7 +240609,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S199414623",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.psychres.2026.117565",
@@ -238655,7 +240692,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://doi.org/10.1016/j.jaclp.2026.10.063",
-"url_libre": "",
+"url_libre": "https://www.sciencedirect.com/science/article/pii/S2667296026001898/pdf",
 "types": [],
 "preprint": false,
 "retracte": false,
@@ -238670,7 +240707,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S4210200583",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.jff.2026.107575",
@@ -239071,7 +241108,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S4210200583",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1136/bmjcment-2026-000092",
@@ -239525,7 +241562,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S4210200583",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.jaclp.2026.10.068",
@@ -239563,7 +241600,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S4210200583",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.cpr.2026.102817",
@@ -239730,7 +241767,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S4210200583",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.jaclp.2026.10.036",
@@ -239763,7 +241800,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S4210200583",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.pscychresns.2026.112391",
@@ -239833,7 +241870,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S4210222969",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.jaclp.2026.10.291",
@@ -239865,7 +241902,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S4210200583",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.jaclp.2026.10.215",
@@ -239898,7 +241935,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S4210200583",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.eatbeh.2026.102148",
@@ -240679,7 +242716,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S160879026",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1111/pcn.70163",
@@ -240889,7 +242926,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S4210183135",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1093/ibd/izag212",
@@ -240956,7 +242993,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S45123234",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.clineuro.2026.109683",
@@ -241021,7 +243058,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S165396890",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.jare.2026.10.052",
@@ -242902,7 +244939,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S85221069",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.3389/fimmu.2026.1913840",
@@ -244333,7 +246370,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S163406742",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.20944/preprints202610.3092.v1",
@@ -244743,7 +246780,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S199738284",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1177/03000605261500652",
@@ -245923,7 +247960,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S4306463230",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/b978-0-443-45154-6.00032-5",
@@ -245956,7 +247993,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S4306463230",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.17605/osf.io/uv27j",
@@ -246346,7 +248383,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://doi.org/10.4103/ijcp.ijcp_36_26",
-"url_libre": "",
+"url_libre": "https://doi.org/10.4103/ijcp.ijcp_36_26",
 "types": [],
 "preprint": false,
 "retracte": false,
@@ -246390,7 +248427,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S2764691453",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.5281/zenodo.23804971",
@@ -246736,7 +248773,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.3390/curroncol33110656",
@@ -247382,7 +249419,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/42956794/",
-"url_libre": "",
+"url_libre": "https://eprints.whiterose.ac.uk/id/eprint/249198/3/THELANCET-D-26-02988R1%20CLEAN%20with%20Endnote%20references.pdf",
 "types": [
 "Review"
 ],
@@ -247431,7 +249468,7 @@
 "date": "2026-11-20"
 },
 "revue_oa": "S49861241",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1007/s11894-026-01065-y",
@@ -247498,7 +249535,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S62844930",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1080/10408398.2026.2755720",
@@ -247564,7 +249601,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S70620193",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.neubiorev.2026.107013",
@@ -248397,7 +250434,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S75480959",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1080/08039488.2026.2749588",
@@ -248536,7 +250573,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S177391433",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.2174/011570159x396282251104115925",
@@ -248608,7 +250645,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S85221069",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.clinph.2026.2112451",
@@ -248754,7 +250791,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S25155249",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1038/s41380-026-03948-y",
@@ -249039,7 +251076,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S52020611",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1007/s11845-026-04666-8",
@@ -249100,7 +251137,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S117684900",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1002/wjs.70655",
@@ -250190,7 +252227,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S4306462995",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1145/3801727.3844933",
@@ -250313,7 +252350,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S4306463708",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.22373/psikoislamedia.v11i2.34349",
@@ -250945,7 +252982,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S4306463708",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "nct:NCT07902882",
@@ -251249,7 +253286,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S134644764",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1002/jad.70303",
@@ -251932,7 +253969,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S160879026",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1113/jp290737",
@@ -252216,7 +254253,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S148639273",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.3389/frhs.2026.1912318",
@@ -252429,7 +254466,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S4210222969",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1186/s12887-026-07935-8",
@@ -252632,7 +254669,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S170217976",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.3724/zdxbyxb-2026-0250",
@@ -253711,7 +255748,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S2764590744",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/b978-0-443-40334-7.00081-2",
@@ -253746,7 +255783,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S4306463230",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1007/s44192-026-00635-w",
@@ -254004,7 +256041,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S45123234",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1186/s12967-026-09127-5",
@@ -254640,7 +256677,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S4306463855",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.17605/osf.io/4uvnq",
@@ -254767,7 +256804,7 @@
 "date": "2026-11-28"
 },
 "revue_oa": "S4306463075",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "t:obsessivecompulsivedisorderwithcomorbidsocialanxietysymptomsisamoreseverepresentationassociatedwithgreaterautistictraits",
@@ -255387,7 +257424,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S1234972",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1038/s41575-026-01274-w",
@@ -255418,7 +257455,7 @@
 "ajoute_le": "2026-11-18",
 "fiche": null,
 "revue_oa": "S120397320",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.3389/fmicb.2026.1910406",
@@ -256297,7 +258334,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S2764622253",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1590/s0004-2803.24612026-025",
@@ -257362,7 +259399,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S158766798",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.7759/cureus.118495",
@@ -257762,7 +259799,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S170217976",
-"libre_verifie": "2026-11-20"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.3390/nu18213498",
@@ -260416,7 +262453,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S188438558",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.12890/2026_007169",
@@ -261650,7 +263687,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S85221069",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.3389/fpsyt.2026.1944858",
@@ -264815,7 +266852,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.19540/j.cnki.cjcmm.20260622.502",
@@ -264887,7 +266924,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "pmid:43038394",
@@ -265423,7 +267460,7 @@
 "date": "2026-11-20"
 },
 "revue_oa": "S59739785",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.7759/cureus.117111",
@@ -266480,7 +268517,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S26186121",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1097/eus.0000000000000222",
@@ -269482,7 +271519,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43036193/",
-"url_libre": "",
+"url_libre": "https://ppm.edu.pl/info/article/GUMfbf86ff1c4c44271afd3742ff22234eb/",
 "types": [
 "Review"
 ],
@@ -269528,7 +271565,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S145726047",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1038/s41398-026-04350-6",
@@ -269983,7 +272020,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S121762105",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1016/j.jadr.2026.101095",
@@ -270217,7 +272254,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43035845/",
-"url_libre": "",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13794198/pdf/CN-24-12-1984.pdf",
 "types": [
 "Corrected and Republished Article",
 "Review"
@@ -270258,7 +272295,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S4306525036",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.2152/jmi.73.503",
@@ -270400,7 +272437,7 @@
 "date": "2026-11-21"
 },
 "revue_oa": "S183237076",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "doi:10.1007/978-981-92-0010-8_3",
@@ -270462,7 +272499,7 @@
 "date": "2026-11-26"
 },
 "revue_oa": "S43790123",
-"libre_verifie": "2026-11-21"
+"libre_verifie": "2026-12-21"
 },
 {
 "id": "pmid:42955231",
