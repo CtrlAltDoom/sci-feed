@@ -15992,5 +15992,104 @@
 "domaine": "Santé publique",
 "articles_par_an": 69,
 "maj": "2026-12-20"
+},
+"S44811770": {
+"nom": "Fitoterapia",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 3.43,
+"h_index": 168,
+"editeur": "Elsevier BV",
+"domaine": "Plant Science",
+"articles_par_an": 637,
+"maj": "2026-12-21"
+},
+"S77180905": {
+"nom": "Seminars in Oncology",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 4.57,
+"h_index": 157,
+"editeur": "Elsevier BV",
+"domaine": "Cancer Research",
+"articles_par_an": 96,
+"maj": "2026-12-21"
+},
+"S25741891": {
+"nom": "The Clinical Neuropsychologist",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 3.09,
+"h_index": 140,
+"editeur": "Taylor & Francis",
+"domaine": "Psychologie appliquée",
+"articles_par_an": 147,
+"maj": "2026-12-21"
+},
+"S2756424783": {
+"nom": "Case Reports in Surgery",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 1.06,
+"h_index": 30,
+"editeur": "Hindawi Publishing Corporation",
+"domaine": "Chirurgie",
+"articles_par_an": 159,
+"maj": "2026-12-21"
+},
+"S106233407": {
+"nom": "Journal of the Saudi Heart Association",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 2.38,
+"h_index": 37,
+"editeur": "Elsevier BV",
+"domaine": "Cardiology and Cardiovascular Medicine",
+"articles_par_an": 77,
+"maj": "2026-12-21"
+},
+"S4210237940": {
+"nom": "South Asian Journal of Research in Microbiology",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.71,
+"h_index": 14,
+"editeur": "",
+"domaine": "Microbiology (medical)",
+"articles_par_an": 75,
+"maj": "2026-12-21"
+},
+"S7407053708": {
+"nom": "SAIMSARA Journal",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0,
+"h_index": 1,
+"editeur": "ML in Health Science",
+"domaine": "Chirurgie",
+"articles_par_an": 267,
+"maj": "2026-12-21"
+},
+"S4210200015": {
+"nom": "International Journal of Tryptophan Research",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 5.45,
+"h_index": 46,
+"editeur": "SAGE Publishing",
+"domaine": "Biological Psychiatry",
+"articles_par_an": 23,
+"maj": "2026-12-21"
+},
+"S4404669400": {
+"nom": "Acta Medica Balkanika",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.31,
+"h_index": 3,
+"editeur": "State University of Tetova",
+"domaine": "Endocrinologie",
+"articles_par_an": 38,
+"maj": "2026-12-21"
 }
 }
