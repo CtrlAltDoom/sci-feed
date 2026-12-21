@@ -280,7 +280,41 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-21",
-"fiche": null,
+"fiche": {
+"verdict": "Brief self-compassion writing reduces state anxiety in adolescents, especially females, via increased self-compassion.",
+"type_etude": "essai randomisé",
+"design": [
+"randomisé",
+"contrôle actif",
+"évaluation pré-post"
+],
+"population": "722 adolescents 10-16 ans",
+"intervention": "écriture de compassion envers soi vs écriture active",
+"resultats_cles": [
+"augmentation de l'état de compassion envers soi",
+"réduction de l'anxiété d'état (non d'anxiété trait)",
+"effet médiateur via changement d'état de compassion, plus fort chez les filles"
+],
+"conclusion": "Le texte conclut que l'écriture brève de compassion envers soi diminue l'anxiété d'état, surtout chez les filles.",
+"limites": [
+"compliance 571/722",
+"analyse exploratoire NLP non validée"
+],
+"niveau_preuve": 4,
+"qualite_methodo": "élevée",
+"pertinence": 3,
+"pertinence_raison": "Intéressant pour l'anxiété liée aux troubles digestifs fonctionnels.",
+"mots_cles_fr": [
+"auto-compassion",
+"anxiété",
+"adolescents",
+"genre"
+],
+"titre_court": "Écriture compassion diminue anxiété chez ado",
+"conclusion_simple": "En pratique, une courte écriture de compassion peut diminuer l'anxiété chez les adolescents, surtout chez les filles, mais l'effet durable reste incertain.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-21"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-21"
 },
@@ -316,7 +350,40 @@
 "sii"
 ],
 "ajoute_le": "2026-12-21",
-"fiche": null,
+"fiche": {
+"verdict": "Une formule à base de plantes chinoises améliore la barrière intestinale et réduit l'inflammation dans le colon de rats SII-D via la voie MEK/ERK.",
+"type_etude": "expérimentale",
+"design": [
+"modèle animal",
+"rats SII-D"
+],
+"population": "Rats modélisés pour le syndrome de l'intestin irritable avec diarrhée (SII-D)",
+"intervention": "Formule Xi-Feng-Hua-Shi (XFHSF) vs groupe modèle",
+"resultats_cles": [
+"Diminution du score de diarrhée et de l'hypersensibilité viscérale (score AWR).",
+"Baisse des cytokines pro-inflammatoires (IL-6, IL-1β, TNF-α) et restauration des protéines de jonction serrée (ZO-1, Occludin).",
+"Inhibition de la voie de signalisation MEK/ERK."
+],
+"conclusion": "XFHSF réduit l'inflammation et répare les lésions des jonctions serrées intestinales dans le SII-D, potentiellement via la voie MEK/ERK.",
+"limites": [
+"Étude animale",
+"Transposition clinique directe incertaine"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Approche physiopathologique de la barrière intestinale dans le SII.",
+"mots_cles_fr": [
+"SII-D",
+"perméabilité intestinale",
+"jonctions serrées",
+"inflammation"
+],
+"titre_court": "Phytothérapie et barrière intestinale dans le SII-D",
+"conclusion_simple": "Cette formule réduit l'inflammation et restaure la barrière intestinale chez le rat SII-D, ouvrant des pistes pharmacologiques.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-21"
+},
 "revue_oa": "S44811770",
 "libre_verifie": "2026-12-21"
 },
@@ -415,7 +482,36 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-21",
-"fiche": null,
+"fiche": {
+"verdict": "Étude de cas unique d'une cholecystectomie robotique dans une patiente avec la vEDS, après discussion pluridisciplinaire.",
+"type_etude": "étude de cas",
+"design": [],
+"population": "1 patiente, 46 ans, vEDS",
+"intervention": "cholecystectomie robotique assistée par laparoscopie ; comparateur: observation",
+"resultats_cles": [
+"Cholecystectomie robotique réalisée sans complication intraopératoire reconnue; 11 jours après, hématochezie apparente sans hémorragie GI.",
+"À 15 jours, douleur résolue, prise orale tolérée, fonction intestinale normalisée.",
+"HIDA: fraction d'éjection réduite à 30% (référence >35%); cholecystite chronique légère."
+],
+"conclusion": "Chez les patients sélectionnés avec la vEDS, la cholecystectomie élective peut être envisagée seulement après une analyse diagnostique proportionnelle, l'évaluation explicite des alternatives à risque moindre, une planification multidisciplinaire et le partage de décision.",
+"limites": [
+"étude de cas unique",
+"état vEDS avec fragilité artérielle; pas de comparaison avec observation"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "indépendance clinique pour la pratique en gastro-entérologie",
+"mots_cles_fr": [
+"vEDS",
+"cholecystectomie",
+"partage décisionnel"
+],
+"titre_court": "Cholecystectomie robotique dans la vEDS",
+"conclusion_simple": "Cas rare de vEDS : cholecystectomie robotique après discussion pluridisciplinaire, mais anecdotique.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-21"
+},
 "revue_oa": "S2756424783"
 },
 {
@@ -894,7 +990,36 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-21",
-"fiche": null,
+"fiche": {
+"verdict": "Étude sur modèle animal montrant que les vésicules L. paracasei améliorent la colite et la fonction cognitive via le microbiote et AhR.",
+"type_etude": "autre",
+"design": [],
+"population": "souris (modèle DSS)",
+"intervention": "LPEVs (vesicles extracellulares L. paracasei) ; comparateur: modèle DSS",
+"resultats_cles": [
+"LPEVs ont atténué la colite et les troubles comportementaux induits par DSS chez les souris.",
+"LPEVs ont réduit la damage neuronale et la neuroinflammation, et ont modulé le microbiote avec augmentation de l'IPA, médiateur de neuroprotection via AhR.",
+"Les effets sont dépendants du microbiote (antibiotiques et transplantation de microbiote fécal ont confirmé.)"
+],
+"conclusion": "Les LPEVs exercent des effets bénéfiques en régulant le microbiote et l'IPA, y compris via l'activation du chemin de signalisation AhR dans l'hippocampe, en atténuant la damage neuronale et la neuroinflammation, en inhibant le stress oxydatif et l'activation du NLRP3 inflammasome, et en améliorant la colite et la dysfonction cognitive.",
+"limites": [
+"étude animale (souris)",
+"pas de données humaines"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "lien avec l'axe gut-cerveau, la cognition et les troubles digestifs fonctionnels",
+"mots_cles_fr": [
+"LPEVs",
+"indole-3-propionate",
+"AhR"
+],
+"titre_court": "LPEVs : neuroprotection via le microbiote et AhR",
+"conclusion_simple": "Des vésicules bactériennes améliorent la colite et la cognition via le microbiote et le signal AhR, mais l'étude est sur modèle animal.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-21"
+},
 "revue_oa": "S41231013"
 },
 {
@@ -923,7 +1048,37 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-21",
-"fiche": null,
+"fiche": {
+"verdict": "Revue systématique (scope) comparant la sleeve gastrectomy et le bypass Roux-en-Y, montrant des avantages différents selon les critères.",
+"type_etude": "revue systématique",
+"design": [
+"scope"
+],
+"population": "obésité",
+"intervention": "sleeve gastrectomy (SG) vs Roux-en-Y gastric bypass (RYGB)",
+"resultats_cles": [
+"RYGB offre généralement une perte de poids et une amélioration métabolique supérieures; à 10 ans, EWL médiane 50,7% (RYGB) vs 43,5% (SG).",
+"Rémission d'hypertension 24% (RYGB) vs 8% (SG); esophagite 7% vs 31%.",
+"Événements graves: 1,7% vs 2,7% (SG vs RYGB); perte de BMD osseuse plus importante après RYGB (14% vs 9%)."
+],
+"conclusion": "Globalement, le RYGB offre une plus grande durabilité de la perte de poids, une meilleure efficacité métabolique et un meilleur contrôle des reflux, tandis que la SG peut offrir des avantages en sécurité opératoire et dans certains critères nutritionnels.",
+"limites": [
+"Hétérogénéité des preuves, prédominance observationnelle, cohortes chevauchantes, comparaisons indirectes et absence d'évaluation formelle de risk-of-bias limitent les conclusions comparatives définitives."
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "indépendance clinique pour la pratique en gastro-entérologie",
+"mots_cles_fr": [
+"gastrectomie",
+"bypass",
+"obésité"
+],
+"titre_court": "SG vs RYGB pour l'obésité",
+"conclusion_simple": "La revue compare deux procédures bariatriques, mais les preuves sont hétérogènes et manquent de qualité, limitant les conclusions définitives.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-21"
+},
 "revue_oa": "S7407053708",
 "libre_verifie": "2026-12-21"
 },
@@ -1022,7 +1177,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-21",
-"fiche": null,
+"fiche": {
+"verdict": "Le tirzépatide montre une forte efficacité métabolique et pondérale, mais s'accompagne d'effets secondaires gastro-intestinaux fréquents (jusqu'à 73%).",
+"type_etude": "revue systématique",
+"design": [
+"scoping review"
+],
+"population": "2094 publications incluses (essais randomisés et études observationnelles)",
+"intervention": "Tirzépatide vs placebo ou comparateurs actifs (sémaglutide, dulaglutide)",
+"resultats_cles": [
+"Réduction pondérale importante à 72 semaines (-20.9% avec 15 mg vs -3.1% placebo).",
+"Effets secondaires gastro-intestinaux de 27.8% à 72.8%.",
+"Amélioration du contrôle glycémique et réduction des événements cardiovasculaires dans l'insuffisance cardiaque."
+],
+"conclusion": "Le tirzépatide démontre une efficacité métabolique substantielle et des bénéfices multisystémiques, malgré des hétérogénéités méthodologiques et des défis de tolérance.",
+"limites": [
+"Hétérogénéité des designs",
+"Confondeurs observationnels"
+],
+"niveau_preuve": 5,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ direct de la psychogastroentérologie.",
+"mots_cles_fr": [
+"tirzépatide",
+"obésité",
+"perte de poids",
+"métabolisme"
+],
+"titre_court": "Efficacité et sécurité du tirzépatide",
+"conclusion_simple": "Le tirzépatide est très efficace pour la perte de poids et le métabolisme, mais présente des effets indésirables digestifs fréquents.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-21"
+},
 "revue_oa": "S7407053708",
 "libre_verifie": "2026-12-21"
 },
@@ -1064,7 +1251,41 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-21",
-"fiche": null,
+"fiche": {
+"verdict": "CBT smartphone réduit significativement les symptômes d'OCD vs waitlist, offrant une option scalable.",
+"type_etude": "essai randomisé",
+"design": [
+"assessor-blinded",
+"multicenter",
+"randomisé"
+],
+"population": "80 adultes OCD",
+"intervention": "CBT smartphone 8 semaines + TAU",
+"resultats_cles": [
+"Réduction significative du Y-BOCS (SMD -0.70)",
+"Remission plus fréquente (35.9% vs 14.6%, p=.03)",
+"Acceptabilité variable, 38.5% ≥80% sessions"
+],
+"conclusion": "Fully automated smartphone CBT significantly reduced OCD severity compared with waitlist+TAU, offering a scalable approach where psychotherapy access is limited.",
+"limites": [
+"échantillon limité (n=80)",
+"suivi court (8 semaines)"
+],
+"niveau_preuve": 5,
+"qualite_methodo": "élevée",
+"pertinence": 5,
+"pertinence_raison": "Étude RCT sur OCD, pertinent pour thérapies digitales",
+"mots_cles_fr": [
+"OCD",
+"CBT",
+"smartphone",
+"digital"
+],
+"titre_court": "CBT smartphone pour OCD",
+"conclusion_simple": "La CBT smartphone réduit les symptômes d'OCD et élargit l'accès aux soins, malgré un petit échantillon et un suivi court.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-21"
+},
 "revue_oa": "S184803288",
 "libre_verifie": "2026-12-21"
 },
@@ -1098,7 +1319,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-21",
-"fiche": null,
+"fiche": {
+"verdict": "Dataset EEG évaluant l'activité liée à l'erreur (ERN) lors d'une tâche de Flanker chez 47 participants avec symptômes TOC.",
+"type_etude": "autre",
+"design": [
+"base de données ouverte",
+"format BIDS"
+],
+"population": "46 participants évalués pour des symptômes de TOC",
+"intervention": "Enregistrement EEG continu lors d'une tâche de Flanker",
+"resultats_cles": [
+"Enregistrements EEG continus (système Neuroscan converti en BrainVision).",
+"Données brutes et prétraitées disponibles.",
+"Focus sur l'amplitude de l'ERN (error-related negativity)."
+],
+"conclusion": "Mise à disposition d'un jeu de données EEG pour l'étude des TOC et des potentiels évoqués liés aux erreurs.",
+"limites": [
+"Pas d'analyse clinique fournie dans l'abstract"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Utile pour la recherche fondamentale sur les TOC et l'hypervigilance.",
+"mots_cles_fr": [
+"EEG",
+"TOC",
+"ERN",
+"tâche de Flanker"
+],
+"titre_court": "Dataset EEG et TOC (Flanker Task)",
+"conclusion_simple": "Ce jeu de données EEG ouvert permet d'étudier les marqueurs neurophysiologiques des TOC et du contrôle cognitif.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-21"
+},
 "revue_oa": "S7407050887"
 },
 {
@@ -1199,7 +1452,37 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-21",
-"fiche": null,
+"fiche": {
+"verdict": "L'endoscopie pendant la grossesse doit être réalisée de façon opportune, avec un cadre décisionnel et des registres prospectifs pour sécuriser les soins.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Endoscopie pendant la grossesse n'empêche pas les investigations nécessaires, les procédures électives sont reportées.",
+"Les données sont principalement observatives, limitant la séparation des effets procéduraux des facteurs de gravité.",
+"Un cadre propose de classer les présentations en urgences, urgentes ou électives, avec des check‑listes pratiques."
+],
+"conclusion": "Le texte conclut que l'endoscopie pendant la grossesse doit être réalisée de façon opportune, avec un cadre décisionnel et des registres prospectifs pour améliorer le conseil.",
+"limites": [
+"données principalement observatives",
+"absence de registres prospectifs"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 5,
+"pertinence_raison": "Très pertinent pour la prise en charge des troubles digestifs fonctionnels chez la femme.",
+"mots_cles_fr": [
+"endoscopie",
+"grossesse",
+"sécurité",
+"décision"
+],
+"titre_court": "Sécurité et décision de l'endoscopie pendant",
+"conclusion_simple": "En pratique, l'endoscopie pendant la grossesse doit être planifiée selon l'urgence, avec un cadre décisionnel et un suivi materno‑fœtal pour sécuriser les soins.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-21"
+},
 "revue_oa": "S139417868"
 },
 {
@@ -1230,7 +1513,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-21",
-"fiche": null,
+"fiche": {
+"verdict": "Le syndrome de Takotsubo se distingue par un stress déclencheur, un ballonnement apical et une amélioration de la fonction cardiaque.",
+"type_etude": "autre",
+"design": [
+"retrospective",
+"single-centre",
+"comparative"
+],
+"population": "32 patients (14 Takotsubo, 17 myocarditis, 11 myocardial injury nonobstructive)",
+"intervention": null,
+"resultats_cles": [
+"âges médianes différentes (71, 47, 63) avec prédominance féminine chez Takotsubo",
+"fonction cardiaque s'améliore chez Takotsubo (EF 36,9% → 55,9%) alors que les autres groupes restent stables",
+"IRM montre ballonnement apical et hyperintensité d'œdème chez Takotsubo, sans enhancement tardif, contrairement aux autres groupes"
+],
+"conclusion": "Les résultats montrent que le syndrome de Takotsubo se distingue cliniquement et par imagerie, avec une amélioration de la fonction cardiaque et des caractéristiques d'imagerie spécifiques.",
+"limites": [
+"étude rétrospective monocentrique",
+"petite taille d'échantillon (32 patients)"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Aide à différencier douleurs thoraciques fonctionnelles de pathologies cardiaques.",
+"mots_cles_fr": [
+"Takotsubo",
+"IRM",
+"EF",
+"stress"
+],
+"titre_court": "Caractéristiques cliniques et d'imagerie du syndrome de Takotsubo",
+"conclusion_simple": "En pratique, le syndrome de Takotsubo se reconnaît par un stress déclencheur, un ballonnement apical et une amélioration de la FE cardiaque, guidant le diagnostic différentiel.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-21"
+},
 "revue_oa": "S106233407"
 },
 {
@@ -1269,7 +1586,40 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-21",
-"fiche": null,
+"fiche": {
+"verdict": "La MBCT en ligne améliore l'autocompassion et la flexibilité psychologique chez les étudiants, sans effet significatif sur le stress perçu.",
+"type_etude": "essai randomisé",
+"design": [
+"multiniveaux",
+"liste d'attente"
+],
+"population": "161 étudiants en santé (psychologie, médecine, pharmacie)",
+"intervention": "MBCT-for-Life en ligne vs liste d'attente",
+"resultats_cles": [
+"Pas d'effet significatif sur le stress perçu (d = -.11, p = .33).",
+"Amélioration significative de l'autocompassion (d = .43, p = .009) maintenue à 9 mois.",
+"Amélioration de la flexibilité psychologique et réduction de la pensée répétitive."
+],
+"conclusion": "La MBCT-L améliore les processus psychologiques ciblés, en particulier l'autocompassion, malgré l'absence de réduction du stress perçu par rapport au groupe contrôle.",
+"limites": [
+"Auto-questionnaires",
+"Pas d'effet sur le critère principal de stress"
+],
+"niveau_preuve": 4,
+"qualite_methodo": "correcte",
+"pertinence": 4,
+"pertinence_raison": "Intéressant pour l'autocompassion et la régulation cognitive.",
+"mots_cles_fr": [
+"pleine conscience",
+"autocompassion",
+"flexibilité psychologique",
+"étudiants"
+],
+"titre_court": "MBCT en ligne pour étudiants en santé",
+"conclusion_simple": "La MBCT en ligne renforce durablement l'autocompassion chez les étudiants, mais ne réduit pas immédiatement le stress perçu.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-21"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-21"
 },
@@ -1306,7 +1656,36 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-21",
-"fiche": null,
+"fiche": {
+"verdict": "Les antidépresseurs n'améliorent pas le pronostic cardiaque chez les patients en insuffisance cardiaque; le traitement de la dépression doit être individualisé.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "adults insuffisance cardiaque",
+"intervention": "antidépresseurs (sertraline, escitalopram) vs placebo",
+"resultats_cles": [
+"Aucun bénéfice supérieur du sertraline ou escitalopram vs placebo sur les symptômes",
+"Aucun bénéfice cardiovasculaire démontré",
+"Soins organisés (activation comportementale, TCC, suivi partagé) améliorent les symptômes"
+],
+"conclusion": "Les antidépresseurs ne sont pas indiqués comme traitement modifiant la maladie cardiaque; le traitement de la dépression doit être individualisé avec suivi cardiovasculaire.",
+"limites": [
+"revue narrative, pas de méta‑analyse",
+"population limitée à ICF‑EF"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Étude sur dépression chez insuffisance cardiaque, utile mais ciblée.",
+"mots_cles_fr": [
+"dépression",
+"insuffisance cardiaque",
+"antidépresseurs"
+],
+"titre_court": "Dépression et antidépresseurs en ICF",
+"conclusion_simple": "Les antidépresseurs ne modifient pas le pronostic cardiaque; le traitement de la dépression doit être individualisé avec suivi cardiovasculaire.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-21"
+},
 "revue_oa": "S2738405246"
 },
 {
@@ -1551,7 +1930,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-21",
-"fiche": null,
+"fiche": {
+"verdict": "Niraparib maintenance prolonge le temps sans progression et le temps sans symptômes chez patients ovariens avancés.",
+"type_etude": "essai randomisé",
+"design": [
+"randomisé",
+"post‑hoc",
+"longitudinale"
+],
+"population": "733 patients cancer ovarien avancé",
+"intervention": "niraparib maintenance 1LM vs placebo",
+"resultats_cles": [
+"Gain de 7,9 mois QA‑PFS (CI 4,7‑11,4)",
+"Gain de 9,0 mois Q‑TWiST (CI 5,4‑13,4)",
+"Effet maintenu chez sous‑populations HRD et proficient"
+],
+"conclusion": "Niraparib maintenance prolonge le temps sans progression et le temps sans symptômes, avec bénéfice maintenu chez sous‑populations HRD et proficient.",
+"limites": [
+"analyse post‑hoc",
+"cohorte unique, pas randomisation en cours"
+],
+"niveau_preuve": 5,
+"qualite_methodo": "élevée",
+"pertinence": 3,
+"pertinence_raison": "Étude oncologie, pertinence limitée pour la pratique clinique en gastroentérologie.",
+"mots_cles_fr": [
+"cancer ovarien",
+"niraparib",
+"survie ajustée",
+"qualité de vie"
+],
+"titre_court": "Niraparib prolonge survie sans progression",
+"conclusion_simple": "Niraparib maintient une survie prolongée sans progression chez les patientes ovariennes, avec bénéfice constant.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-21"
+},
 "revue_oa": "S41085503"
 },
 {
@@ -1581,7 +1994,40 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-21",
-"fiche": null,
+"fiche": {
+"verdict": "Le modèle BRAVE Stepped‑Care ICBT est perçu comme acceptable et efficace, mais présente des défis d'implémentation et nécessite un soutien intensif chez certains jeunes.",
+"type_etude": "qualitative",
+"design": [
+"qualitative",
+"interviews"
+],
+"population": "6 cliniciens",
+"intervention": "programme ICBT à soins gradués",
+"resultats_cles": [
+"Perçu comme acceptable et efficace en ressources",
+"Défis: phase auto‑dirigée, transition, préférence de modalité",
+"Importance des relations thérapeutiques, implication parentale, flexibilité"
+],
+"conclusion": "Cliniciens jugent le modèle prometteur pour l'anxiété juvénile mais soulignent des défis d'implémentation et le besoin d'un soutien plus intensif chez certains jeunes.",
+"limites": [
+"échantillon limité (n=6)",
+"analyse qualitative subjective"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Étude qualitative sur ICBT pour jeunes, pertinence pour pratique clinique.",
+"mots_cles_fr": [
+"ICBT",
+"soins gradués",
+"jeunes",
+"perspectives"
+],
+"titre_court": "Perspectives ICBT gradué pour jeunes",
+"conclusion_simple": "Les cliniciens jugent le modèle ICBT gradué prometteur, mais des défis d'implémentation et un besoin de soutien intensif subsistent.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-21"
+},
 "revue_oa": "S4210188408"
 },
 {
@@ -1617,7 +2063,40 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-21",
-"fiche": null,
+"fiche": {
+"verdict": "Les traits OCPD, surtout l’hypermoralité, diminuent la réponse aux ISRS, tandis que la TCC groupe reste efficace.",
+"type_etude": "essai non randomisé",
+"design": [
+"comparatif",
+"cohorte"
+],
+"population": "109 patients OCD non médiatisés",
+"intervention": "SSRI 12 semaines vs GCBT 12 semaines",
+"resultats_cles": [
+"Les deux traitements diminuent le Y‑BOCS",
+"Plus de traits OCPD → moins d’amélioration avec SSRI",
+"Hypermorality spécifique aux SSRI, autres traits affectent les deux"
+],
+"conclusion": "Les traits OCPD, surtout l’hypermoralité, prédisent une moindre réponse aux ISRS, la TCC groupe restant efficace indépendamment.",
+"limites": [
+"assignation non randomisée",
+"échantillon limité (n=109)"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Étude sur OCD, utile pour choisir traitement selon traits de personnalité.",
+"mots_cles_fr": [
+"troubles obsessionnels compulsifs",
+"traits de personnalité",
+"ISRS",
+"TCC groupe"
+],
+"titre_court": "Associations OCPD et efficacité traitement OCD",
+"conclusion_simple": "Les traits OCPD, surtout l’hypermoralité, réduisent la réponse aux ISRS, la TCC groupe restant efficace.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-21"
+},
 "revue_oa": "S160879026",
 "libre_verifie": "2026-12-21"
 },
@@ -1651,7 +2130,40 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-21",
-"fiche": null,
+"fiche": {
+"verdict": "Le blended care n’a pas pu être évalué faute de recrutement insuffisant ; des critères d’inclusion clairs et des rôles définis sont nécessaires.",
+"type_etude": "essai randomisé",
+"design": [
+"randomisé",
+"pragmatique",
+"terminé prématurément"
+],
+"population": "54 GPs et 32 patients adultes dépressifs",
+"intervention": "blended online psychological intervention vs care as usual",
+"resultats_cles": [
+"Essai interrompu prématurément, aucune analyse de résultats.",
+"Recrutement très insuffisant : 32 patients, 54 GPs inscrits.",
+"Barrières : communication floue, identification difficile des patients, réticence au randomisation."
+],
+"conclusion": "Le texte conclut que la sous‑recrutement a empêché l’évaluation de la non‑infériorité du soin blended, soulignant la nécessité de critères d’inclusion clairs et de rôles définis.",
+"limites": [
+"recrutement insuffisant",
+"absence d’analyses de résultats"
+],
+"niveau_preuve": 4,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Pertinent pour la dépression chez les patients avec troubles digestifs.",
+"mots_cles_fr": [
+"dépression",
+"soins primaires",
+"recrutement"
+],
+"titre_court": "Soins blended vs usual care pour la dépression",
+"conclusion_simple": "En pratique, des critères d’inclusion clairs et une désignation de rôles précis sont essentiels pour mener des essais de soins blended en médecine générale.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-21"
+},
 "revue_oa": "S2764819467"
 },
 {
@@ -1686,7 +2198,41 @@
 "sii"
 ],
 "ajoute_le": "2026-12-21",
-"fiche": null,
+"fiche": {
+"verdict": "Les anomalies électriques gastriques sont un biomarqueur plausible des troubles gastroduodénaux chroniques.",
+"type_etude": "revue systématique",
+"design": [
+"systematic",
+"GRADE",
+"évaluation de plausibilité"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Abnormalités électriques gastriques fréquentes chez les patients chroniques.",
+"Corrélation avec la sévérité des symptômes.",
+"Inductibles par des stress physiologiques; score de plausibilité GRADE 10/15."
+],
+"conclusion": "Le texte conclut que les anomalies électriques gastriques sont un biomarqueur plausible des troubles gastroduodénaux chroniques.",
+"limites": [
+"absence de données primaires",
+"évaluation de plausibilité basée sur des études hétérogènes"
+],
+"niveau_preuve": 5,
+"qualite_methodo": "élevée",
+"pertinence": 4,
+"pertinence_raison": "Aide à identifier des biomarqueurs pour les troubles digestifs fonctionnels.",
+"mots_cles_fr": [
+"biomarqueur",
+"fonction gastrique",
+"GRADE",
+"troubles digestifs"
+],
+"titre_court": "Évaluation des biomarqueurs électriques gastriques",
+"conclusion_simple": "En pratique, les anomalies électriques gastriques peuvent servir de biomarqueurs utiles pour diagnostiquer et suivre les troubles gastroduodénaux chroniques.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-21"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-21"
 },
@@ -1865,7 +2411,40 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-21",
-"fiche": null,
+"fiche": {
+"verdict": "Trois clusters de symptômes identifiés, avec un fardeau plus faible en maladie précoce et sans comorbidité.",
+"type_etude": "cohorte",
+"design": [
+"retrospective",
+"cohort",
+"population"
+],
+"population": "1562 adultes canadiens avec cancer et trouble mental préexistant",
+"intervention": null,
+"resultats_cles": [
+"Trois clusters de symptômes identifiés (affectif, gastro‑intestinal‑douleur, fatigue‑respiration)",
+"Maladie précoce et absence de comorbidité associés à un fardeau symptomatique plus faible",
+"Sexe féminin et résidence urbaine associés à une plus grande prévalence de symptômes émotionnels"
+],
+"conclusion": "Adults with cancer and pre‑existing mental illness exhibited distinct symptom clusters, with lower burden in early‑stage disease and without multimorbidity, highlighting need for integrated patient‑centered care.",
+"limites": [
+"design rétrospectif",
+"mesure auto‑rapport des symptômes"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 5,
+"pertinence_raison": "Identifie les groupes de symptômes utiles pour une prise en charge intégrée",
+"mots_cles_fr": [
+"symptômes",
+"cancer",
+"trouble mental"
+],
+"titre_court": "Symptômes chez patients cancer avec trouble mental",
+"conclusion_simple": "Une prise en charge intégrée, adaptée au stade de la maladie et aux comorbidités, améliore le suivi des patients.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-21"
+},
 "revue_oa": "S77180905",
 "libre_verifie": "2026-12-21"
 },
@@ -2069,7 +2648,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Étude de sécurité à long terme de l'Omaveloxolone dans la Friedreich ataxie : tolérance globalement bonne, progression modérée du mFARS.",
+"type_etude": "essai non randomisé",
+"design": [
+"open-label",
+"extension"
+],
+"population": "149 participants atteints de la Friedreich ataxie",
+"intervention": "omaveloxolone 150 mg once daily ; comparateur: placebo (Part 2)",
+"resultats_cles": [
+"98,0 % des participants ont ≥ 1 TEAE; 16,8 % ont ≥ 1 TEAE grave.",
+"mFARS : +6,1 points sur 5,6 ans (+1,1 pt/an) chez les continuateurs Part 2→OLE; +5,1 points sur 4,6 ans (+1,1 pt/an) chez les initiés à OLE Day 1.",
+"Élévation transitoire de la transaminase majoritaire chez les initiateurs à l'OLE; bilirubine totale stable."
+],
+"conclusion": "Ces données confirment un profil de sécurité aligné sur les résultats antérieurs et l'étiquetage du produit.",
+"limites": [
+"attrition > 50 % après OLE Week 240",
+"analyse descriptive, pas de groupe contrôle"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "aucun lien avec la pratique en gastro-entérologie et troubles digestifs fonctionnels",
+"mots_cles_fr": [
+"Omaveloxolone",
+"Friedreich ataxia",
+"tolérance"
+],
+"titre_court": "Omaveloxolone : tolérance à long terme",
+"conclusion_simple": "Une extension montre un profil de sécurité global de l'Omaveloxolone; la progression du score est limitée par un taux d'attrition élevé.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-21"
+},
 "revue_oa": "S2736361170"
 },
 {
@@ -3113,7 +3724,33 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-20",
-"fiche": null,
+"fiche": {
+"verdict": "Étude mathématique formalisant un modèle de couplage gut-cerveau par division par zéro et divergence de séries.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Équation Holobiont-Hamzah (HamzahXcell) formelle; 15 implémentations (3 codes Lean 4, 1 Python, 1 C++20).",
+"10 preuves et 10 arguments formels (loi d'exclusion, tertium non datur).",
+"Modèle classique présentant une défaillance structurelle; réécriture par division par zéro et divergence de séries."
+],
+"conclusion": "La défaillance structurelle des équations actuelles permet de reformuler les mathématiques par division par zéro et divergence de séries.",
+"limites": [],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "aucun lien avec la pratique clinique",
+"mots_cles_fr": [
+"Holobiont-Hamzah",
+"formalisation",
+"gut-brain"
+],
+"titre_court": "Formalisation mathématique du couplage gut-cerveau",
+"conclusion_simple": "Une étude mathématique formalise un modèle de couplage gut-cerveau, sans incidence sur la pratique clinique.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-21"
+},
 "revue_oa": "S4306400562"
 },
 {
