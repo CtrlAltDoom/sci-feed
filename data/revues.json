@@ -16091,5 +16091,93 @@
 "domaine": "Endocrinologie",
 "articles_par_an": 38,
 "maj": "2026-12-21"
+},
+"S8792693": {
+"nom": "Materials & Design",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 9.09,
+"h_index": 242,
+"editeur": "Elsevier BV",
+"domaine": "Mechanical Engineering",
+"articles_par_an": 2432,
+"maj": "2026-12-22"
+},
+"S155907396": {
+"nom": "Assessment",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 4.42,
+"h_index": 159,
+"editeur": "SAGE Publishing",
+"domaine": "Management Science and Operations Research",
+"articles_par_an": 119,
+"maj": "2026-12-22"
+},
+"S31257671": {
+"nom": "Cell Biology and Toxicology",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 6.38,
+"h_index": 103,
+"editeur": "Springer Science+Business Media",
+"domaine": "Cancer Research",
+"articles_par_an": 289,
+"maj": "2026-12-22"
+},
+"S7407065864": {
+"nom": "Web of Teachers: Inderscience Research",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.72,
+"h_index": 15,
+"editeur": "",
+"domaine": "Language and Linguistics",
+"articles_par_an": 646,
+"maj": "2026-12-22"
+},
+"S4210203817": {
+"nom": "Discover Materials",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 8.39,
+"h_index": 38,
+"editeur": "Springer Nature",
+"domaine": "Polymers and Plastics",
+"articles_par_an": 603,
+"maj": "2026-12-22"
+},
+"S4210234186": {
+"nom": "Revista Interfaces: Saúde, Humanas e Tecnologia",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.63,
+"h_index": 23,
+"editeur": "",
+"domaine": "General Health Professions",
+"articles_par_an": 162,
+"maj": "2026-12-22"
+},
+"S2764798395": {
+"nom": "Translational Neurodegeneration",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 19.42,
+"h_index": 100,
+"editeur": "BioMed Central",
+"domaine": "Neurosciences",
+"articles_par_an": 74,
+"maj": "2026-12-22"
+},
+"S5407043104": {
+"nom": "Wadi Alshatti University Journal of Pure and Applied Sciences",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 2.78,
+"h_index": 23,
+"editeur": "Wadi Alshatti University",
+"domaine": "Energy Engineering and Power Technology",
+"articles_par_an": 148,
+"maj": "2026-12-22"
 }
 }
