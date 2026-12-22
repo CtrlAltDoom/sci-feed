@@ -341,6 +341,22 @@ retractions:
   actif: true
 
 # ------------------------------------------------------------
+#  SUIVI : essais enregistrés et preprints publiés depuis
+#  Chaque dimanche (.github/workflows/suivi.yml, à part de la collecte), on cherche la publication des
+#  essais (numéro NCT) et la version publiée des preprints (relation entre DOI). La fiche affiche
+#  « Résultats publiés : … » ou « Publié depuis : … » ; un favori publié est signalé sur ntfy
+#  (nécessite le secret SYNC_GIST_ID). Un service en panne est ignoré jusqu'à la semaine suivante.
+# ------------------------------------------------------------
+suivi:
+  actif: true              # false : plus de recherche ni d'affichage
+  revoir_jours: 6          # revérifier un article au plus tous les N jours (6 et non 7 : GitHub part parfois en retard)
+  max_requetes: 120        # par passage, tous services confondus
+  duree_max_minutes: 12
+  biorxiv_max: 40          # preprints bioRxiv/medRxiv demandés un par un, en complément
+  sans_publication_mois: 24  # « Aucune publication trouvée » seulement si l'essai est terminé depuis plus de N mois
+  priorite: 3              # notification d'un favori publié : 3 = normale, 4 = haute (bandeau)
+
+# ------------------------------------------------------------
 #  TEXTES INTÉGRAUX GRATUITS ET LÉGAUX (Unpaywall)
 #  Complète le lien « Texte libre » quand OpenAlex / PubMed n'en donnent pas.
 #  Nécessite l'e-mail de contact (secret CONTACT_EMAIL).

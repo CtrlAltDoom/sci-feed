@@ -79,7 +79,7 @@ Dans l'ordre, du plus utile au moins urgent :
 - 💡 Notes personnelles sur un article, reprises dans l'export Zotero
 - ✅ Lien vers le texte intégral gratuit plus souvent trouvé (Unpaywall, revérifié tous les 30 jours)
 - ✅ Lien « Chercher une version » vers Google Scholar (recherche par titre), affiché quand aucun texte libre n'est connu : aucun appel automatique, rien à entretenir
-- 💡 Lier un preprint à sa version publiée
+- ✅ Suivi hebdomadaire : preprint → article publié (relation entre DOI), essai enregistré → publication (numéro NCT), affichés sur la fiche ; notification si c'est un favori
 - ✅ Alerte si un favori est rétracté (revérifié chaque jour via OpenAlex / Retraction Watch, notification ntfy et badge « RÉTRACTÉ »)
 
 ## 6. Partage de l'outil
@@ -155,7 +155,7 @@ Dans l'ordre, du plus utile au moins urgent :
 | Lien « Chercher une version » vers Google Scholar | 0 € | Nul (simple lien, rien d'automatique) | ✅ Fait |
 | Semantic Scholar (`openAccessPdf`) | 0 € (sans clé, quota limité) | Faible, avec repli silencieux | ❌ Mesuré le 19/11/2026 : **0 PDF sur 50** articles sans version libre. Rien à gagner |
 | CORE (archives ouvertes du monde entier) | 0 € (clé gratuite) | Une clé de plus à gérer | ❌ Mesuré le 19/11/2026 : **0 PDF sur 50**, et 12 refus sans clé. Rien à gagner |
-| Version preprint d'un article publié (PsyArXiv, medRxiv) | 0 € | Faible | 💡 Déjà prévu (« lier un preprint à sa version publiée ») |
+| Version preprint d'un article publié (PsyArXiv, medRxiv) | 0 € | Faible | ✅ Fait (suivi hebdomadaire, section 5) |
 | **Sci-Hub** | 0 € | **Élevé** | ❌ **Écarté** |
 
 **Pourquoi pas Sci-Hub :**

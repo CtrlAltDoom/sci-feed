@@ -88,6 +88,8 @@ Réglages dans la section `notifications` de `config.yaml` : nombre, format (une
 
 **Favoris rétractés** : chaque jour, vos favoris sont revérifiés (OpenAlex, qui reprend la base Retraction Watch). Si l'un d'eux est rétracté, il est marqué « RÉTRACTÉ » dans l'appli et une notification vous prévient. Nécessite le secret `SYNC_GIST_ID`.
 
+**Essais et preprints publiés depuis** : chaque dimanche, un workflow à part (« Suivi des publications ») cherche la publication des essais enregistrés (numéro NCT) et la version publiée des preprints (relation entre DOI). La fiche affiche alors « Résultats publiés : … » ou « Publié depuis : … », le filtre « Type » permet de les retrouver, et une notification vous prévient si c'est un favori. Réglages dans la section `suivi` de `config.yaml`.
+
 **Alertes de santé** : sur le même canal, une notification « ⚠️ SciFeed » prévient si une source est en panne plusieurs jours de suite, si l'IA ne rédige plus de fiches, si plus aucun article n'arrive, si la tâche quotidienne n'a pas tourné ou a échoué. Une notification « ✅ » suit quand tout est réparé. Réglages dans la section `sante`.
 
 ## Textes intégraux gratuits
