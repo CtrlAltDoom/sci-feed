@@ -3,10 +3,11 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import math
 import time
 
 from . import sante
-from .core import (RACINE, Base, Http, aujourd_hui, est_exclu, log, themes_correspondants)
+from .core import (RACINE, Base, Http, aujourd_hui, est_exclu, log, signaler, themes_correspondants)
 from .sources import clinicaltrials, europepmc, openalex, pubmed, rss
 
 DATA = RACINE / "data"
@@ -104,7 +105,7 @@ def purger(base: Base, limite: str) -> Base:
 
 def charger() -> Base:
     if FICHIER.exists():
-        return Base(json.loads(FICHIER.read_text(encoding="utf-8")))
+        return Base([signaler(a) for a in json.loads(FICHIER.read_text(encoding="utf-8"))])
     return Base()
 
 
@@ -158,13 +159,29 @@ def enrichir(http: Http, base: Base, maxi: int = 40):
         time.sleep(0.2)
 
 
+def fenetre(cfg: dict, etat: dict, source: str, jour: dt.date) -> int:
+    """Jours à remonter pour cette source. Après une panne (de GitHub ou de la source), on repart de
+    son dernier passage réussi, avec la même marge que d'habitude : aucun jour n'est perdu."""
+    c = cfg["collecte"]
+    normal = c.get("jours_glissants", 4)
+    if not etat.get("derniere_collecte"):
+        return c.get("jours_initiaux", 21)
+    derniere = (etat.get("sources_ok") or {}).get(source) or etat["derniere_collecte"]
+    try:
+        absence = (jour - dt.date.fromisoformat(derniere[:10])).days
+    except ValueError:
+        return normal
+    return max(normal, min(absence + normal - 1, c.get("jours_rattrapage_max", 30)))
+
+
 def collecter(cfg: dict) -> int:
     http = Http(cfg.get("contact_email", ""))
     base = charger()
     etat = _etat()
     jour = aujourd_hui()
     c = cfg["collecte"]
-    recul = c.get("jours_glissants", 4) if etat.get("derniere_collecte") else c.get("jours_initiaux", 21)
+    normal = c.get("jours_glissants", 4)
+    recul = max([fenetre(cfg, etat, s, jour) for s in SOURCES_API] or [normal])
     depuis = jour - dt.timedelta(days=recul)
     themes = cfg.get("themes", [])
     from . import notifications, sujets   # import local : notifications dépend de pipeline
@@ -176,12 +193,20 @@ def collecter(cfg: dict) -> int:
     for nom, module in SOURCES_API.items():
         if not cfg["sources"].get(nom, {}).get("actif", False):
             continue
+        recul = fenetre(cfg, etat, nom, jour)
+        if recul > normal:
+            log.info("  %s : fenêtre élargie à %d jours", nom, recul)
+        # fenêtre plus longue = plus de résultats : le plafond suit, sinon les plus anciens manquent
+        reglages = dict(cfg, collecte=dict(c, max_par_requete=min(
+            1000, c.get("max_par_requete", 150) * max(1, math.ceil(recul / max(1, normal))))))
+        echecs = 0
         for th in themes:
             try:
-                lot = module.collecter(cfg, http, th, depuis, jour)
+                lot = module.collecter(reglages, http, th, jour - dt.timedelta(days=recul), jour)
             except Exception as ex:  # une source en panne ne bloque jamais les autres
                 log.warning("  %s [%s] en échec : %s", nom, th["id"], ex)
                 sante.noter_source(nom, echec=True)
+                echecs += 1
                 continue
             sante.noter_source(nom, recus=len(lot))
             if nom in FILTRE_LOCAL or th.get("perso"):   # sujets de l'appli : mêmes règles que dans l'appli
@@ -191,6 +216,10 @@ def collecter(cfg: dict) -> int:
             for a in lot:
                 a["themes"] = sorted(set(a["themes"]) | {th["id"]})
             recus += lot
+        if not echecs:
+            etat.setdefault("sources_ok", {})[nom] = jour.isoformat()
+        else:                       # premier échec : on retient d'où il faudra repartir
+            etat.setdefault("sources_ok", {}).setdefault(nom, (etat.get("derniere_collecte") or "")[:10])
     if cfg["sources"].get("rss", {}).get("actif", False):
         recus += rss.collecter(cfg, http, themes, depuis)
 

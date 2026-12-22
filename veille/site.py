@@ -7,8 +7,9 @@ import html
 import json
 import shutil
 
-from . import audio, revues
-from .core import RACINE, aujourd_hui, bonus_serieux, contient, interet, log, themes_correspondants
+from . import audio, controle, revues
+from .core import (RACINE, aujourd_hui, avis, bonus_serieux, contient, interet, log, themes_correspondants,
+                   url_sure)
 from .pipeline import ETAT, charger
 
 WEB = RACINE / "web"
@@ -21,6 +22,7 @@ MAX_RSS = 200
 # details/*.json : abstracts complets et auteurs, chargés à l'ouverture de « Détails » ou pour une recherche.
 DETAILS_A_PART = ("resume", "auteurs")
 INUTILES = ("sources", "pmcid", "revue_oa", "revue_info")   # non affichés (revue_info : rangé une fois par revue)
+FICHE_INUTILES = ("abstract", "consignes")                   # suivi interne des fiches
 LONGUEUR_EXTRAIT = 260                                       # extrait affiché tant qu'il n'y a pas de fiche IA
 
 
@@ -30,6 +32,8 @@ def _vide(v) -> bool:
 
 def leger(a: dict, avec_details: bool = False) -> dict:
     """Version d'un article pour le site : sans champs vides ni inutiles, abstract à part."""
+    if a.get("fiche"):
+        a = dict(a, fiche={k: v for k, v in a["fiche"].items() if k not in FICHE_INUTILES and not _vide(v)})
     sortie = {k: v for k, v in a.items() if k not in INUTILES and not _vide(v)
               and (avec_details or k not in DETAILS_A_PART)}
     if a.get("revue_oa") and a.get("revue_info"):
@@ -94,6 +98,8 @@ TYPES_SOURCE = [
 def type_etude(a: dict) -> dict:
     fiche = a.get("fiche") or {}
     typ = fiche.get("type_etude") if fiche.get("type_etude") not in (None, "autre") else ""
+    if a.get("avis"):
+        typ = a["avis"]
     if not typ:
         declares = " | ".join(a.get("types") or []).lower()
         typ = next((nom for nom, mots in TYPES_SOURCE if any(m in declares for m in mots)), "")
@@ -164,6 +170,8 @@ def construire(cfg: dict, inline: bool = False, articles: list[dict] | None = No
     mp3 = audio.pour_le_site() if (cfg.get("audio") or {}).get("actif", True) else {}
     enrichis = []
     for a in articles:
+        a = dict(a, fiche=controle.corriger(a.get("fiche"), a), avis=avis(a),
+                 url=url_sure(a.get("url")), url_libre=url_sure(a.get("url_libre")))
         e = themes_correspondants(a, etiquettes)
         info = revues.resume(infos_revues.get(a.get("revue_oa") or ""))
         enrichis.append(dict(a, etiquettes=e, revue_info=info, etude=type_etude(a), audio=mp3.get(a["id"], ""),

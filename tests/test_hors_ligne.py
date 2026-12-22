@@ -284,7 +284,10 @@ class TestVeille(unittest.TestCase):
             dernier = envois[-1]                                                        # le plus pertinent, en haut
             self.assertEqual(dernier["actions"][0]["url"], "https://moi.github.io/sci-feed/")
             self.assertIn("Option crédible", " ".join(m["message"] for m in envois))
-            # deuxième passage : rien de nouveau, rien n'est renvoyé
+            # passages suivants : jamais deux fois le même article, puis plus rien
+            notifications.notifier(self.cfg, forcer=True, client=FauxCourt())
+            liens = [m["click"] for m in envois]
+            self.assertEqual(len(liens), len(set(liens)))
             self.assertEqual(notifications.notifier(self.cfg, forcer=True, client=FauxCourt()), 0)
 
     # ---- notifications fiables malgré les retards de GitHub

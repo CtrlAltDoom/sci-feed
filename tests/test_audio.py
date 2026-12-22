@@ -16,8 +16,13 @@ FICHE = {"titre_court": "Hypnose digestive en groupe", "verdict": "Double le tau
          "pertinence_raison": "Ton approche de groupe", "pertinence": 5}
 
 
+# titres vraiment différents : la sélection écarte deux titres quasi identiques
+MOTS = ["Hypnosis", "Mindfulness", "Biofeedback", "Constipation", "Interoception", "Alexithymia", "Dyspepsia",
+        "Catastrophizing", "Exposure", "Probiotics", "Compassion"]
+
+
 def art(i, ajout=0, fiche=FICHE, **kw):
-    a = core.nouvel_article(titre=f"Article number {i}: a randomized trial", themes=["sii"], revue="Revue",
+    a = core.nouvel_article(titre=f"{MOTS[i % len(MOTS)]} {MOTS[(i * 3 + 1) % len(MOTS)]} number {i}: a randomized trial", themes=["sii"], revue="Revue",
                             resume="Background. " * 30, url=f"https://exemple.org/{i}")
     a.update(id=f"demo:{i}", ajoute_le=J(ajout), fiche=dict(fiche) if fiche else None, **kw)
     return a
@@ -39,6 +44,7 @@ class _Bac(unittest.TestCase):
         self.tmp = Path(tempfile.mkdtemp())
         self.cfg = core.charger_config()
         self.cfg["audio"] = {"actif": True, "jours_conserves": 7, "max_par_jour": 25, "pertinence_min": 4}
+        self.cfg["notifications"]["score_min"] = -99      # ici, toujours cinq articles (le tri est testé à part)
         self.patches = [mock.patch.object(audio, "DOSSIER", self.tmp / "audio"),
                         mock.patch.object(pipeline, "DATA", self.tmp),
                         mock.patch.object(pipeline, "FICHIER", self.tmp / "articles.json"),
@@ -67,7 +73,7 @@ class TestAudio(_Bac):
             self.assertIn(attendu, t)
         self.assertLess(t.index("Hypnose"), t.index("Population"))
         sans_titre = audio.morceaux(art(2, fiche=dict(FICHE, titre_court="")))
-        self.assertEqual(sans_titre[0], ("en", "Article number 2: a randomized trial."))   # titre original en anglais
+        self.assertEqual(sans_titre[0], ("en", art(2)["titre"] + "."))   # titre original en anglais
         self.assertEqual(sans_titre[1][0], "fr")
 
     def test_selection(self):
@@ -223,6 +229,10 @@ class TestAudioDuJour(_Bac):
     def test_script_de_secours_et_script_ia(self):
         base = self.base()
         jour = dt.date(2026, 11, 22)
+        # date figée : sans cela le MP3 du 22/11 est purgé (7 jours) et le test échoue à partir du 30/11
+        fige = mock.patch.object(audio, "aujourd_hui", lambda: jour)
+        fige.start()
+        self.addCleanup(fige.stop)
         s = audio.script_secours(base.articles[:2], jour)
         self.assertTrue(s.startswith("Bonjour, voici la veille SciFeed du dimanche 22 novembre. 2 articles"))
         self.assertIn("Premier article : Étude 1. Double le taux de répondeurs. Piste 1 à confirmer.", s)

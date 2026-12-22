@@ -47,7 +47,11 @@ jobs:
       name: github-pages
       url: ${{ steps.deploiement.outputs.page_url }}
     steps:
+      # ref: main = la base la plus récente. Sans cela, un passage qui a attendu son tour dans la file
+      # repart du commit de son déclenchement et réécrit une base périmée (fiches IA perdues le 26/11).
       - uses: actions/checkout@v7
+        with:
+          ref: main
 
       - uses: actions/setup-python@v7
         with:
