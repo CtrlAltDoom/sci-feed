@@ -33,10 +33,10 @@ def essai(nct, **champs):
                    **champs)
 
 
-def etude(nct, fin, statut="COMPLETED", refs=(), type_="ACTUAL"):
+def etude(nct, fin, statut="COMPLETED", refs=(), type_="ACTUAL", inscrit=None):
     return {"protocolSection": {"identificationModule": {"nctId": nct}, "statusModule": {
         "overallStatus": statut, "completionDateStruct": {"date": fin, "type": type_},
-        "primaryCompletionDateStruct": {"date": fin, "type": type_}, "studyFirstPostDateStruct": {"date": J(2000)}},
+        "primaryCompletionDateStruct": {"date": fin, "type": type_}, "studyFirstPostDateStruct": {"date": inscrit or J(2000)}},
         "referencesModule": {"references": [{"pmid": p, "type": t} for p, t in refs]}}}
 
 
@@ -181,7 +181,87 @@ class TestSuivi(unittest.TestCase):
         self.assertNotIn("nct:NCT00000001", d)
         self.assertNotIn("verifie", d["nct:NCT00000002"])
 
+    def test_panne_du_registre_ne_declasse_pas(self):
+        self.s.etudes = [etude("NCT00000001", J(400))]
+        self.s.notices = {"11": notice("11", "Hypnotherapy for IBS", nct="NCT00000001")}
+        self.passage(essai("NCT00000001"))
+        for panne in ("clinicaltrials", "esearch"):
+            self.vieillir()
+            self.s.pannes = {panne}
+            _, d = self.passage()
+            self.assertEqual([l["genre"] for l in d["nct:NCT00000001"]["liens"]], ["resultats"], panne)
+        # l'essai n'est plus dans la réponse du registre : on ne sait rien de plus, on ne change rien
+        self.vieillir()
+        self.s.pannes, self.s.etudes = set(), []
+        self.assertEqual(self.passage()[1]["nct:NCT00000001"]["liens"][0]["genre"], "resultats")
+
+    def test_date_prevue_depassee_ne_prouve_rien(self):
+        article_ = {"11": notice("11", "Baseline characteristics of the first participants", nct="NCT00000001")}
+        for statut, type_, genre in (("RECRUITING", "ESTIMATED", "liee"), ("SUSPENDED", "ESTIMATED", "liee"),
+                                     ("ACTIVE_NOT_RECRUITING", "ACTUAL", "resultats"), ("COMPLETED", "ACTUAL", "resultats")):
+            with self.subTest(statut=statut):
+                (self.tmp / "suivi.json").unlink(missing_ok=True)
+                self.s.etudes, self.s.notices = [etude("NCT00000001", J(60), statut, type_=type_)], article_
+                _, d = self.passage(essai("NCT00000001"))
+                self.assertEqual(d["nct:NCT00000001"]["liens"][0]["genre"], genre)
+
+    def test_protocole_de_soin_ou_d_essai(self):
+        e = {"principal": J(400)}
+        for genre, titres in {
+            "resultats": ["A brief hypnosis protocol for irritable bowel syndrome: a randomized controlled trial",
+                          "Efficacy of the Manchester protocol in IBS: results of a randomised trial",
+                          "Effect of a hypnosis protocol for the treatment of IBS in a randomised trial"],
+            "protocole": ["Hypnotherapy for IBS: study protocol for a randomised controlled trial",
+                          "Hypnotherapy for IBS: a randomised controlled trial (RCT) protocol",
+                          "Hypnotherapy for IBS: protocol for a two-arm, parallel-group trial",
+                          "Hypnotherapy for IBS - a protocol", "Protocol of a feasibility study of hypnosis",
+                          "The HYPNO study: rationale and design", "HYPNO, a protocol for a double-blind randomized trial"],
+            "liee": ["The Manchester hypnotherapy protocol"]}.items():
+            for titre in titres:
+                with self.subTest(titre=titre):
+                    self.assertEqual(suivi.genre_publication({"titre": titre, "date": J(10)}, e, {"NCT00000001"}), genre)
+        a = {"titre": "A hypnosis protocol for IBS: a randomised trial", "date": J(10),
+             "resume": "Patients will be randomised to two groups."}
+        self.assertEqual(suivi.genre_publication(a, e, {"NCT00000001"}), "protocole")       # l'abstract tranche
+
+    def test_reference_declaree_ecartee_interdit_aucune_publication(self):
+        """Essai inscrit après coup : résultats déclarés mais parus avant l'inscription, ou sans PMID."""
+        self.s.notices = {"31": notice("31", "Hypnotherapy for IBS", jour=J(1000))}
+        self.s.etudes = [etude("NCT00000001", J(1460), refs=[("31", "RESULT")], inscrit=J(100)),
+                         etude("NCT00000002", J(1460), refs=[(None, "RESULT")], inscrit=J(100)),
+                         etude("NCT00000003", J(1460), refs=[("31", "BACKGROUND")], inscrit=J(100))]
+        _, d = self.passage(*(essai(f"NCT0000000{i}") for i in (1, 2, 3)))
+        self.assertFalse(any(e.get("liens") for e in d.values()))
+        self.assertEqual([bool(suivi._rien_trouve(d[f"nct:NCT0000000{i}"], AUJ, 24)) for i in (1, 2, 3)],
+                         [False, False, True])
+
     # ------------------------------------------------------------ preprints
+    def test_biorxiv_a_tour_de_role(self):
+        self.cfg["suivi"]["biorxiv_max"] = 4
+        lot = [article(f"b{i}", doi=f"10.1101/2026.{i}", preprint=True, date=J(200 - i)) for i in range(8)]
+        appels, vrai = [], self.s.get
+
+        def get(url, params=None, **kw):
+            if "biorxiv" not in url:
+                return vrai(url, params, **kw)
+            appels.append(url.split("10.1101/")[1].split("/")[0])
+            if url.count("2026.0/"):                                 # le plus ancien échoue toujours
+                raise core.requests.ConnectionError("404")
+            return Reponse({"collection": [{"published": "NA"}]})
+        self.s.get = get
+        self.passage(*lot)
+        self.assertEqual(appels, [f"2026.{i}" for i in range(4)])    # l'échec n'arrête pas les suivants
+        self.vieillir()
+        self.passage()
+        self.assertEqual(sorted(set(appels)), [f"2026.{i}" for i in range(8)])
+        # service en panne : trois essais, puis on arrête
+        self.vieillir()
+        appels.clear()
+        self.s.get = lambda url, params=None, **kw: (appels.append(url), vrai(url, params, **kw))[1]
+        self.s.pannes = {"biorxiv"}
+        self.passage()
+        self.assertEqual(sum("biorxiv" in u for u in appels), 3)
+
     def preprints(self):
         return [article("cr", doi=P_CR, preprint=True), article("ep", doi=P_EPMC, preprint=True),
                 article("oa", doi=P_OA, preprint=True, auteurs=["Martin A"], revue="Preprints.org"),
@@ -213,7 +293,8 @@ class TestSuivi(unittest.TestCase):
     def test_hebdomadaire_et_pannes(self):
         self.s.pannes = {"http"}
         n, d = self.passage(*self.preprints(), essai("NCT00000001"))
-        self.assertEqual((n, d), (0, {}))                            # tout est en panne : rien ne casse, rien d'affirmé
+        self.assertEqual(n, 0)                                       # tout est en panne : rien ne casse, rien d'affirmé
+        self.assertEqual(d, {"bio": {"biorxiv": J(0)}})              # seule trace : le tour de rôle de bioRxiv
         self.s.pannes = {"crossref"}
         _, d = self.passage()
         self.assertEqual(sorted(k for k, e in d.items() if e.get("liens")), ["bio", "ep", "oa"])
@@ -265,6 +346,28 @@ class TestSuivi(unittest.TestCase):
             self.assertNotIn("a_signaler", json.dumps(d))
             self.vieillir()
             self.passage()
+            self.assertEqual(len(envois), 1)
+
+    def test_favori_reclasse_en_resultats_est_notifie(self):
+        """Résultats vus d'abord pendant une panne du registre : la notification arrive au passage suivant."""
+        envois = []
+        self.s.etudes, self.s.pannes = [etude("NCT00000001", J(400))], {"clinicaltrials"}
+        self.s.notices = {"11": notice("11", "Hypnotherapy for IBS", nct="NCT00000001")}
+        with mock.patch.dict("os.environ", {"SYNC_GIST_ID": "abc", "NTFY_TOPIC": "canal-test"}), \
+                mock.patch.object(notifications, "etat_appli", lambda: {"favoris": {"nct:NCT00000001": 1}}), \
+                mock.patch.object(sante.requests, "post", lambda url, json=None, **kw: envois.append(json) or Reponse({})):
+            _, d = self.passage(essai("NCT00000001"))
+            self.assertEqual((d["nct:NCT00000001"]["liens"][0]["genre"], envois), ("liee", []))
+            self.s.pannes = set()
+            _, d = self.passage()
+            self.assertEqual(d["nct:NCT00000001"]["liens"][0]["genre"], "resultats")
+            self.assertEqual(len(envois), 1)
+            self.assertIn("Résultats publiés", envois[0]["message"])
+            # date corrigée dans le registre, puis rétablie : pas de seconde notification
+            for fin, genre in ((J(2), "liee"), (J(400), "resultats")):
+                self.vieillir()
+                self.s.etudes = [etude("NCT00000001", fin)]
+                self.assertEqual(self.passage()[1]["nct:NCT00000001"]["liens"][0]["genre"], genre)
             self.assertEqual(len(envois), 1)
 
     # ------------------------------------------------------------ site

@@ -38,7 +38,16 @@ PREFIXES_NON_PUBLIES = SERVEURS_PREPRINT + ("10.5281/zenodo", "10.6084/", "10.17
 PREFIXES_BIORXIV = ("10.1101/", "10.64898/")
 TYPES_PUBLIES = {"article", "review", "letter", "book-chapter"}     # OpenAlex : ni résumé de congrès, ni preprint
 TERMINES = {"COMPLETED", "TERMINATED"}
-PROTOCOLE = re.compile(r"\bprotocols?\b|\brationale and (study )?design\b|\bdesign and rationale\b|\bstudy design\b", re.I)
+# « protocol » désigne souvent un protocole de SOIN (« a brief hypnosis protocol for IBS: a randomised trial ») :
+# il faut une tournure qui désigne le protocole de l'essai lui-même
+PROTOCOLE = re.compile(
+    r"\b(study|trial|rct|research)\b(\s*\([^)]*\))?\s+protocols?\b"                 # « study protocol »
+    r"|(^|[:.?–—]\s+|\s-\s+)(an?\s+|the\s+)?protocol\b"                             # « … : protocol for… »
+    r"|\bprotocol\s+(for|of)\s+(an?|the)\s+((?!(of|in|on|from|with)\b)[\w,()/-]+\s+){0,8}?(trial|study|rct)\b"
+    r"|\b(design|rationale) and protocol\b|\bprotocol and (design|rationale)\b|\bstatistical analysis plan\b"
+    r"|\brationale and (study )?design\b|\bdesign and rationale\b|\bstudy design\b", re.I)
+FUTUR = re.compile(r"\bwill be (randomly|randomi[sz]ed|recruited|enrolled|assigned|allocated)\b", re.I)
+ANNONCE = re.compile(r"\b(results?|findings|outcomes?|efficacy|effectiveness|effects?|randomi[sz]ed|trial)\b", re.I)
 SYNTHESE = re.compile(r"\b(systematic review|scoping review|meta-?analys[ie]s|umbrella review)\b", re.I)
 TYPES_ECARTES = {"review", "systematic review", "meta-analysis", "published erratum", "comment", "editorial",
                  "retraction of publication", "retraction notice", "news"}
@@ -70,7 +79,7 @@ def _fichier():
 
 
 def charger() -> dict:
-    """{"maj": jour, "articles": {id: {"verifie", "liens", "fin"}}} ; vide si absent ou abîmé."""
+    """{"maj": jour, "articles": {id: {"verifie", "liens", "fin", "declaree", "biorxiv"}}} ; vide si absent ou abîmé."""
     try:
         d = json.loads(_fichier().read_text(encoding="utf-8"))
         if isinstance(d.get("articles"), dict):
@@ -135,14 +144,21 @@ def registre(client: Client, ncts: list[str]) -> dict[str, dict]:
         p = e.get("protocolSection", {})
         s = p.get("statusModule", {})
         fin = s.get("completionDateStruct") or {}
-        reel = s.get("overallStatus") in TERMINES and fin.get("type", "ACTUAL") == "ACTUAL"
+        termine = s.get("overallStatus") in TERMINES
+        reel = termine and fin.get("type", "ACTUAL") == "ACTUAL"
+        # une date prévue, même dépassée, ne prouve pas la fin du recueil (essai encore en recrutement) :
+        # il faut une date constatée, ou un essai déclaré terminé
+        principal = next((d["date"] for d in (s.get("primaryCompletionDateStruct") or {}, fin)
+                          if d.get("date") and (termine or d.get("type") == "ACTUAL")), "")
+        refs = [r for r in (p.get("referencesModule") or {}).get("references", [])
+                if r.get("type") in ("RESULT", "DERIVED")]
         sortie[(p.get("identificationModule") or {}).get("nctId", "")] = {
             # une date de fin seulement prévue ne prouve pas que l'essai est terminé
             "fin": fin.get("date", "") if reel else "",
-            "principal": (s.get("primaryCompletionDateStruct") or {}).get("date", "") or fin.get("date", ""),
+            "principal": principal,
             "inscrit": (s.get("studyFirstPostDateStruct") or {}).get("date", ""),
-            "pmids": {str(r["pmid"]): r["type"] for r in (p.get("referencesModule") or {}).get("references", [])
-                      if r.get("pmid") and r.get("type") in ("RESULT", "DERIVED")},
+            "pmids": {str(r["pmid"]): r["type"] for r in refs if r.get("pmid")},
+            "declaree": bool(refs),    # même sans PMID, ou référence que l'on écarte ensuite
         }
     return sortie
 
@@ -179,13 +195,16 @@ def _chercher_europepmc(client: Client, requete: str) -> list[dict]:
 def genre_publication(a: dict, essai: dict, ncts: set[str]) -> str:
     """Ce qu'est l'article par rapport à l'essai : "resultats", "protocole", "liee" (cite l'essai sans
     qu'on puisse affirmer que ce sont ses résultats) ou "" (à ignorer). On ne parle de résultats que si
-    l'article ne concerne que cet essai et qu'il est paru après la fin du recueil principal."""
+    l'article ne concerne que cet essai et qu'il est paru après la fin constatée du recueil principal."""
     types = {t.lower() for t in a.get("types") or []}
     titre, resume = a.get("titre", ""), a.get("resume", "")
     if types & TYPES_ECARTES or SYNTHESE.search(titre) or len(ncts) > 3:
         return ""                      # synthèse qui cite l'essai, erratum, commentaire…
-    if PROTOCOLE.search(titre) or "clinical trial protocol" in types or "ethics and dissemination" in resume.lower():
+    if (PROTOCOLE.search(titre) or "clinical trial protocol" in types or "ethics and dissemination" in resume.lower()
+            or FUTUR.search(resume)):
         return "protocole"
+    if re.search(r"\bprotocols?\b", titre, re.I) and not ANNONCE.search(titre):
+        return "liee"                  # protocole d'essai ou de soin ? on n'affirme rien
     fin, paru = _jour(essai.get("principal")), _jour(a.get("date"))
     if len(ncts) > 1 or not fin or not paru or paru < fin:
         return "liee"
@@ -195,7 +214,8 @@ def genre_publication(a: dict, essai: dict, ncts: set[str]) -> str:
 def _declare_plausible(a: dict, essai: dict) -> bool:
     """Référence « RESULT » sans numéro NCT dans la notice. Beaucoup de promoteurs y rangent leur
     bibliographie (base du 22/12/2026 : 33 références, aucune à retenir) : on ne garde que ce qui est paru
-    après la fin du recueil ET après l'inscription, et qui ne cite pas un autre essai."""
+    après la fin du recueil ET après l'inscription, et qui ne cite pas un autre essai. Une référence écartée
+    ici (essai inscrit après coup, par exemple) empêche quand même d'écrire « aucune publication trouvée »."""
     bornes = [_jour(essai.get("principal")), _jour(essai.get("inscrit"))]
     paru = _jour(a.get("date"))
     return not a["_ncts"] and bool(paru) and None not in bornes and paru >= max(bornes)
@@ -372,17 +392,36 @@ def _a_revoir(a: dict, articles: dict, auj: dt.date, jours: int) -> bool:
     return vu is None or (auj - vu).days >= jours
 
 
-def _ajouter(suivi: dict, a: dict, liens: list[dict], jour: str) -> int:
-    """Range les nouveaux liens d'un article ; renvoie combien sont vraiment nouveaux."""
+def _a_annoncer(l: dict) -> bool:
+    return l["genre"] in ("resultats", "version") and not l.get("preprint")
+
+
+def _reclasser(l: dict, genre: str):
+    """Change le genre d'un lien connu. Devenu « résultats », il est à signaler comme un nouveau, mais une
+    seule fois : un aller-retour (date corrigée deux fois dans le registre) ne notifie pas de nouveau."""
+    avant = _a_annoncer(l)
+    l["genre"] = genre
+    if avant and not _a_annoncer(l):
+        if not l.pop("a_signaler", None):
+            l["signale"] = True
+    elif _a_annoncer(l) and not avant and not l.pop("signale", None):
+        l["a_signaler"] = True
+
+
+def _ajouter(suivi: dict, a: dict, liens: list[dict], jour: str, reclasser: bool = True) -> int:
+    """Range les nouveaux liens d'un article ; renvoie combien sont vraiment nouveaux. `reclasser` : faux si
+    un service n'a pas répondu, le genre calculé est alors moins sûr que celui déjà enregistré."""
     e = suivi["articles"].setdefault(a["id"], {})
     connus, nouveaux = e.get("liens", []), []
     for l in liens:
         deja = next((x for x in connus if _meme(x, l)), None)
         if deja:
-            deja.update({k: v for k, v in l.items() if k == "genre" or not deja.get(k)})
+            deja.update({k: v for k, v in l.items() if not deja.get(k)})
+            if reclasser and deja["genre"] != l["genre"]:
+                _reclasser(deja, l["genre"])
             continue
         l = dict(l, trouve=jour)
-        if l["genre"] in ("resultats", "version") and not l.get("preprint"):
+        if _a_annoncer(l):
             l["a_signaler"] = True     # mis sur TOUS les nouveaux liens : ce fichier public ne dit rien des favoris
         connus.append(l)
         nouveaux.append(l)
@@ -417,12 +456,14 @@ def suivre(cfg: dict, http=None) -> int:
 
     for lot, infos, liens, complet in chercher_essais(client, cfg, essais, base):
         for a in lot:
-            nouveaux += _ajouter(suivi, a, liens.get(a["nct"], []), auj.isoformat())
+            nouveaux += _ajouter(suivi, a, liens.get(a["nct"], []), auj.isoformat(),
+                                 reclasser=complet and a["nct"] in infos)
             e = suivi["articles"][a["id"]]
             if a["nct"] in infos:
-                e.pop("fin", None)
-                if infos[a["nct"]]["fin"]:
-                    e["fin"] = infos[a["nct"]]["fin"]
+                for k in ("fin", "declaree"):
+                    e.pop(k, None)
+                    if infos[a["nct"]][k]:
+                        e[k] = infos[a["nct"]][k]
             if complet:                # sinon : revu la semaine prochaine, et on n'affirme rien
                 e["verifie"] = auj.isoformat()
                 verifies += 1
@@ -432,14 +473,25 @@ def suivre(cfg: dict, http=None) -> int:
     for lot, liens, complet in chercher_preprints(client, cfg, preprints):
         trouves.update(liens)
         faits += [(a, complet) for a in lot]
-    try:                               # complément : une requête par preprint, les plus anciens d'abord
-        reste = [a for a, _ in faits if a["doi"].startswith(PREFIXES_BIORXIV) and a["doi"] not in trouves]
-        for a in sorted(reste, key=lambda a: a.get("date", ""))[:o.get("biorxiv_max", 40)]:
+    # complément : une requête par preprint, à tour de rôle (jamais demandés d'abord, puis les moins récemment)
+    demande = lambda a: (suivi["articles"].get(a["id"]) or {}).get("biorxiv", "")
+    reste = [a for a, _ in faits if a["doi"].startswith(PREFIXES_BIORXIV) and a["doi"] not in trouves]
+    echecs = 0
+    for a in sorted(reste, key=lambda a: (demande(a), a.get("date", "")))[:o.get("biorxiv_max", 40)]:
+        try:
             l = _biorxiv(client, a)
+            echecs = 0
             if l:
                 trouves[a["doi"]] = l
-    except Exception as ex:
-        log.info("Suivi : bioRxiv/medRxiv interrompu (%s)", type(ex).__name__)
+        except Epuise:
+            break
+        except Exception as ex:        # un preprint en échec ne bloque pas les suivants
+            echecs += 1
+            log.info("Suivi : bioRxiv/medRxiv, %s sans réponse (%s)", a["doi"], type(ex).__name__)
+        # noté même en échec : sinon il reviendrait en tête chaque semaine
+        suivi["articles"].setdefault(a["id"], {})["biorxiv"] = auj.isoformat()
+        if echecs >= 3:                # service en panne : inutile d'insister
+            break
     try:
         _completer_liens(client, list(trouves.values()), base)
     except Exception as ex:            # il manquera la revue ou la date, pas le lien
@@ -518,9 +570,9 @@ def _precision(l: dict) -> str:
 
 def _rien_trouve(e: dict, auj: dt.date, mois: int) -> dict | None:
     """« Aucune publication trouvée » : seulement si l'essai est terminé depuis plus de `mois` mois et que
-    la dernière recherche, complète, est récente. On dit ce qu'on a cherché, jamais que rien n'existe."""
+    la dernière recherche, complète, est récente, et si le registre n'en déclare aucune. On dit ce qu'on a cherché, jamais que rien n'existe."""
     fin, vu = _jour(e.get("fin")), _jour(e.get("verifie"))
-    if e.get("liens") or not fin or not vu or (auj - vu).days > 60:
+    if e.get("liens") or e.get("declaree") or not fin or not vu or (auj - vu).days > 60:
         return None
     if (auj.year - fin.year) * 12 + auj.month - fin.month <= mois:
         return None
