@@ -41,7 +41,7 @@ h1 { font-size: 1.15rem; margin: 0; letter-spacing: -.01em; }
   background: var(--accent); color: #fff; font-size: .72rem; font-weight: 600; display: inline-block; text-align: center; }
 #btn-filtres[aria-expanded="true"] .nb-filtres:not(:empty) { background: #fff; color: var(--accent); }
 @media (prefers-color-scheme: dark) { .icone[aria-expanded="true"], .rond[aria-expanded="true"] { color: #0d1211; }
-  .nb-filtres:not(:empty) { color: #0d1211; } }
+  .nb-filtres:not(:empty), .chip[aria-pressed="true"] { color: #0d1211; } }
 .panneau { max-height: calc(100vh - 140px); overflow-y: auto; overscroll-behavior: contain; }
 .entete { padding-top: 10px; padding-bottom: 8px; }
 #recherche { width: 100%; margin-top: 10px; padding: 10px 14px; border-radius: 999px;
@@ -62,7 +62,7 @@ h1 { font-size: 1.15rem; margin: 0; letter-spacing: -.01em; }
   overflow: hidden; text-overflow: ellipsis; }
 .chip[class*="f-"]:not(.f-) { border-color: var(--c); color: var(--c-texte); }
 .chip[aria-pressed="true"], .chip[class*="f-"][aria-pressed="true"] { background: var(--c); border-color: var(--c); color: #fff; }
-.chip .n { opacity: .65; margin-left: 4px; font-size: .75rem; }
+.chip .n { opacity: .85; margin-left: 4px; font-size: .75rem; }
 .bascule { flex: none; border: 1px dashed var(--doux); background: none; border-radius: 999px;
   padding: 5px 12px; font-size: .82rem; cursor: pointer; color: var(--doux); white-space: nowrap; }
 
@@ -111,8 +111,9 @@ main { max-width: 760px; margin: 0 auto; padding: 8px 12px 24px; }
 
 .carte { background: var(--carte); border-radius: var(--rayon); box-shadow: var(--ombre);
   border: 1px solid var(--ligne); padding: 14px 14px 10px; margin-bottom: 10px; }
-.carte.lu { opacity: .62; }
-.carte.lu:hover, .carte.lu:focus-within { opacity: 1; }
+/* lu : plus discret, mais toujours lisible (pas d'opacité, qui faisait tomber le contraste à 2,6) */
+.carte.lu.replie h2 { font-weight: 450; color: var(--doux); }
+.carte.lu.replie { box-shadow: none; }
 .meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: .76rem; color: var(--doux); }
 .badge { border-radius: 6px; padding: 1px 7px; font-weight: 600; font-size: .72rem;
   background: var(--accent-clair); color: var(--accent); }
@@ -150,10 +151,10 @@ details p { margin: 6px 0; }
 @media (prefers-color-scheme: dark) { .badge.nouveau { background: #163d2e; color: #9be3c1; } }
 .lien.nouveaux { font-weight: 600; }
 @media (prefers-color-scheme: dark) { .badge.animal { background: #e05252; color: #1b0d0d; } }
-.actions { display: flex; flex-wrap: wrap; gap: 6px; border-top: 1px solid var(--ligne);
+.actions { display: flex; flex-wrap: wrap; gap: 0 6px; border-top: 1px solid var(--ligne);
   margin-top: 8px; padding-top: 8px; }
-.actions button, .actions a { border: 0; background: none; font-size: .8rem; color: var(--doux);
-  padding: 4px 8px; border-radius: 8px; cursor: pointer; text-decoration: none; }
+.actions button, .actions a { border: 0; background: none; font-size: .85rem; color: var(--doux);
+  min-height: 44px; display: inline-flex; align-items: center; padding: 4px 8px; border-radius: 8px; cursor: pointer; text-decoration: none; }
 .actions button:hover, .actions a:hover { background: var(--accent-clair); color: var(--accent); }
 .actions .actif { color: var(--or); font-weight: 600; }
 .plus { display: block; margin: 12px auto; padding: 10px 22px; border-radius: 999px;
@@ -232,8 +233,8 @@ details p { margin: 6px 0; }
 .carte.replie .plein, .carte:not(.replie) .mini { display: none; }
 .mini { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; font-size: .74rem; color: var(--doux); }
 .mini .attente { font-size: .74rem; }
-.mini-fav { margin-left: auto; border: 0; background: none; color: var(--doux); font-size: 1.15rem; line-height: 1;
-  padding: 4px 6px; cursor: pointer; }
+.mini-fav { border: 0; background: none; color: var(--doux); font-size: 1.15rem; line-height: 1;
+  min-width: 44px; min-height: 44px; margin: -10px -10px -8px auto; padding: 4px 6px; cursor: pointer; }
 .mini-fav.actif { color: var(--or); }
 .actions .ouvrir { color: var(--accent); font-weight: 600; }
 .carte.replie .meta { flex-wrap: nowrap; white-space: nowrap; overflow-x: auto; scrollbar-width: none; }
@@ -285,3 +286,20 @@ html.verre .icone:not([aria-expanded="true"]):not([aria-pressed="true"]) { backg
   max-width: min(92vw, 460px); padding: 10px 16px; border-radius: 12px; font-size: .88rem; line-height: 1.35;
   background: #1f2937; color: #fff; box-shadow: 0 6px 24px rgba(0,0,0,.3); text-align: center; }
 #annonce.visible { opacity: 1; transform: none; }
+
+/* carte repliée : titre français et conclusion ; le titre original revient en dépliant */
+.apercu { margin: 2px 0 4px; font-size: .9rem; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.carte.lu .apercu { color: var(--doux); }
+.carte:not(.replie) .apercu, .carte.replie .titre-vo { display: none; }
+.titre-vo { margin: 0 0 6px; font-size: .85rem; font-style: italic; color: var(--doux); }
+.prudence { margin: 0 0 8px; padding: 6px 10px; border-left: 3px solid var(--moyen); font-size: .82rem; color: var(--doux); }
+.mini .douteux { color: var(--faible); font-weight: 600; }
+@media (prefers-color-scheme: dark) { .mini .douteux { color: #f19a9a; } }
+
+/* cibles confortables au doigt (44 px) */
+.entete .icone { min-height: 44px; }
+.entete .rond, .entete .rouage { min-width: 44px; }
+.resume-liste .lien { padding: 12px 4px; margin: -8px 0; }
+#annonce.avec-action { display: flex; align-items: center; gap: 12px; pointer-events: auto; }
+#annonce button { min-height: 44px; margin: -8px -6px -8px 0; padding: 0 12px; border: 0; background: none; color: inherit; font-weight: 700;
+  text-decoration: underline; cursor: pointer; }

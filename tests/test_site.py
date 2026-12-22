@@ -11,6 +11,7 @@ import os
 import shutil
 import tempfile
 import threading
+import time
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -25,7 +26,7 @@ except ImportError:          # pragma: no cover
 J = lambda n: (core.aujourd_hui() - dt.timedelta(days=n)).isoformat()
 
 
-def exemples():
+def exemples(fr=False):
     """Quelques articles fictifs : récents et anciens, avec ou sans fiche IA."""
     def art(i, titre, themes, ajout, resume, fiche=None):
         a = core.nouvel_article(titre=titre, themes=themes, revue="Revue fictive", date=ajout, resume=resume,
@@ -40,11 +41,20 @@ def exemples():
         art(2, "Alexithymia and interoception in functional dyspepsia", ["alexithymie"], J(1),
             "Cross-sectional study of interoceptive accuracy. " * 12),
         art(3, "Exposure therapy for ARFID: an older pilot study", ["arfid_toc"], J(60),
-            "Pilot study of exposure-based therapy in avoidant restrictive food intake disorder."),
+            "Pilot study of exposure-based therapy in avoidant restrictive food intake disorder.",
+            {"titre_court": "Côlon irritable et anxiété à l'école", "conclusion_simple": "Piste à confirmer.", "modele": "m",
+             "verdict": "Gain de 77 %", "type_etude": "transversale", "a_verifier": ["77"], "niveau_preuve": 2} if fr else None),
     ]
 
 
 class Silencieux(http.server.SimpleHTTPRequestHandler):
+    muet = threading.Event()           # réseau présent mais muet : le serveur accepte et ne répond pas
+
+    def do_GET(self):
+        while self.muet.is_set():
+            time.sleep(0.05)
+        super().do_GET()
+
     def log_message(self, *a):
         pass
 
@@ -423,6 +433,57 @@ class TestSite(unittest.TestCase):
         p.wait_for_function("document.getElementById('perso').open")             # retour aux réglages
         self.assertIn("ARFID bis", p.inner_text("#perso-puces"))
         self.assertIn("1 à moi", p.inner_text("#sujets-resume"))
+
+    def test_carte_repliee_en_francais(self):
+        """Carte repliée : titre français et conclusion ; dépliée : titre original et signalements."""
+        ctx = self.navigateur.new_context(viewport={"width": 400, "height": 850}, service_workers="block")
+        self.addCleanup(ctx.close)
+        p = ctx.new_page()
+        p.route("**/data.json", lambda r: r.fulfill(json={"meta": {"themes": [{"id": "sii", "nom": "SII"}], "etiquettes": []}, "articles": [
+            exemples(True)[2], exemples()[1]]}))
+        p.goto(self.url)
+        carte = p.locator(".carte").filter(has_text="Côlon irritable")
+        self.assertEqual(carte.locator("h2").text_content(), "Côlon irritable et anxiété à l'école")
+        self.assertTrue(carte.locator(".apercu").is_visible())
+        self.assertTrue(carte.locator(".titre-vo").is_hidden())
+        self.assertIn("chiffre à vérifier", carte.locator(".mini").text_content())
+        self.deplier(carte)
+        self.assertIn("Exposure therapy for ARFID", carte.locator(".titre-vo").inner_text())
+        self.assertIn("un lien, pas une preuve de cause", carte.locator(".prudence").inner_text())
+        self.assertIn("absent de l'abstract : 77", carte.locator(".prudence").inner_text())
+        # recherche sans accents, et équivalents anglais / français
+        p.click("#btn-recherche")
+        for q, n in (("colon irritable", 1), ("IBS", 1), ("anxiete ecole", 1), ("dyspepsie", 1), ("dyspepsia alexithymie", 1), ("anx", 1), ("zebre", 0)):
+            p.fill("#recherche", q)
+            p.wait_for_function("(n) => document.getElementById('compteur').textContent.startsWith(n + ' article ')", arg=n)
+
+    def test_tout_lu_annuler(self):
+        p = self.page
+        self.deplier(p.locator(".carte", has_text="Alexithymia"))                  # un article lu avant
+        p.click("#tout-lu")
+        p.wait_for_function("document.getElementById('compteur').textContent.includes('0 non lu')")
+        self.assertIn("2 articles marqués comme lus", p.inner_text("#annonce"))
+        p.click("#annonce button")
+        p.wait_for_function("document.getElementById('compteur').textContent.includes('2 non lus')")
+        etat = p.evaluate("JSON.parse(localStorage.getItem('veille-etat-v1'))")
+        self.assertEqual(list(etat["lus"]), ["demo:2"])
+        self.assertEqual([k for k in etat["horo"] if k.startswith("lus|")], ["lus|demo:2"])
+
+    def test_reseau_muet(self):
+        """Réseau présent mais muet (métro) : l'appli s'ouvre avec ce qu'elle a, au lieu d'un écran vide."""
+        p = self.page
+        p.wait_for_function("navigator.serviceWorker && navigator.serviceWorker.controller !== null")
+        p.reload()
+        p.wait_for_function("document.querySelectorAll('.carte').length === 3")
+        p.wait_for_function("Promise.all(['data.json', 'app.js', './'].map((f) => caches.match(f))).then((l) => l.every(Boolean))", polling=200)
+        Silencieux.muet.set()
+        try:
+            debut = time.monotonic()
+            p.reload(wait_until="commit", timeout=8000)
+            p.wait_for_function("document.querySelectorAll('.carte').length >= 2", timeout=8000)
+            self.assertLess(time.monotonic() - debut, 5)
+        finally:
+            Silencieux.muet.clear()
 
     def test_hors_connexion(self):
         p = self.page

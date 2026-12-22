@@ -1,7 +1,8 @@
 /* Service worker : l'appli s'ouvre même hors connexion.
-   Tout passe par le réseau d'abord (toujours la dernière version : page, style et données
-   cohérents entre eux) ; le cache ne sert que si le réseau ne répond pas. */
-const CACHE = "veille-v23";
+   Le réseau d'abord (toujours la dernière version), mais pas plus de 1,5 s : ensuite, on sert ce qu'on
+   a déjà et le téléchargement continue derrière. Un réseau présent mais muet (métro, wifi d'hôtel)
+   ne laisse donc plus l'écran vide. Le cache sert aussi si le site répond par une erreur. */
+const CACHE = "veille-v24", DELAI = 1500;
 const COQUILLE = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "logo.png", "icone-192.png", "favicon-64.png"];
 
 self.addEventListener("install", (e) => {
@@ -18,12 +19,28 @@ self.addEventListener("fetch", (e) => {
   if (e.request.method !== "GET" || url.origin !== location.origin) return;   // GitHub, PubMed… : pas touchés
   // MP3 des fiches : lus par morceaux (requêtes Range) et volumineux, laissés au navigateur
   if (url.pathname.includes("/audio/") || e.request.headers.has("range")) return;
-  e.respondWith(
-    fetch(e.request, { cache: "no-cache" })
-      .then((rep) => {
-        if (rep.ok) { const copie = rep.clone(); caches.open(CACHE).then((c) => c.put(e.request, copie)); }
-        return rep;
-      })
-      .catch(() => caches.match(e.request, { ignoreSearch: true }))
-  );
+  const garde = caches.match(e.request, { ignoreSearch: true });
+  let serviDuCache = false;
+  const reseau = fetch(e.request, { cache: "no-cache" }).then(async (rep) => {
+    if (!rep.ok) return rep;
+    const copie = rep.clone(), ancien = await garde;
+    await (await caches.open(CACHE)).put(e.request, copie);
+    const marque = (r) => r && (r.headers.get("etag") || r.headers.get("last-modified"));
+    if (serviDuCache && url.pathname.endsWith("/data.json") && marque(ancien) !== marque(rep)) {
+      const page = e.clientId && await self.clients.get(e.clientId);
+      if (page) page.postMessage("donnees-recentes");
+    }
+    return rep;
+  });
+  e.waitUntil(reseau.catch(() => { }));
+  e.respondWith((async () => {
+    const ancien = await garde;
+    if (!ancien) return reseau;
+    // une fois la page servie du cache, ses fichiers suivent sans attendre : rapides, et de la même version
+    const delai = Date.now() < lentJusqua ? 0 : DELAI;
+    const rep = await Promise.race([reseau.catch(() => null), new Promise((ok) => setTimeout(ok, delai, "lent"))]);
+    if (rep === "lent") { serviDuCache = true; lentJusqua = Date.now() + 5000; return ancien; }
+    return rep && rep.ok ? rep : ancien;
+  })());
 });
+let lentJusqua = 0;
