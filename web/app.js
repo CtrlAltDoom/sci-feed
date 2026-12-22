@@ -103,6 +103,7 @@
       actif: () => !!cfg.jeton,
       message: () => dernierMessage || (cfg.jeton ? "Connecté" : "Non configurée"),
       ok: () => dernierOk,
+      derniere: () => cfg.derniere || "",
       planifier() { if (!cfg.jeton) return; clearTimeout(minuterie); minuterie = setTimeout(synchroniser, 4000); },
       maintenant: synchroniser,
       connecter(jeton) { cfg = { jeton: jeton.trim() }; garder(); return synchroniser(); },
@@ -285,10 +286,58 @@
       (libelleR ? `<span>${pts} ${esc(libelleR)}</span>` : "") + morceaux.map((m) => `<span>${m}</span>`).join("") + `</div>`;
   }
 
+  // ---------- recherche ----------
+  // Sans accents ni tirets, dans la fiche française comme dans le texte anglais. Les équivalents les plus
+  // courants sont cherchés ensemble : « côlon irritable » trouve aussi « irritable bowel » et « IBS ».
+  const normaliser = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+    .replace(/œ/g, "oe").replace(/[^a-z0-9*]+/g, " ").trim();
+  const EQUIVALENTS = [
+    ["colon irritable", "intestin irritable", "sii", "irritable bowel", "ibs"],
+    ["troubles fonctionnels intestinaux", "functional gastrointestinal", "gut brain interaction", "dgbi"],
+    ["anxiete", "anxieux", "anxiety", "anxious"], ["douleur", "pain"], ["depression", "depressive", "depressif"],
+    ["hypnose", "hypnotherapie", "hypnosis", "hypnotherapy"], ["alexithymie", "alexithymia"],
+    ["tcc", "cognitivo comportementale", "cbt", "cognitive behavioral", "cognitive behavioural"],
+    ["pleine conscience", "mindfulness"], ["autocompassion", "auto compassion", "self compassion"],
+    ["act", "acceptation et engagement", "acceptance and commitment"],
+    ["toc", "obsessionnel compulsif", "ocd", "obsessive compulsive"],
+    ["tca", "troubles alimentaires", "eating disorder"], ["arfid", "avoidant restrictive food intake"],
+    ["microbiote", "microbiota", "microbiome"], ["dyspepsie", "dyspepsia"], ["ballonnement", "bloating"],
+    ["diarrhee", "diarrhea", "diarrhoea"], ["sommeil", "sleep"], ["honte", "shame"], ["stigmatisation", "stigma"],
+    ["evitement", "avoidance"], ["catastrophisation", "catastrophizing", "catastrophising"], ["fatigue", "tiredness"],
+    ["essai randomise", "randomized", "randomised"], ["meta analyse", "meta analysis"], ["enfant", "child", "pediatric", "paediatric"],
+    ["intestin cerveau", "gut brain", "brain gut"], ["mici", "inflammatory bowel", "ibd"], ["psychotherapie", "psychotherapy"],
+  ];
+  // un sigle (« SII », « TOC ») est cherché en mot entier ; un mot tapé, dès son début (« anx »)
+  const present = (texte, mot, tape) => mot.length <= 3 && !tape ? texte.includes(" " + mot + " ") : texte.includes(" " + mot) || (mot.length >= 5 && texte.includes(mot));
+  function analyserRecherche(saisie) {
+    let q = " " + normaliser(saisie).replace(/\*/g, "") + " ";
+    const groupes = [], aussi = [];
+    EQUIVALENTS.map((g) => [g, g.filter((v) => q.includes(" " + v + " ") || q.includes(" " + v + "s ")).sort((x, y) => y.length - x.length)[0]])
+      .filter((x) => x[1]).sort((x, y) => y[1].length - x[1].length).forEach(([g, v]) => {
+        const re = new RegExp(" " + v + "s? ");
+        if (!re.test(q)) return;                                    // déjà pris par une expression plus longue
+        q = q.replace(re, " "); groupes.push(g); aussi.push(...g.filter((x) => x !== v));
+      });
+    q.split(" ").filter(Boolean).forEach((m) => groupes.push([m]));
+    return { groupes, aussi };
+  }
+  // texte de recherche d'un article, préparé une fois (refait quand son abstract arrive)
+  function texteCherche(a) {
+    if (a.rech && a.rech.complet === !!a.detailsOk) return a.rech;
+    const f = a.fiche || {}, tout = (l) => " " + normaliser(l.flat().filter(Boolean).join(" ")) + " ";
+    a.rech = { complet: !!a.detailsOk,
+      proche: tout([a.titre, f.titre_court, f.verdict, f.conclusion_simple, f.type_etude, f.population, f.mots_cles_fr]),
+      reste: tout([a.resume || a.extrait, a.mots_cles, a.revue, a.auteurs, f.resultats_cles, f.conclusion, f.intervention, f.limites,
+        a.doi, a.pmid, a.nct]) };
+    return a.rech;
+  }
+
   // ---------- filtrage / tri ----------
+  let rechercheAussi = [];
   function filtrer() {
-    const q = $("recherche").value.trim().toLowerCase();
-    const mots = q ? q.split(/\s+/) : [];
+    const { groupes: mots, aussi } = analyserRecherche($("recherche").value);
+    rechercheAussi = aussi;
+    const enTete = new Set();                                       // mots trouvés dans le titre ou la fiche : d'abord
     const niv = parseInt(etat.niveau, 10) || 0;
     const nivRevue = parseInt(etat.revue, 10) || 0;
     if (mots.length || etat.themes.some((t) => t.startsWith("m_"))) chercherDansAbstracts();
@@ -311,10 +360,11 @@
       if (niv && !((a.fiche && a.fiche.niveau_preuve) >= niv)) return false;
       if (nivRevue && !((a.revue_info && a.revue_info.niveau) >= nivRevue)) return false;
       if (mots.length) {
-        const f = a.fiche || {};
-        const texte = [a.titre, a.resume || a.extrait, (a.mots_cles || []).join(" "), a.revue, (a.auteurs || []).join(" "), f.verdict,
-          (f.resultats_cles || []).join(" "), (f.mots_cles_fr || []).join(" ")].join(" ").toLowerCase();
-        if (!mots.every((m) => texte.includes(m))) return false;
+        const t = texteCherche(a);
+        const dans = (texte) => (g) => g.some((m) => present(texte, m, g.length === 1));
+        const dansProche = mots.map(dans(t.proche));
+        if (!mots.every((g, i) => dansProche[i] || dans(t.reste)(g))) return false;
+        if (dansProche.every(Boolean)) enTete.add(a.id);
       }
       return true;
     });
@@ -329,6 +379,7 @@
     } else {
       liste.sort((x, y) => recent(y).localeCompare(recent(x)));
     }
+    if (enTete.size && etat.tri === "pourmoi") liste.sort((x, y) => enTete.has(y.id) - enTete.has(x.id));   // tri stable
     return liste;
   }
 
@@ -527,12 +578,18 @@
       (profil ? "Pour situer mes besoins : " + profil + "\n" : "") + "\n" + texteAPartager(a, true);
   }
   let annonceMinuterie = 0;
-  function annoncer(msg) {
+  function annoncer(msg, action, duree = 6000) {                     // action facultative : { texte, faire }
     let el = $("annonce");
     if (!el) { el = document.createElement("div"); el.id = "annonce"; el.setAttribute("role", "status"); document.body.appendChild(el); }
-    el.textContent = msg; el.classList.add("visible");
+    el.textContent = msg; el.classList.add("visible"); el.classList.toggle("avec-action", !!action);
+    if (action) {
+      const b = document.createElement("button");
+      b.type = "button"; b.textContent = action.texte;
+      b.addEventListener("click", () => { el.classList.remove("visible", "avec-action"); action.faire(); });
+      el.appendChild(b);
+    }
     clearTimeout(annonceMinuterie);
-    annonceMinuterie = setTimeout(() => el.classList.remove("visible"), 6000);
+    annonceMinuterie = setTimeout(() => el.classList.remove("visible", "avec-action"), duree);
   }
   async function copier(texte) {
     try { await navigator.clipboard.writeText(texte); return true; } catch (e) { /* navigateur ancien ou refus */ }
@@ -575,6 +632,7 @@
     const badges = [];
     if (estNouveau(a)) badges.push(`<span class="badge nouveau">Nouveau</span>`);
     if (a.retracte) badges.push(`<span class="badge ret">RÉTRACTÉ</span>`);
+    if (a.avis) badges.push(`<span class="badge pp">avis de ${esc(a.avis)}, pas une étude</span>`);
     if (a.preprint) badges.push(`<span class="badge pp">preprint · non relu</span>`);
     if (a.essai_registre) badges.push(`<span class="badge reg">essai enregistré</span>`);
     if ((a.etiquettes || []).includes("animal")) badges.push(`<span class="badge animal">Étude animale</span>`);
@@ -594,7 +652,11 @@
       if (f.qualite_methodo && f.qualite_methodo !== "non évaluable")
         indic.push(`<span>Méthodo <b class="q-${esc(f.qualite_methodo)}">${esc(f.qualite_methodo)}</b></span>`);
       if (f.pertinence) indic.push(`<span>Pour moi ${points(f.pertinence, "Pertinence")}</span>`);
+      const prudence = [];
+      if (/^(transversale|cohorte|cas-témoins)$/.test(f.type_etude || "")) prudence.push("Étude d'observation : un lien, pas une preuve de cause.");
+      if ((f.a_verifier || []).length) prudence.push(`Chiffre à vérifier, absent de l'abstract : ${f.a_verifier.map(esc).join(" ; ")}.`);
       corps = (f.verdict ? `<p class="verdict">${esc(f.verdict)}</p>` : "") +
+        (prudence.length ? `<p class="prudence">${prudence.join("<br>")}</p>` : "") +
         (indic.length ? `<div class="indic">${indic.join("")}</div>` : "") +
         ((f.resultats_cles || []).length ? `<ul class="cles">${f.resultats_cles.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "");
     } else {
@@ -611,9 +673,11 @@
     const mini = [];
     if (f && f.niveau_preuve) mini.push(`<span>Preuve ${points(f.niveau_preuve, "Niveau de preuve")}</span>`);
     if (f && f.pertinence) mini.push(`<span>Pour moi ${points(f.pertinence, "Pertinence")}</span>`);
+    if (f && (f.a_verifier || []).length) mini.push(`<span class="douteux">chiffre à vérifier</span>`);
     if (!f) mini.push(`<span class="attente">${a.resume || a.extrait ? "fiche IA à venir" : "pas d'abstract"}</span>`);
     return `<article class="carte${lu ? " lu" : ""}${ouvert ? "" : " replie"}" data-id="${esc(a.id)}">${meta}
-      <h2><button class="titre-btn" type="button" data-act="deplier" aria-expanded="${ouvert}">${esc(a.titre)}</button></h2>
+      <h2><button class="titre-btn" type="button" data-act="deplier" aria-expanded="${ouvert}">${esc((f && f.titre_court) || a.titre)}</button></h2>
+      ${f && f.titre_court ? `<p class="titre-vo" lang="en">${esc(a.titre)}</p>` : ""}${f && (f.conclusion_simple || f.verdict) ? `<p class="apercu">${esc(f.conclusion_simple || f.verdict)}</p>` : ""}
       <div class="mini">${mini.join("")}<button data-act="fav" class="mini-fav${fav ? " actif" : ""}" title="Favori" aria-label="Favori">${fav ? "★" : "☆"}</button></div>
       <div class="plein">
       ${ligneRevue(a)}
@@ -659,7 +723,8 @@
     const liste = filtrer();
     const nonLus = liste.filter((a) => !etat.lus[a.id]).length;
     $("compteur").textContent = `${liste.length} article${liste.length > 1 ? "s" : ""} · ${nonLus} non lu${nonLus > 1 ? "s" : ""}` +
-      (rechercheAbstracts ? " · recherche dans les abstracts…" : "");
+      (rechercheAbstracts ? " · recherche dans les abstracts…" : "") +
+      (rechercheAussi.length ? " · aussi cherché : " + rechercheAussi.join(", ") : "");
     const nbNouveaux = DATA.articles.filter((a) => estNouveau(a) && !etat.masques[a.id]).length;
     const bn = $("voir-nouveaux");
     bn.hidden = !nbNouveaux && etat.vue !== "nouveaux";
@@ -1258,6 +1323,15 @@
         return;
       }
       const bascule = (cat) => poser(cat, id, etat[cat][id] ? 0 : 1);
+      if (b.dataset.act === "fav" && etat.vue !== "favoris") {      // l'étoile change tout de suite, sans redessiner la liste
+        bascule("favoris"); enregistrer(); majFavoris();
+        const v = !!etat.favoris[id];
+        c.querySelectorAll('[data-act="fav"]').forEach((x) => {
+          x.classList.toggle("actif", v);
+          x.textContent = (v ? "★" : "☆") + (x.classList.contains("mini-fav") ? "" : " Favori");
+        });
+        return;
+      }
       if (b.dataset.act === "fav") bascule("favoris");
       if (b.dataset.act === "lu") bascule("lus");
       if (b.dataset.act === "masquer") bascule("masques");
@@ -1280,7 +1354,23 @@
       chargerDetails([a]).then(() => remplir(false), () => remplir(true));
     }, true);
     $("plus").addEventListener("click", () => { affiches += PAR_PAGE; afficher(); });
-    $("tout-lu").addEventListener("click", () => { filtrer().forEach((a) => { if (!etat.lus[a.id]) poser("lus", a.id, 1); }); enregistrer(); rafraichir(); });
+    $("tout-lu").addEventListener("click", () => {
+      const avant = filtrer().filter((a) => !etat.lus[a.id]).map((a) => [a.id, etat.horo["lus|" + a.id]]);
+      if (!avant.length) return;
+      avant.forEach(([id]) => poser("lus", id, 1));
+      enregistrer(true); rafraichir();                              // envoyé aux autres appareils après le délai d'annulation
+      const envoi = setTimeout(() => sync.planifier(), 10000), n = avant.length, derniere = sync.derniere();
+      annoncer(`${n} article${n > 1 ? "s" : ""} marqué${n > 1 ? "s" : ""} comme lu${n > 1 ? "s" : ""}.`, { texte: "Annuler", faire: () => {
+        clearTimeout(envoi);
+        const deja = sync.derniere() !== derniere;                  // synchronisé entre-temps : l'annulation doit être datée aussi
+        avant.forEach(([id, h]) => {
+          if (deja) { poser("lus", id, 0); return; }
+          delete etat.lus[id];
+          if (h) etat.horo["lus|" + id] = h; else delete etat.horo["lus|" + id];
+        });
+        enregistrer(!deja); rafraichir();
+      } }, 10000);
+    });
     $("export").addEventListener("click", exporterRIS);
     $("voir-nouveaux").addEventListener("click", () => {
       etat.vue = etat.vue === "nouveaux" ? "tous" : "nouveaux";
@@ -1294,6 +1384,10 @@
   // appli installable (Android / iPhone / PC) et consultable hors connexion
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
     navigator.serviceWorker.register("sw.js").catch(() => { /* facultatif */ });
+    // réseau lent : l'appli s'est ouverte avec ce qu'elle avait en mémoire, et du plus récent vient d'arriver
+    navigator.serviceWorker.addEventListener("message", (e) => {
+      if (e.data === "donnees-recentes") annoncer("Une mise à jour est arrivée.", { texte: "Afficher", faire: () => location.reload() }, 15000);
+    });
   }
 
   if (window.VEILLE_DATA) { DATA = window.VEILLE_DATA; preparer(DATA.articles); brancher(); }
