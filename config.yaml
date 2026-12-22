@@ -352,7 +352,7 @@ suivi:
   revoir_jours: 6          # revérifier un article au plus tous les N jours (6 et non 7 : GitHub part parfois en retard)
   max_requetes: 120        # par passage, tous services confondus
   duree_max_minutes: 12
-  biorxiv_max: 40          # preprints bioRxiv/medRxiv demandés un par un, en complément
+  biorxiv_max: 40          # preprints bioRxiv/medRxiv demandés un par un, en complément, à tour de rôle
   sans_publication_mois: 24  # « Aucune publication trouvée » seulement si l'essai est terminé depuis plus de N mois
   priorite: 3              # notification d'un favori publié : 3 = normale, 4 = haute (bandeau)
 
