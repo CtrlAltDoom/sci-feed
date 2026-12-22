@@ -37,7 +37,36 @@
 "sii"
 ],
 "ajoute_le": "2026-12-22",
-"fiche": null,
+"fiche": {
+"verdict": "Synthèse sur les mécanismes estomac-cerveau dans la régulation affective et les maladies gastriques.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Dissociation entre fonction gastrique et symptômes",
+"Effets sensoriels dépendants de l'état et de la tâche",
+"Réinflammation gastrique possible après résolution"
+],
+"conclusion": "Les mécanismes maintenant les symptômes affectifs peuvent différer de ceux initiant la pathologie gastrique.",
+"limites": [
+"Pas de données primaires",
+"Cadre théorique sans validation clinique"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Axe intestin-cerveau et intéroception, mais théorique.",
+"mots_cles_fr": [
+"intéroception",
+"axe intestin-cerveau",
+"régulation affective"
+],
+"titre_court": "Communication estomac-cerveau et affect",
+"conclusion_simple": "Cette revue théorique suggère que les mécanismes de l'affect peuvent différer de ceux de la maladie gastrique, sans implication clinique directe immédiate.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-22"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-22"
 },
@@ -1512,7 +1541,33 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-22",
-"fiche": null,
+"fiche": {
+"verdict": "Revue sur le prodrome immunitaire liant intestin et cerveau dans la maladie de Parkinson.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [],
+"conclusion": "Une phase prodromique immunitaire pourrait précéder les symptômes moteurs de la maladie de Parkinson et ouvrir des opportunités de diagnostic précoce.",
+"limites": [
+"Pas de données primaires",
+"Concept de prodrome immunitaire non démontré"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Axe intestin-cerveau, mais maladie de Parkinson, peu pertinent ici.",
+"mots_cles_fr": [
+"maladie de Parkinson",
+"axe intestin-cerveau",
+"immunité adaptative",
+"prodrome"
+],
+"titre_court": "Prodrome immunitaire et maladie de Parkinson",
+"conclusion_simple": "Cette revue théorique lie immunité intestinale et Parkinson, sans application directe à la pratique en psychogastroentérologie fonctionnelle.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-22"
+},
 "revue_oa": "S2764798395"
 },
 {
@@ -1948,7 +2003,33 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-22",
-"fiche": null,
+"fiche": {
+"verdict": "Enquête transversale sur le lien entre évitement numérique, conscience corporelle et alexithymie chez les 18-19 ans.",
+"type_etude": "transversale",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [],
+"conclusion": "L'étude examine l'association entre évitement par les médias en ligne, moindre conscience interoceptive et alexithymie plus élevée.",
+"limites": [
+"Pas de résultats rapportés",
+"Effectif non précisé"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Alexithymie, intéroception et évitement, cibles cliniques pertinentes.",
+"mots_cles_fr": [
+"alexithymie",
+"intéroception",
+"évitement",
+"médias en ligne"
+],
+"titre_court": "Médias en ligne, intéroception, alexithymie",
+"conclusion_simple": "Cette enquête transversale non publiée explore le lien entre évitement numérique, conscience corporelle et alexithymie, sans résultats encore disponibles.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-22"
+},
 "revue_oa": "S7407050956"
 },
 {
@@ -3024,7 +3105,41 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-22",
-"fiche": null,
+"fiche": {
+"verdict": "Deux RCT montrent qu'une séance d'exposition hybride humain-IA réduit l'anxiété académique avec des effets modestes.",
+"type_etude": "essai randomisé",
+"design": [
+"randomisé",
+"contrôle actif",
+"liste d'attente"
+],
+"population": "N = 425, deux RCT, anxiété académique",
+"intervention": "programme hybride humain-GenAI d'exposition en une séance vs liste d'attente et contrôle actif",
+"resultats_cles": [
+"Sécurité et acceptabilité perçues",
+"d = 0,25-0,35 vs contrôle actif ; 0,43-0,58 vs liste d'attente",
+"Effets limités sur anxiété généralisée et dépression"
+],
+"conclusion": "L'exposition basée sur l'IA générative assistée par l'humain est sûre, acceptable et modérément efficace pour l'anxiété académique à court terme.",
+"limites": [
+"Suivi limité à deux semaines",
+"Un essai enregistré rétrospectivement"
+],
+"niveau_preuve": 4,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Exposition et anxiété, mais format numérique et population étudiante.",
+"mots_cles_fr": [
+"exposition",
+"anxiété",
+"intelligence artificielle",
+"TCC"
+],
+"titre_court": "Exposition IA pour l'anxiété académique",
+"conclusion_simple": "Une séance d'exposition assistée par IA semble sûre et utile pour l'anxiété académique, mais son transfert aux troubles digestifs reste à démontrer.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-22"
+},
 "revue_oa": "S4210195431",
 "libre_verifie": "2026-12-22"
 },
@@ -3066,7 +3181,33 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-22",
-"fiche": null,
+"fiche": {
+"verdict": "Recommandations pédiatriques multidisciplinaires pour le dépistage et le traitement des troubles alimentaires chez les jeunes.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [],
+"conclusion": "Les TCA sont des maladies multisystémiques graves nécessitant un dépistage précoce et une prise en charge interdisciplinaire coordonnée.",
+"limites": [
+"Pas de données primaires",
+"Recommandations d'experts sans niveaux de preuve détaillés"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "TCA et axe intestin-cerveau, mais population pédiatrique et revue médicale.",
+"mots_cles_fr": [
+"troubles alimentaires",
+"enfants",
+"adolescents",
+"axe intestin-cerveau"
+],
+"titre_court": "Troubles alimentaires chez l'enfant et l'adolescent",
+"conclusion_simple": "Cette revue pédiatrique préconise le dépistage précoce et l'approche interdisciplinaire des TCA, sans données d'efficacité clinique directe.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-22"
+},
 "revue_oa": "S2755767643",
 "libre_verifie": "2026-12-22"
 },
