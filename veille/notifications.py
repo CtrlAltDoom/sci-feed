@@ -1,6 +1,6 @@
 """Notifications du matin via ntfy (appli gratuite Android / iOS, https://ntfy.sh).
 
-Chaque matin : les N articles récents les mieux classés (même score que le tri « Pour moi » du site),
+Chaque matin : les N articles récents choisis par veille/selection.py,
 avec un titre court et une conclusion simple rédigés par l'IA, envoyés sur le canal ntfy du lecteur.
 Le nom du canal est dans le secret GitHub NTFY_TOPIC (jamais dans le dépôt public).
 """
@@ -15,7 +15,7 @@ import time
 import requests
 
 from . import pipeline, revues
-from .core import aujourd_hui, bonus_serieux, interet, log, themes_correspondants
+from .core import aujourd_hui, avis, bonus_serieux, interet, log, themes_correspondants
 from .resume_ia import ChaineLLM, _extraire_json
 
 
@@ -101,26 +101,9 @@ def score(a: dict, cfg: dict, info_revue: dict | None, etiquettes: list[str], re
 
 
 def selectionner(cfg: dict, base, deja: set[str]) -> list[tuple[dict, dict | None, list[str]]]:
-    n = cfg.get("notifications", {})
-    infos = revues.charger()
-    depuis = (aujourd_hui() - dt.timedelta(days=n.get("fenetre_jours", 2))).isoformat()
-    inclure, exclure = set(n.get("inclure") or []), set(n.get("exclure") or [])
-    candidats = []
-    for a in base.articles:
-        if a["id"] in deja or a.get("ajoute_le", "") < depuis or a.get("retracte"):
-            continue
-        e = themes_correspondants(a, cfg.get("etiquettes", []))
-        ids = set(a.get("themes", [])) | set(e)
-        if inclure and not ids & inclure or ids & exclure:
-            continue
-        info = revues.resume(infos.get(a.get("revue_oa") or ""))
-        if (info or {}).get("niveau", 0) < n.get("revue_min", 0):
-            continue
-        if ((a.get("fiche") or {}).get("niveau_preuve") or 0) < n.get("preuve_min", 0):
-            continue
-        candidats.append((score(a, cfg, info, e), a, info, e))
-    candidats.sort(key=lambda x: x[0], reverse=True)
-    return [(a, info, e) for _, a, info, e in candidats[:n.get("nombre", 5)]]
+    """Les articles du jour (veille/selection.py) : notification du matin et audio."""
+    from . import selection
+    return selection.choisir(cfg, base, deja)
 
 
 def selection_de_la_nuit(cfg: dict, base, envoyes: set[str], jour: dt.date):
@@ -176,7 +159,7 @@ def resume_semaine(cfg: dict, base, etat: dict, maintenant: dt.datetime, essai: 
     exclure = set(n.get("exclure") or [])
     candidats = []
     for a in base.articles:
-        if a.get("ajoute_le", "") < depuis or a.get("retracte") or a["id"] in masques:
+        if a.get("ajoute_le", "") < depuis or a.get("retracte") or avis(a) or a["id"] in masques:
             continue
         e = themes_correspondants(a, cfg.get("etiquettes", []))
         if (set(a.get("themes", [])) | set(e)) & exclure:
@@ -304,13 +287,26 @@ def envoyer(cfg: dict, messages: list[dict], a_partir_de: dt.datetime | None = N
         time.sleep(1)
 
 
+def collecte_ce_matin(cfg: dict, maintenant: dt.datetime) -> bool:
+    """La collecte du jour a-t-elle fini à temps pour les notifications de ce matin ?"""
+    if not pipeline.collecte_du_jour_faite(cfg, maintenant):
+        return False
+    fin = dt.datetime.fromisoformat(pipeline._etat()["derniere_collecte"])
+    if fin.tzinfo is None:
+        fin = fin.replace(tzinfo=dt.timezone.utc)
+    return fin.astimezone(maintenant.tzinfo).strftime("%H:%M") <= \
+        cfg.get("notifications", {}).get("matin_jusqua", "09:00")
+
+
 def moment_de_livraison(cfg: dict, maintenant: dt.datetime) -> dt.datetime | None:
     """Mode « programmer_a » : quand les notifications doivent sonner sur le téléphone.
     Les tâches GitHub partent souvent avec 10 à 20 h de retard : au lieu d'envoyer à l'heure où la
     tâche tourne, on confie les messages à ntfy, qui les fait sonner à l'heure choisie.
       - avant l'heure programmée (la nuit, ou 6 h 30) : ce matin à cette heure-là ;
       - le matin, entre cette heure et « matin_jusqua » (9 h) : tout de suite (None) ;
-      - plus tard : demain matin à l'heure programmée."""
+      - plus tard, si la collecte du jour a fini après 9 h (ou pas du tout) : demain matin ;
+      - plus tard, collecte faite à temps ce matin mais rien d'envoyé : tout de suite jusqu'à midi
+        (« rattraper_jusqua »), demain matin ensuite."""
     n = cfg.get("notifications", {})
     h, m = (int(x) for x in n["programmer_a"].split(":"))
     heure = maintenant.strftime("%H:%M")
@@ -318,6 +314,8 @@ def moment_de_livraison(cfg: dict, maintenant: dt.datetime) -> dt.datetime | Non
     if maintenant < ce_matin:
         return ce_matin
     if heure <= n.get("matin_jusqua", "09:00"):
+        return None
+    if collecte_ce_matin(cfg, maintenant) and heure <= n.get("rattraper_jusqua", "12:00"):
         return None
     demain = maintenant.date() + dt.timedelta(days=1)
     return dt.datetime.combine(demain, dt.time(h, m), tzinfo=maintenant.tzinfo)
@@ -348,6 +346,12 @@ def notifier(cfg: dict, essai: bool = False, forcer: bool = False, client=None,
             jour_envoi = livraison.date()
         if (etat.get("dernier_envoi") or "") >= jour_envoi.isoformat():
             log.info("Notifications : celles du %s sont déjà envoyées ou programmées.", jour_envoi)
+            return 0
+        # collecte faite à temps et notifications du matin parties : la prochaine collecte est pour cette
+        # nuit, on ne puise pas dans les restes du jour (sinon tout reste décalé d'un jour pour de bon)
+        if jour_envoi > maintenant.date() and collecte_ce_matin(cfg, maintenant) \
+                and etat.get("dernier_envoi") == maintenant.date().isoformat():
+            log.info("Notifications : déjà envoyées ce matin, les suivantes après la collecte de cette nuit.")
             return 0
         if livraison is None:
             if not pipeline.collecte_du_jour_faite(cfg, maintenant) and heure < n.get("attendre_collecte_jusqua", "08:00"):

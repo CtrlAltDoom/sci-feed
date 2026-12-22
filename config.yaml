@@ -9,6 +9,7 @@ contact_email: ""   # demandé par PubMed / OpenAlex ; laissé vide ici, fourni 
 collecte:
   jours_initiaux: 21        # 1er lancement : combien de jours en arrière
   jours_glissants: 4        # lancements suivants : fenêtre qui se chevauche (les doublons sont fusionnés)
+  jours_rattrapage_max: 30  # après une panne, on remonte jusqu'au dernier passage réussi, au plus N jours
   conserver_jours: 180      # au-delà, les articles sont supprimés de la base, sauf vos favoris (gist SYNC_GIST_ID + copie de secours si GIST_TOKEN)
   max_par_requete: 150      # sécurité : nombre max de résultats par thème et par source
   exclure:                  # articles écartés si ces mots apparaissent dans le titre (laisser vide = rien d'exclu)
@@ -291,12 +292,14 @@ notifications:
   actif: true
   nombre: 5                # articles par matin
   format: par_article      # par_article (une notification chacun) ou resume (une seule, avec la liste)
-  fenetre_jours: 2         # articles ajoutés depuis N jours (jamais deux fois le même)
+  fenetre_jours: 7         # articles ajoutés depuis N jours (jamais deux fois le même) : un bon article garde sa chance une semaine
+  score_min: 2             # au-delà de 3 articles, seulement ceux qui atteignent ce score (veille/selection.py)
   programmer_a: "07:00"    # les notifications sonnent à cette heure-là (heure de Paris), même si GitHub
                            # tourne avec des heures de retard : ntfy les garde et les livre à l'heure.
-                           # Collecte finie l'après-midi → articles livrés le lendemain à 7 h.
+                           # Collecte finie après 9 h → articles livrés le lendemain à 7 h.
                            # Laisser vide ("") pour revenir à l'ancien fonctionnement (envoi immédiat).
   matin_jusqua: "09:00"    # entre programmer_a et cette heure, une tâche qui tourne envoie tout de suite
+  rattraper_jusqua: "12:00" # collecte faite à temps mais rien d'envoyé ce matin : encore possible jusqu'à cette heure
   programmer_sans_collecte_des: "20:00"  # pour demain : on attend la collecte du jour, sauf après cette heure
   heure_min: "06:00"       # rien avant (heure de Paris, été comme hiver)
   heure_max: "21:00"       # (seulement si programmer_a est vide) les tâches GitHub partent parfois avec des heures de retard : on accepte d'envoyer tard plutôt que rien
@@ -429,7 +432,8 @@ ia:
   articles_par_requete: 5        # plusieurs abstracts par appel => économise le quota gratuit
   max_requetes_par_execution: 150 # tous fournisseurs confondus
   pause_secondes: 4              # limites gratuites : 20 requêtes/minute (OpenRouter), 1/seconde (Mistral)
-  duree_max_minutes: 30          # on s'arrête à temps (le workflow est coupé à 45 min)
+  duree_max_minutes: 30          # on s'arrête à temps (le workflow est coupé à 65 min)
+  delai_requete_secondes: 240    # une réponse plus longue que ça est abandonnée
   json_strict: true              # demande une réponse en JSON strict (repli automatique si refusé)
   # Rattrapage des fiches (chaque après-midi à 14 h 17 à Paris l'hiver, 15 h 17 l'été, si auto ; ou à la
   # main : Actions > Veille quotidienne > rattrapage) : fiches seulement, sans collecte.

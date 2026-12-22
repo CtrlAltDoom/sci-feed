@@ -6,6 +6,17 @@ Légende : ✅ fait · 🔜 prochaine étape · 💡 idée à évaluer · ❌ é
 
 Deuxième principe : **résilient avant d'être riche.** Une fonction ne s'ajoute que si elle est gratuite, ne demande pas d'entretien, et qu'une panne de sa part ne bloque rien d'autre (repli silencieux, alerte de santé si besoin).
 
+
+---
+
+## Lot « confiance » (décembre 2026)
+
+- **Base jamais périmée :** le workflow repart toujours de la dernière version de `main` (325 fiches IA avaient été écrasées le 26/11).
+- **Rien de perdu après une panne :** chaque source reprend à son dernier passage réussi (30 jours au plus). L'IA ne peut plus bloquer la collecte.
+- **Fiches contrôlées sans IA** (`veille/controle.py`) : nombres absents de l'abstract signalés, protocoles reconnus, niveau de preuve plafonné selon le type d'étude. Consigne IA renforcée sur la causalité et les critères principaux non significatifs.
+- **Articles du matin** (`veille/selection.py`) : une semaine pour concourir, pertinence recentrée par modèle, thèmes variés, plus d'avis de correction ni de jeux de données.
+- **Appli :** cartes repliées en français, recherche sans accents et bilingue, ouverture en 1,5 à 3 s sur un réseau muet, « Annuler » après « Tout marquer comme lu », boutons de 44 px.
+
 ---
 
 ## Prochaines priorités (mises à jour le 19 novembre 2026)

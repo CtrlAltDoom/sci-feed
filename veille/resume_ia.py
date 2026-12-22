@@ -9,14 +9,15 @@ import time
 
 import requests
 
-from . import revues, sante
-from .core import aujourd_hui, bonus_serieux, interet, log
+from . import controle, revues, sante
+from .core import aujourd_hui, bonus_serieux, empreinte, interet, log
 from .pipeline import charger, sauvegarder
 
 TYPES = ["méta-analyse", "revue systématique", "essai randomisé", "essai non randomisé",
          "cohorte", "cas-témoins", "transversale", "qualitative", "méthodes mixtes",
          "validation psychométrique", "revue narrative", "étude de cas", "protocole",
          "expérimentale", "autre"]
+VERSION_CONSIGNES = 2      # notée dans chaque fiche : permet de comparer, et de refaire les anciennes si besoin
 QUALITES = ["élevée", "correcte", "faible", "non évaluable"]
 
 CONSIGNES = """Tu es un assistant de veille scientifique rigoureux. Tu lis des abstracts et tu rédiges, en {langue}, une fiche ultra-synthétique pour un lecteur qui doit trier vite.
@@ -27,20 +28,25 @@ Règles strictes :
 - Utilise UNIQUEMENT ce que dit l'abstract. N'invente aucun chiffre ni aucune information. Si une information est absente : null (ou liste vide).
 - Phrases très courtes, style télégraphique, vocabulaire clinique précis. Garde les chiffres clés (n, effet, IC, p) quand ils sont donnés.
 - "niveau_preuve" (1 à 5) dépend du design ET de ce qu'on voit de la méthode : 5 = méta-analyse/revue systématique d'essais ou grand essai randomisé solide ; 4 = essai randomisé ; 3 = essai non randomisé, grande cohorte ; 2 = transversale, cas-témoins, petite étude ; 1 = étude de cas, avis, revue narrative, données préliminaires.
+- Verdict et conclusions fidèles au design. Étude sans tirage au sort (transversale, cohorte, cas-témoins, avant-après sans groupe contrôle) : écris « est associé à », « va de pair avec », JAMAIS « réduit », « améliore », « aggrave », « provoque », « protège ».
+- Si le critère principal n'est pas significatif, le verdict le dit d'abord (« pas de différence démontrée entre… »), même si les auteurs mettent en avant un résultat secondaire. Une analyse secondaire, un sous-groupe ou une comparaison avant-après dans un seul groupe est annoncé comme tel.
+- "type_etude" = ce que CET article a fait, pas les études qu'il cite. Analyse secondaire des données d'un essai sans comparer les groupes tirés au sort : "transversale" ou "cohorte". Étude annoncée, pas encore réalisée (« we will… », « aims to ») : "protocole", niveau_preuve 1, resultats_cles vide.
+- Modèle animal ou cellulaire : dis-le dans le verdict et dans titre_court (« chez la souris »).
+- "limites" : cite en priorité celles que l'abstract reconnaît, puis petit effectif, absence de groupe contrôle ou d'aveugle, suivi court.
 - "qualite_methodo" : jugement prudent d'après l'abstract (effectif, groupe contrôle, aveugle, pré-enregistrement, outils validés…). Si impossible à juger : "non évaluable".
-- "pertinence" (1 à 5) : intérêt pour CE lecteur et sa pratique clinique.
+- "pertinence" (1 à 5) : intérêt pour CE lecteur et sa pratique clinique. 5 = peut changer ce qu'il fait ou dit à ses patients ; 4 = au cœur de ses sujets ; 3 = sujet voisin, utile à connaître ; 2 = lien lointain ; 1 = hors sujet (autre spécialité, sigle identique mais autre sens). La plupart des articles sont entre 1 et 3.
 - type_etude parmi : {types}.
 
 Réponds par un SEUL objet JSON valide, sans texte autour, de la forme :
-{{"fiches": [{{"id": "...", "verdict": "1 phrase (max 25 mots) : ce que l'étude montre/apporte",
+{{"fiches": [{{"id": "...", "verdict": "<ce que l'étude montre, en une phrase de 25 mots au plus>",
 "type_etude": "...", "design": ["0 à 3 précisions de méthode en 1 à 3 mots, si l'abstract les donne : double aveugle, contre placebo, multicentrique, pilote, en cross-over, longitudinale…"],
 "population": "effectif + qui, ou null", "intervention": "intervention/exposition et comparateur, ou null",
 "resultats_cles": ["2 à 3 puces courtes"], "conclusion": "conclusion des auteurs en 1 phrase",
 "limites": ["0 à 2 limites visibles"], "niveau_preuve": 1, "qualite_methodo": "...",
 "pertinence": 1, "pertinence_raison": "max 15 mots", "mots_cles_fr": ["2 à 4 mots-clés"],
 "titre_court": "titre en français, 50 caractères max, sujet et population, sans jargon",
-"conclusion_simple": "UNE phrase de 140 caractères max : ce qu'on peut en conclure en pratique au vu des résultats et des limites, sans chiffre, nuancée si l'étude est préliminaire"}}]}}
-Une fiche par article, avec le même "id"."""
+"conclusion_simple": "<une phrase de 140 caractères au plus : ce qu'on peut en conclure en pratique au vu des résultats et des limites, sans chiffre, nuancée si l'étude est préliminaire>"}}]}}
+Une fiche par article, avec le même "id". Remplace les textes entre < > : ne les recopie jamais."""
 
 
 def _extraire_json(texte: str):
@@ -78,10 +84,11 @@ def _liste(v, n=3):
     return [s for s in (_texte_ia(x) for x in (v or [])) if s][:n]
 
 
-def valider(f: dict, modele: str) -> dict:
+def valider(f: dict, modele: str, article: dict | None = None) -> dict:
+    """Fiche rendue par l'IA -> fiche enregistrée. Avec l'article : contrôles sans IA (controle.py)."""
     typ = str(f.get("type_etude") or "autre").lower().strip()
     qual = str(f.get("qualite_methodo") or "non évaluable").lower().strip()
-    return {
+    fiche = {
         "verdict": _texte_ia(f.get("verdict")) or "",
         "type_etude": typ if typ in TYPES else "autre",
         "design": [d[:30] for d in _liste(f.get("design"), 3)],
@@ -97,8 +104,12 @@ def valider(f: dict, modele: str) -> dict:
         "mots_cles_fr": _liste(f.get("mots_cles_fr"), 4),
         "titre_court": (_texte_ia(f.get("titre_court")) or "")[:70] or None,
         "conclusion_simple": (_texte_ia(f.get("conclusion_simple")) or "")[:200] or None,
-        "modele": modele, "date": aujourd_hui().isoformat(),
+        "modele": modele, "date": aujourd_hui().isoformat(), "consignes": VERSION_CONSIGNES,
     }
+    if article is not None:
+        fiche = controle.corriger(fiche, article)
+        fiche["abstract"] = empreinte(article.get("resume"))    # refaite si l'abstract change
+    return fiche
 
 
 def _texte(r) -> str:
@@ -144,6 +155,8 @@ class ClientLLM:
         # réponse en JSON strict (moins de fiches perdues sur un JSON mal formé), si le modèle l'accepte
         self.json_strict = ia.get("json_strict", True)
         self.sans_json: set[str] = set()     # modèles qui refusent response_format
+        self.delai = ia.get("delai_requete_secondes", 240)   # réponse la plus longue acceptée
+        self.echeance: float | None = None   # heure (time.time) au-delà de laquelle on n'attend plus
         # si tous les modèles configurés échouent (renommés, retirés…), on essaie quelques modèles
         # gratuits du moment, lus dans la liste publique d'OpenRouter
         self.secours_auto = ia.get("secours_auto", True) and "openrouter.ai" in self.url
@@ -179,6 +192,13 @@ class ClientLLM:
                 return self._completer(systeme, utilisateur)
             raise
 
+    def _reste(self) -> float:
+        return float("inf") if self.echeance is None else self.echeance - time.time()
+
+    def _patienter(self, secondes: float):
+        """Attente entre deux essais, jamais au-delà de l'échéance."""
+        time.sleep(max(0.0, min(secondes, self._reste())))
+
     def _corps(self, m: str, systeme: str, utilisateur: str) -> dict:
         corps = {"model": m, "temperature": self.temperature,
                  "messages": [{"role": "system", "content": systeme},
@@ -200,14 +220,17 @@ class ClientLLM:
         for m in [x for x in self.modeles if x not in self.morts]:
             essai, raison = 0, "panne"
             while essai < 3:
+                if self._reste() < 10:       # des essais en série ne doivent pas bloquer toute la veille
+                    raise PlusDeModele(f"aucun modèle disponible (temps imparti écoulé ; {erreur or 'aucun essai'})")
                 corps = self._corps(m, systeme, utilisateur)
                 try:
-                    r = requests.post(self.url, headers=en_tetes, timeout=300, json=corps)
+                    r = requests.post(self.url, headers=en_tetes, json=corps,
+                                      timeout=min(self.delai, self._reste()))
                 except (requests.Timeout, requests.ConnectionError) as ex:
                     # panne réseau ou délai dépassé : comme un 5xx, on réessaie en patientant
                     erreur = ex
                     if essai < 2:
-                        time.sleep(15 * 2 ** essai)
+                        self._patienter(15 * 2 ** essai)
                     essai += 1
                     continue
                 code = r.status_code
@@ -222,7 +245,7 @@ class ClientLLM:
                     par_jour = "perday" in texte.lower().replace("_", "").replace(" ", "")
                     erreur = f"{m} : quota {'du jour ' if par_jour else ''}atteint (429)"
                     if not par_jour and essai < 2:
-                        time.sleep(_attente_429(r, texte, essai))
+                        self._patienter(_attente_429(r, texte, essai))
                         essai += 1
                         continue
                     self.morts.add(m)
@@ -233,7 +256,7 @@ class ClientLLM:
                     # panne passagère du fournisseur (500, 502, 503, 504…) : attente croissante
                     erreur = f"{m} : service indisponible ({code})"
                     if essai < 2:
-                        time.sleep(15 * 2 ** essai)
+                        self._patienter(15 * 2 ** essai)
                     essai += 1
                     continue
                 if code in (400, 401, 402, 403, 404):     # modèle inconnu, retiré, payant ; clé refusée
@@ -286,6 +309,8 @@ class ChaineLLM:
             else:
                 log.info("IA : %s ignoré (secret %s absent)", c.nom, (f or {}).get("cle_env", "LLM_API_KEY"))
         self.cle = next((c.cle for c in self.clients if c.cle), "")
+        self.echeance: float | None = None       # posée par resumer() : fin du temps donné à l'IA
+        self.delai_appel = ia.get("delai_appel_minutes", 10) * 60    # une question, tous essais compris
         self.url = self.clients[0].url if self.clients else ""
 
     def _disponible(self, c: ClientLLM) -> bool:
@@ -304,6 +329,12 @@ class ChaineLLM:
             c.dernier_appel = time.time()
             c.nb_requetes += 1
             debut = time.time()
+            limites = [debut + self.delai_appel]
+            if self.echeance is not None:
+                limites.append(self.echeance)
+            if c.duree_max:                  # part de ce fournisseur, avec de quoi finir une réponse
+                limites.append(debut + max(60, c.duree_max - c.duree))
+            c.echeance = min(limites)
             try:
                 return c.completer(systeme, utilisateur)
             except Exception as ex:   # RuntimeError attendu, mais rien ne doit casser la chaîne
@@ -374,10 +405,17 @@ def reglages_rattrapage(cfg: dict) -> dict:
     return cfg
 
 
+def a_rediger(a: dict) -> bool:
+    """Fiche absente, incomplète (seulement les textes courts d'une notification), ou écrite sur un
+    abstract qui a changé depuis (l'ancienne reste affichée en attendant la nouvelle)."""
+    f = a.get("fiche") or {}
+    return not f.get("verdict") or bool(f.get("abstract") and f["abstract"] != empreinte(a.get("resume")))
+
+
 def en_attente(base) -> list:
-    """Articles qui attendent leur fiche IA (abstract assez long, pas déjà en accès libre)."""
-    return [a for a in base.articles if not a.get("fiche") and len(a.get("resume", "")) >= 200
-            and not a.get("libre")]
+    """Articles qui attendent leur fiche IA (abstract assez long, pas un flux non filtré)."""
+    return [a for a in base.articles if a_rediger(a) and len(a.get("resume", "")) >= 200
+            and not a.get("libre") and not a.get("essai_registre")]
 
 
 def reste_rattrapage(cfg: dict) -> int:
@@ -411,6 +449,7 @@ def resumer(cfg: dict, client=None) -> int:
     erreur = ""
     debut = time.time()
     duree_max = ia.get("duree_max_minutes", 25) * 60
+    client.echeance = debut + duree_max + 120       # deux minutes pour finir la dernière réponse
     log.info("IA : %d articles en attente, %d lots prévus", len(attente), len(lots))
     for n, lot in enumerate(lots):
         if time.time() - debut > duree_max:
@@ -443,7 +482,7 @@ def resumer(cfg: dict, client=None) -> int:
         for f in fiches:
             a = par_id.get(str(f.get("id", "")).strip())
             if a is not None:
-                fiche = valider(f, modele)
+                fiche = valider(f, modele, a)
                 if fiche["verdict"]:
                     a["fiche"] = fiche
                     faits += 1

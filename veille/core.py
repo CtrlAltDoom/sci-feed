@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import hashlib
 import html
 import logging
 import os
@@ -70,7 +71,8 @@ class Http:
 
 
 # ---------------------------------------------------------------- texte
-_TAG = re.compile(r"<[^>]+>")
+# de vraies balises seulement (<i>, </jats:p>, <a href="…">) : « P <.001 … >50 % » est du texte
+_TAG = re.compile(r"<!--.*?-->|</?[a-zA-Z][\w:.-]*(?:\s+[^<>=]+=[^<>]*)?\s*/?>", re.S)
 
 
 def nettoyer(texte: str | None) -> str:
@@ -78,6 +80,12 @@ def nettoyer(texte: str | None) -> str:
         return ""
     texte = html.unescape(_TAG.sub(" ", str(texte)))
     return re.sub(r"\s+", " ", texte).strip()
+
+
+def url_sure(url: str | None) -> str:
+    """Adresse http(s) seulement : un flux ne doit pas pouvoir glisser un lien « javascript: »."""
+    url = str(url or "").strip()
+    return url if re.match(r"https?://", url, re.I) else ""
 
 
 def titre_normalise(t: str) -> str:
@@ -184,12 +192,56 @@ def nouvel_article(**champs) -> dict:
     a["titre"] = nettoyer(a["titre"]).rstrip(".")
     a["resume"] = nettoyer(a["resume"])
     a["auteurs"] = [nettoyer(x) for x in a["auteurs"] if x][:12]
+    a["url"], a["url_libre"] = url_sure(a["url"]), url_sure(a["url_libre"])
+    signaler(a)
     if not a["url"]:
         if a["doi"]:
             a["url"] = f"https://doi.org/{a['doi']}"
         elif a["pmid"]:
             a["url"] = f"https://pubmed.ncbi.nlm.nih.gov/{a['pmid']}/"
     return a
+
+
+SERVEURS_PREPRINTS = re.compile(
+    r"\b(biorxiv|medrxiv|arxiv|psyarxiv|research square|preprints\.org|ssrn|osf preprints|authorea)\b", re.I)
+# Avis publiés à propos d'un autre article : ce ne sont pas des études.
+_CORRECTION = re.compile(r"^\W*((author|publisher)('?s)? correction\b|corrections?\s*(:|to\b)|corrigend(um|a)\b|errat(um|a)\b)", re.I)
+_RETRACTATION = re.compile(r"^\W*(retraction( note| notice)?\s*(:|of\b|to\b)|(notice|statement) of retraction\b|"
+                           r"(editorial )?expression of concern\b)", re.I)
+_RETRACTE = re.compile(r"^\W*(retracted( article)?\s*[:\])]|withdrawn\s*[:\])])", re.I)
+
+
+def preprint_declare(a: dict) -> bool:
+    """Preprint d'après son type (PubMed indexe aussi des preprints) ou son serveur."""
+    revue = a.get("revue") or ""
+    if SERVEURS_PREPRINTS.search(revue):
+        return True
+    if "pubmed" in (a.get("sources") or []) and revue:      # une vraie revue l'a publié depuis
+        return False
+    return "preprint" in {str(t).lower() for t in a.get("types") or []}
+
+
+def avis(a: dict) -> str:
+    """« correction », « rétractation » (avis sur un autre article), ou "" pour un vrai article."""
+    types = {str(t).lower() for t in a.get("types") or []}
+    titre = a.get("titre") or ""
+    if types & {"retraction of publication", "expression of concern"} or _RETRACTATION.search(titre):
+        return "rétractation"
+    if "published erratum" in types or _CORRECTION.search(titre):
+        return "correction"
+    return ""
+
+
+def signaler(a: dict) -> dict:
+    """Signalements déductibles de l'article lui-même : preprint, article rétracté."""
+    a["preprint"] = bool(a.get("preprint")) or preprint_declare(a)
+    a["retracte"] = bool(a.get("retracte")) or bool(_RETRACTE.search(a.get("titre") or ""))
+    return a
+
+
+def empreinte(texte: str | None) -> str:
+    """Signature courte d'un abstract : dit si une fiche IA a été écrite sur une version périmée."""
+    return hashlib.sha1(re.sub(r"\W+", "", texte or "").lower().encode("utf-8")).hexdigest()[:8]
 
 
 def cles(a: dict) -> list[str]:
@@ -210,10 +262,18 @@ def cles(a: dict) -> list[str]:
 
 def fusionner(dest: dict, src: dict) -> dict:
     """Complète `dest` avec les informations de `src` sans rien perdre."""
+    # version publiée : indexée par PubMed sans être un preprint (PubMed indexe aussi des preprints)
+    publie = any("pubmed" in (x.get("sources") or []) and not preprint_declare(x) for x in (dest, src))
+    preprint = any(x.get("preprint") or preprint_declare(x) for x in (dest, src))
+    if publie and SERVEURS_PREPRINTS.search(dest.get("revue") or "") and src.get("revue"):
+        dest["revue"] = src["revue"]
     for champ in ("doi", "pmid", "pmcid", "nct", "revue", "date", "url_libre", "revue_oa"):
         if not dest.get(champ) and src.get(champ):
             dest[champ] = src[champ]
     if len(src.get("resume", "")) > len(dest.get("resume", "")) + 40:
+        fiche = dest.get("fiche")
+        if fiche and fiche.get("verdict") and dest.get("resume"):
+            fiche.setdefault("abstract", empreinte(dest["resume"]))   # fiche écrite sur l'ancien abstract
         dest["resume"] = src["resume"]
     if len(src.get("auteurs", [])) > len(dest.get("auteurs", [])):
         dest["auteurs"] = src["auteurs"]
@@ -222,9 +282,9 @@ def fusionner(dest: dict, src: dict) -> dict:
     for liste in ("types", "sources", "themes"):
         dest[liste] = sorted(set(dest.get(liste, [])) | set(src.get(liste, [])))
     dest["retracte"] = dest.get("retracte") or src.get("retracte", False)
-    # un article indexé dans PubMed avec une revue n'est plus considéré comme preprint
-    dest["preprint"] = bool(dest.get("preprint") or src.get("preprint")) and \
-        "pubmed" not in dest["sources"]
+    dest["preprint"] = preprint and not publie
+    if publie:
+        dest["types"] = [t for t in dest["types"] if str(t).lower() != "preprint"]
     if not dest.get("fiche") and src.get("fiche"):
         dest["fiche"] = src["fiche"]
     return dest
