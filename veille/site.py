@@ -7,7 +7,7 @@ import html
 import json
 import shutil
 
-from . import audio, controle, revues
+from . import audio, controle, revues, suivi
 from .core import (RACINE, aujourd_hui, avis, bonus_serieux, contient, interet, log, themes_correspondants,
                    url_sure)
 from .pipeline import ETAT, charger
@@ -176,6 +176,7 @@ def construire(cfg: dict, inline: bool = False, articles: list[dict] | None = No
         info = revues.resume(infos_revues.get(a.get("revue_oa") or ""))
         enrichis.append(dict(a, etiquettes=e, revue_info=info, etude=type_etude(a), audio=mp3.get(a["id"], ""),
                              interet=round(interet(a, cfg, e) + bonus_serieux(a, info, cfg), 2)))
+    suivi.enrichir_pour_site(enrichis, cfg)         # essai ou preprint publié depuis (veille/suivi.py)
     articles = enrichis
     meta = {
         "titre": cfg.get("titre", "Veille scientifique"),

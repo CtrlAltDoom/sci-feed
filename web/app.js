@@ -332,6 +332,11 @@
     return a.rech;
   }
 
+  // ---------- suivi : essai ou preprint publié depuis (veille/suivi.py) ----------
+  const badgeSuivi = (a) => ((a.suivi || []).find((s) => s.b) || {}).b || "";
+  const lignesSuivi = (a) => (a.suivi || []).map((s) => `<p class="suivi"><b>${esc(s.l)} :</b> ` +
+    (s.u ? `<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.x)} ↗</a>` : esc(s.x)) + `</p>`).join("");
+
   // ---------- filtrage / tri ----------
   let rechercheAussi = [];
   // article ouvert depuis une notification : à sa place dans la liste s'il est sur la première page,
@@ -365,6 +370,7 @@
         case "publies": if (a.preprint || a.essai_registre) return false; break;
         case "preprint": if (!a.preprint) return false; break;
         case "registre": if (!a.essai_registre) return false; break;
+        case "suivi": if (!badgeSuivi(a)) return false; break;
       }
       if (niv && !((a.fiche && a.fiche.niveau_preuve) >= niv)) return false;
       if (nivRevue && !((a.revue_info && a.revue_info.niveau) >= nivRevue)) return false;
@@ -644,6 +650,7 @@
     if (a.avis) badges.push(`<span class="badge pp">avis de ${esc(a.avis)}, pas une étude</span>`);
     if (a.preprint) badges.push(`<span class="badge pp">preprint · non relu</span>`);
     if (a.essai_registre) badges.push(`<span class="badge reg">essai enregistré</span>`);
+    if (badgeSuivi(a)) badges.push(`<span class="badge suivi">${esc(badgeSuivi(a))}</span>`);
     if ((a.etiquettes || []).includes("animal")) badges.push(`<span class="badge animal">Étude animale</span>`);
     const et = a.etude || { type: f && f.type_etude !== "autre" ? f.type_etude : (estSynthese(a) ? "synthèse" : ""), details: [] };
     const typeTxt = [et.type === "essai enregistré" ? "" : et.type].concat(et.details || []).filter(Boolean).join(" · ");
@@ -689,7 +696,7 @@
       ${f && f.titre_court ? `<p class="titre-vo" lang="en">${esc(a.titre)}</p>` : ""}${f && (f.conclusion_simple || f.verdict) ? `<p class="apercu">${esc(f.conclusion_simple || f.verdict)}</p>` : ""}
       <div class="mini">${mini.join("")}<button data-act="fav" class="mini-fav${fav ? " actif" : ""}" title="Favori" aria-label="Favori">${fav ? "★" : "☆"}</button></div>
       <div class="plein">
-      ${ligneRevue(a)}
+      ${ligneRevue(a)}${lignesSuivi(a)}
       ${corps}
       <details><summary>Détails & abstract</summary>${contenuDetails(a)}</details>
       <div class="tags">${tags}</div>

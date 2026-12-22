@@ -149,6 +149,9 @@ details p { margin: 6px 0; }
 .badge.animal { background: #c53030; color: #fff; }
 .badge.nouveau { background: #d9f2e6; color: #14532d; }
 @media (prefers-color-scheme: dark) { .badge.nouveau { background: #163d2e; color: #9be3c1; } }
+.badge.suivi { background: #dcebfb; color: #174a7c; }
+.suivi { margin: 4px 0; font-size: .85rem; } .badge.suivi { margin: 0; font-size: .72rem; }
+@media (prefers-color-scheme: dark) { .badge.suivi { background: #17324d; color: #a5cdf5; } }
 .lien.nouveaux { font-weight: 600; }
 @media (prefers-color-scheme: dark) { .badge.animal { background: #e05252; color: #1b0d0d; } }
 .actions { display: flex; flex-wrap: wrap; gap: 0 6px; border-top: 1px solid var(--ligne);
