@@ -4777,7 +4777,10 @@
 "sii"
 ],
 "ajoute_le": "2026-12-23",
-"fiche": null
+"fiche": {
+"titre_court": "Phosphatidylcholine et syndrome intestin irritable",
+"conclusion_simple": "L'abstract ne contient pas de résultats et aucune conclusion clinique ne peut être tirée à partir de ces informations."
+}
 },
 {
 "id": "doi:10.1016/j.neubiorev.2026.107161",
