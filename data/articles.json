@@ -198,7 +198,40 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-23",
-"fiche": null,
+"fiche": {
+"verdict": "L'exposition au p-Crésol induit des modifications comportementales et perturbe la sérotonine chez le poisson-zèbre.",
+"type_etude": "expérimentale",
+"design": [
+"in silico",
+"in vivo",
+"modèle animal (poisson-zèbre)"
+],
+"population": "Larves de poisson-zèbre exposées au p-Crésol",
+"intervention": "Exposition au métabolite p-Crésol à diverses concentrations",
+"resultats_cles": [
+"Identification de gènes cibles liés à l'autisme et enrichissement de la voie synaptique sérotoninergique.",
+"Modifications comportementales (thigmotaxie accrue, comportement de nage altéré).",
+"Sous-expression de MAOA et surexpression de SLC6A4 (transporteur de la sérotonine)."
+],
+"conclusion": "Le p-Crésol entraîne des altérations comportementales et des modifications génétiques de la voie sérotoninergique chez le poisson-zèbre.",
+"limites": [
+"Modèle animal (poisson-zèbre), lien direct avec l'autisme humain non prouvé."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Métabolite microbien intestinal (p-Crésol) et impact sur la signalisation sérotoninergique.",
+"mots_cles_fr": [
+"p-Crésol",
+"microbiote",
+"sérotonine",
+"axe intestin-cerveau"
+],
+"titre_court": "Effets neurocomportementaux du p-Crésol chez le poisson-zèbre",
+"conclusion_simple": "Le p-Crésol, métabolite intestinal, perturbe le système sérotoninergique et le comportement chez l'animal.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-23"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-23"
 },
@@ -270,7 +303,33 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-23",
-"fiche": null,
+"fiche": {
+"verdict": "Importance diagnostic précoce et thérapie immunomodulatoire rapide en encéphalite auto-immune",
+"type_etude": "étude de cas",
+"design": [],
+"population": "1 homme moyen âge, orienté psychiatrie pour dépression suspectée",
+"intervention": "méthylprédnisolone IV puis rituximab",
+"resultats_cles": [
+"rétrodiagnostic DPPX post-traitement",
+"guérison sous immunomodulation",
+"CSF pleocytosis + EEG lent"
+],
+"conclusion": "L'importance du diagnostic précoce et de la thérapie immunomodulatoire rapide en encéphalite auto-immune",
+"limites": [],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Intérêt limité pour la pratique en psychogastroentérologie",
+"mots_cles_fr": [
+"encéphalite auto-immune",
+"anticorps DPPX",
+"diagnostic rapide"
+],
+"titre_court": "Encéphalite DPPX : reconnaissance et traitement",
+"conclusion_simple": "Un diagnostic précoce et une thérapie rapide peuvent améliorer le pronostic, bien que la preuve soit limitée.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-23"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-23"
 },
@@ -576,7 +635,40 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-23",
-"fiche": null,
+"fiche": {
+"verdict": "Intervention ACTION feasible et acceptable, améliore l'anxiété mais pas la dépression ni l'usage d'opioïdes vs attente",
+"type_etude": "essai randomisé",
+"design": [
+"randomisé",
+"groupe contrôle",
+"pilote"
+],
+"population": "40 patients cancer, risque opioid ORT élevé, âge moyen 53 ans",
+"intervention": "ACTION individuelle vs attente",
+"resultats_cles": [
+"40 patients inclus sur 66 éligibles",
+"31 patients suivis à 6 semaines",
+"Amélioration anxiété GAD-7 non significative vs contrôle"
+],
+"conclusion": "L'intervention ACTION est feasible et acceptable, améliore l'anxiété mais pas la dépression ni l'usage d'opioïdes par rapport à l'attente",
+"limites": [
+"suivi dans fenêtre limité surtout en ACTION",
+"étude pilote préliminaire"
+],
+"niveau_preuve": 4,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Intérêt modéré pour interventions psychologiques en douleur chronique",
+"mots_cles_fr": [
+"douleur cancer",
+"usage opioïdes",
+"thérapie ACT"
+],
+"titre_court": "ACT douleur cancer risque opioïdes",
+"conclusion_simple": "Cette intervention peut réduire l'anxiété, mais n'impacte pas dépression ni usage d'opioïdes selon cette étude pilote.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-23"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-23"
 },
@@ -751,7 +843,36 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-23",
-"fiche": null,
+"fiche": {
+"verdict": "Essai RCT protocolaire acupuncture Dai Mai douleur dysménorrhée primaire vs attente",
+"type_etude": "protocole",
+"design": [
+"randomisé",
+"groupe contrôle",
+"1:1"
+],
+"population": "60 femmes 18-30 ans dysménorrhée modérée/sévère",
+"intervention": "Électro-acupuncture Dai Mai 4 points vs attente",
+"resultats_cles": [],
+"conclusion": "L'essai RCT protocolaire évaluera l'efficacité de l'acupuncture Dai Mai sur douleur dysménorrhée primaire",
+"limites": [
+"60 femmes",
+"population jeune femme indienne"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Intérêt modéré pour gestion non pharmacologique douleur pelvienne",
+"mots_cles_fr": [
+"acupuncture",
+"Dai Mai",
+"dysménorrhée"
+],
+"titre_court": "Acupuncture Dai Mai dysménorrhée primaire",
+"conclusion_simple": "Acupuncture Dai Mai pourrait offrir une option non médicamenteuse pour dysménorrhée primaire, selon ce protocole RCT préliminaire.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-23"
+},
 "revue_oa": ""
 },
 {
@@ -784,7 +905,38 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-23",
-"fiche": null,
+"fiche": {
+"verdict": "Étude rétrospective taux arrêt maladie étudiants médecine UAE",
+"type_etude": "cohorte",
+"design": [
+"rétrospective"
+],
+"population": "étudiants médecine Ajman University, 1683 student-years",
+"intervention": null,
+"resultats_cles": [
+"taux 6,42/100 stud-ent-years (IC 5,34-7,69)",
+"décès significatif de 10,49 à 6,40/100",
+"analyses chi-carré et ratios de taux"
+],
+"conclusion": "L'étude décrit motifs, causes et corrélats d'arrêt maladie examen chez étudiants médecine UAE, évaluant charge réelle vs évitement",
+"limites": [
+"design rétrospectif",
+"aucune étude antérieure UAE"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Intérêt modéré pour comportements d'évitement examen",
+"mots_cles_fr": [
+"arrêt maladie",
+"étudiants médecine",
+"examen"
+],
+"titre_court": "Motifs causes arrêt maladie étudiants médecine",
+"conclusion_simple": "Les motifs d'arrêt maladie examen semblent mêler charge réelle et évitement stratégique, selon cette étude rétrospective UAE.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-23"
+},
 "revue_oa": ""
 },
 {
@@ -1050,7 +1202,40 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-23",
-"fiche": null,
+"fiche": {
+"verdict": "La stimulation cérébrale profonde (SCP) réduit significativement les idées suicidaires dans les troubles psychiatriques résistants.",
+"type_etude": "cohorte",
+"design": [
+"rétrospective",
+"analyses longitudinales",
+"modèles mixtes"
+],
+"population": "20 patients (10 TOC, 8 dépression unipolaire, 2 bipolaire)",
+"intervention": "Stimulation cérébrale profonde (SCP) ciblant divers troubles résistants",
+"resultats_cles": [
+"Diminution significative des idées suicidaires sous 6 mois (baisse estimée de 3,3 points).",
+"Réduction plus prononcée à long terme (> 6 mois, baisse additionnelle de 2,2 points).",
+"Effets similaires observés dans les sous-groupes TOC et dépression."
+],
+"conclusion": "La SCP est associée à une baisse longitudinale des idées suicidaires dans les cas psychiatriques résistants.",
+"limites": [
+"Effectif restreint (n=20), design rétrospectif, absence de groupe contrôle simulé."
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Compréhension de la modulation de la sévérité suicidaire dans les pathologies résistantes.",
+"mots_cles_fr": [
+"stimulation cérébrale profonde",
+"suicide",
+"TOC",
+"dépression résistante"
+],
+"titre_court": "SCP et réduction des idées suicidaires",
+"conclusion_simple": "La stimulation cérébrale profonde semble réduire durablement les idées suicidaires dans la dépression et les TOC résistants.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-23"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-23"
 },
@@ -1310,7 +1495,40 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-23",
-"fiche": null,
+"fiche": {
+"verdict": "Création et validation de la CD-PSS, une échelle brève pour évaluer les symptômes post-traitement cervical et l'anxiété associée.",
+"type_etude": "validation psychométrique",
+"design": [
+"prospective",
+"multicentrique",
+"cohorte"
+],
+"population": "246 femmes HPV-positives (ablation ou conisation)",
+"intervention": "Évaluation répétée via la CD-PSS sur 3 mois",
+"resultats_cles": [
+"Faisabilité élevée (84,2% de questionnaires complétés, durée médiane 50 secondes).",
+"Bonne cohérence interne pré-traitement (alpha de Cronbach = 0,840).",
+"Corrélations significatives entre anxiété mesurée et sous-score EQ-5D-5L (0,610-0,804)."
+],
+"conclusion": "La CD-PSS est un instrument bref, validé par les patients, adapté au suivi des symptômes et de l'anxiété post-traitement.",
+"limites": [
+"Étude monoculturelle (Chine), données déclaratives."
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Mesure de l'anxiété liée aux symptômes somatiques, utile en clinique.",
+"mots_cles_fr": [
+"échelle de symptômes",
+"anxiété",
+"validation psychométrique",
+"suivi"
+],
+"titre_court": "Validation de l'échelle CD-PSS des symptômes cervicaux",
+"conclusion_simple": "La CD-PSS est un outil rapide et fiable pour suivre les symptômes et l'anxiété post-procédure.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-23"
+},
 "revue_oa": "S4306525896"
 },
 {
@@ -1490,7 +1708,39 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-23",
-"fiche": null,
+"fiche": {
+"verdict": "La psychothérapie par respiration intégrative (IBP) réduit la détresse psychologique et augmente les cellules NK lors d'une radiothérapie.",
+"type_etude": "essai non randomisé",
+"design": [
+"comparatif",
+"analyses rétrospectives de don"
+],
+"population": "77 femmes atteintes d'un cancer du sein sous radiothérapie",
+"intervention": "Psychothérapie par respiration intégrative (IBP, n=48) vs relaxation guidée (n=29)",
+"resultats_cles": [
+"Score combiné anxiété-dépression inférieur de 2,61 points dans le groupe IBP (p = 0,009).",
+"Augmentation de la réévaluation positive (p = 0,044).",
+"Numération des cellules NK circulantes plus élevée sous IBP (p < 0,001)."
+],
+"conclusion": "L'IBP est associée à moins de détresse psychologique et de meilleures métriques immunitaires que la relaxation.",
+"limites": [
+"Allocation non randomisée, déséquilibres basaux, effectif modeste."
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Techniques respiratoires, régulation émotionnelle, impact psychologique et immunitaire en oncologie.",
+"mots_cles_fr": [
+"respiration",
+"anxiété",
+"dépression",
+"psycho-oncologie"
+],
+"titre_court": "Respiration intégrative et anxiété en oncologie",
+"conclusion_simple": "La respiration thérapeutique réduit l'anxiété et la dépression mieux que la simple relaxation chez ces patientes.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-23"
+},
 "revue_oa": "S6309402219"
 },
 {
@@ -3737,7 +3987,38 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-23",
-"fiche": null,
+"fiche": {
+"verdict": "Protocol ERP modifié feasible pour adolescent ASD-OCD-IDD, utilisation mesure comportementale directe",
+"type_etude": "étude de cas",
+"design": [
+"single-case"
+],
+"population": "1 adolescent 15 ans ASD OCD IDD sévère",
+"intervention": "ERP modifié exposition réponse blocage",
+"resultats_cles": [
+"latence démontamination augmente suivi critères",
+"procédure structurée maîtrise attente",
+"conditions cliniques moins structurées compatibles"
+],
+"conclusion": "La faisabilité d'enseigner le retard de réponse de décontamination chez adolescent ASD-OCD-IDD sous ERP structuré observé directement",
+"limites": [
+"dépendance au rapport verbal",
+"généralisation un seul participant"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Intérêt modéré pour approche OCD et IDD en pratique gastro",
+"mots_cles_fr": [
+"autisme",
+"TOC",
+"IDD"
+],
+"titre_court": "Cas ASD-TOC-IDD: traitement interdisciplinaire",
+"conclusion_simple": "Cette approche enseigne le retard de réponse de décontamination sous ERP structuré, preuve limitée.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-23"
+},
 "revue_oa": "S2737969411"
 },
 {
@@ -4294,7 +4575,40 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-23",
-"fiche": null,
+"fiche": {
+"verdict": "Le costunolide protège la muqueuse intestinale via le microbiote et l'axe des acides biliaires dans la mucite induite.",
+"type_etude": "expérimentale",
+"design": [
+"modèle animal",
+"multi-omiques",
+"transplantation de microbiote"
+],
+"population": "Souris porteuses de tumeurs et données métagénomiques cliniques",
+"intervention": "Administration orale de costunolide (COS) dans un modèle de mucite induite par l'irinotécan",
+"resultats_cles": [
+"Restauration des bactéries productrices de BSH (L. johnsonii et L. reuteri) par le COS.",
+"Augmentation des acides biliaires non conjugués agonistes du récepteur FXR.",
+"Préservation de la niche des cellules souches intestinales et de la régénération épithéliale."
+],
+"conclusion": "Le costunolide protège la muqueuse intestinale en restaurant le métabolisme microbien des acides biliaires et la signalisation FXR.",
+"limites": [
+"Étude animale, extrapolation clinique à confirmer."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "élevée",
+"pertinence": 3,
+"pertinence_raison": "Lien axe intestin-cerveau, microbiote, inflammation et barrière intestinale (pertinent en psychogastroentérologie).",
+"mots_cles_fr": [
+"microbiote intestinal",
+"acides biliaires",
+"mucite",
+"cellules souches"
+],
+"titre_court": "Costunolide et protection de la muqueuse intestinale",
+"conclusion_simple": "Un composé naturel protège l'intestin des chimiothérapies en agissant sur le microbiote et les acides biliaires.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-23"
+},
 "revue_oa": "S180051340",
 "libre_verifie": "2026-12-23"
 },
@@ -195922,7 +196236,41 @@
 "sii"
 ],
 "ajoute_le": "2026-11-18",
-"fiche": null,
+"fiche": {
+"verdict": "Une métagénomique à large échelle montre des altérations du microbiote bactérien et des interactions bactéries-phages dans le SII.",
+"type_etude": "cohorte",
+"design": [
+"population-based",
+"multicentrique",
+"réplication"
+],
+"population": "109 femmes avec SII et 592 témoins (TwinsUK), réplication sur 304 femmes (ZOE PREDICT-1)",
+"intervention": "analyse métagénomique shotgun (selles)",
+"resultats_cles": [
+"Diminution de la richesse et de la diversité bactérienne (Shannon) dans le SII.",
+"24 espèces bactériennes associées au SII et répliquées (ex. Erysipelatoclostridium ramosum, butyrate-producteurs).",
+"50 vOTUs (phages) associés au SII avec modification des interactions bactéries-phages."
+],
+"conclusion": "Le SII est caractérisé par des changements de composition bactérienne et des interactions bactéries-phages altérées, suggérant des anomalies trans-règnes.",
+"limites": [
+"Population exclusivement féminine",
+"Design observationnel"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Éclairage microbiologique utile sur le SII, mais peu actionnable cliniquement à court terme.",
+"mots_cles_fr": [
+"syndrome de l'intestin irritable",
+"microbiote",
+"phages",
+"métagénomique"
+],
+"titre_court": "Microbiote et phages dans le SII (cohorte)",
+"conclusion_simple": "Le SII présente un microbiote et des phages altérés, ouvrant la voie à de futures recherches sur l'axe microbiologique.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-23"
+},
 "revue_oa": "S3251770"
 },
 {
