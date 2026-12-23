@@ -16179,5 +16179,170 @@
 "domaine": "Energy Engineering and Power Technology",
 "articles_par_an": 148,
 "maj": "2026-12-22"
+},
+"S4377196307": {
+"nom": "Arrow - TU Dublin (Technological University Dublin)",
+"type": "repository",
+"doaj": false,
+"citations_2ans": 0.4,
+"h_index": 47,
+"editeur": "Technological University Dublin",
+"domaine": "Tourism, Leisure and Hospitality Management",
+"articles_par_an": 528,
+"maj": "2026-12-23"
+},
+"S78750095": {
+"nom": "Psychosomatic Medicine",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 2.38,
+"h_index": 318,
+"editeur": "Lippincott Williams & Wilkins",
+"domaine": "Psychiatrie",
+"articles_par_an": 140,
+"maj": "2026-12-23"
+},
+"S13083541": {
+"nom": "Journal of Pediatric and Adolescent Gynecology",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.86,
+"h_index": 100,
+"editeur": "Elsevier BV",
+"domaine": "Gynécologie",
+"articles_par_an": 456,
+"maj": "2026-12-23"
+},
+"S81851855": {
+"nom": "Journal of Applied Toxicology",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 3.6,
+"h_index": 138,
+"editeur": "Wiley",
+"domaine": "Cancer Research",
+"articles_par_an": 492,
+"maj": "2026-12-23"
+},
+"S43436036": {
+"nom": "Cerebrovascular Diseases",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 1.93,
+"h_index": 154,
+"editeur": "Karger Publishers",
+"domaine": "Clinical Neurology",
+"articles_par_an": 239,
+"maj": "2026-12-23"
+},
+"S44167674": {
+"nom": "Journal of Pediatric Psychology",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 3.06,
+"h_index": 209,
+"editeur": "Oxford University Press",
+"domaine": "Psychologie clinique",
+"articles_par_an": 109,
+"maj": "2026-12-23"
+},
+"S73516063": {
+"nom": "Clinical, Cosmetic and Investigational Dermatology",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 3.49,
+"h_index": 94,
+"editeur": "Dove Medical Press",
+"domaine": "Dermatology",
+"articles_par_an": 529,
+"maj": "2026-12-23"
+},
+"S2764823912": {
+"nom": "Physical Review Accelerators and Beams",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 3.0,
+"h_index": 61,
+"editeur": "American Physical Society",
+"domaine": "Nuclear and High Energy Physics",
+"articles_par_an": 267,
+"maj": "2026-12-23"
+},
+"S2764374989": {
+"nom": "Indian Journal of Tuberculosis",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 1.74,
+"h_index": 39,
+"editeur": "Elsevier BV",
+"domaine": "Infectious Diseases",
+"articles_par_an": 184,
+"maj": "2026-12-23"
+},
+"S4306519574": {
+"nom": "Medico e Bambino - Pagine Elettroniche",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.06,
+"h_index": 5,
+"editeur": "",
+"domaine": "Pédiatrie",
+"articles_par_an": 115,
+"maj": "2026-12-23"
+},
+"S159227150": {
+"nom": "Genes & Nutrition",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 3.83,
+"h_index": 88,
+"editeur": "BioMed Central",
+"domaine": "Genetics",
+"articles_par_an": 38,
+"maj": "2026-12-23"
+},
+"S4210184151": {
+"nom": "Muğla Sıtkı Koçman Üniversitesi Tıp Dergisi",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.2,
+"h_index": 11,
+"editeur": "Muğla University",
+"domaine": "Douleur",
+"articles_par_an": 55,
+"maj": "2026-12-23"
+},
+"S4210201819": {
+"nom": "Revista Brasileira de Direito",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 1.19,
+"h_index": 23,
+"editeur": "Faculdade Meridional (IMED)",
+"domaine": "Law",
+"articles_par_an": 52,
+"maj": "2026-12-23"
+},
+"S4210241124": {
+"nom": "Life Research",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 1.23,
+"h_index": 9,
+"editeur": "TMR publishing group",
+"domaine": "Médecines complémentaires",
+"articles_par_an": 28,
+"maj": "2026-12-23"
+},
+"S7407155178": {
+"nom": "BTS International Advanced Pharmaceutical Sciences Journal",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0,
+"h_index": 0,
+"editeur": "",
+"domaine": "Pharmaceutical Science",
+"articles_par_an": 22,
+"maj": "2026-12-23"
 }
 }
