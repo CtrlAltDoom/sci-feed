@@ -31,7 +31,40 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-24",
-"fiche": null,
+"fiche": {
+"verdict": "LCM exposure impairs cognition via gut barrier disruption, microbiota dysbiosis, Egr2 downregulation, complement activation and synaptic pruning.",
+"type_etude": "expérimentale",
+"design": [
+"in vivo",
+"in silico",
+"multi-omics"
+],
+"population": "mice",
+"intervention": "LCM exposition, contrôle non spécifié",
+"resultats_cles": [
+"Barrière intestinale et BBB altérées",
+"Dysbiose gut (↓Turicibacter)",
+"Egr2 hippocampique ↓, phagocytose microgliale ↑, pruning synaptique"
+],
+"conclusion": "LCM exposure induces cognitive impairment via gut‑brain axis disruption, requiring inclusion of neurodevelopmental risks in safety assessments.",
+"limites": [
+"modèle murin uniquement",
+"absence de données cliniques humaines"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Étude sur l'axe intestino‑cérébral, pertinente pour comprendre neuroinflammation.",
+"mots_cles_fr": [
+"axe intestino-cérébral",
+"complément C3",
+"microbiota"
+],
+"titre_court": "C3 et synaptique dans l'atteinte cognitive",
+"conclusion_simple": "LCM exposure perturbe l'axe intestino‑cérébral, provoquant inflammation hippocampique et altération synaptique, soulignant le besoin d'évaluer leurs risques neurodéveloppementaux.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-24"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-24"
 },
@@ -70,7 +103,41 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-24",
-"fiche": null,
+"fiche": {
+"verdict": "Essai randomisé pilote : la méditation en dyade augmente la pleine conscience et l'affect positif chez de jeunes adultes.",
+"type_etude": "essai randomisé",
+"design": [
+"essai randomisé contrôlé",
+"pré-enregistré",
+"pilote"
+],
+"population": "119 étudiants et personnels universitaires de 18-35 ans (82 % femmes) ; 10 CDM, 12 FF, 55 NI en analyse principale",
+"intervention": "Méditation contemplative en dyade (CDM) vs Fast Friends (FF) vs aucune intervention (NI)",
+"resultats_cles": [
+"CDM augmente la pleine conscience vs FF et NI ; effet plus fort si pleine conscience initiale basse.",
+"CDM augmente l'affect positif vs NI.",
+"Au niveau des séances, CDM et FF augmentent proximité et affect positif ; FF réduit l'affect négatif."
+],
+"conclusion": "Preuves initiales que la CDM peut augmenter pleine conscience, affect positif et connexion sociale.",
+"limites": [
+"Très petit échantillon analysé (attrition importante).",
+"Effet principal sur la pleine conscience non significatif en ITT."
+],
+"niveau_preuve": 4,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Pleine conscience et connexion sociale, mais population non clinique et résultats fragiles.",
+"mots_cles_fr": [
+"pleine conscience",
+"méditation en dyade",
+"connexion sociale",
+"essai randomisé"
+],
+"titre_court": "Méditation en dyade chez jeunes adultes",
+"conclusion_simple": "Piste préliminaire sur la pleine conscience et le lien social, à confirmer sur de plus grands échantillons cliniques.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-12-24"
+},
 "revue_oa": ""
 },
 {
@@ -2157,7 +2224,39 @@
 "sii"
 ],
 "ajoute_le": "2026-12-24",
-"fiche": null,
+"fiche": {
+"verdict": "Revue générale des mécanismes neural, endocrinien, immunitaire et microbien de l'axe intestin-cerveau.",
+"type_etude": "revue narrative",
+"design": [
+"revue narrative"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"SNE et nerf vague centraux dans la signalisation neurale ; axe HPA pour la régulation neuroendocrine.",
+"Microbiote via AGCC, métabolites neurotransmetteurs et dérivés d'acides biliaires.",
+"Le cerveau régule motilité, sécrétion, perméabilité et composition microbienne."
+],
+"conclusion": "La revue propose un cadre physiologique pour comprendre la pertinence clinique des altérations de l'axe intestin-cerveau.",
+"limites": [
+"Revue narrative sans méthode systématique.",
+"Aucune donnée originale."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Rappel général utile mais sans contenu clinique ou thérapeutique nouveau.",
+"mots_cles_fr": [
+"axe intestin-cerveau",
+"microbiote",
+"nerf vague",
+"SII"
+],
+"titre_court": "Mécanismes de l'axe intestin-cerveau",
+"conclusion_simple": "Synthèse générale confirmant l'importance de l'axe intestin-cerveau, sans implication pratique directe.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-12-24"
+},
 "revue_oa": "S4394736466"
 },
 {
@@ -2877,7 +2976,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-24",
-"fiche": null,
+"fiche": {
+"verdict": "Chez le rat, Sugemule-3 améliore les comportements dépressifs, associé à la restauration du microbiote et à une baisse de la neuroinflammation.",
+"type_etude": "expérimentale",
+"design": [
+"étude animale",
+"essai contrôlé randomisé",
+"transplantation de microbiote "
+],
+"population": "Rats Sprague-Dawley répartis en 6 groupes (contrôle, modèle, contrôle positif, 3 doses de Sugemule-3)",
+"intervention": "Sugemule-3 à doses faible, moyenne et forte vs contrôle ; FMT de donneurs traités vs modèle",
+"resultats_cles": [
+"Amélioration des comportements et des lésions cérébrales dans le modèle de dépression.",
+"Restauration du microbiote et normalisation du profil métabolique.",
+"FMT des donneurs traités : baisse IL-6, IL-1β, TNF-α ; préservation neuronale hippocampique ; ↑ protéines de jonction colique ; ↓ TLR4/NF-κB."
+],
+"conclusion": "Sugemule-3 atténue les comportements dépressifs chez le rat, accompagné d'une restauration du microbiote et d'une réduction de la neuroinflammation.",
+"limites": [
+"Étude animale, transposition clinique incertaine.",
+"Les auteurs eux-mêmes notent une nature observationnelle limitant l'inférence causale."
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Modèle animal et médecine traditionnelle, éloigné de la pratique clinique.",
+"mots_cles_fr": [
+"microbiote intestinal",
+"dépression",
+"neuroinflammation",
+"modèle animal"
+],
+"titre_court": "Sugemule-3 et microbiote chez le rat dépressif",
+"conclusion_simple": "Données précliniques sur un lien microbiote-dépression, sans application clinique directe.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-12-24"
+},
 "revue_oa": "S2484704948"
 },
 {
@@ -4993,7 +5126,40 @@
 "sii"
 ],
 "ajoute_le": "2026-12-24",
-"fiche": null,
+"fiche": {
+"verdict": "Revue narrative proposant un cadre de « champ d'exposition fonctionnel » pour relier sérotonine muqueuse et douleur viscérale dans le SII.",
+"type_etude": "revue narrative",
+"design": [
+"revue narrative",
+"données précliniques et humain"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Quatre dimensions : activité de la source, voie et temps de séjour, accès à la cible neurale, gain local.",
+"Chez la souris, activation/inhibition sélective des cellules entérochromaffines modifie la réponse à la distension colique.",
+"Surnageants de biopsies de patients activent des préparations neurales ; bioactivité possiblement corrélée à la sévérité de la douleur."
+],
+"conclusion": "Le cadre intègre ces observations sans définir de nouveau sous-type de SII ; sa valeur reste à établir par des études prospectives.",
+"limites": [
+"Aucune validation prospective du cadre.",
+"Les modèles expérimentaux ne préservent pas l'organisation du tissu natif."
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Cadre conceptuel utile pour penser l'hypervigilance viscérale, sans données cliniques nouvelles.",
+"mots_cles_fr": [
+"SII",
+"sérotonine",
+"douleur viscérale",
+"hypersensibilité viscérale"
+],
+"titre_court": "Sérotonine muqueuse et douleur viscérale dans le SII",
+"conclusion_simple": "Cadre théorique intéressant pour organiser la recherche, mais aucune application clinique validée à ce stade.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-12-24"
+},
 "revue_oa": "S130650480"
 },
 {
@@ -5685,7 +5851,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-24",
-"fiche": null,
+"fiche": {
+"verdict": "Modèles prédictifs multimodaux (dont microbiote) de la qualité de vie après cancer du sein ; TabPFN le plus performant.",
+"type_etude": "autre",
+"design": [
+"modélisation prédictive",
+"données multimodales"
+],
+"population": "Patientes atteintes de cancer du sein (effectif non précisé dans l'abstract)",
+"intervention": "Prédiction du score résumé EORTC QLQ-C30 à 6 mois ; comparaison de 4 modèles (TabPFN, TabTransformer, FT-Transformer, SAINT)",
+"resultats_cles": [
+"TabPFN : meilleure précision (RMSE = 9,64 ; MAPE = 9,87 %).",
+"Intégration de données cliniques, questionnaires et microbiote intestinal."
+],
+"conclusion": "L'intégration de sources de données diverses et les modèles de fondation sont prometteurs pour prédire la qualité de vie.",
+"limites": [
+"Effectif non précisé dans l'abstract.",
+"Validation sur un seul jeu de données."
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ : oncologie et modélisation, pas de lien avec la psychogastroentérologie.",
+"mots_cles_fr": [
+"cancer du sein",
+"qualité de vie",
+"microbiote",
+"apprentissage automatique"
+],
+"titre_court": "Prédiction de la qualité de vie après cancer du sein",
+"conclusion_simple": "Résultat préliminaire en oncologie, sans application pour la pratique en psychogastroentérologie.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-12-24"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-24"
 },
