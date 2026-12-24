@@ -159,18 +159,23 @@
   "pmid:43227075": "2026-12-23",
   "doi:10.3389/fpsyg.2026.1994283": "2026-12-23",
   "doi:10.68862/btsiapsj.2026.012.004": "2026-12-23",
-  "t:bacteriallysophospholipidslinkdietaryphosphatidylcholinetovisceralhypersensitivityinirritablebowelsyndrome": "2026-12-23"
+  "t:bacteriallysophospholipidslinkdietaryphosphatidylcholinetovisceralhypersensitivityinirritablebowelsyndrome": "2026-12-23",
+  "doi:10.1186/s40337-026-01870-w": "2026-12-24",
+  "doi:10.3389/fnins.2026.2050524": "2026-12-24",
+  "doi:10.1016/j.neuroscience.2026.12.036": "2026-12-24",
+  "doi:10.1016/j.psychsport.2026.103313": "2026-12-24",
+  "doi:10.3390/healthcare0004715558": "2026-12-24"
  },
- "dernier_envoi": "2026-12-23",
+ "dernier_envoi": "2026-12-24",
  "dernier_hebdo": "2026-12-20",
  "envoi_du_jour": {
-  "jour": "2026-12-23",
+  "jour": "2026-12-24",
   "ids": [
-   "doi:10.1038/s41598-026-85243-y",
-   "pmid:43227075",
-   "doi:10.3389/fpsyg.2026.1994283",
-   "doi:10.68862/btsiapsj.2026.012.004",
-   "t:bacteriallysophospholipidslinkdietaryphosphatidylcholinetovisceralhypersensitivityinirritablebowelsyndrome"
+   "doi:10.1186/s40337-026-01870-w",
+   "doi:10.3389/fnins.2026.2050524",
+   "doi:10.1016/j.neuroscience.2026.12.036",
+   "doi:10.1016/j.psychsport.2026.103313",
+   "doi:10.3390/healthcare0004715558"
   ]
  }
 }

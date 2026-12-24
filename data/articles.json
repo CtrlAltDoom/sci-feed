@@ -1767,7 +1767,10 @@
 "sii"
 ],
 "ajoute_le": "2026-12-24",
-"fiche": null,
+"fiche": {
+"titre_court": "Intestin irritable, stress, alimentation, qualité",
+"conclusion_simple": "Le stress perçu et le style d'alimentation intuitive semblent liés à la qualité de vie par la sévérité des symptômes."
+},
 "revue_oa": "S4210214101"
 },
 {
@@ -4011,7 +4014,10 @@
 "hypnose"
 ],
 "ajoute_le": "2026-12-24",
-"fiche": null,
+"fiche": {
+"titre_court": "Modèle dual de la force de préhension, l'adulte",
+"conclusion_simple": "Le modèle propose une lecture dynamique de la force de préhension et des pistes pour influencer les processus moteurs inconscients."
+},
 "revue_oa": "S115201632"
 },
 {
