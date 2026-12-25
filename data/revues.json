@@ -16575,5 +16575,60 @@
 "domaine": "Nuclear and High Energy Physics",
 "articles_par_an": 17,
 "maj": "2026-12-24"
+},
+"S2898194095": {
+"nom": "NeuroImage: Clinical",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 5.59,
+"h_index": 146,
+"editeur": "Elsevier BV",
+"domaine": "Neurosciences cognitives",
+"articles_par_an": 248,
+"maj": "2026-12-25"
+},
+"S104459788": {
+"nom": "Current Opinion in Critical Care",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 4.72,
+"h_index": 138,
+"editeur": "Lippincott Williams & Wilkins",
+"domaine": "Critical Care and Intensive Care Medicine",
+"articles_par_an": 112,
+"maj": "2026-12-25"
+},
+"S2764939095": {
+"nom": "BMJ Open Sport & Exercise Medicine",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 3.79,
+"h_index": 82,
+"editeur": "BMJ",
+"domaine": "Orthopedics and Sports Medicine",
+"articles_par_an": 342,
+"maj": "2026-12-25"
+},
+"S4210179895": {
+"nom": "Journal of Xenobiotics",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 7.05,
+"h_index": 46,
+"editeur": "PAGEPress (Italy)",
+"domaine": "Health, Toxicology and Mutagenesis",
+"articles_par_an": 245,
+"maj": "2026-12-25"
+},
+"S4210218733": {
+"nom": "Annals of Surgery Open",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 1.97,
+"h_index": 29,
+"editeur": "Wolters Kluwer",
+"domaine": "Oncology",
+"articles_par_an": 169,
+"maj": "2026-12-25"
 }
 }
