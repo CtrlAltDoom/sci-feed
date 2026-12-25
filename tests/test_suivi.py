@@ -331,7 +331,8 @@ class TestSuivi(unittest.TestCase):
         etat = {"favoris": {"cr": 1, "nct:NCT00000001": 1}}
         self.s.etudes = [etude("NCT00000001", J(400))]
         self.s.notices = {"12": notice("12", "Study protocol", "NCT00000001")}      # un protocole ne se signale pas
-        with mock.patch.dict("os.environ", {"SYNC_GIST_ID": "abc", "NTFY_TOPIC": "canal-test"}), \
+        with mock.patch.dict("os.environ", {"SYNC_GIST_ID": "abc", "NTFY_TOPIC": "canal-test",
+                                            "GITHUB_REPOSITORY": "Moi/veille"}), \
                 mock.patch.object(notifications, "etat_appli", lambda: etat), \
                 mock.patch.object(sante.requests, "post", post):
             _, d = self.passage(*self.preprints(), essai("NCT00000001"))
@@ -342,7 +343,8 @@ class TestSuivi(unittest.TestCase):
             self.assertEqual(len(envois), 1)
             self.assertIn("un de tes favoris a été publié", envois[0]["title"])
             self.assertIn("Publié depuis : Trials", envois[0]["message"])
-            self.assertEqual(envois[0]["click"], "https://doi.org/10.1186/cr1")
+            self.assertEqual(envois[0]["click"], "https://moi.github.io/veille/#article=cr")     # la fiche dans SciFeed
+            self.assertIn("https://doi.org/10.1186/cr1", envois[0]["message"])
             self.assertNotIn("a_signaler", json.dumps(d))
             self.vieillir()
             self.passage()
