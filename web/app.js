@@ -334,6 +334,15 @@
 
   // ---------- filtrage / tri ----------
   let rechercheAussi = [];
+  // article ouvert depuis une notification : à sa place dans la liste s'il est sur la première page,
+  // sinon en tête (caché par les filtres en cours, masqué, ou plus loin). Jusqu'au prochain changement de filtre.
+  let vise = null;
+  function avecVise(liste) {
+    if (!vise || !PAR_ID.has(vise)) return liste;
+    const i = liste.findIndex((a) => a.id === vise);
+    return i >= 0 && i < PAR_PAGE ? liste : [PAR_ID.get(vise)].concat(liste.filter((a) => a.id !== vise));
+  }
+
   function filtrer() {
     const { groupes: mots, aussi } = analyserRecherche($("recherche").value);
     rechercheAussi = aussi;
@@ -380,7 +389,7 @@
       liste.sort((x, y) => recent(y).localeCompare(recent(x)));
     }
     if (enTete.size && etat.tri === "pourmoi") liste.sort((x, y) => enTete.has(y.id) - enTete.has(x.id));   // tri stable
-    return liste;
+    return avecVise(liste);
   }
 
   // ---------- écoute ----------
@@ -815,7 +824,37 @@
     $("f-vue").value = etat.vue;
   }
 
-  const rafraichir = (garderPage) => { if (!garderPage) affiches = PAR_PAGE; afficherThemes(); afficher(); majFavoris(); majBoutonsEntete(); };
+  const rafraichir = (garderPage) => { if (!garderPage) { vise = null; affiches = PAR_PAGE; } afficherThemes(); afficher(); majFavoris(); majBoutonsEntete(); };
+
+  // ---------- adresse « #article=… » (bouton « Ouvrir SciFeed » des notifications) ----------
+  // La carte est amenée sous l'en-tête et dépliée, donc marquée comme lue.
+  async function suivreArticle() {
+    const m = location.hash.match(/^#article=(.+)$/);
+    if (!m) return;
+    let id = "";
+    try { id = decodeURIComponent(m[1]); } catch (e) { /* adresse abîmée */ }
+    // l'archive arrive juste après le premier affichage
+    for (let i = 0; i < 50 && !PAR_ID.has(id) && DATA.meta.archive && !DATA.archiveOk; i++) await new Promise((ok) => setTimeout(ok, 100));
+    if (location.hash !== m[0]) return;                              // une autre notification entre-temps
+    // absent : l'adresse reste, l'article s'ouvrira si une mise à jour l'apporte (voir « donnees-recentes »)
+    if (!PAR_ID.has(id)) { annoncer("Cet article n'est pas encore arrivé dans l'appli."); return; }
+    history.replaceState(null, "", location.pathname + location.search);       // recharger la page ne le rouvre pas
+    document.querySelectorAll("dialog[open]").forEach((d) => d.close());
+    vise = id; ouverts.add(id);
+    if (!etat.lus[id]) { poser("lus", id, 1); enregistrer(); }
+    rafraichir(true);
+    const placer = () => {
+      const c = document.querySelector(`#liste .carte[data-id="${CSS.escape(id)}"]`);
+      if (c) window.scrollBy(0, c.getBoundingClientRect().top - document.querySelector(".entete").offsetHeight - 8);
+      return c;
+    };
+    const c = placer();
+    if (c) c.querySelector(".titre-btn").focus({ preventScroll: true });
+    // l'archive ou les polices peuvent encore décaler la page : on recale, sauf si la personne a déjà bougé
+    let bouge = false;
+    ["wheel", "touchstart", "keydown", "pointerdown"].forEach((t) => window.addEventListener(t, () => { bouge = true; }, { once: true, passive: true }));
+    [300, 1200].forEach((t) => setTimeout(() => { if (!bouge && vise === id) placer(); }, t));
+  }
 
   // en-tête condensé : nombre de filtres actifs sur le bouton « Filtres », loupe marquée si une recherche est en cours
   function majBoutonsEntete() {
@@ -1334,7 +1373,7 @@
       }
       if (b.dataset.act === "fav") bascule("favoris");
       if (b.dataset.act === "lu") bascule("lus");
-      if (b.dataset.act === "masquer") bascule("masques");
+      if (b.dataset.act === "masquer") { bascule("masques"); if (vise === id) vise = null; }
       enregistrer(); rafraichir(true);
     });
     $("liste").addEventListener("toggle", (e) => {   // ouvrir les détails = marquer comme lu (+ charger l'abstract)
@@ -1379,6 +1418,8 @@
     rafraichir();
     sync.demarrer();
     setTimeout(chargerArchive, 300);      // après le premier affichage
+    window.addEventListener("hashchange", suivreArticle);            // appli déjà ouverte
+    suivreArticle();
   }
 
   // appli installable (Android / iPhone / PC) et consultable hors connexion
@@ -1386,7 +1427,9 @@
     navigator.serviceWorker.register("sw.js").catch(() => { /* facultatif */ });
     // réseau lent : l'appli s'est ouverte avec ce qu'elle avait en mémoire, et du plus récent vient d'arriver
     navigator.serviceWorker.addEventListener("message", (e) => {
-      if (e.data === "donnees-recentes") annoncer("Une mise à jour est arrivée.", { texte: "Afficher", faire: () => location.reload() }, 15000);
+      if (e.data !== "donnees-recentes") return;
+      if (location.hash.startsWith("#article=")) { location.reload(); return; }      // l'article demandé vient sans doute d'arriver
+      annoncer("Une mise à jour est arrivée.", { texte: "Afficher", faire: () => location.reload() }, 15000);
     });
   }
 

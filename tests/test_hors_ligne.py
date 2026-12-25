@@ -282,7 +282,7 @@ class TestVeille(unittest.TestCase):
             self.assertTrue(all(m["topic"] == "canal-test" for m in envois))
             self.assertNotIn("Murine", " ".join(m["title"] for m in envois))         # études animales exclues
             dernier = envois[-1]                                                        # le plus pertinent, en haut
-            self.assertEqual(dernier["actions"][0]["url"], "https://moi.github.io/sci-feed/")
+            self.assertEqual(dernier["actions"][0]["url"], "https://moi.github.io/sci-feed/#article=doi%3A10.1111%2Fnmo.99999")
             self.assertIn("Option crédible", " ".join(m["message"] for m in envois))
             # passages suivants : jamais deux fois le même article, puis plus rien
             notifications.notifier(self.cfg, forcer=True, client=FauxCourt())

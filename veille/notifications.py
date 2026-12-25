@@ -11,6 +11,7 @@ import json
 import os
 import re
 import time
+from urllib.parse import quote
 
 import requests
 
@@ -240,6 +241,11 @@ def _points(n: int) -> str:
     return "●" * n + "○" * (3 - n) if n else ""
 
 
+def lien_article(site: str, ident: str) -> str:
+    """Adresse qui ouvre l'appli sur la carte de cet article, dépliée (suivreArticle dans web/app.js)."""
+    return f"{site}#article={quote(ident, safe='')}"
+
+
 def contenu(a: dict, info: dict | None, etiquettes: list[str]) -> tuple[str, str]:
     from .site import type_etude
     f = a.get("fiche") or {}
@@ -403,7 +409,7 @@ def notifier(cfg: dict, essai: bool = False, forcer: bool = False, client=None,
         messages = []
         for a, t, m in reversed(textes):        # le plus pertinent arrive en dernier = en haut de la liste
             msg = {"title": t, "message": m, "click": a.get("url") or site}
-            actions = ([{"action": "view", "label": "Ouvrir SciFeed", "url": site}] if site else []) + action_audio
+            actions = ([{"action": "view", "label": "Ouvrir SciFeed", "url": lien_article(site, a["id"])}] if site else []) + action_audio
             if actions:
                 msg["actions"] = actions
             messages.append(msg)
