@@ -225,10 +225,9 @@ class TestAudioDuJour(_Bac):
             self.assertEqual(tetes[0], f"https://moi.github.io/sci-feed/audio/jour-{jour.isoformat()}.mp3")
             labels = [x["label"] for x in envois[0].get("actions", [])]
             self.assertEqual("🎧 Écouter" in labels, attendu)
-            self.assertIn("Ouvrir SciFeed", labels)
-            for m in envois:                    # le bouton mène à la carte de l'article, pas seulement à l'appli
-                lien = next(x["url"] for x in m["actions"] if x["label"] == "Ouvrir SciFeed")
-                debut, ident = lien.split("#article=")
+            self.assertIn("Lire l'article", labels)
+            for m in envois:                    # toucher la notification mène à la carte de l'article dans l'appli
+                debut, ident = m["click"].split("#article=")
                 self.assertEqual(debut, "https://moi.github.io/sci-feed/")
                 self.assertNotIn("/", ident)
                 self.assertIn(unquote(ident), v["ids"])
