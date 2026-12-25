@@ -528,11 +528,16 @@ def signaler(cfg: dict, suivi: dict, base: list[dict]) -> bool:
     concernes = [(a, a_dire[a["id"]][0]) for a in base if a["id"] in a_dire and a["id"] in (favoris or set())]
     envoye = False
     if concernes:
-        lignes = "\n".join(f"• {a.get('titre', '')[:140]}\n  {_libelle(l)} : {_precision(l)}" for a, l in concernes[:10])
+        lignes = "\n".join(f"• {a.get('titre', '')[:140]}\n  {_libelle(l)} : {_precision(l)}\n  {_adresse(l)}".rstrip()
+                           for a, l in concernes[:10])
         titre = ("📄 SciFeed : un de tes favoris a été publié" if len(concernes) == 1
                  else f"📄 SciFeed : {len(concernes)} de tes favoris ont été publiés")
+        # toucher la notification : la fiche dans SciFeed, comme celles du matin ; l'adresse de l'éditeur est
+        # dans le texte (le lien n'arrive sur la fiche qu'à la collecte suivante)
+        site, (a, l) = notifications.adresse_site(cfg), concernes[0]
+        clic = notifications.lien_article(site, a["id"]) if site else _adresse(l)
         envoye = bool(sante.envoyer_ntfy(cfg, titre, lignes, (cfg.get("suivi") or {}).get("priorite", 3),
-                                         ["page_facing_up"], _adresse(concernes[0][1])))
+                                         ["page_facing_up"], clic))
     for liens in a_dire.values():
         for l in liens:
             l.pop("a_signaler", None)
