@@ -309,6 +309,34 @@ class TestSite(unittest.TestCase):
         lien = p.locator(".carte", has_text="Alexithymia").locator("a", has_text="Chercher une version")
         self.assertIn("scholar.google.com/scholar?q=Alexithymia%20and%20interoception", lien.get_attribute("href"))
 
+    def test_ouvrir_un_article_depuis_une_notification(self):
+        p, carte = self.page, lambda t: self.page.locator(".carte", has_text=t)
+        place = lambda c: c.bounding_box()["y"] - p.locator(".entete").bounding_box()["height"]
+        # appli fermée : article ancien (dans l'archive), alors qu'un filtre et la vue « non lus » le cachent
+        p.evaluate("""() => document.querySelector('#themes [data-id="sii"]').click()""")
+        p.wait_for_function("document.querySelectorAll('.carte').length === 1")
+        p.goto("about:blank")
+        p.goto(self.url + "#article=demo%3A3")
+        vise = carte("ARFID")
+        vise.locator(".extrait").wait_for()                                       # dépliée
+        self.assertEqual(vise.locator(".titre-btn").get_attribute("aria-expanded"), "true")
+        self.assertIn("↺ Non lu", vise.locator('button[data-act="lu"]').text_content())
+        self.assertTrue(-5 <= place(vise) <= 60, place(vise))                      # juste sous l'en-tête
+        self.assertEqual(p.evaluate("location.hash"), "")
+        # appli déjà ouverte : seule l'adresse change
+        p.set_viewport_size({"width": 400, "height": 300})
+        p.evaluate("""() => document.querySelector('#themes [data-genre=""]').click()""")
+        p.wait_for_function("document.querySelectorAll('.carte').length === 3")
+        p.evaluate("location.hash = '#article=demo%3A2'")
+        carte("Alexithymia").locator(".extrait").wait_for()
+        self.assertEqual(p.locator(".carte").count(), 3)                          # à sa place, les autres restent là
+        carte("Alexithymia").locator('button[data-act="masquer"]').click()        # « Pas intéressé » la retire bien
+        p.wait_for_function("document.querySelectorAll('.carte').length === 2")
+        # article inconnu : on le dit, sans erreur ; adresse abîmée aussi
+        for h in ("demo%3Aabsent", "%E0%A4%A"):
+            p.evaluate("(h) => { location.hash = '#article=' + h; }", h)
+            p.locator("#annonce", has_text="pas encore arrivé").wait_for()
+
     def test_partager_et_demander_a_l_ia(self):
         p = self.page
         # partage espionné (navigator.share) ; presse-papiers et ouverture de Gemini interceptés

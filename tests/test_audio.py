@@ -5,6 +5,7 @@ import shutil
 import tempfile
 import unittest
 from pathlib import Path
+from urllib.parse import unquote
 from unittest import mock
 
 from veille import audio, core, notifications, pipeline, site
@@ -225,6 +226,12 @@ class TestAudioDuJour(_Bac):
             labels = [x["label"] for x in envois[0].get("actions", [])]
             self.assertEqual("🎧 Écouter" in labels, attendu)
             self.assertIn("Ouvrir SciFeed", labels)
+            for m in envois:                    # le bouton mène à la carte de l'article, pas seulement à l'appli
+                lien = next(x["url"] for x in m["actions"] if x["label"] == "Ouvrir SciFeed")
+                debut, ident = lien.split("#article=")
+                self.assertEqual(debut, "https://moi.github.io/sci-feed/")
+                self.assertNotIn("/", ident)
+                self.assertIn(unquote(ident), v["ids"])
 
     def test_script_de_secours_et_script_ia(self):
         base = self.base()

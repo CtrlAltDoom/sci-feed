@@ -2,7 +2,7 @@
    Le réseau d'abord (toujours la dernière version), mais pas plus de 1,5 s : ensuite, on sert ce qu'on
    a déjà et le téléchargement continue derrière. Un réseau présent mais muet (métro, wifi d'hôtel)
    ne laisse donc plus l'écran vide. Le cache sert aussi si le site répond par une erreur. */
-const CACHE = "veille-v24", DELAI = 1500;
+const CACHE = "veille-v25", DELAI = 1500;
 const COQUILLE = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "logo.png", "icone-192.png", "favicon-64.png"];
 
 self.addEventListener("install", (e) => {
