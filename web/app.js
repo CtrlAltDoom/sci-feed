@@ -826,7 +826,7 @@
 
   const rafraichir = (garderPage) => { if (!garderPage) { vise = null; affiches = PAR_PAGE; } afficherThemes(); afficher(); majFavoris(); majBoutonsEntete(); };
 
-  // ---------- adresse « #article=… » (bouton « Ouvrir SciFeed » des notifications) ----------
+  // ---------- adresse « #article=… » (toucher une notification) ----------
   // La carte est amenée sous l'en-tête et dépliée, donc marquée comme lue.
   async function suivreArticle() {
     const m = location.hash.match(/^#article=(.+)$/);

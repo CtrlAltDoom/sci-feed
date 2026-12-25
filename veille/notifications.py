@@ -408,8 +408,9 @@ def notifier(cfg: dict, essai: bool = False, forcer: bool = False, client=None,
     else:
         messages = []
         for a, t, m in reversed(textes):        # le plus pertinent arrive en dernier = en haut de la liste
-            msg = {"title": t, "message": m, "click": a.get("url") or site}
-            actions = ([{"action": "view", "label": "Ouvrir SciFeed", "url": lien_article(site, a["id"])}] if site else []) + action_audio
+            msg = {"title": t, "message": m, "click": lien_article(site, a["id"]) if site else a.get("url")}
+            # toucher la notification : la fiche dans l'appli ; le bouton mène directement chez l'éditeur
+            actions = ([{"action": "view", "label": "Lire l'article", "url": a["url"]}] if site and a.get("url") else []) + action_audio
             if actions:
                 msg["actions"] = actions
             messages.append(msg)
