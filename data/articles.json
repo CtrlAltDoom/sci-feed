@@ -387,7 +387,41 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-25",
-"fiche": null,
+"fiche": {
+"verdict": "La revue expose le rationale, preuves précliniques et défis translationnels des interventions microbiota engendrées pour la SEP, considérées comme investigational avec rôle adjuvant potentiel.",
+"type_etude": "revue narrative",
+"design": [
+"revue narrative"
+],
+"population": null,
+"intervention": "bactéries ingénériques (antigènes myéloïdes, IL‑10, D‑lactate)",
+"resultats_cles": [
+"Sclérose en plaques maladie neuro‑immune chronique",
+"La microbiota gut module les réponses neuro‑immunes via métabolites et barrière intestinale",
+"Bactéries ingénériques peuvent délivrer antigènes myéloïdes, IL‑10, D‑lactate"
+],
+"conclusion": "Ces stratégies devraient être considérées comme investigational avec un rôle adjuvant potentiel.",
+"limites": [
+"modèle animal (EAE)",
+"investigational seulement"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Intérêt pour la modulation microbiota en pathologie neuro‑immune, lien avec IBS",
+"mots_cles_fr": [
+"microbiota engendrée",
+"sclérose en plaques",
+"interventions bactériennes",
+"translational"
+],
+"titre_court": "Interventions microbiota engendrées en SEP",
+"conclusion_simple": "Les interventions microbiota engendrées pour la SEP sont considérées comme investigational avec un rôle adjuvant potentiel, sur la base de preuves précliniques.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-25",
+"consignes": 2,
+"abstract": "4d5b82e1"
+},
 "revue_oa": "S192722082",
 "libre_verifie": "2026-12-25"
 },
@@ -1045,7 +1079,42 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-25",
-"fiche": null,
+"fiche": {
+"verdict": "La dépression post-partum est associée à des altérations de la microbiota fécale et des métabolites sériques.",
+"type_etude": "cohorte",
+"design": [
+"cohorte prospective",
+"séquençage 16S",
+"LC-MS"
+],
+"population": "6,465 participantes (femmes enceintes, cohorte prospective, Guangzhou, Chine)",
+"intervention": "Analyse de la composition fécale et métabolomique sérique; associations avec la PPD",
+"resultats_cles": [
+"Incidence de la PPD : 15,67 %.",
+"Lachnoclostridium, Ruminococcus et Oxalobacter enrichis dans le groupe PPD; Bifidobacterium et Monoglobus enrichis dans le groupe non-PPD (P s P 0,05).",
+"Monoglobus corrélé positivement à la tetrahydrocorticosterone; Bifidobacterium négativement à la thromboxane B2; AKR1C4 et CMA1 cibles potentielles."
+],
+"conclusion": "La PPD est associée à des altérations de la microbiota et métabolites, impliquant la voie de la bile et l'axe hormonal; AKR1C4 et CMA1 sont cibles potentielles.",
+"limites": [
+"Absence de groupe contrôle"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Sujet voisin : lien gut-micromonaire et dépression, utile pour comorbideités.",
+"mots_cles_fr": [
+"postpartum depression",
+"microbiota",
+"métabolites",
+"axe gut-cerveau"
+],
+"titre_court": "Microbiota et métabolites liés à la dépression",
+"conclusion_simple": "Des associations entre microbiota, métabolites et dépression post-partum sont observées, mais causalité et biomarqueurs restent à confirmer.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-25",
+"consignes": 2,
+"abstract": "d6bc9d80"
+},
 "revue_oa": ""
 },
 {
@@ -1147,7 +1216,36 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-25",
-"fiche": null,
+"fiche": {
+"verdict": "Le cadre ATP propose un compte intégrant les interactions récursives entre évaluation, attention, physiologie et apprentissage dans le traitement des menaces sous incertitude.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Aucun résultat empirique"
+],
+"conclusion": "Le cadre ATP propose un compte intégrant les interactions récursives entre évaluation, attention, physiologie et apprentissage dans le traitement des menaces sous incertitude.",
+"limites": [
+"Aucune donnée empirique"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Sujet voisin : régulation attention/évaluation et menaces, lié à hypervigilance et évitement.",
+"mots_cles_fr": [
+"traitement des menaces",
+"incertitude",
+"attention",
+"évaluation"
+],
+"titre_court": "Traitement des menaces sous incertitude",
+"conclusion_simple": "Le cadre propose un modèle théorique sur la régulation des menaces sous incertitude, mais aucune donnée empirique n'est fournie.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-25",
+"consignes": 2,
+"abstract": "46262e3a"
+},
 "revue_oa": ""
 },
 {
@@ -1590,7 +1688,41 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-25",
-"fiche": null,
+"fiche": {
+"verdict": "Reconnaissance d'émotions faciales altérée en RMM, liée à la difficulté identifier sentiments et à l'empathie cognitive, persistant après ajustement.",
+"type_etude": "cas-témoins",
+"design": [
+"ajustement covariables"
+],
+"population": "70 patients RRMS et 70 contrôles sains appariés âge et sexe",
+"intervention": null,
+"resultats_cles": [
+"Score Ekman inférieur en RMM (rb=-0.50, p<0.001)",
+"Reconnaissance émotions réduite pour tristesse, peur, colère, dégoût",
+"Difficulté identifier sentiments (TAS-F1) associée à reconnaissance faciale (rs=-0.303, p<0.05)"
+],
+"conclusion": "La difficulté à identifier les sentiments et l'empathie cognitive sont associées à la reconnaissance d'émotions faciales en RMM, persistant après ajustement des covariables.",
+"limites": [
+"design transversal",
+"échantillon RRMS spécifique"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Intérêt pour l'alexithymie et le traitement émotionnel en contexte neurologique",
+"mots_cles_fr": [
+"reconnaissance faciale",
+"alexithymie",
+"empathie cognitive",
+"sclérose en plaques"
+],
+"titre_court": "Reconnaissance faciale, alexithymie et empathie en RMM",
+"conclusion_simple": "Chez les RMM, la difficulté à identifier les sentiments et l'empathie cognitive sont associées à la reconnaissance d'émotions faciales, indépendamment des covariables.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-25",
+"consignes": 2,
+"abstract": "e110b828"
+},
 "revue_oa": "S2764622253",
 "libre_verifie": "2026-12-25"
 },
@@ -4457,8 +4589,39 @@
 ],
 "ajoute_le": "2026-12-24",
 "fiche": {
-"titre_court": "Intestin irritable, stress, alimentation, qualité",
-"conclusion_simple": "Le stress perçu et le style d'alimentation intuitive semblent liés à la qualité de vie par la sévérité des symptômes."
+"verdict": "Le stress perçu et l'alimentation intuitive sont associés à la FR‑QoL via la sévérité des symptômes IBS, sans effet direct significatif.",
+"type_etude": "transversale",
+"design": [
+"médiation"
+],
+"population": "263 adultes IBS, 90.9% femmes, âge moyen 33.9 ans",
+"intervention": "perceived stress et intuitive eating",
+"resultats_cles": [
+"Stress perçu et alimentation intuitive prédisent la sévérité des symptômes IBS",
+"La sévérité des symptômes médie l'association avec la FR‑QoL",
+"Effets indirects significatifs dans analyses de sensibilité"
+],
+"conclusion": "Le stress perçu et l'alimentation intuitive influencent la FR‑QoL en IBS principalement par médiation de la sévérité des symptômes, sans effet direct significatif.",
+"limites": [
+"design transversal",
+"majorité féminine"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 5,
+"pertinence_raison": "Directement pertinent pour la prise en charge IBS par le stress et l'alimentation",
+"mots_cles_fr": [
+"syndrome de l'intestin irritable",
+"stress perçu",
+"alimentation intuitive",
+"qualité de vie"
+],
+"titre_court": "IBS : stress perçu et alimentation intuitive",
+"conclusion_simple": "Chez les IBS, le stress perçu et l'alimentation intuitive influencent la FR‑QoL principalement via la sévérité des symptômes, sans effet direct significatif.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-25",
+"consignes": 2,
+"abstract": "2e1a71ce"
 },
 "revue_oa": "S4210214101"
 },
@@ -6770,8 +6933,34 @@
 ],
 "ajoute_le": "2026-12-24",
 "fiche": {
-"titre_court": "Modèle dual de la force de préhension, l'adulte",
-"conclusion_simple": "Le modèle propose une lecture dynamique de la force de préhension et des pistes pour influencer les processus moteurs inconscients."
+"verdict": "Le modèle à processus dual considère la MVC comme sortie neuronale dynamique, intégrant facilitation, inhibition et contrôle compensatoire inconscients.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"MVC en deçà du plafond neural estimé",
+"Modèle à trois processus: facilitation, inhibition, compensation",
+"Facilitation inconsciente liée à l'excitabilité corticospinale"
+],
+"conclusion": "Le modèle Dual Process propose un cadre conceptuel du paradoxe de la MVC, intégrant facilitation, inhibition et compensation, avec des implications translationnelles pour la modulation neuromodulatrice.",
+"limites": [],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Lien modéré avec l'hypnose et la modulation neuronale",
+"mots_cles_fr": [
+"force de préhension",
+"modèle dual",
+"contrôle moteur",
+"hypnose"
+],
+"titre_court": "Modèle dual de la force de préhension",
+"conclusion_simple": "Ce modèle théorique suggère que la force de préhension résulte de processus inconscients de facilitation, d'inhibition et de compensation, offrant des pistes de modulation futures.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-25",
+"consignes": 2,
+"abstract": "d426b8db"
 },
 "revue_oa": "S115201632"
 },
@@ -14163,8 +14352,25 @@
 ],
 "ajoute_le": "2026-12-23",
 "fiche": {
-"titre_court": "Phosphatidylcholine et syndrome intestin irritable",
-"conclusion_simple": "L'abstract ne contient pas de résultats et aucune conclusion clinique ne peut être tirée à partir de ces informations."
+"verdict": "L'abstract ne contient aucune donnée de résultat ou de méthode.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [],
+"conclusion": null,
+"limites": [],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Contenu abstrait insuffisant pour évaluation",
+"mots_cles_fr": [],
+"titre_court": "Lysophospholipides bactériens liés à la hypersensibilité viscérale en ",
+"conclusion_simple": "Pas de résultats détaillés visibles dans l'abstract pour cette étude sur les lysophospholipides et la IBS.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-25",
+"consignes": 2,
+"abstract": "e67c9795"
 }
 },
 {
@@ -56674,8 +56880,37 @@
 ],
 "ajoute_le": "2026-12-14",
 "fiche": {
-"titre_court": "Phénotypage numérique pour stress aigu chez chirurgiens",
-"conclusion_simple": "Cette étude pilote évalue la faisabilité d'un suivi numérique du stress aigu chez les chirurgiens ; son utilité clinique reste à confirmer."
+"verdict": "Ce protocole pilote évalue la faisabilité d'un suivi numérique continu du stress aigu et du syndrome du second victime chez des chirurgiens.",
+"type_etude": "protocole",
+"design": [
+"observationnel",
+"multicentrique",
+"pilote"
+],
+"population": "25 à 30 chirurgiens consultants en unités à haute intensité",
+"intervention": "Suivi numérique par smartphone (photopléthysmographie, EMA) pendant 6 mois",
+"resultats_cles": [],
+"conclusion": "L'étude vise à déterminer si le phénotypage numérique continu peut surveiller le stress aigu et les trajectoires du syndrome du second victime.",
+"limites": [
+"Étude pilote de faible effectif",
+"Protocole non encore réalisé"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors champ clinique direct (population de chirurgiens, stress professionnel aigu).",
+"mots_cles_fr": [
+"phénotypage numérique",
+"stress aigu",
+"syndrome du second victime",
+"chirurgiens"
+],
+"titre_court": "Protocole MAX-SU.R.G.E. : stress des chirurgiens",
+"conclusion_simple": "Protocole d'évaluation du stress aigu chez les soignants par outils numériques.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-25",
+"consignes": 2,
+"abstract": "88f19f24"
 },
 "revue_oa": "S7407050956"
 },
@@ -93220,8 +93455,37 @@
 ],
 "ajoute_le": "2026-12-07",
 "fiche": {
-"titre_court": "Formule BYJYF soulage la dépression simulée",
-"conclusion_simple": "La formule BYJYF rééquilibre le microbiote et diminue les symptômes déprimants chez souris perturbées."
+"verdict": "Chez la souris, l'administration d'une formule de pharmacopée module le microbiote intestinal et réduit les comportements dépressifs induits par la simulant de vol spatial.",
+"type_etude": "expérimentale",
+"design": [
+"modèle animal"
+],
+"population": "souris soumises à la suspension des membres postérieurs",
+"intervention": "Formule Baoyuan Jieyu (BYJYF)",
+"resultats_cles": [
+"Perturbation du microbiote et comportements dépressifs observés chez les souris témoins.",
+"Reshape du microbiote et atténuation des manifestations dépressives après intervention."
+],
+"conclusion": "La formule BYJYF améliore la dépression induite par la simulation de vol spatial en modulant l'axe microbiote-intestin-cerveau.",
+"limites": [
+"Modèle animal murin",
+"Translativité clinique incertaine"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Étude animale sans lien direct avec la pratique psychothérapeutique.",
+"mots_cles_fr": [
+"axe microbiote-intestin-cerveau",
+"dépression",
+"modèle animal"
+],
+"titre_court": "Microbiote et dépression chez la souris",
+"conclusion_simple": "Étude préclinique animale sur l'axe microbiote-cerveau et la dépression.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-25",
+"consignes": 2,
+"abstract": "50782029"
 },
 "revue_oa": "S7407050933"
 },
@@ -105801,7 +106065,7 @@
 "Preprint",
 "preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -116647,8 +116911,39 @@
 ],
 "ajoute_le": "2026-12-04",
 "fiche": {
-"titre_court": "Feasibilité thérapie interoceptive anxiété NHS",
-"conclusion_simple": "Cette étude de faisabilité testera une thérapie interoceptive numérique pour l'anxiété dans les services NHS, mais les résultats cliniques restent à confirmer."
+"verdict": "Cette étude évalue la faisabilité d'un essai randomisé évaluant une thérapie intéroceptive numérique pour l'anxiété en services de soins.",
+"type_etude": "protocole",
+"design": [
+"essai de faisabilité",
+"randomisé",
+"parallèle"
+],
+"population": "100 adultes présentant un trouble anxieux principal",
+"intervention": "thérapie intéroceptive numérique (ADIE) avec soutien clinicien versus guidée par logiciel seul",
+"resultats_cles": [
+"objectifs de faisabilité incluant recrutement, adhésion et rétention",
+"évaluation des critères cliniques secondaires d'anxiété et d'intéroception"
+],
+"conclusion": "Ce protocole déterminera la faisabilité d'un essai clinique complet évaluant cette intervention intéroceptive numérique.",
+"limites": [
+"protocole d'étude de faisabilité sans résultats cliniques définitifs"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Cible l'intéroception et l'anxiété, thématiques clés en psychogastroentérologie.",
+"mots_cles_fr": [
+"anxiété",
+"intéroception",
+"thérapie numérique",
+"faisabilité"
+],
+"titre_court": "Protocole : thérapie intéroceptive numérique de l'anxiété",
+"conclusion_simple": "Étude en cours pour évaluer la faisabilité d'une thérapie numérique ciblant l'intéroception dans l'anxiété.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-25",
+"consignes": 2,
+"abstract": "8b90bd4d"
 },
 "revue_oa": "S2764511738"
 },
@@ -146875,7 +147170,7 @@
 "Preprint",
 "preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -151291,7 +151586,7 @@
 "Preprint",
 "preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -151368,7 +151663,7 @@
 "Preprint",
 "preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -152014,8 +152309,39 @@
 ],
 "ajoute_le": "2026-11-27",
 "fiche": {
-"titre_court": "Microbiote-intestin-cerveau, digestif et anxiété",
-"conclusion_simple": "L’axe microbiote-intestin-cerveau relie troubles digestifs fonctionnels et anxiété/dépression ; l’efficacité clinique reste à tester."
+"verdict": "Les auteurs décrivent un lien entre axe gut-cerveau, FBDs et anxiété/dépression, avec cibles géniques communes, sans tester l'efficacité clinique.",
+"type_etude": "autre",
+"design": [
+"bibliométrique",
+"multi-base"
+],
+"population": "Publications de 2016 à 2026; bases WoS, Scopus, PubMed",
+"intervention": null,
+"resultats_cles": [
+"Sortie de publications en croissance annuelle; États-Unis et University of Gothenburg leaders.",
+"Axe gut-cerveau comme pont biologique principal reliant FBDs et anxiété/dépression.",
+"Cibles géniques communes : BDNF, IL-6, TNF, TP53; architecture neuroimmunitaire dépendante de MAPK et PI3K-Akt."
+],
+"conclusion": "Les auteurs concluent que la recherche sur ces comorbidités a évolué vers des investigations ciblées sur le microbiome et le génome, sans tester l'efficacité clinique des traitements.",
+"limites": [
+"Aucune étude clinique directe; efficacité non testée"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 3,
+"pertinence_raison": "Sujet voisin : lien gut-cerveau, FBDs et anxiété/dépression.",
+"mots_cles_fr": [
+"microbiota-gut-cerveau",
+"FBD",
+"anxiété",
+"dépression"
+],
+"titre_court": "Axe gut-cerveau, FBDs et anxiété",
+"conclusion_simple": "Les associations entre microbiote, axe gut-cerveau et comorbidités sont décrites, mais les traitements ne sont pas testés.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-25",
+"consignes": 2,
+"abstract": "00b21dd3"
 },
 "revue_oa": "S2484704948"
 },
@@ -152512,8 +152838,41 @@
 ],
 "ajoute_le": "2026-11-27",
 "fiche": {
-"titre_court": "Pleine conscience trauma en santé communautaire",
-"conclusion_simple": "Service de pleine conscience adapté au trauma : faisable et utile en santé communautaire, mais à confirmer par des études contrôlées."
+"verdict": "Une offre de programmes de pleine conscience adaptés aux traumatismes en santé mentale communautaire montre une faisabilité clinique préliminaire.",
+"type_etude": "cohorte",
+"design": [
+"évaluation rétrospective",
+"avant-après",
+"observationnel"
+],
+"population": "1796 inscriptions (114 analysés avec mesures complètes)",
+"intervention": "service de santé mentale basé sur la pleine conscience, adapté au trauma, en milieu communautaire",
+"resultats_cles": [
+"taux de complétion de 72 %",
+"amélioration significative de l'auto-compassion, de la régulation émotionnelle et de l'intéroception chez les comploteurs",
+"tailles d'effet plus importantes chez les patients symptomatiques au départ"
+],
+"conclusion": "Ce modèle démontre une faisabilité préliminaire et une utilité clinique en milieu communautaire vulnérable.",
+"limites": [
+"design observationnel rétrospectif",
+"petit sous-échantillon d'analyses appariées"
+],
+"niveau_preuve": 3,
+"qualite_methodo": "faible",
+"pertinence": 3,
+"pertinence_raison": "Intéressant pour la pratique de la pleine conscience en groupe et la prise en compte du trauma.",
+"mots_cles_fr": [
+"pleine conscience",
+"trauma",
+"régulation émotionnelle",
+"intéroception"
+],
+"titre_court": "Pleine conscience adaptée au trauma en santé communautaire",
+"conclusion_simple": "Ce programme communautaire de pleine conscience montre des bénéfices préliminaires sur l'auto-compassion et l'intéroception.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-25",
+"consignes": 2,
+"abstract": "e0f212ff"
 },
 "revue_oa": "S4386621993"
 },
@@ -152662,8 +153021,40 @@
 ],
 "ajoute_le": "2026-11-27",
 "fiche": {
-"titre_court": "Modèle culturel de méditation et autorégulation",
-"conclusion_simple": "Piste théorique : une méditation culturellement située pourrait soutenir la régulation corporelle, sans données cliniques."
+"verdict": "Cet article théorique propose un modèle comparatif et culturel de l'autorégulation incarnée à travers les traditions méditatives.",
+"type_etude": "revue narrative",
+"design": [
+"article théorique",
+"synthèse de la littérature"
+],
+"population": "aucune (données non humaines)",
+"intervention": "cadre conceptuel et théorique sur la méditation informée par le zhengqi",
+"resultats_cles": [
+"définition de quatre dimensions de processus comparatifs",
+"proposition d'un prototype de méditation fondé sur le zhengqi",
+"programme de recherche proposé pour tester empiriquement le modèle"
+],
+"conclusion": "Le modèle étend la psychologie culturelle en proposant des pistes testables pour étudier l'autorégulation incarnée.",
+"limites": [
+"absence de données empiriques originales",
+"approche purement théorique"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 1,
+"pertinence_raison": "Hors sujet clinique direct, discussion théorique et culturelle de la méditation.",
+"mots_cles_fr": [
+"méditation",
+"autorégulation",
+"incarnation",
+"psychologie culturelle"
+],
+"titre_court": "Modèle culturel de l'autorégulation méditative",
+"conclusion_simple": "Cet article théorique propose un cadre conceptuel pour étudier les dimensions culturelles et somatiques de la méditation.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-25",
+"consignes": 2,
+"abstract": "3b616c29"
 },
 "revue_oa": "S9692511"
 },
@@ -153359,8 +153750,39 @@
 ],
 "ajoute_le": "2026-11-27",
 "fiche": {
-"titre_court": "Intéroception et détresse chez polyconsommateurs",
-"conclusion_simple": "Chez les polyconsommateurs, l’alexithymie expliquerait le lien entre faible intéroception et détresse ; piste à confirmer."
+"verdict": "L'alexithymie médie partiellement la relation entre la conscience intéroceptive et la détresse psychologique chez les patients souffrant de troubles liés à l'usage de substances.",
+"type_etude": "transversale",
+"design": [
+"multicentrique"
+],
+"population": "300 patients adultes hospitalisés pour trouble de l'usage de substances multiples",
+"intervention": null,
+"resultats_cles": [
+"Corrélation négative significative entre conscience intéroceptive et détresse (r = -.36) et alexithymie (r = -.43).",
+"Corrélation positive significative entre détresse et alexithymie (r = .35).",
+"Médiation partielle de l'alexithymie dans le lien intéroception-détresse."
+],
+"conclusion": "Une mauvaise conscience intéroceptive est liée à la détresse psychologique en raison du défaut de traitement des émotions, ciblant l'alexithymie et l'intéroception dans les traitements.",
+"limites": [
+"Design transversal ne permettant pas de causalité",
+"Auto-questionnaires"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "correcte",
+"pertinence": 3,
+"pertinence_raison": "Intérêt pour le lien entre intéroception, alexithymie et détresse psychologique.",
+"mots_cles_fr": [
+"intéroception",
+"alexithymie",
+"détresse psychologique",
+"addiction"
+],
+"titre_court": "Intéroception et détresse dans les addictions",
+"conclusion_simple": "L'alexithymie médie le lien entre intéroception altérée et détresse, des cibles pertinentes en thérapie.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-25",
+"consignes": 2,
+"abstract": "8156398a"
 },
 "revue_oa": "S7407062479"
 },
@@ -157764,7 +158186,7 @@
 "Preprint",
 "preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -166280,8 +166702,38 @@
 ],
 "ajoute_le": "2026-11-24",
 "fiche": {
-"titre_court": "Axe gut-brain Drosophila : émèse aversive",
-"conclusion_simple": "Ces résultats offrent un modèle génétique pour étudier la communication gut-brain aversive, à confirmer en contexte humain."
+"verdict": "Un axe gut-cerveau détecte les dommages gut et déclenche nausée innée et anticipée chez la Drosophila.",
+"type_etude": "autre",
+"design": [
+"modèle Drosophila"
+],
+"population": "Drosophila",
+"intervention": null,
+"resultats_cles": [
+"Un axe gut-cerveau détecte les dommages gut et déclenche nausée innée et anticipée.",
+"Les ROS de la midgut, détectés par TrpA1, déclenchent libération de neuropeptides signalant malaise.",
+"Les neuropeptides gut agissent sur neurones cerveau serotoninergiques/dopaminergiques et MBs; renforcement aversionnel."
+],
+"conclusion": "L'axe gut-cerveau pour interoception aversif chez la Drosophila active la nausée innée et anticipée et la mémoire aversive.",
+"limites": [
+"Modèle animal"
+],
+"niveau_preuve": 1,
+"qualite_methodo": "non évaluable",
+"pertinence": 2,
+"pertinence_raison": "Lien lointain : modèle animal sur axe gut-cerveau et interoception.",
+"mots_cles_fr": [
+"axe gut-cerveau",
+"interoception aversif",
+"nausée",
+"Drosophila"
+],
+"titre_court": "Axe gut-cerveau et nausée chez la Drosophila",
+"conclusion_simple": "Un modèle animal montre qu'un axe gut-cerveau peut déclencher nausée et mémoire aversives, mais il ne s'agit pas d'une preuve clinique.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-25",
+"consignes": 2,
+"abstract": "79860885"
 },
 "revue_oa": "S128425624",
 "libre_verifie": "2026-11-24"
@@ -167090,8 +167542,36 @@
 ],
 "ajoute_le": "2026-11-24",
 "fiche": {
+"verdict": "L'alexithymie est associée à une clarté du concept de soi plus faible; la clarté médie l'association avec l'anxiété sociale; l'évitement modère.",
+"type_etude": "transversale",
+"design": [],
+"population": "Individus avec symptômes d'anxiété sociale",
+"intervention": null,
+"resultats_cles": [
+"L'alexithymie est associée à une clarté du concept de soi plus faible.",
+"La clarté du concept de soi médie l'association entre alexithymie et anxiété sociale.",
+"L'évitement expérentiel modère l'association entre alexithymie et clarté du concept de soi."
+],
+"conclusion": "Les auteurs concluent que les déficits d'awareness émotionnelle sont associés à une clarté du concept de soi plus faible, et que cette clarté médie l'association avec l'anxiété sociale.",
+"limites": [
+"Échantillon non décrit"
+],
+"niveau_preuve": 2,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Sujet direct : alexithymie, évitement expérientiel et anxiété sociale.",
+"mots_cles_fr": [
+"alexithymie",
+"clarté du concept de soi",
+"évitement expérientiel",
+"anxiété sociale"
+],
 "titre_court": "Alexithymie, clarté du soi et anxiété sociale",
-"conclusion_simple": "L'auto-concept clair médie le lien entre alexithymie et anxiété sociale, l'évitement modérant cette relation, à confirmer cliniquement."
+"conclusion_simple": "L'alexithymie est liée à une clarté du soi plus faible, et cette clarté médie l'association avec l'anxiété sociale.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-25",
+"consignes": 2,
+"abstract": "9582f149"
 },
 "revue_oa": "S147670119",
 "libre_verifie": "2026-11-24"
@@ -167132,8 +167612,39 @@
 ],
 "ajoute_le": "2026-11-24",
 "fiche": {
-"titre_court": "Psychothérapies et réorganisation cérébrale en douleur",
-"conclusion_simple": "Des changements cérébraux convergents soutiennent le ciblage du catastrophisme et de la peur, à confirmer."
+"verdict": "Les interventions psychologiques pour la douleur chronique impliquent des modifications cérébrales convergentes, notamment une régulation préfrontale accrue et un traitement affectif de la douleur réduit.",
+"type_etude": "revue systématique",
+"design": [
+"revue systématique",
+"synthèse narrative"
+],
+"population": "843 adultes souffrant de douleur chronique non cancéreuse",
+"intervention": "interventions psychologiques (TCC, pleine conscience, hypnose, neurofeedback) avec neuroimagerie",
+"resultats_cles": [
+"implication constante de l'insula antérieure et du cortex cingulaire",
+"la TCC réduit le couplage somatosensoriel-limbique et renforce l'engagement préfrontal",
+"l'hypnose dissocie le traitement somatosensoriel du traitement affectif de la douleur"
+],
+"conclusion": "Ces résultats soutiennent l'approche clinique ciblant les réponses cognitivo-affectives à la douleur, sans établir de mécanisme causal partagé.",
+"limites": [
+"hétérogénéité méthodologique empêchant une méta-analyse"
+],
+"niveau_preuve": 5,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Mécanismes neurobiologiques de la TCC et de l'hypnose dans la douleur, utiles en psychogastroentérologie.",
+"mots_cles_fr": [
+"douleur chronique",
+"neuroimagerie",
+"TCC",
+"hypnose"
+],
+"titre_court": "Neuroimagerie et psychothérapie de la douleur chronique",
+"conclusion_simple": "Les psychothérapies modulent les réseaux cérébraux de la douleur, renforçant le contrôle préfrontal et réduisant le traitement affectif.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-25",
+"consignes": 2,
+"abstract": "1d8fc1b4"
 },
 "revue_oa": "S194302669",
 "libre_verifie": "2026-12-24"
@@ -167942,8 +168453,40 @@
 ],
 "ajoute_le": "2026-11-24",
 "fiche": {
-"titre_court": "Supplément enzymatique adjonctif en IBS low-FODMAP",
-"conclusion_simple": "L'ajout d'enzymes digestives au régime low-FODMAP améliore les symptômes IBS, notamment ballonnements et douleurs, à confirmer sur le long terme."
+"verdict": "L'ajout d'enzymes digestives à un régime pauvre en FODMAP réduit davantage les symptômes du syndrome de l'intestin irritable.",
+"type_etude": "essai randomisé",
+"design": [
+"multicentrique",
+"randomisé",
+"contrôlé"
+],
+"population": "300 adultes souffrant du syndrome de l'intestin irritable (critères Rome IV)",
+"intervention": "régime pauvre en FODMAP seul versus régime plus supplément d'enzymes (galactosidases et prolyl endopeptidase) pendant 14 jours",
+"resultats_cles": [
+"réductions des symptômes plus importantes dans le groupe enzymes (ballonnements, flatulences, douleurs)",
+"interactions temps x groupe significatives pour la plupart des scores de symptômes",
+"amélioration du bien-être gastro-intestinal rapporté par les patients"
+],
+"conclusion": "L'ajout d'enzymes digestives apporte un bénéfice clinique supplémentaire dans le SII en complément du régime pauvre en FODMAP.",
+"limites": [
+"suivi court de 14 jours"
+],
+"niveau_preuve": 4,
+"qualite_methodo": "non évaluable",
+"pertinence": 4,
+"pertinence_raison": "Stratégie complémentaire directe pour les patients souffrant du syndrome de l'intestin irritable.",
+"mots_cles_fr": [
+"syndrome de l'intestin irritable",
+"FODMAP",
+"enzymes digestives",
+"ballonnements"
+],
+"titre_court": "Enzymes digestives et régime FODMAP dans le SII",
+"conclusion_simple": "L'ajout d'enzymes digestives au régime FODMAP améliore significativement les ballonnements et douleurs du SII à court terme.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-25",
+"consignes": 2,
+"abstract": "71b8106b"
 },
 "revue_oa": "S2596909297"
 },
@@ -188557,7 +189100,7 @@
 "Preprint",
 "preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -202317,7 +202860,7 @@
 "Preprint",
 "preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -206462,7 +207005,7 @@
 "Preprint",
 "preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -208705,7 +209248,7 @@
 "types": [
 "Preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -212819,7 +213362,7 @@
 "Preprint",
 "preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -227564,7 +228107,7 @@
 "types": [
 "Preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -227916,7 +228459,7 @@
 "types": [
 "Preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -238162,7 +238705,7 @@
 "Preprint",
 "preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -246561,7 +247104,7 @@
 "Preprint",
 "preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -255020,7 +255563,7 @@
 "types": [
 "Preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -264183,7 +264726,7 @@
 "Preprint",
 "preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -275173,7 +275716,7 @@
 "types": [
 "preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -277156,7 +277699,7 @@
 "types": [
 "Preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -277964,7 +278507,7 @@
 "types": [
 "Preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -280415,7 +280958,7 @@
 "types": [
 "Preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -280960,7 +281503,7 @@
 "types": [
 "Preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -281215,7 +281758,7 @@
 "types": [
 "Preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -282463,7 +283006,7 @@
 "types": [
 "Preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -282993,7 +283536,7 @@
 "types": [
 "Preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
@@ -283917,7 +284460,7 @@
 "types": [
 "Preprint"
 ],
-"preprint": false,
+"preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
