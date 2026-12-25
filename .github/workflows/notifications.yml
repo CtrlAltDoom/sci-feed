@@ -44,7 +44,7 @@ jobs:
       # dernière version de main au démarrage (après la collecte), pas celle du moment du clic
       - uses: actions/checkout@v7
         with:
-          ref: main
+          ref: test-notifs
 
       - uses: actions/setup-python@v7
         with:
@@ -84,23 +84,4 @@ jobs:
           SYNC_GIST_ID: ${{ secrets.SYNC_GIST_ID }}     # facultatif : ne pas notifier ce qui est déjà lu
           GITHUB_TOKEN: ${{ github.token }}
         run: |
-          if [ "${{ inputs.forcer }}" = "true" ]; then
-            python -m veille notifier --forcer
-          else
-            python -m veille notifier
-          fi
-
-      # la collecte peut pousser en même temps : 3 essais ; en cas de conflit, on garde sa base
-      # et on n'impose que la liste des articles envoyés (jamais deux fois la même notification)
-      - name: Retenir ce qui a été envoyé
-        if: steps.envoi.outcome == 'success'
-        run: bash .github/pousser-data.sh "Notifications du $(date -u +%Y-%m-%d)" data/notifications.json
-
-      - name: Prévenir en cas d'échec
-        if: failure()
-        env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          LIEN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: |
-          [ -z "$NTFY_TOPIC" ] && exit 0
-          curl -sS -X POST https://ntfy.sh -H "Content-Type: application/json" -d "{\"topic\":\"$NTFY_TOPIC\",\"title\":\"⚠️ SciFeed : les notifications du matin ont échoué\",\"message\":\"Touchez pour voir le détail sur GitHub.\",\"priority\":4,\"tags\":[\"warning\"],\"click\":\"$LIEN\"}"
+          python -c "from veille import core, notifications as n; import logging; logging.basicConfig(level=20); print('envoyées :', n.notifier(core.charger_config(), forcer=True))"
