@@ -6,7 +6,10 @@ Par rapport au tri de l'appli :
   - la pertinence donnée par l'IA est recentrée par modèle (certains notent tout 4, d'autres tout 2) ;
   - le type d'étude compte (essai randomisé, synthèse), le dépôt sans relecture pénalise ;
   - un bon article reste candidat une semaine : un jour riche n'enterre pas ses 6e et 7e ;
-  - deux articles sur le même thème s'éloignent : cinq places, plusieurs sujets.
+  - deux articles sur le même thème s'éloignent : cinq places, plusieurs sujets ;
+  - si interet.apprentissage_matin vaut true (faux par défaut) : favoris et « Pas intéressé » ajustent un peu
+    le score (veille/gouts.py), et une place sur cinq est gardée pour un article hors des habitudes.
+    Attention, la liste choisie est publique (selection-du-jour.json) : elle laisse alors deviner les goûts.
 Réglages : notifications (fenetre_jours, nombre) et interet (points par thème) dans config.yaml."""
 from __future__ import annotations
 
@@ -14,7 +17,7 @@ import collections
 import datetime as dt
 import re
 
-from . import revues
+from . import gouts, revues
 from .core import aujourd_hui, avis, themes_correspondants
 
 FORTES = {"essai randomisé", "méta-analyse", "revue systématique"}
@@ -109,6 +112,18 @@ def recevable(a: dict) -> bool:
                 or _ANIMAL.search(a.get("titre") or ""))
 
 
+def gouts_du_lecteur(cfg: dict, base) -> dict | None:
+    """Goûts appris, en mémoire seulement : jamais écrits, jamais dans les journaux (dépôt public)."""
+    from . import notifications
+    if not (cfg.get("interet") or {}).get("apprentissage_matin", False) or not notifications.gist_configure():
+        return None
+    try:
+        return gouts.depuis_etat(base.articles, notifications.etat_appli(),
+                                 lambda a: themes_correspondants(a, cfg.get("etiquettes", [])))
+    except Exception:                    # état abîmé : le choix se fait sans (et sans rien dire du contenu)
+        return None
+
+
 def choisir(cfg: dict, base, deja: set[str], jour: dt.date | None = None) -> list[tuple[dict, dict | None, list[str]]]:
     """Les articles du jour : [(article, infos de la revue, étiquettes)], du plus au moins intéressant."""
     n = cfg.get("notifications", {})
@@ -117,6 +132,8 @@ def choisir(cfg: dict, base, deja: set[str], jour: dt.date | None = None) -> lis
     inclure, exclure = set(n.get("inclure") or []), set(n.get("exclure") or [])
     s = Selecteur(cfg, base.articles, revues.charger())
     deja_titres = [a.get("titre", "") for a in base.articles if a["id"] in deja and a.get("ajoute_le", "") >= depuis]
+    appris = gouts_du_lecteur(cfg, base)
+    ecart = {}                           # id -> points ajoutés par les goûts appris
     candidats = []
     for a in base.articles:
         if a["id"] in deja or a.get("ajoute_le", "") < depuis or not recevable(a):
@@ -130,13 +147,20 @@ def choisir(cfg: dict, base, deja: set[str], jour: dt.date | None = None) -> lis
                 or ((a.get("fiche") or {}).get("niveau_preuve") or 0) < n.get("preuve_min", 0) \
                 or any(proches(a.get("titre", ""), t) for t in deja_titres):
             continue
-        candidats.append((*s.score(a, info, jour), a, info, e))
+        note, theme = s.score(a, info, jour)
+        ecart[a["id"]] = gouts.ajustement(appris, gouts.traits(a, e)) if appris else 0
+        candidats.append((note + ecart[a["id"]], theme, a, info, e))
     # avec une fiche IA d'abord ; sans aucune fiche (IA en panne), on choisit quand même
     candidats = [c for c in candidats if (c[2].get("fiche") or {}).get("verdict")] or candidats
     choix, vus = [], collections.Counter()
     while candidats and len(choix) < n.get("nombre", 5):
         note = lambda c: c[0] - 0.75 * vus[c[1]]
-        meilleur = max(candidats, key=note)
+        parmi = candidats
+        if len(choix) % 5 == 4 and any(ecart.values()):     # contre la bulle : la 5e place ignore les goûts appris
+            hors = [c for c in candidats if ecart[c[2]["id"]] <= 0]
+            if hors:
+                parmi, note = hors, lambda c: c[0] - ecart[c[2]["id"]] - 0.75 * vus[c[1]]
+        meilleur = max(parmi, key=note)
         if len(choix) >= 3 and note(meilleur) < n.get("score_min", 2):
             break                        # mieux vaut trois bons articles que cinq dont deux de remplissage
         vus[meilleur[1]] += 1

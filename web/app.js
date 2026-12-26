@@ -88,7 +88,7 @@
           let id = await trouverGist(), distant;
           try { distant = await lire(id); }
           catch (e) { if (/404|gist/.test(e.message)) { cfg.gist = ""; id = await trouverGist(); distant = null; } else throw e; }
-          if (distant && fusionner(distant)) { enregistrer(true); calculerNoms(); rafraichir(true); }
+          if (distant && fusionner(distant)) { enregistrer(true); calculerNoms(); rafraichir(true); gouts.rattraper(); }
           await appel(`/gists/${id}`, { method: "PATCH", body: JSON.stringify({ files: { [FICHIER]: { content: JSON.stringify(etatPartage()) } } }) });
           cfg.derniere = new Date().toISOString(); garder();
           statut("Clé enregistrée · synchronisé à " + new Date().toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" }), true);
@@ -124,7 +124,8 @@
   // ---------- chargement en plusieurs temps ----------
   // data.json : articles récents, sans abstracts (ouverture rapide) ; archive.json : les plus anciens,
   // juste après l'affichage ; details/<paquet>.json : abstracts et auteurs, à l'ouverture de « Détails »
-  // ou pour une recherche. Le service worker garde ce qui a été chargé pour le hors connexion.
+  // ou pour un sujet personnel ; recherche/<mois>.json : index des mots des abstracts, à la première
+  // recherche. Le service worker garde ce qui a été chargé pour le hors connexion.
   const PAR_ID = new Map();
   const paquets = {};
   function preparer(liste) {
@@ -145,20 +146,60 @@
   const chargerDetails = (liste) => Promise.all([...new Set(liste.filter(sansDetails).map((a) => a.d))].map(chargerPaquet));
   function chargerArchive() {
     const arch = DATA.meta.archive;
-    if (!arch || DATA.archiveOk) return;
+    if (DATA.archiveOk) return;
+    const fini = () => gouts.calculer().then(() => { if (DATA.archiveOk || gouts.actif()) { figerDebut(); rafraichir(true); } });
+    if (!arch) { fini(); return; }
     fetch(arch.fichier, { cache: "no-cache" }).then((r) => r.json()).then((d) => {
       DATA.archiveOk = true;
       DATA.articles = DATA.articles.concat(preparer(d.articles || []));
-      rafraichir(true);
-    }).catch(() => { /* hors connexion : les articles récents restent consultables */ });
+    }).catch(() => { /* hors connexion : les articles récents restent consultables */ }).then(fini);
   }
-  // recherche : on cherche tout de suite dans ce qui est chargé, puis dans les abstracts une fois arrivés
+  // index de recherche (veille/recherche.py) : les mots des abstracts et leurs articles, 3 fois plus léger
+  // que les abstracts eux-mêmes, pour les mêmes résultats
+  const index = (() => {
+    const CHIFFRES = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-_";
+    const valeur = Object.fromEntries([...CHIFFRES].map((c, i) => [c, i]));
+    const mois = {}, couverts = new Set();
+    let trouves = new Map();
+    function charger(nom) {
+      if (mois[nom]) return null;
+      return fetch(nom, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }).then((d) => {
+        // expression inconnue de l'index (appli et index de versions différentes) : on s'en passe
+        if (EQUIVALENTS.flat().some((e) => e.includes(" ") && typeof d.expressions[e] !== "string")) throw new Error("index incomplet");
+        mois[nom] = { ids: d.ids, mots: d.mots.split(" "), listes: d.listes.split(" "), expressions: d.expressions };
+        d.ids.forEach((id) => couverts.add(id));
+        trouves = new Map();
+      });
+    }
+    function ajouter(liste, ids, sortie) {
+      let i = -1, n = 0;
+      for (const c of liste) { const v = valeur[c]; n = n * 32 + (v & 31); if (v < 32) { i += n + 1; sortie.add(ids[i]); n = 0; } }
+    }
+    // articles dont l'abstract contient ce mot : même règle que `present`, mot par mot
+    function articles(mot, tape) {
+      const cle = mot + (tape ? "*" : "");
+      if (trouves.has(cle)) return trouves.get(cle);
+      const sortie = new Set(), entier = mot.length <= 3 && !tape, dedans = mot.length >= 5;
+      Object.values(mois).forEach((m) => {
+        if (mot.includes(" ")) { ajouter(m.expressions[mot] || "", m.ids, sortie); return; }
+        m.mots.forEach((x, i) => { if (entier ? x === mot : x.startsWith(mot) || (dedans && x.includes(mot))) ajouter(m.listes[i], m.ids, sortie); });
+      });
+      trouves.set(cle, sortie);
+      return sortie;
+    }
+    return { articles, couvre: (a) => couverts.has(a.id),
+      charger: () => Promise.allSettled((DATA.meta.recherche || []).map(charger)) };
+  })();
+  // recherche : on cherche tout de suite dans ce qui est chargé, puis dans les abstracts : par l'index, ou
+  // avec les textes complets (sujets personnels, qui cherchent des motifs ; article absent de l'index)
   let rechercheAbstracts = null;
-  function chercherDansAbstracts() {
-    if (rechercheAbstracts || !DATA.articles.some(sansDetails)) return;
-    rechercheAbstracts = chargerDetails(DATA.articles).then(
-      () => { rechercheAbstracts = null; if ($("recherche").value.trim() || mesSujets().length) rafraichir(true); },
-      () => { rechercheAbstracts = null; });
+  function chercherDansAbstracts(complets) {
+    const manque = () => DATA.articles.filter((a) => sansDetails(a) && (complets || !index.couvre(a)));
+    const avant = manque().length;
+    if (rechercheAbstracts || !avant) return;
+    const fini = () => { rechercheAbstracts = null; if ($("recherche").value.trim() || mesSujets().length) rafraichir(true); };
+    rechercheAbstracts = (complets ? Promise.resolve() : index.charger()).then(() => chargerDetails(manque())).then(fini,
+      () => { if (manque().length < avant) fini(); else rechercheAbstracts = null; });
   }
   let nomsThemes = {}, famThemes = {}, nomsEtiq = {}, famEtiq = {};
   // nom affiché : raccourci personnel > nom court du site > nom complet
@@ -251,11 +292,154 @@
   const estECR = (a) => /essai randomisé/.test(typeEtude(a)) ||
     (a.types || []).some((t) => /randomized controlled trial/i.test(t));
 
+  // ---------- goûts appris (favoris +, « Pas intéressé » −), sur l'appareil seulement ----------
+  // Même calcul que veille/gouts.py, où il est expliqué : toute modification se fait des deux côtés
+  // (tests/test_tri.py compare les résultats). Rien n'est enregistré ni envoyé : tout est recalculé à l'ouverture.
+  /* <gouts> */
+  const calculGouts = (() => {
+    const MINIMUM = 10, MAXIMUM = 300, PLAFOND = 1.5, TOURS = 60, PAS = 4, FREIN = 0.02;
+    const VIDES_TITRE = new Set(("about across after against among analysis approach article assessment associated association based before between case " +
+      "clinical cohort comparison controlled correction current data design during effect effectiveness efficacy evaluation " +
+      "evidence factor findings following from group impact into literature meta method model more multicenter narrative " +
+      "outcome over patient pilot protocol randomised randomized related relationship report research result review role " +
+      "scoping study systematic than that their these this through toward trial under update using versus what when which " +
+      "with within without year").split(" "));
+    const normal = (s) => {
+      s = String(s || "");
+      if (/[^\x00-\x7f]/.test(s)) s = s.normalize("NFD").replace(/[\u0300-\u036f]/g, "");      // la plupart des titres n'ont pas d'accent
+      return s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    };
+    const vusNormal = new Map();                                    // revues et types d'étude : peu de noms, souvent répétés
+    const normalGarde = (s) => { if (!vusNormal.has(s)) vusNormal.set(s, normal(s)); return vusNormal.get(s); };
+    function traits(a) {
+      const vus = new Set();
+      normal(a.titre).split(" ").forEach((m) => {
+        if (m.length > 4 && m.endsWith("s") && !"aiosu".includes(m[m.length - 2])) m = m.slice(0, -1);
+        if (m.length >= 4 && !/^\d+$/.test(m) && !VIDES_TITRE.has(m)) vus.add("m:" + m);
+      });
+      (a.themes || []).forEach((t) => { if (!t.startsWith("m_")) vus.add("t:" + t); });
+      (a.etiquettes || []).forEach((e) => vus.add("e:" + e));
+      const type = normalGarde((a.fiche || {}).type_etude), revue = normalGarde(a.revue);
+      if (type && type !== "autre") vus.add("y:" + type);
+      if (revue) vus.add("r:" + revue);
+      return [...vus];
+    }
+    function entrainer(exemples) {
+      const n = [0, 0], freq = new Map(), num = new Map();
+      exemples.forEach(([tr, y]) => { n[y]++; tr.forEach((t) => freq.set(t, (freq.get(t) || 0) + 1)); });
+      const lignes = exemples.map(([tr, y]) => {
+        const idx = [];
+        tr.forEach((t) => { if (freq.get(t) > 1) { if (!num.has(t)) num.set(t, num.size); idx.push(num.get(t)); } });
+        return [idx, y, 1 / Math.sqrt(idx.length || 1), 0.5 / n[y]];
+      });
+      const w = new Float64Array(num.size), g = new Float64Array(num.size);
+      let biais = 0;
+      for (let tour = 0; tour < TOURS; tour++) {
+        g.fill(0); let gb = 0;
+        for (const [idx, y, x, c] of lignes) {
+          let s = biais;
+          for (const i of idx) s += w[i] * x;
+          const e = c * (1 / (1 + Math.exp(-s)) - y);
+          gb += e;
+          for (const i of idx) g[i] += e * x;
+        }
+        for (let i = 0; i < w.length; i++) w[i] -= PAS * (g[i] + FREIN * w[i]);
+        biais -= PAS * gb;
+      }
+      return new Map([...num].map(([t, i]) => [t, w[i]]));
+    }
+    function brut(w, tr) {
+      let s = 0, k = 0;
+      tr.forEach((t) => { if (w.has(t)) { s += w.get(t); k++; } });
+      return s / Math.sqrt(k || 1);
+    }
+    // générateur : l'appli rend la main entre deux étapes (le téléphone ne se fige pas)
+    function* etapes(articles, favoris, masques) {
+      const cmp = (x, y) => (x < y ? -1 : x > y ? 1 : 0);
+      const pris = (ids, pasDans) => articles.filter((a) => ids[a.id] && !pasDans[a.id])
+        .sort((x, y) => cmp(y.ajoute_le || "", x.ajoute_le || "") || cmp(x.id, y.id)).slice(0, MAXIMUM);
+      const plus = pris(favoris, masques), moins = pris(masques, favoris), nombres = { plus: plus.length, moins: moins.length };
+      if (plus.length < MINIMUM || moins.length < MINIMUM) return { poids: new Map(), confiance: 0, ...nombres };
+      const ex = plus.map((a, i) => [traits(a), 1, i % 5]).concat(moins.map((a, i) => [traits(a), 0, i % 5]));
+      let justes = 0, paires = 0;
+      for (let p = 0; p < 5; p++) {
+        const w = entrainer(ex.filter((x) => x[2] !== p)), notes = ex.filter((x) => x[2] === p).map(([tr, y]) => [brut(w, tr), y]);
+        notes.forEach(([s1, y1]) => { if (y1) notes.forEach(([s0, y0]) => {
+          if (!y0) { paires++; justes += s1 > s0 + 1e-9 ? 1 : s1 > s0 - 1e-9 ? 0.5 : 0; }
+        }); });
+        yield;
+      }
+      const seuil = 0.6 + 0.5 / Math.sqrt(Math.min(plus.length, moins.length));
+      return { poids: entrainer(ex), confiance: Math.max(0, Math.min(1, (justes / paires - seuil) / 0.1)), ...nombres };
+    }
+    function apprendre(...args) {
+      const e = etapes(...args);
+      for (;;) { const r = e.next(); if (r.done) return r.value; }
+    }
+    function ajustement(m, tr) {
+      if (!m || !m.confiance) return 0;
+      const s = brut(m.poids, tr);
+      return PLAFOND * m.confiance * s / (0.5 + Math.abs(s));
+    }
+    return { MINIMUM, traits, etapes, apprendre, ajustement };
+  })();
+  /* </gouts> */
+  // Calculé une fois par ouverture (quand tous les articles sont là), puis gardé : un favori ne fait pas
+  // bouger la liste sous le doigt.
+  const gouts = (() => {
+    let modele = null, points = new Map(), tour = 0, passe = false;
+    const coupe = () => (etat.reglages || {}).gouts === "non";
+    async function calculer() {
+      const moi = ++tour, souffler = () => new Promise((ok) => setTimeout(ok, 0));
+      modele = null; points = new Map();
+      if (coupe()) { passe = true; return; }
+      try {
+        const articles = DATA.articles, e = calculGouts.etapes(articles, etat.favoris, etat.masques), pts = new Map();
+        let r;
+        while (!(r = e.next()).done) { await souffler(); if (moi !== tour) return; }
+        for (let i = 0; r.value.confiance && i < articles.length; i++) {
+          if (i % 500 === 0) { await souffler(); if (moi !== tour) return; }
+          pts.set(articles[i].id, calculGouts.ajustement(r.value, calculGouts.traits(articles[i])));
+        }
+        modele = r.value; points = pts; passe = true;
+      } catch (e) { /* un simple plus : jamais au prix de la liste */ }
+    }
+    // des favoris arrivent d'un autre appareil ou d'une sauvegarde, et rien n'était appris : on s'en sert sans
+    // attendre la prochaine ouverture (avant le premier calcul, rien à faire : il les prendra)
+    function rattraper() {
+      if (!passe || points.size || coupe()) return;
+      calculer().then(() => { if (points.size) { figerDebut(); rafraichir(true); } majResumes(); });
+    }
+    // coupé depuis un autre appareil : l'effet cesse tout de suite, comme l'affiche le réglage
+    const pointsDe = (a) => (coupe() ? 0 : points.get(a.id) || 0);
+    const nomTrait = (t) => {
+      const v = t.slice(2);
+      return t[0] === "t" ? nomsThemes[v] : t[0] === "e" ? nomsEtiq[v] : t[0] === "m" ? `« ${v} »` : v;
+    };
+    // les traits qui pèsent le plus, dans le sens de l'ajustement
+    function raison(a) {
+      const p = pointsDe(a), sens = Math.sign(p);
+      if (Math.abs(p) < 0.3 || etat.tri !== "pourmoi") return "";
+      const noms = calculGouts.traits(a).map((t) => [sens * (modele.poids.get(t) || 0), nomTrait(t)])
+        .filter(([v, nom]) => v > 0.05 && nom).sort((x, y) => y[0] - x[0]).slice(0, 3).map((x) => x[1]);
+      return noms.length ? (p > 0 ? "remonte, car proche de tes favoris : " : "descend, car proche de ce que tu as écarté : ") + noms.join(", ") + "." : "";
+    }
+    function resume() {
+      if (coupe()) return "Coupé : le tri suit seulement vos thèmes, la récence et la fiche.";
+      if (!modele) return "Pas encore calculé.";
+      const compte = `${modele.plus} favori${modele.plus > 1 ? "s" : ""} et ${modele.moins} « Pas intéressé »`, min = calculGouts.MINIMUM;
+      if (modele.plus < min || modele.moins < min) return `Pas encore actif : ${compte}. Il en faut au moins ${min} de chaque.`;
+      return modele.confiance ? `Actif, d'après ${compte}.` : `Sans effet pour l'instant : ${compte}, mais pas de préférence assez nette.`;
+    }
+    return { calculer, rattraper, points: pointsDe, raison, resume, coupe, actif: () => points.size > 0 && !coupe() };
+  })();
+
   // ---------- tri « Pour moi » : récence ET intérêt dans un même score ----------
   // intérêt (mots-clés : thèmes + étiquettes, calculé par le site) + pertinence de la fiche IA (centrée sur 3)
   // moins 1 point tous les `jours_par_point` jours. Date de référence : date de publication, ramenée
   // dans les 30 jours précédant l'ajout (les dates futures ou très anciennes ne faussent pas le tri).
   const JOUR = 864e5;
+  // Goûts appris : + ou - 1,5 point au plus, d'après les favoris et les « Pas intéressé » (bloc « goûts »).
   function scorePourMoi(a) {
     const ajout = Date.parse((a.ajoute_le || "") + "T12:00:00") || Date.now();
     let ref = Date.parse((a.date || "") + "T12:00:00");
@@ -263,7 +447,7 @@
     ref = Math.max(ref, ajout - 30 * JOUR);
     const age = Math.max(0, (Date.now() - ref) / JOUR);
     const pert = a.fiche && a.fiche.pertinence ? a.fiche.pertinence - 3 : 0;
-    return (a.interet || 0) + pert - age / (DATA.meta.jours_par_point || 2);
+    return (a.interet || 0) + pert + gouts.points(a) - age / (DATA.meta.jours_par_point || 2);
   }
 
   // ---------- revue : type, domaine, notoriété (données OpenAlex, pas d'IA) ----------
@@ -327,10 +511,15 @@
     const f = a.fiche || {}, tout = (l) => " " + normaliser(l.flat().filter(Boolean).join(" ")) + " ";
     a.rech = { complet: !!a.detailsOk,
       proche: tout([a.titre, f.titre_court, f.verdict, f.conclusion_simple, f.type_etude, f.population, f.mots_cles_fr]),
-      reste: tout([a.resume || a.extrait, a.mots_cles, a.revue, a.auteurs, f.resultats_cles, f.conclusion, f.intervention, f.limites,
+      reste: tout([a.resume || (a.extrait || "").replace(/\S*…$/, ""), a.mots_cles, a.revue, a.auteurs, f.resultats_cles, f.conclusion, f.intervention, f.limites,
         a.doi, a.pmid, a.nct]) };
     return a.rech;
   }
+
+  // ---------- suivi : essai ou preprint publié depuis (veille/suivi.py) ----------
+  const badgeSuivi = (a) => ((a.suivi || []).find((s) => s.b) || {}).b || "";
+  const lignesSuivi = (a) => (a.suivi || []).map((s) => `<p class="suivi"><b>${esc(s.l)} :</b> ` +
+    (s.u ? `<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.x)} ↗</a>` : esc(s.x)) + `</p>`).join("");
 
   // ---------- filtrage / tri ----------
   let rechercheAussi = [];
@@ -349,7 +538,9 @@
     const enTete = new Set();                                       // mots trouvés dans le titre ou la fiche : d'abord
     const niv = parseInt(etat.niveau, 10) || 0;
     const nivRevue = parseInt(etat.revue, 10) || 0;
-    if (mots.length || etat.themes.some((t) => t.startsWith("m_"))) chercherDansAbstracts();
+    const persos = etat.themes.some((t) => t.startsWith("m_"));
+    if (mots.length || persos) chercherDansAbstracts(persos);
+    const indexes = mots.map((g) => g.map((m) => index.articles(m, g.length === 1)));   // trouvés dans les abstracts
     let liste = DATA.articles.filter((a) => {
       const masque = !!etat.masques[a.id];
       if (etat.vue === "masques") { if (!masque) return false; } else if (masque) return false;
@@ -365,6 +556,7 @@
         case "publies": if (a.preprint || a.essai_registre) return false; break;
         case "preprint": if (!a.preprint) return false; break;
         case "registre": if (!a.essai_registre) return false; break;
+        case "suivi": if (!badgeSuivi(a)) return false; break;
       }
       if (niv && !((a.fiche && a.fiche.niveau_preuve) >= niv)) return false;
       if (nivRevue && !((a.revue_info && a.revue_info.niveau) >= nivRevue)) return false;
@@ -372,7 +564,8 @@
         const t = texteCherche(a);
         const dans = (texte) => (g) => g.some((m) => present(texte, m, g.length === 1));
         const dansProche = mots.map(dans(t.proche));
-        if (!mots.every((g, i) => dansProche[i] || dans(t.reste)(g))) return false;
+        const dansIndex = (i) => !a.detailsOk && indexes[i].some((ids) => ids.has(a.id));
+        if (!mots.every((g, i) => dansProche[i] || dans(t.reste)(g) || dansIndex(i))) return false;
         if (dansProche.every(Boolean)) enTete.add(a.id);
       }
       return true;
@@ -389,6 +582,10 @@
       liste.sort((x, y) => recent(y).localeCompare(recent(x)));
     }
     if (enTete.size && etat.tri === "pourmoi") liste.sort((x, y) => enTete.has(y.id) - enTete.has(x.id));   // tri stable
+    if (debutFige.size) {
+      const rang = (a) => (debutFige.has(a.id) ? debutFige.get(a.id) : Infinity);
+      liste.sort((x, y) => (rang(x) === rang(y) ? 0 : rang(x) - rang(y)));
+    }
     return avecVise(liste);
   }
 
@@ -644,6 +841,7 @@
     if (a.avis) badges.push(`<span class="badge pp">avis de ${esc(a.avis)}, pas une étude</span>`);
     if (a.preprint) badges.push(`<span class="badge pp">preprint · non relu</span>`);
     if (a.essai_registre) badges.push(`<span class="badge reg">essai enregistré</span>`);
+    if (badgeSuivi(a)) badges.push(`<span class="badge suivi">${esc(badgeSuivi(a))}</span>`);
     if ((a.etiquettes || []).includes("animal")) badges.push(`<span class="badge animal">Étude animale</span>`);
     const et = a.etude || { type: f && f.type_etude !== "autre" ? f.type_etude : (estSynthese(a) ? "synthèse" : ""), details: [] };
     const typeTxt = [et.type === "essai enregistré" ? "" : et.type].concat(et.details || []).filter(Boolean).join(" · ");
@@ -658,12 +856,12 @@
       const indic = [];
       if (renseigne(f.population)) indic.push(`<span>👥 <b>${esc(renseigne(f.population))}</b></span>`);
       if (f.niveau_preuve) indic.push(`<span>Preuve ${points(f.niveau_preuve, "Niveau de preuve")}</span>`);
-      if (f.qualite_methodo && f.qualite_methodo !== "non évaluable")
-        indic.push(`<span>Méthodo <b class="q-${esc(f.qualite_methodo)}">${esc(f.qualite_methodo)}</b></span>`);
       if (f.pertinence) indic.push(`<span>Pour moi ${points(f.pertinence, "Pertinence")}</span>`);
       const prudence = [];
       if (/^(transversale|cohorte|cas-témoins)$/.test(f.type_etude || "")) prudence.push("Étude d'observation : un lien, pas une preuve de cause.");
       if ((f.a_verifier || []).length) prudence.push(`Chiffre à vérifier, absent de l'abstract : ${f.a_verifier.map(esc).join(" ; ")}.`);
+      if (f.alerte_conclusion) prudence.push("À vérifier : la conclusion des auteurs est peut-être plus favorable que leurs résultats. " +
+        `D'après l'IA, le critère principal n'est pas significatif : « <span lang="en">${esc(f.alerte_conclusion)}</span> »`);
       corps = (f.verdict ? `<p class="verdict">${esc(f.verdict)}</p>` : "") +
         (prudence.length ? `<p class="prudence">${prudence.join("<br>")}</p>` : "") +
         (indic.length ? `<div class="indic">${indic.join("")}</div>` : "") +
@@ -674,6 +872,8 @@
         `<p class="attente">${apercu ? "Fiche IA en attente (prochaine mise à jour)" : "Pas d'abstract disponible"}</p>`;
     }
 
+    corps += ligneMethode(a);
+
     const tags = themesDe(a).filter((t) => nomsThemes[t]).map((t) => `<span class="tag f-${esc(famThemes[t] || "")}">${esc(nomsThemes[t])}</span>`)
       .concat((a.etiquettes || []).filter((t) => t !== "animal" && nomsEtiq[t])
         .map((t) => `<span class="tag f-${esc(famEtiq[t] || "")}">${esc(nomsEtiq[t])}</span>`)).join("");
@@ -683,14 +883,17 @@
     if (f && f.niveau_preuve) mini.push(`<span>Preuve ${points(f.niveau_preuve, "Niveau de preuve")}</span>`);
     if (f && f.pertinence) mini.push(`<span>Pour moi ${points(f.pertinence, "Pertinence")}</span>`);
     if (f && (f.a_verifier || []).length) mini.push(`<span class="douteux">chiffre à vérifier</span>`);
+    if (f && f.alerte_conclusion) mini.push(`<span class="douteux">conclusion à vérifier</span>`);
     if (!f) mini.push(`<span class="attente">${a.resume || a.extrait ? "fiche IA à venir" : "pas d'abstract"}</span>`);
     return `<article class="carte${lu ? " lu" : ""}${ouvert ? "" : " replie"}" data-id="${esc(a.id)}">${meta}
       <h2><button class="titre-btn" type="button" data-act="deplier" aria-expanded="${ouvert}">${esc((f && f.titre_court) || a.titre)}</button></h2>
       ${f && f.titre_court ? `<p class="titre-vo" lang="en">${esc(a.titre)}</p>` : ""}${f && (f.conclusion_simple || f.verdict) ? `<p class="apercu">${esc(f.conclusion_simple || f.verdict)}</p>` : ""}
       <div class="mini">${mini.join("")}<button data-act="fav" class="mini-fav${fav ? " actif" : ""}" title="Favori" aria-label="Favori">${fav ? "★" : "☆"}</button></div>
       <div class="plein">
-      ${ligneRevue(a)}
+      ${ligneRevue(a)}${lignesSuivi(a)}
       ${corps}
+      ${blocIntegral(f)}
+      ${gouts.raison(a) ? `<p class="gouts-raison"><b>Pourquoi ici :</b> ${esc(gouts.raison(a))}</p>` : ""}
       <details><summary>Détails & abstract</summary>${contenuDetails(a)}</details>
       <div class="tags">${tags}</div>
       <div class="actions">
@@ -705,6 +908,39 @@
         ${!a.url_libre && !a.essai_registre ? `<a href="https://scholar.google.com/scholar?q=${encodeURIComponent(a.titre)}" target="_blank" rel="noopener" title="Google Scholar trouve souvent une version déposée par les auteurs">Chercher une version ↗</a>` : ""}
         ${a.pmid ? `<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(a.pmid)}/" target="_blank" rel="noopener">PubMed ↗</a>` : ""}
       </div></div></article>`;
+  }
+
+  // ce que l'abstract dit de la méthode (veille/methode.py, sans IA) : des faits, pas une note de qualité
+  const METHODE = {
+    tirage: ["tirage au sort", "pas de tirage au sort"], aveugle: ["aveugle", "pas d'aveugle (ou essai en ouvert)"],
+    comparaison: ["groupe de comparaison", "pas de groupe de comparaison"], effectif: ["effectif"],
+    preenregistrement: ["enregistrement du protocole", "protocole non enregistré à l'avance"], etudes: ["nombre d'études"],
+  };
+  function ligneMethode(a) {
+    const m = a.methode || {};
+    const noms = (l, i) => (l || []).map((x) => (METHODE[x] || [])[i]).filter(Boolean).join(", ");
+    const oui = noms(m.oui, 0), non = noms(m.non, 1), nr = noms(m.nr, 0);
+    const lignes = [oui && `<b>Rapporté dans l'abstract :</b> ${oui}`, non && `<b>Précisé par les auteurs :</b> ${non}`,
+      nr && `<b>Non rapporté dans l'abstract :</b> ${nr} <i>(à chercher dans l'article complet)</i>`].filter(Boolean);
+    return lignes.length ? `<p class="methode">${lignes.join("<br>")}</p>` : "";
+  }
+
+  // analyse du texte intégral (veille/texte_integral.py) : chaque point s'appuie sur une phrase exacte de l'article
+  const POINTS_INTEGRAL = { effet: "Effet principal", comparateur: "Comparé à", critere: "Critère principal", perdus: "Perdus de vue",
+    limites: "Limites reconnues", financement: "Financement et conflits", nouveau: "Absent de l'abstract" };
+  function blocIntegral(f) {
+    const i = (f && f.integral) || {}, pts = (i.points || []).filter((p) => p && p.texte && POINTS_INTEGRAL[p.cle]);
+    if (!pts.length) return "";
+    const manque = Object.keys(POINTS_INTEGRAL).filter((c) => c !== "nouveau" && !pts.some((p) => p.cle === c));
+    const source = /^https:\/\//.test(i.source || "") ? `<a href="${esc(i.source)}" target="_blank" rel="noopener">Texte source ↗</a>` : "";
+    const licence = i.licence ? (i.licence === "cc0" ? "CC0" : "CC " + i.licence.toUpperCase()) : "";
+    return `<section class="integral"><h3>Lu dans le texte intégral</h3><ul>` +
+      pts.map((p) => `<li><b>${POINTS_INTEGRAL[p.cle]} :</b> ${esc(p.texte)}${(p.a_verifier || []).length
+        ? ` <span class="douteux">(chiffre à vérifier : ${p.a_verifier.map(esc).join(" ; ")})</span>` : ""}</li>`).join("") + `</ul>` +
+      (manque.length ? `<p class="attente">Rien de vérifié sur : ${manque.map((c) => POINTS_INTEGRAL[c].toLowerCase()).join(", ")}.</p>` : "") +
+      `<details class="phrases"><summary>Phrases de l'article à l'appui</summary>${pts.map((p) =>
+        `<p><b>${POINTS_INTEGRAL[p.cle]} :</b> <q lang="en">${esc(p.citation || "")}</q></p>`).join("")}</details>` +
+      `<p class="attente">${[source, esc(licence), esc(i.modele || ""), esc(i.date || "")].filter(Boolean).join(" · ")}</p></section>`;
   }
 
   // contenu de « Détails & abstract » (l'abstract et les auteurs arrivent à l'ouverture, s'ils manquent)
@@ -824,7 +1060,15 @@
     $("f-vue").value = etat.vue;
   }
 
-  const rafraichir = (garderPage) => { if (!garderPage) { vise = null; affiches = PAR_PAGE; } afficherThemes(); afficher(); majFavoris(); majBoutonsEntete(); };
+  // L'archive et les goûts appris arrivent après coup et changent l'ordre : si la lecture a commencé, les cartes
+  // déjà passées et celles à l'écran gardent leur place (jusqu'au prochain filtre, tri ou recherche), la suite se range.
+  let debutFige = new Map();
+  function figerDebut() {
+    if (window.scrollY < 10 && !ouverts.size) return;
+    const cartes = [...document.querySelectorAll("#liste .carte")].filter((c) => c.getBoundingClientRect().top < window.innerHeight || ouverts.has(c.dataset.id));
+    debutFige = new Map(cartes.map((c, i) => [c.dataset.id, i]));
+  }
+  const rafraichir = (garderPage) => { if (!garderPage) { vise = null; affiches = PAR_PAGE; debutFige = new Map(); } afficherThemes(); afficher(); majFavoris(); majBoutonsEntete(); };
 
   // ---------- adresse « #article=… » (toucher une notification) ----------
   // La carte est amenée sous l'en-tête et dépliée, donc marquée comme lue.
@@ -951,6 +1195,9 @@
     const n = mesSujets().length, c = Object.keys(etat.cachees).filter((k) => etat.cachees[k]).length;
     $("sujets-resume").textContent = [n ? `${n} à moi` : "", c ? `${c} masquée${c > 1 ? "s" : ""}` : ""].filter(Boolean).join(" · ");
     $("apparence-resume").textContent = $("fond-resume").textContent ? "Fond : " + $("fond-resume").textContent : "";
+    $("gouts-actif").checked = !gouts.coupe();
+    $("gouts-resume").textContent = gouts.coupe() ? "coupé" : gouts.actif() ? "actif" : "";
+    $("gouts-etat").textContent = gouts.resume();
     $("sync-resume").textContent = sync.actif() ? (sync.ok() ? "✓ connectée" : "connectée") : "non configurée";
     $("sync-resume").className = "sec-resume" + (sync.actif() && sync.ok() ? " ok" : "");
   }
@@ -1045,13 +1292,18 @@
       const b = e.target.closest("[data-modifier]"); if (b) sujetDialogue.ouvrir(b.dataset.modifier, true);
     });
     $("sujet-ajouter").addEventListener("click", () => sujetDialogue.ouvrir(null, true));
+    $("gouts-actif").addEventListener("change", (e) => {
+      poser("reglages", "gouts", e.target.checked ? "" : "non");
+      enregistrer();
+      gouts.calculer().then(() => { rafraichir(); majResumes(); });
+    });
     $("perso-export").addEventListener("click", exporterEtat);
     $("perso-import").addEventListener("change", (e) => {
       const f = e.target.files[0]; if (!f) return;
       f.text().then((txt) => {
         const d = JSON.parse(txt);
         if (d.format !== "veille-etat") throw new Error("format");
-        fusionner(d); majApresPerso(); afficherPerso();
+        fusionner(d); majApresPerso(); gouts.rattraper(); afficherPerso();
         $("perso-message").textContent = `Importé : ${Object.keys(d.lus || {}).length} lus, ${Object.keys(d.favoris || {}).length} favoris.`;
       }).catch(() => { $("perso-message").textContent = "Fichier non reconnu (il doit venir de « Exporter »)."; });
       e.target.value = "";
@@ -1384,7 +1636,7 @@
         const b = c.querySelector('button[data-act="lu"]'); if (b) b.textContent = "↺ Non lu";
       }
       const a = PAR_ID.get(c.dataset.id), det = e.target;
-      if (!a || !sansDetails(a)) return;
+      if (!a || !sansDetails(a) || det.matches(".phrases")) return;   // .phrases : citations du texte intégral, déjà là
       const remplir = (erreur) => {
         det.querySelectorAll(":scope > :not(summary)").forEach((n) => n.remove());
         det.insertAdjacentHTML("beforeend", contenuDetails(a, erreur));

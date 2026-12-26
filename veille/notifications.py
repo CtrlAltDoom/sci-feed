@@ -15,7 +15,7 @@ from urllib.parse import quote
 
 import requests
 
-from . import pipeline, revues
+from . import pipeline, revues, texte_integral
 from .core import aujourd_hui, avis, bonus_serieux, interet, log, themes_correspondants
 from .resume_ia import ChaineLLM, _extraire_json
 
@@ -262,6 +262,7 @@ def contenu(a: dict, info: dict | None, etiquettes: list[str]) -> tuple[str, str
         _couper(population, 40),
         f"{_couper(a.get('revue', ''), 40)} {_points((info or {}).get('niveau', 0))}".strip(),
         "preprint non relu" if a.get("preprint") else "",
+        "lu en texte intégral" if texte_integral.valable(f, a) else "",
     ] if x)
     return titre, "\n".join(x for x in [phrase, repere] if x)
 

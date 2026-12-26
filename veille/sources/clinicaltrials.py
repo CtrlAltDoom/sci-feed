@@ -57,7 +57,7 @@ def analyser(etudes: list[dict]) -> list[dict]:
             "resultats_cles": [f"Conditions : {', '.join(conditions[:4])}" if conditions else "",
                                f"Promoteur : {promoteur}" if promoteur else ""],
             "conclusion": None, "limites": [], "niveau_preuve": None,
-            "qualite_methodo": "non évaluable", "pertinence": None, "pertinence_raison": "",
+            "pertinence": None, "pertinence_raison": "",
             "mots_cles_fr": [], "modele": "registre", "date": aujourd_hui().isoformat(),
         }
         fiche["resultats_cles"] = [x for x in fiche["resultats_cles"] if x]

@@ -2,7 +2,7 @@
    Le réseau d'abord (toujours la dernière version), mais pas plus de 1,5 s : ensuite, on sert ce qu'on
    a déjà et le téléchargement continue derrière. Un réseau présent mais muet (métro, wifi d'hôtel)
    ne laisse donc plus l'écran vide. Le cache sert aussi si le site répond par une erreur. */
-const CACHE = "veille-v25", DELAI = 1500;
+const CACHE = "veille-v26", DELAI = 1500;
 const COQUILLE = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "logo.png", "icone-192.png", "favicon-64.png"];
 
 self.addEventListener("install", (e) => {
@@ -10,8 +10,21 @@ self.addEventListener("install", (e) => {
 });
 
 self.addEventListener("activate", (e) => {
-  e.waitUntil(caches.keys().then((cles) => Promise.all(cles.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
-    .then(() => self.clients.claim()));
+  e.waitUntil((async () => {
+    // les articles déjà téléchargés passent dans le nouveau cache : sans cela, perdre le réseau juste après
+    // une mise à jour de l'appli laissait l'écran vide
+    const neuf = await caches.open(CACHE);
+    for (const k of (await caches.keys()).filter((x) => x !== CACHE)) {
+      try {
+        const vieux = await caches.open(k);
+        for (const r of await vieux.keys()) {
+          if (/\/(data|archive)\.json$|\/recherche\//.test(new URL(r.url).pathname) && !(await neuf.match(r))) await neuf.put(r, await vieux.match(r));
+        }
+      } catch (err) { /* place insuffisante : tout sera téléchargé de nouveau */ }
+      await caches.delete(k);
+    }
+    await self.clients.claim();
+  })());
 });
 
 self.addEventListener("fetch", (e) => {

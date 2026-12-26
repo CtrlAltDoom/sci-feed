@@ -35,9 +35,13 @@ def exemples(fr=False):
         return a
     fiche = {"verdict": "L'hypnose digestive en groupe double le taux de répondeurs.", "type_etude": "essai randomisé",
              "population": "120 adultes SII", "resultats_cles": ["52 % vs 27 %"], "niveau_preuve": 4, "pertinence": 5}
+    resume = "Background. We randomized adults with IBS. The word zygomorphique appears only here."
+    fiche["integral"] = {"points": [{"cle": "effet", "texte": "Écart de 25 points <b>", "citation": "31 (52%) | 16 (27%)", "a_verifier": ["25"]}],
+                         "licence": "by", "source": "https://europepmc.org/article/PMC/PMC1", "modele": "m", "date": J(0),
+                         "pmcid": "", "abstract": core.empreinte(resume)}
     return [
         art(1, "Gut-directed hypnotherapy in IBS: a randomized trial", ["sii", "hypnose"], J(0),
-            "Background. We randomized adults with IBS. The word zygomorphique appears only here.", fiche),
+            resume, fiche),
         art(2, "Alexithymia and interoception in functional dyspepsia", ["alexithymie"], J(1),
             "Cross-sectional study of interoceptive accuracy. " * 12),
         art(3, "Exposure therapy for ARFID: an older pilot study", ["arfid_toc"], J(60),
@@ -108,6 +112,20 @@ class TestSite(unittest.TestCase):
         self.ctx.close()
         self.assertEqual(self.erreurs, [])
 
+    def test_texte_integral_dans_la_carte_depliee(self):
+        carte = self.page.locator(".carte[data-id='demo:1']")
+        bloc = carte.locator(".integral")
+        self.assertFalse(bloc.is_visible())                 # carte repliée : rien de plus
+        carte.locator(".titre-btn").click()
+        texte = bloc.inner_text()
+        for attendu in ("Lu dans le texte intégral", "Écart de 25 points <b>", "chiffre à vérifier : 25", "perdus de vue", "CC BY"):
+            self.assertIn(attendu, texte)
+        bloc.locator("summary").click()                     # les citations s'ouvrent, sans être prises pour l'abstract
+        self.page.wait_for_timeout(300)
+        self.assertIn("31 (52%) | 16 (27%)", bloc.inner_text())
+        self.assertNotIn("zygomorphique", bloc.inner_text())
+        self.assertEqual(self.page.locator(".integral").count(), 1)
+
     def compteur(self):
         return self.page.text_content("#compteur")
 
@@ -128,10 +146,10 @@ class TestSite(unittest.TestCase):
         self.deplier(carte)
         self.assertTrue(carte.locator(".verdict").is_visible())                  # dépliée : fiche IA
         self.assertIn("↺ Non lu", carte.locator('button[data-act="lu"]').text_content())   # déplier = lu
-        carte.locator("summary").click()                                         # abstract chargé à la demande
+        carte.locator("details:not(.phrases) > summary").click()                                         # abstract chargé à la demande
         carte.locator(".abstract").wait_for()
         self.assertIn("zygomorphique", carte.locator(".abstract").text_content())
-        self.assertIn("Martin A", carte.locator("details").text_content())
+        self.assertIn("Martin A", carte.locator("details:not(.phrases)").text_content())
         self.assertIn("↺ Non lu", carte.locator('button[data-act="lu"]').text_content())   # ouvert = lu
 
     def test_recherche_dans_les_abstracts(self):
@@ -148,6 +166,66 @@ class TestSite(unittest.TestCase):
         p.click("#btn-recherche")                                                # replier la barre efface la recherche
         p.wait_for_function("document.querySelectorAll('.carte').length === 3")
         self.assertTrue(p.locator("#recherche").is_hidden())
+
+    def test_index_de_recherche(self):
+        """La recherche lit l'index (pas les abstracts), aussi hors connexion ; sans index, les abstracts."""
+        p = self.page
+        p.wait_for_function("navigator.serviceWorker && navigator.serviceWorker.controller !== null")
+        p.reload()
+        p.wait_for_function("document.querySelectorAll('.carte').length === 3")
+        demandes = []
+        p.on("request", lambda r: demandes.append(r.url))
+        p.click("#btn-recherche")
+        attendre = lambda n: p.wait_for_function(f"document.getElementById('compteur').textContent.startsWith('{n} article') && "
+                                                 "!document.getElementById('compteur').textContent.includes('dans les abstracts')")
+        #   morceau de mot, auteur (début), équivalent en plusieurs mots, deux abstracts différents, mots trop éloignés
+        for q, n in (("gomorphi", 1), ("duran", 3), ("trouble evitement alimentation zzz", 0), ("arfid", 1), ("avoidant restrictive", 1),
+                     ("zygomorphique IBS", 1), ("zygomorphique interoceptive", 0)):
+            p.fill("#recherche", q)
+            attendre(n)
+        self.assertTrue(any("/recherche/" in u for u in demandes))
+        self.assertFalse(any("/details/" in u for u in demandes))
+        p.wait_for_function("(m) => Promise.all(m.map((x) => caches.match(x))).then((r) => r.every(Boolean))",
+                            arg=[u for u in demandes if "/recherche/" in u], polling=200)
+        self.ctx.set_offline(True)
+        p.reload()
+        p.wait_for_function("document.querySelectorAll('.carte').length === 3")
+        p.click("#btn-recherche")
+        p.fill("#recherche", "zygomorphique")
+        attendre(1)
+        self.ctx.set_offline(False)
+
+        autre = self.navigateur.new_context(service_workers="block")             # index absent : abstracts complets
+        self.addCleanup(autre.close)
+        q = autre.new_page()
+        q.route("**/recherche/*", lambda r: r.fulfill(status=404))
+        q.goto(self.url)
+        q.wait_for_function("document.querySelectorAll('.carte').length === 3")
+        q.click("#btn-recherche")
+        q.fill("#recherche", "zygomorphique")
+        q.wait_for_function("document.getElementById('compteur').textContent.startsWith('1 article ')")
+
+    def test_hors_connexion_juste_apres_une_mise_a_jour(self):
+        """Nouvelle version du service worker, puis plus de réseau avant la prochaine ouverture : les articles restent."""
+        p, sw = self.page, self.tmp / "site" / "sw.js"
+        def attendre(js):                     # (wait_for_function n'attend pas la réponse d'une promesse)
+            fin = time.time() + 15
+            while not p.evaluate(js):
+                self.assertLess(time.time(), fin, js)
+                p.wait_for_timeout(100)
+        p.wait_for_function("navigator.serviceWorker && navigator.serviceWorker.controller !== null")
+        p.reload()
+        attendre("Promise.all(['data.json', 'archive.json'].map((x) => caches.match(x))).then((r) => r.every(Boolean))")
+        avant = sw.read_text(encoding="utf-8")
+        self.addCleanup(sw.write_text, avant, encoding="utf-8")
+        sw.write_text(avant.replace('CACHE = "veille-', 'CACHE = "essai-'), encoding="utf-8")
+        p.evaluate("navigator.serviceWorker.getRegistration().then((r) => r.update()).then(() => 1)")
+        attendre("caches.keys().then((k) => k.length === 1 && k[0].startsWith('essai-'))")
+        Silencieux.muet.set()                 # serveur muet : la coupure vaut aussi pour le service worker tout neuf
+        self.addCleanup(Silencieux.muet.clear)
+        p.reload()
+        p.wait_for_function("document.querySelectorAll('.carte').length === 3", timeout=10000)
+        Silencieux.muet.clear()
 
     def test_filtres_et_favoris(self):
         p = self.page
@@ -485,6 +563,28 @@ class TestSite(unittest.TestCase):
             p.fill("#recherche", q)
             p.wait_for_function("(n) => document.getElementById('compteur').textContent.startsWith(n + ' article ')", arg=n)
 
+    def test_methode_et_conclusion_a_verifier(self):
+        """Méthode : faits rapportés ou non dans l'abstract ; alerte avec sa citation, échappée ; ancienne note muette."""
+        ctx = self.navigateur.new_context(viewport={"width": 400, "height": 850}, service_workers="block")
+        self.addCleanup(ctx.close)
+        p = ctx.new_page()
+        a = exemples()[0]
+        a["methode"] = {"oui": ["tirage", "effectif"], "non": ["aveugle"], "nr": ["preenregistrement", "inconnu"]}
+        a["fiche"].update(qualite_methodo="élevée", alerte_conclusion="No difference <b>was</b> found (p = 0.16)")
+        p.route("**/data.json", lambda r: r.fulfill(json={"meta": {"themes": [], "etiquettes": []}, "articles": [a]}))
+        p.goto(self.url)
+        carte = p.locator(".carte").first
+        self.assertIn("conclusion à vérifier", carte.locator(".mini").text_content())
+        self.deplier(carte)
+        self.assertIn("No difference <b>was</b> found (p = 0.16)", carte.locator(".prudence").inner_text())
+        texte = carte.locator(".methode").inner_text()
+        self.assertIn("Rapporté dans l'abstract : tirage au sort, effectif", texte)
+        self.assertIn("Précisé par les auteurs : pas d'aveugle", texte)
+        self.assertIn("Non rapporté dans l'abstract : enregistrement du protocole (à chercher", texte)
+        self.assertNotIn("élevée", carte.inner_text())
+        if os.environ.get("CAPTURE"):
+            p.screenshot(path=os.environ["CAPTURE"])
+
     def test_tout_lu_annuler(self):
         p = self.page
         self.deplier(p.locator(".carte", has_text="Alexithymia"))                  # un article lu avant
@@ -523,7 +623,7 @@ class TestSite(unittest.TestCase):
         p.reload()
         p.wait_for_function("document.querySelectorAll('.carte').length === 3")
         carte = self.deplier(p.locator(".carte", has_text="Alexithymia"))         # abstract jamais ouvert : message clair
-        carte.locator("summary").click()
+        carte.locator("details:not(.phrases) > summary").click()
         carte.locator(".charge-details", has_text="indisponible").wait_for()
 
 

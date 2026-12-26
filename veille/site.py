@@ -7,7 +7,7 @@ import html
 import json
 import shutil
 
-from . import audio, controle, revues
+from . import audio, controle, methode, recherche, revues, suivi, texte_integral
 from .core import (RACINE, aujourd_hui, avis, bonus_serieux, contient, interet, log, themes_correspondants,
                    url_sure)
 from .pipeline import ETAT, charger
@@ -19,10 +19,13 @@ MAX_RSS = 200
 # ---------------------------------------------------------------- fichiers du site, allégés
 # data.json : ce qu'il faut pour afficher la liste des articles récents (chargé à l'ouverture).
 # archive.json : les articles plus anciens, même format (chargés juste après l'affichage).
-# details/*.json : abstracts complets et auteurs, chargés à l'ouverture de « Détails » ou pour une recherche.
+# details/*.json : abstracts complets et auteurs, chargés à l'ouverture de « Détails » ou pour un sujet personnel.
+# recherche/*.json : index des mots des abstracts, chargé à la première recherche (veille/recherche.py).
 DETAILS_A_PART = ("resume", "auteurs")
-INUTILES = ("sources", "pmcid", "revue_oa", "revue_info")   # non affichés (revue_info : rangé une fois par revue)
-FICHE_INUTILES = ("abstract", "consignes")                   # suivi interne des fiches
+INUTILES = ("sources", "pmcid", "revue_oa", "revue_info", "integral_vu")   # non affichés (revue_info : rangé une fois par revue)
+# suivi interne des fiches, et ancien jugement « qualité méthodo » (qu'un abstract ne permet pas)
+FICHE_INUTILES = ("abstract", "consignes", "refaite", "essais_refaire", "qualite_methodo",
+                  "conclusion_favorable", "citation")
 LONGUEUR_EXTRAIT = 260                                       # extrait affiché tant qu'il n'y a pas de fiche IA
 
 
@@ -33,7 +36,7 @@ def _vide(v) -> bool:
 def leger(a: dict, avec_details: bool = False) -> dict:
     """Version d'un article pour le site : sans champs vides ni inutiles, abstract à part."""
     if a.get("fiche"):
-        a = dict(a, fiche={k: v for k, v in a["fiche"].items() if k not in FICHE_INUTILES and not _vide(v)})
+        a = dict(a, fiche={k: v for k, v in texte_integral.pour_le_site(a["fiche"], a).items() if k not in FICHE_INUTILES and not _vide(v)})
     sortie = {k: v for k, v in a.items() if k not in INUTILES and not _vide(v)
               and (avec_details or k not in DETAILS_A_PART)}
     if a.get("revue_oa") and a.get("revue_info"):
@@ -174,8 +177,10 @@ def construire(cfg: dict, inline: bool = False, articles: list[dict] | None = No
                  url=url_sure(a.get("url")), url_libre=url_sure(a.get("url_libre")))
         e = themes_correspondants(a, etiquettes)
         info = revues.resume(infos_revues.get(a.get("revue_oa") or ""))
-        enrichis.append(dict(a, etiquettes=e, revue_info=info, etude=type_etude(a), audio=mp3.get(a["id"], ""),
+        etude = type_etude(a)
+        enrichis.append(dict(a, etiquettes=e, revue_info=info, etude=etude, methode=methode.reperer(a, etude["type"]), audio=mp3.get(a["id"], ""),
                              interet=round(interet(a, cfg, e) + bonus_serieux(a, info, cfg), 2)))
+    suivi.enrichir_pour_site(enrichis, cfg)         # essai ou preprint publié depuis (veille/suivi.py)
     articles = enrichis
     meta = {
         "titre": cfg.get("titre", "Veille scientifique"),
@@ -227,6 +232,12 @@ def construire(cfg: dict, inline: bool = False, articles: list[dict] | None = No
         if anciens:
             meta["archive"] = {"fichier": "archive.json", "articles": len(anciens)}
             ecrire(SORTIE / "archive.json", {"articles": anciens})
+        (SORTIE / "recherche").mkdir()
+        meta["recherche"] = []
+        index = recherche.index_par_mois(articles, recherche.expressions((WEB / "app.js").read_text(encoding="utf-8")))
+        for mois, contenu in sorted(index.items(), reverse=True):
+            meta["recherche"].append(f"recherche/{mois}.json")
+            ecrire(SORTIE / "recherche" / f"{mois}.json", contenu)
         ecrire(SORTIE / "data.json", {"meta": meta, "articles": recents})
         (SORTIE / "details").mkdir()
         for nom, contenu in paquets.items():
