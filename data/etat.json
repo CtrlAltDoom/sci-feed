@@ -1,3 +1,9 @@
 {
-  "derniere_collecte": "2026-12-25T06:38+00:00"
+  "derniere_collecte": "2026-12-26T06:21+00:00",
+  "sources_ok": {
+    "pubmed": "2026-12-26",
+    "europepmc": "2026-12-26",
+    "openalex": "2026-12-26",
+    "clinicaltrials": "2026-12-26"
+  }
 }
