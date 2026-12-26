@@ -1,0 +1,4 @@
+# Base d'articles : jamais de fusion ligne à ligne par git (elle pourrait donner un fichier mélangé).
+# En cas de modification des deux côtés, .github/pousser-data.sh réunit les articles un par un.
+data/articles.json -merge
+data/articles/*.json -merge

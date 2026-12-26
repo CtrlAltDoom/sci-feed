@@ -885,6 +885,25 @@ class TestRattrapageIA(unittest.TestCase):
         self.assertEqual(self.pauses, [15, 30])
         self.assertEqual(self.sans_fiche(), [])
 
+    def test_modele_trop_lent_on_passe_au_suivant(self):
+        """26/12/2026 : le premier modèle ne répondait plus, l'attendre trois fois a pris tout le temps de l'IA."""
+        appels = []
+        def post(url, json=None, **kw):
+            appels.append(json["model"])
+            if json["model"] == "lent":
+                raise core.requests.ReadTimeout("trop long")
+            return ReponseIA(200, {"choices": [{"message": {"content": "ok"}}], "model": json["model"]})
+        with mock.patch.object(resume_ia.requests, "post", post), mock.patch.object(resume_ia.time, "sleep", lambda s: None):
+            c = resume_ia.ClientLLM({"modeles": ["lent", "rapide"], "base_url": "https://exemple.org/v1"})
+            self.assertEqual(c.completer("s", "u")[1], "rapide")
+            self.assertEqual(appels, ["lent", "rapide"])
+            c.completer("s", "u")                        # question suivante : le lent n'est plus essayé d'abord
+            self.assertEqual(appels, ["lent", "rapide", "rapide"])
+            appels.clear()                               # seul modèle : il garde ses trois essais
+            with self.assertRaises(RuntimeError):
+                resume_ia.ClientLLM({"modeles": ["lent"], "base_url": "https://exemple.org/v1"}).completer("s", "u")
+            self.assertEqual(appels, ["lent"] * 3)
+
     def test_panne_persistante_n_est_pas_un_quota(self):
         self.base(10)
         appels = []

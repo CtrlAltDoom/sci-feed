@@ -1,6 +1,6 @@
 # Veille scientifique
 
-Agrégateur de publications scientifiques, gratuit et open source, avec une **fiche de lecture IA** sous chaque titre : le verdict en une phrase, le type d'étude, l'effectif, les résultats clés, le niveau de preuve, la qualité méthodologique et la pertinence pour votre pratique.
+Agrégateur de publications scientifiques, gratuit et open source, avec une **fiche de lecture IA** sous chaque titre : le verdict en une phrase, le type d'étude, l'effectif, les résultats clés, le niveau de preuve, ce que l'abstract rapporte de la méthode et la pertinence pour votre pratique.
 
 - **Sources** : PubMed, Europe PMC (dont les preprints medRxiv, bioRxiv et PsyArXiv), OpenAlex, ClinicalTrials.gov, ainsi que tous les flux RSS de revues ou de blogs que vous ajoutez.
 - **Fonctionnement automatique** : chaque matin, GitHub collecte les nouveautés, rédige les fiches et publie votre page. Votre ordinateur n'a pas besoin d'être allumé.
@@ -8,7 +8,7 @@ Agrégateur de publications scientifiques, gratuit et open source, avec une **fi
 - **Flux RSS en sortie** : un flux global (`feed.xml`), un flux par thème et un par mot-clé, utilisables dans Feedly, Inoreader, etc.
 - **Coût** : 0 €. Tout passe par des services gratuits.
 
-> ⚠️ Les fiches sont générées par IA à partir des seuls abstracts. Elles servent à trier, pas à remplacer la lecture de l'article.
+> ⚠️ Les fiches sont générées par IA à partir des abstracts (et du texte intégral pour quelques articles, quand sa licence le permet). Elles servent à trier, pas à remplacer la lecture de l'article.
 
 ---
 
@@ -53,6 +53,7 @@ Tout se règle dans **`config.yaml`**. Sur GitHub, ouvrez le fichier, cliquez su
   - `titre: [[...]]` : mots qui suffisent s'ils sont dans le titre ; `sauf: [...]` : mots qui annulent l'étiquette (voir l'exemple « Étude animale ») ;
   - `famille` : la couleur (`sujet` bleu, `approche` vert, `mecanisme` violet, `animal` rouge) ; `court` : le nom affiché sur la puce.
 - **Intérêt** (`interet`) : vos priorités (points par thème, par étiquette, malus études animales, sérieux de la revue). Sert au tri « Pour moi » de la liste, qui combine récence et intérêt (`jours_par_point`), et à l'ordre de passage des fiches IA (articles du jour d'abord).
+- **Tri qui apprend** : à partir de 10 favoris et 10 « Pas intéressé », l'appli ajuste un peu « Pour moi » (± 1,5 point), sur l'appareil, sans rien publier ; à couper dans Personnaliser. `interet.apprentissage_matin` (coupé) fait de même pour les 5 articles du matin, mais leur liste est publique et laisserait deviner vos goûts.
 - **Revues** : type, domaine et notoriété de chaque revue viennent d'OpenAlex (citations sur 2 ans, h-index, volume annuel, DOAJ), gardés dans `data/revues.json`. C'est un repère sur la revue, pas un jugement sur l'article, et aucune IA n'intervient.
 - **E-mail de contact** (demandé poliment par PubMed et OpenAlex) : mettez-le dans le secret `CONTACT_EMAIL` plutôt que dans `config.yaml`, pour qu'il ne soit pas public.
 
@@ -88,9 +89,13 @@ Réglages dans la section `notifications` de `config.yaml` : nombre, format (une
 
 **Favoris rétractés** : chaque jour, vos favoris sont revérifiés (OpenAlex, qui reprend la base Retraction Watch). Si l'un d'eux est rétracté, il est marqué « RÉTRACTÉ » dans l'appli et une notification vous prévient. Nécessite le secret `SYNC_GIST_ID`.
 
+**Essais et preprints publiés depuis** : chaque dimanche, un workflow à part (« Suivi des publications ») cherche la publication des essais enregistrés (numéro NCT) et la version publiée des preprints (relation entre DOI). La fiche affiche alors « Résultats publiés : … » ou « Publié depuis : … », le filtre « Type » permet de les retrouver, et une notification vous prévient si c'est un favori. Réglages dans la section `suivi` de `config.yaml`.
+
 **Alertes de santé** : sur le même canal, une notification « ⚠️ SciFeed » prévient si une source est en panne plusieurs jours de suite, si l'IA ne rédige plus de fiches, si plus aucun article n'arrive, si la tâche quotidienne n'a pas tourné ou a échoué. Une notification « ✅ » suit quand tout est réparé. Réglages dans la section `sante`.
 
 ## Textes intégraux gratuits
+
+**Lecture du texte intégral** (`veille/texte_integral.py`, section `texte_integral` de `config.yaml`) : les articles de la notification du matin, puis ceux de pertinence 5, sont lus en entier quand Europe PMC les propose en accès ouvert sous une licence Creative Commons qui le permet. La carte dépliée montre alors « Lu dans le texte intégral » : effet, critère principal, perdus de vue, financement… Chaque point s'appuie sur une phrase exacte de l'article, retrouvée sans IA, sinon il est retiré. Le texte lui-même n'est jamais enregistré.
 
 Le lien « Texte libre » vient d'OpenAlex, de PubMed Central et d'Europe PMC, complétés chaque jour par **Unpaywall** (versions légales en accès ouvert : archives ouvertes, versions auteur, revues ouvertes). Unpaywall demande l'e-mail de contact (secret `CONTACT_EMAIL`). Les articles récents sans version libre sont revérifiés tous les 30 jours, car la version libre arrive souvent après la publication.
 
@@ -129,14 +134,15 @@ veille/
   sources/             ← un fichier par source (pubmed, europepmc, openalex, clinicaltrials, rss)
   core.py              ← mots-clés, dédoublonnage (DOI / PMID / titre), modèle d'article
   pipeline.py          ← collecte, fusion, enrichissement des abstracts manquants
+  stockage.py          ← la base sur le disque (découpée par mois, écriture sans risque, réunion en cas de conflit)
   resume_ia.py         ← fiches de lecture IA (API compatible OpenAI, plusieurs modèles de secours)
-  site.py              ← page web + flux RSS (data.json léger, archive.json, details/ : voir ci-dessous)
+  site.py              ← page web + flux RSS (data.json léger, archive.json, details/, recherche/ : voir ci-dessous)
 web/                   ← interface (HTML/CSS/JS, sans dépendance)
-data/articles.json     ← la base, versionnée par GitHub (historique gratuit)
+data/articles/         ← la base, un fichier par mois d'ajout, versionnée par GitHub (historique gratuit)
 .github/workflows/     ← l'automatisation quotidienne
 ```
 
-**Fichiers du site** (pour une ouverture rapide sur téléphone) : `data.json` ne contient que les articles des 30 derniers jours, sans abstracts ni champs vides. `archive.json` (les plus anciens) se charge juste après l'affichage. Les abstracts et les auteurs sont rangés par paquets dans `details/` et se chargent à l'ouverture de « Détails », pour une recherche ou pour l'export Zotero. Réglages dans la section `site` de `config.yaml`.
+**Fichiers du site** (pour une ouverture rapide sur téléphone) : `data.json` ne contient que les articles des 30 derniers jours, sans abstracts ni champs vides. `archive.json` (les plus anciens) se charge juste après l'affichage. Les abstracts et les auteurs sont rangés par paquets dans `details/` et se chargent à l'ouverture de « Détails », pour un sujet personnel ou pour l'export Zotero. La recherche, elle, lit `recherche/` : un index des mots des abstracts, trois fois plus léger. Réglages dans la section `site` de `config.yaml`.
 
 **Tests** : `python -m unittest discover tests`. Les tests du site (`tests/test_site.py`) ouvrent l'appli dans un vrai navigateur ; ils sont sautés si Playwright n'est pas installé (`pip install playwright` puis `python -m playwright install chromium`). GitHub les lance à chaque changement de code et ne publie rien s'ils échouent.
 

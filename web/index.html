@@ -58,6 +58,7 @@
         <option value="publies">Publiés (hors preprints)</option>
         <option value="preprint">Preprints</option>
         <option value="registre">Essais enregistrés (à venir)</option>
+        <option value="suivi">Essais et preprints publiés depuis</option>
       </select>
     </label>
     <label>Preuve min.
@@ -102,6 +103,13 @@
       <button class="icone" id="sujet-ajouter" type="button">＋ Ajouter un sujet</button>
       <button class="lien" id="perso-reinit" type="button">Remettre les noms et puces par défaut</button>
     </p>
+  </details>
+
+  <details class="perso-section" id="sec-gouts">
+    <summary>Tri qui apprend de vos choix <span class="sec-resume" id="gouts-resume"></span></summary>
+    <label class="perso-case"><input type="checkbox" id="gouts-actif"> Ajuster « Pour moi » d'après mes favoris et mes « Pas intéressé »</label>
+    <p class="perso-aide" id="gouts-etat"></p>
+    <p class="perso-aide">Petit ajustement, recalculé à chaque ouverture, qui ne prend jamais le pas sur vos thèmes. Les articles seulement lus ne comptent pas. Le calcul se fait sur cet appareil : ce qu'il apprend n'est ni enregistré ni envoyé.</p>
   </details>
 
   <details class="perso-section" id="sec-apparence">

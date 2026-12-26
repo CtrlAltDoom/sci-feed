@@ -6,12 +6,12 @@ import json
 import math
 import time
 
-from . import sante
-from .core import (RACINE, Base, Http, aujourd_hui, est_exclu, log, signaler, themes_correspondants)
+from . import sante, stockage
+from .core import RACINE, Base, Http, aujourd_hui, est_exclu, log, themes_correspondants
 from .sources import clinicaltrials, europepmc, openalex, pubmed, rss
 
 DATA = RACINE / "data"
-FICHIER = DATA / "articles.json"
+FICHIER = DATA / "articles.json"      # ancien format ; la base est dans data/articles/ (voir stockage.py)
 ETAT = DATA / "etat.json"
 SOURCES_API = {"pubmed": pubmed, "europepmc": europepmc, "openalex": openalex,
                "clinicaltrials": clinicaltrials}
@@ -104,16 +104,12 @@ def purger(base: Base, limite: str) -> Base:
 
 
 def charger() -> Base:
-    if FICHIER.exists():
-        return Base([signaler(a) for a in json.loads(FICHIER.read_text(encoding="utf-8"))])
-    return Base()
+    return stockage.charger(FICHIER)
 
 
 def sauvegarder(base: Base, etat: dict | None = None):
     DATA.mkdir(exist_ok=True)
-    arts = sorted(base.articles, key=lambda a: (a.get("ajoute_le", ""), a.get("date", "")),
-                  reverse=True)
-    FICHIER.write_text(json.dumps(arts, ensure_ascii=False, indent=0), encoding="utf-8")
+    stockage.sauvegarder(base, FICHIER)
     if etat is not None:
         ETAT.write_text(json.dumps(etat, ensure_ascii=False, indent=2), encoding="utf-8")
 

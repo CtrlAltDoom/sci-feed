@@ -4,6 +4,8 @@ Appliqué aux nouvelles fiches (resume_ia.py) et, à chaque génération du site
   - consignes recopiées par l'IA (« 1 phrase (max 25 mots) : … ») : retirées ;
   - protocole (annoncé dans le titre) : jamais présenté comme une étude avec des résultats ;
   - niveau de preuve : plafonné selon le type d'étude, comme le demande la consigne ;
+  - « conclusion plus favorable que les résultats » : signalée seulement si le critère principal est donné
+    non significatif et si la citation fournie par l'IA est vraiment dans l'abstract ;
   - nombres de la fiche introuvables dans l'abstract : listés dans `a_verifier`, affichés dans l'appli.
 Un nombre signalé n'est pas forcément faux : c'est une invitation à ouvrir l'abstract."""
 from __future__ import annotations
@@ -37,12 +39,29 @@ def corriger(fiche: dict, article: dict) -> dict:
     plafond = PREUVE_MAX.get(f.get("type_etude"))
     if plafond and (f.get("niveau_preuve") or 0) > plafond:
         f["niveau_preuve"] = plafond
+    f.pop("alerte_conclusion", None)
+    if (f.get("conclusion_favorable") == "oui" and f.get("critere_principal") == "non significatif"
+            and citation_presente(f.get("citation"), article.get("resume"))):
+        f["alerte_conclusion"] = f["citation"]
     douteux = nombres_absents(f, article)
     if douteux:
         f["a_verifier"] = douteux[:4]
     else:
         f.pop("a_verifier", None)
     return f
+
+
+# ---------------------------------------------------------------- citation de l'abstract
+def _mots(texte) -> str:
+    """Mots et nombres seuls, en minuscules : ponctuation, tirets, guillemets et espaces ne comptent pas."""
+    t = unicodedata.normalize("NFKC", texte if isinstance(texte, str) else "").casefold()
+    return " " + " ".join(re.findall(r"[^\W_]+", t)) + " "
+
+
+def citation_presente(citation, resume) -> bool:
+    """La citation (5 mots au moins) est-elle recopiée telle quelle de l'abstract ?"""
+    c = _mots(citation)
+    return len(c.split()) >= 5 and c in _mots(resume)
 
 
 # ---------------------------------------------------------------- nombres absents de l'abstract

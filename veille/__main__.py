@@ -6,6 +6,7 @@
     python -m veille audio       # seulement les MP3 des fiches (edge-tts, dossier audio/)
     python -m veille audio --jour  # idem, plus l'audio du jour (chaque nuit, après « tout »)
     python -m veille site        # seulement le site (dossier site/)
+    python -m veille suivi       # essais et preprints publiés depuis ? (chaque semaine, workflow à part)
     python -m veille notifier    # notifications du matin (ntfy) ; --essai : affiche sans envoyer
     python -m veille tester-ia   # vérifie que chaque fournisseur IA répond (OpenRouter, Gemini, Mistral)
     python -m veille deja_collecte  # affiche fait=oui / fait=non (collecte du jour déjà faite ?)
@@ -19,7 +20,7 @@ from .core import charger_config
 
 def main():
     p = argparse.ArgumentParser(prog="veille", description="Veille scientifique automatisée")
-    p.add_argument("action", choices=["tout", "collecter", "resumer", "audio", "site", "notifier", "tester-ia",
+    p.add_argument("action", choices=["tout", "collecter", "resumer", "audio", "site", "notifier", "suivi", "tester-ia",
                                       "deja_collecte", "reste_rattrapage"], nargs="?", default="tout")
     p.add_argument("--essai", action="store_true", help="notifier : affiche les notifications sans les envoyer")
     p.add_argument("--forcer", action="store_true", help="notifier : envoie même hors de la plage horaire")
@@ -63,7 +64,10 @@ def main():
         # ou une lenteur de la voix ne retarde jamais la collecte. On choisit ici seulement les
         # articles du jour (rapide), enregistrés avec la base pour la notification du matin.
         from . import audio
-        audio.preparer_selection(cfg)
+        choisis = audio.preparer_selection(cfg)
+        # ces articles-là sont lus en entier quand leur licence le permet (quelques minutes au plus, jamais d'échec)
+        from . import texte_integral
+        texte_integral.completer(cfg, choisis)
     if args.action == "audio":
         from . import audio
         audio.generer(cfg)                    # n'échoue jamais : au pire, pas de MP3 aujourd'hui
@@ -71,6 +75,9 @@ def main():
             audio.generer_jour(cfg)           # audio du jour : les articles de la notification du matin
     if args.action in ("tout", "site"):
         site.construire(cfg, inline=args.inline)
+    if args.action == "suivi":
+        from . import suivi
+        suivi.suivre(cfg)
     if args.action == "tester-ia":
         resume_ia.tester(cfg)
     if args.action == "notifier":

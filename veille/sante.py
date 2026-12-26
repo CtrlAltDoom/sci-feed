@@ -117,7 +117,7 @@ def collecte_en_retard(cfg: dict) -> dict[str, str]:
 
 def depot_trop_gros(cfg: dict) -> dict[str, str]:
     """Taille du dépôt GitHub (la base est réenregistrée chaque jour). Au-delà du seuil, on prévient :
-    il sera temps de découper la base par mois. Aucune réponse de GitHub : on ne dit rien."""
+    il sera temps d'alléger l'historique (la base, elle, est déjà découpée par mois). Aucune réponse de GitHub : on ne dit rien."""
     seuil = cfg.get("sante", {}).get("depot_max_mo", 500)
     depot = os.environ.get("GITHUB_REPOSITORY", "")
     if not seuil or "/" not in depot:
@@ -135,7 +135,7 @@ def depot_trop_gros(cfg: dict) -> dict[str, str]:
     log.info("Santé : dépôt GitHub de %.0f Mo (seuil %s Mo)", mo, seuil)
     if mo > seuil:
         return {"depot": f"Le dépôt GitHub pèse {mo:.0f} Mo (seuil {seuil} Mo) : "
-                         "penser à découper la base par mois (voir ROADMAP.md)"}
+                         "penser à alléger l'historique des enregistrements de data/"}
     return {}
 
 

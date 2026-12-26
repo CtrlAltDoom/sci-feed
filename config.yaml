@@ -246,6 +246,10 @@ interet:
     inconnue: -0.5         # pas de revue identifiée (page web, livre, archive…)
     preprint: -1           # non relu par des pairs
   jours_par_point: 2       # vitesse à laquelle l'ancienneté fait reculer un article
+  apprentissage_matin: false  # true : les 5 articles du matin tiennent aussi compte des favoris et des « Pas intéressé »
+                           # (une place sur cinq reste hors habitudes). La liste du matin est PUBLIQUE dans le dépôt :
+                           # jour après jour, elle laisserait deviner ces goûts. Le tri de l'appli, lui, apprend
+                           # sur l'appareil, sans rien publier, et se coupe dans Personnaliser.
 
 # ------------------------------------------------------------
 #  SITE : fichiers allégés pour une ouverture rapide sur téléphone
@@ -341,6 +345,22 @@ retractions:
   actif: true
 
 # ------------------------------------------------------------
+#  SUIVI : essais enregistrés et preprints publiés depuis
+#  Chaque dimanche (.github/workflows/suivi.yml, à part de la collecte), on cherche la publication des
+#  essais (numéro NCT) et la version publiée des preprints (relation entre DOI). La fiche affiche
+#  « Résultats publiés : … » ou « Publié depuis : … » ; un favori publié est signalé sur ntfy
+#  (nécessite le secret SYNC_GIST_ID). Un service en panne est ignoré jusqu'à la semaine suivante.
+# ------------------------------------------------------------
+suivi:
+  actif: true              # false : plus de recherche ni d'affichage
+  revoir_jours: 6          # revérifier un article au plus tous les N jours (6 et non 7 : GitHub part parfois en retard)
+  max_requetes: 120        # par passage, tous services confondus
+  duree_max_minutes: 12
+  biorxiv_max: 40          # preprints bioRxiv/medRxiv demandés un par un, en complément, à tour de rôle
+  sans_publication_mois: 24  # « Aucune publication trouvée » seulement si l'essai est terminé depuis plus de N mois
+  priorite: 3              # notification d'un favori publié : 3 = normale, 4 = haute (bandeau)
+
+# ------------------------------------------------------------
 #  TEXTES INTÉGRAUX GRATUITS ET LÉGAUX (Unpaywall)
 #  Complète le lien « Texte libre » quand OpenAlex / PubMed n'en donnent pas.
 #  Nécessite l'e-mail de contact (secret CONTACT_EMAIL).
@@ -350,6 +370,22 @@ texte_libre:
   max_par_passage: 200     # articles vérifiés par jour
   revoir_jours: 30         # revérifier un article sans version libre tous les N jours…
   age_max_jours: 365       # …tant qu'il a moins d'un an
+
+# ------------------------------------------------------------
+#  LECTURE DU TEXTE INTÉGRAL (bloc « Lu dans le texte intégral » de la carte dépliée)
+#  Pour les articles de la notification du matin, puis ceux de pertinence 5 : effet, critère principal,
+#  perdus de vue, financement… chaque point avec une phrase exacte de l'article, vérifiée sans IA.
+#  Seulement les articles en accès ouvert chez Europe PMC, sous une licence de la liste.
+#  Le texte n'est jamais enregistré, seulement l'analyse.
+# ------------------------------------------------------------
+texte_integral:
+  actif: true
+  duree_max_minutes: 4     # temps total ajouté à la collecte
+  max_appels: 8            # requêtes IA au plus
+  max_articles: 8
+  # licences acceptées ; « by-nd » et « by-nc-nd » (sans œuvre dérivée) sont écartées par prudence
+  licences: ["cc0", "by", "by-sa", "by-nc", "by-nc-sa"]
+  fournisseur_prefere: "Google AI Studio"   # essayé en premier : texte long
 
 # ------------------------------------------------------------
 #  SOURCES (toutes gratuites, sans inscription obligatoire)
@@ -424,6 +460,7 @@ ia:
       modeles: ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.6-flash",
                 "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
       requetes_par_minute: 5     # le plus strict des modèles ci-dessus : jamais de 429 « par minute »
+      delai_requete_secondes: 120    # réponse habituelle : bien moins ; au-delà, on passe au modèle suivant
       reasoning_effort: "low"
     - nom: "Mistral"
       base_url: "https://api.mistral.ai/v1"
@@ -449,6 +486,14 @@ ia:
     duree_max_minutes: 40
     max_requetes: 600
     modeles_reserves: ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.6-flash"]   # laissés à la collecte de la nuit
+  # Refaire une fois les fiches les plus utiles écrites par le modèle le moins fiable (relecture de déc. 2026 :
+  # 5 fiches sur 8 avec un défaut majeur), seulement après tous les articles sans fiche. L'ancienne
+  # fiche reste affichée jusqu'à la nouvelle. max_par_passage: 0 pour arrêter.
+  refaire:
+    modeles: ["gemini-3.5-flash-lite"]
+    jamais_avec: ["gemini-3.1-flash-lite"]   # modèles à ne pas utiliser non plus pour refaire ces fiches
+    pertinence_min: 4
+    max_par_passage: 20          # 4 requêtes de 5 articles
   effort_raisonnement: "low"     # réflexion courte = réponses plus rapides (ignoré par les modèles qui ne réfléchissent pas)
   # Ordre de passage : articles des N derniers jours d'abord, puis par intérêt (section `interet`).
   priorite_jours_recents: 3

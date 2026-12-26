@@ -1,0 +1,53 @@
+name: Suivi des publications
+
+# Chaque dimanche : les essais enregistrés et les preprints de la base ont-ils été publiés depuis ?
+# (veille/suivi.py, réglages dans la section « suivi » de config.yaml). Workflow à part : une panne ici
+# ne touche ni la collecte, ni les notifications du matin, ni le site. Les liens trouvés apparaissent
+# sur le site à la collecte de la nuit suivante.
+
+on:
+  schedule:
+    # 15 h 37 UTC : loin des collectes de la nuit et des notifications du matin
+    - cron: "37 15 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Sa propre file, surtout pas « veille » : GitHub ne garde qu'un run en attente par file, ce suivi
+# pourrait sinon prendre la place d'une collecte en attente.
+concurrency:
+  group: suivi
+  cancel-in-progress: false
+
+jobs:
+  suivi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      # dernière version de main au démarrage, pas celle du moment où le créneau a été mis en file
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Chercher les publications
+        env:
+          NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}          # un favori publié est signalé
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+          SYNC_GIST_ID: ${{ secrets.SYNC_GIST_ID }}      # favoris de l'appli
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m veille suivi
+
+      # La collecte peut pousser en même temps : 3 essais. data/suivi.json n'est écrit que par ce
+      # workflow, et on n'impose que lui : la base de la collecte n'est jamais remplacée.
+      - name: Enregistrer les liens trouvés
+        run: bash .github/pousser-data.sh "Suivi des publications du $(date -u +%Y-%m-%d)" data/suivi.json

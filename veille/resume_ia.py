@@ -9,7 +9,7 @@ import time
 
 import requests
 
-from . import controle, revues, sante
+from . import controle, revues, sante, texte_integral
 from .core import aujourd_hui, bonus_serieux, empreinte, interet, log
 from .pipeline import charger, sauvegarder
 
@@ -17,8 +17,9 @@ TYPES = ["méta-analyse", "revue systématique", "essai randomisé", "essai non 
          "cohorte", "cas-témoins", "transversale", "qualitative", "méthodes mixtes",
          "validation psychométrique", "revue narrative", "étude de cas", "protocole",
          "expérimentale", "autre"]
-VERSION_CONSIGNES = 2      # notée dans chaque fiche : permet de comparer, et de refaire les anciennes si besoin
-QUALITES = ["élevée", "correcte", "faible", "non évaluable"]
+VERSION_CONSIGNES = 3      # notée dans chaque fiche : permet de comparer, et de refaire les anciennes si besoin
+CRITERES = ["significatif", "non significatif"]        # sinon : non précisé (champ vide)
+FAVORABLE = ["oui", "non", "indéterminé"]
 
 CONSIGNES = """Tu es un assistant de veille scientifique rigoureux. Tu lis des abstracts et tu rédiges, en {langue}, une fiche ultra-synthétique pour un lecteur qui doit trier vite.
 
@@ -33,7 +34,8 @@ Règles strictes :
 - "type_etude" = ce que CET article a fait, pas les études qu'il cite. Analyse secondaire des données d'un essai sans comparer les groupes tirés au sort : "transversale" ou "cohorte". Étude annoncée, pas encore réalisée (« we will… », « aims to ») : "protocole", niveau_preuve 1, resultats_cles vide.
 - Modèle animal ou cellulaire : dis-le dans le verdict et dans titre_court (« chez la souris »).
 - "limites" : cite en priorité celles que l'abstract reconnaît, puis petit effectif, absence de groupe contrôle ou d'aveugle, suivi court.
-- "qualite_methodo" : jugement prudent d'après l'abstract (effectif, groupe contrôle, aveugle, pré-enregistrement, outils validés…). Si impossible à juger : "non évaluable".
+- "critere_principal" : résultat du critère de jugement principal, seulement si l'abstract le désigne : "significatif", "non significatif", sinon "non précisé".
+- "conclusion_favorable" : la conclusion des auteurs est-elle plus favorable que ce résultat (critère principal non significatif, mais bénéfice affirmé) ? "oui", "non", ou "indéterminé" au moindre doute. Si "oui", "citation" = la phrase de l'abstract qui donne ce résultat, recopiée à l'identique en anglais, sans coupure ; sinon null.
 - "pertinence" (1 à 5) : intérêt pour CE lecteur et sa pratique clinique. 5 = peut changer ce qu'il fait ou dit à ses patients ; 4 = au cœur de ses sujets ; 3 = sujet voisin, utile à connaître ; 2 = lien lointain ; 1 = hors sujet (autre spécialité, sigle identique mais autre sens). La plupart des articles sont entre 1 et 3.
 - type_etude parmi : {types}.
 
@@ -42,7 +44,8 @@ Réponds par un SEUL objet JSON valide, sans texte autour, de la forme :
 "type_etude": "...", "design": ["0 à 3 précisions de méthode en 1 à 3 mots, si l'abstract les donne : double aveugle, contre placebo, multicentrique, pilote, en cross-over, longitudinale…"],
 "population": "effectif + qui, ou null", "intervention": "intervention/exposition et comparateur, ou null",
 "resultats_cles": ["2 à 3 puces courtes"], "conclusion": "conclusion des auteurs en 1 phrase",
-"limites": ["0 à 2 limites visibles"], "niveau_preuve": 1, "qualite_methodo": "...",
+"limites": ["0 à 2 limites visibles"], "niveau_preuve": 1,
+"critere_principal": "...", "conclusion_favorable": "...", "citation": null,
 "pertinence": 1, "pertinence_raison": "max 15 mots", "mots_cles_fr": ["2 à 4 mots-clés"],
 "titre_court": "titre en français, 50 caractères max, sujet et population, sans jargon",
 "conclusion_simple": "<une phrase de 140 caractères au plus : ce qu'on peut en conclure en pratique au vu des résultats et des limites, sans chiffre, nuancée si l'étude est préliminaire>"}}]}}
@@ -87,7 +90,8 @@ def _liste(v, n=3):
 def valider(f: dict, modele: str, article: dict | None = None) -> dict:
     """Fiche rendue par l'IA -> fiche enregistrée. Avec l'article : contrôles sans IA (controle.py)."""
     typ = str(f.get("type_etude") or "autre").lower().strip()
-    qual = str(f.get("qualite_methodo") or "non évaluable").lower().strip()
+    critere = str(f.get("critere_principal") or "").lower().strip(" .")
+    favorable = str(f.get("conclusion_favorable") or "").lower().strip(" .")
     fiche = {
         "verdict": _texte_ia(f.get("verdict")) or "",
         "type_etude": typ if typ in TYPES else "autre",
@@ -98,7 +102,9 @@ def valider(f: dict, modele: str, article: dict | None = None) -> dict:
         "conclusion": _texte_ia(f.get("conclusion")),
         "limites": _liste(f.get("limites"), 2),
         "niveau_preuve": _entier(f.get("niveau_preuve")),
-        "qualite_methodo": qual if qual in QUALITES else "non évaluable",
+        "critere_principal": critere if critere in CRITERES else None,
+        "conclusion_favorable": favorable if favorable in FAVORABLE else "indéterminé",
+        "citation": (_texte_ia(f.get("citation")) or "")[:500] or None if favorable == "oui" else None,
         "pertinence": _entier(f.get("pertinence")),
         "pertinence_raison": _texte_ia(f.get("pertinence_raison")) or "",
         "mots_cles_fr": _liste(f.get("mots_cles_fr"), 4),
@@ -150,8 +156,10 @@ class ClientLLM:
         # les modèles gratuits sont souvent des modèles "qui réfléchissent" : réflexion courte = plus rapide
         self.effort = ia.get("effort_raisonnement", "low")
         self.reasoning_effort = ia.get("reasoning_effort")
+        self.exclus: list[str] = []   # modèles à ne pas utiliser pour la question en cours
         self.morts: set[str] = set()  # modèles épuisés pour cette exécution
         self.morts_quota: set[str] = set()   # … dont ceux écartés pour cause de quota
+        self.lents: set[str] = set()         # modèles qui n'ont pas répondu à temps : essayés en dernier
         # réponse en JSON strict (moins de fiches perdues sur un JSON mal formé), si le modèle l'accepte
         self.json_strict = ia.get("json_strict", True)
         self.sans_json: set[str] = set()     # modèles qui refusent response_format
@@ -217,7 +225,9 @@ class ClientLLM:
         if self.cle:
             en_tetes["Authorization"] = f"Bearer {self.cle}"
         erreur, raisons = None, []
-        for m in [x for x in self.modeles if x not in self.morts]:
+        modeles = [x for x in self.modeles if x not in self.morts and not _modele_dans(x, self.exclus)]
+        modeles.sort(key=lambda x: x in self.lents)      # tri stable : l'ordre de config.yaml est gardé
+        for m in modeles:
             essai, raison = 0, "panne"
             while essai < 3:
                 if self._reste() < 10:       # des essais en série ne doivent pas bloquer toute la veille
@@ -229,6 +239,13 @@ class ClientLLM:
                 except (requests.Timeout, requests.ConnectionError) as ex:
                     # panne réseau ou délai dépassé : comme un 5xx, on réessaie en patientant
                     erreur = ex
+                    if isinstance(ex, requests.ReadTimeout):
+                        # modèle saturé : l'attendre trois fois mangerait tout le temps donné à l'IA
+                        # (26/12/2026 : 15 fiches sur 117). S'il y en a un autre, on y passe tout de suite.
+                        self.lents.add(m)
+                        if m != modeles[-1]:
+                            log.info("IA : %s ne répond pas à temps, modèle suivant", m)
+                            break
                     if essai < 2:
                         self._patienter(15 * 2 ** essai)
                     essai += 1
@@ -309,6 +326,7 @@ class ChaineLLM:
             else:
                 log.info("IA : %s ignoré (secret %s absent)", c.nom, (f or {}).get("cle_env", "LLM_API_KEY"))
         self.cle = next((c.cle for c in self.clients if c.cle), "")
+        self.exclus: list[str] = []              # modèles écartés pour la question en cours (fiches à refaire)
         self.echeance: float | None = None       # posée par resumer() : fin du temps donné à l'IA
         self.delai_appel = ia.get("delai_appel_minutes", 10) * 60    # une question, tous essais compris
         self.url = self.clients[0].url if self.clients else ""
@@ -326,6 +344,9 @@ class ChaineLLM:
                 reste = c.intervalle - (time.time() - c.dernier_appel)
                 if reste > 0:
                     time.sleep(reste)
+            c.exclus = self.exclus
+            if c.modeles and all(_modele_dans(m, self.exclus) for m in c.modeles):
+                continue                         # rien d'utilisable ici : ni appel compté, ni panne
             c.dernier_appel = time.time()
             c.nb_requetes += 1
             debut = time.time()
@@ -418,6 +439,31 @@ def en_attente(base) -> list:
             and not a.get("libre") and not a.get("essai_registre")]
 
 
+def _modele_dans(modele: str, liste) -> bool:
+    """« models/gemini-x » et « gemini-x » désignent le même modèle."""
+    return any(str(modele or "").split("/")[-1] == str(m).split("/")[-1] for m in liste or [])
+
+
+def a_refaire(base, cfg: dict) -> list:
+    """Fiches utiles écrites par un modèle peu fiable (ia.refaire), à réécrire une fois quand il reste du
+    quota. Une seule fois par fiche (« refaite »), et deux essais au plus : jamais de boucle."""
+    r = (cfg.get("ia") or {}).get("refaire") or {}
+    if not r.get("modeles") or not r.get("max_par_passage", 20):
+        return []
+    mini = r.get("pertinence_min", 4)
+    return [a for a in base.articles if not a_rediger(a) and len(a.get("resume") or "") >= 200
+            and not a.get("libre") and not a.get("essai_registre")
+            and _modele_dans(a["fiche"].get("modele"), r["modeles"]) and (a["fiche"].get("pertinence") or 0) >= mini
+            and not a["fiche"].get("refaite") and a["fiche"].get("essais_refaire", 0) < 2]
+
+
+def _compter_essai(lot: list) -> None:
+    """Pas de nouvelle fiche utilisable : l'ancienne est gardée, et l'essai est compté."""
+    for a in lot:
+        if not a["fiche"].get("refaite"):
+            a["fiche"]["essais_refaire"] = a["fiche"].get("essais_refaire", 0) + 1
+
+
 def reste_rattrapage(cfg: dict) -> int:
     """Nombre d'articles encore sans fiche, pour le rattrapage automatique du soir
     (0 si ia.rattrapage.auto est false ou si l'IA est désactivée : le rattrapage ne part pas)."""
@@ -442,6 +488,12 @@ def resumer(cfg: dict, client=None) -> int:
     attente.sort(key=lambda a: priorite(a, cfg, infos_revues), reverse=True)
     taille = max(1, ia.get("articles_par_requete", 5))
     lots = [attente[i:i + taille] for i in range(0, len(attente), taille)]
+    # après les articles sans fiche seulement : l'ancienne fiche reste affichée en attendant
+    reglage = ia.get("refaire") or {}
+    refaire = sorted(a_refaire(base, cfg), key=lambda a: priorite(a, cfg, infos_revues), reverse=True)
+    refaire = refaire[:reglage.get("max_par_passage", 20)]
+    nb_nouveaux = len(lots)
+    lots += [refaire[i:i + taille] for i in range(0, len(refaire), taille)]
     lots = lots[:ia.get("max_requetes_par_execution", 40)]
     systeme = CONSIGNES.format(langue="français", profil=ia.get("profil_lecteur", "").strip(),
                                types=", ".join(TYPES))
@@ -450,11 +502,14 @@ def resumer(cfg: dict, client=None) -> int:
     debut = time.time()
     duree_max = ia.get("duree_max_minutes", 25) * 60
     client.echeance = debut + duree_max + 120       # deux minutes pour finir la dernière réponse
-    log.info("IA : %d articles en attente, %d lots prévus", len(attente), len(lots))
+    log.info("IA : %d articles en attente, %d fiches à refaire, %d lots prévus", len(attente), len(refaire), len(lots))
     for n, lot in enumerate(lots):
         if time.time() - debut > duree_max:
             log.info("IA : durée maximale atteinte, la suite au prochain lancement")
             break
+        reprise = n >= nb_nouveaux
+        if reprise:              # inutile de redemander aux modèles dont on refait les fiches
+            client.exclus = list(reglage["modeles"]) + list(reglage.get("jamais_avec") or [])
         par_id = {f"a{i}": a for i, a in enumerate(lot)}
         texte = "\n\n".join(
             f"### id: {k}\nTitre : {a['titre']}\nRevue : {a.get('revue','')}\n"
@@ -470,7 +525,13 @@ def resumer(cfg: dict, client=None) -> int:
                 contenu, modele = client.completer(systeme, texte)
                 fiches = _extraire_json(contenu).get("fiches", [])
         except Exception as ex:
+            if reprise and "aucun modèle" in str(ex):     # facultatif : ce n'est pas une panne à signaler
+                log.info("IA : plus de modèle disponible pour refaire d'anciennes fiches (%s)", ex)
+                break
             log.warning("  lot %d : %s", n + 1, ex)
+            if reprise:
+                _compter_essai(lot)
+                continue
             erreur = str(ex)
             if "aucun modèle" in str(ex):
                 if getattr(ex, "quota", False):
@@ -484,10 +545,15 @@ def resumer(cfg: dict, client=None) -> int:
             if a is not None:
                 fiche = valider(f, modele, a)
                 if fiche["verdict"]:
-                    a["fiche"] = fiche
+                    if reprise:
+                        fiche["refaite"] = True       # quel que soit le modèle qui a répondu
+                    a["fiche"] = texte_integral.reprendre(a.get("fiche"), fiche, a)
                     faits += 1
+        if reprise:
+            _compter_essai(lot)
         sauvegarder(base)  # sauvegarde au fil de l'eau : rien n'est perdu si ça coupe
         time.sleep(ia.get("pause_secondes", 4))
+    client.exclus = []
     log.info("IA : %d fiches rédigées", faits)
     sante.noter(fiches=faits, attente=len(attente), ia_erreur=erreur if not faits else "")
     return faits
