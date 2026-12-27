@@ -98,7 +98,43 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Une étude transversale montre que quatre clusters de symptômes sont négativement associés à la qualité de vie après chirurgie pour cancer du rectum.",
+"type_etude": "transversale",
+"design": [
+"enquête par questionnaires",
+"analyse factorielle exploratoi"
+],
+"population": "163 patients avec stomie permanente après chirurgie pour cancer du rectum",
+"intervention": "évaluation des symptômes et de la qualité de vie (Stoma-QOL)",
+"resultats_cles": [
+"Moyenne de 16,36 symptômes par patient, regroupés en 4 clusters.",
+"Corrélation négative entre les clusters de symptômes et la qualité de vie (r = -0,164 à -0,295, p < 0,05)."
+],
+"conclusion": "Les clusters de symptômes, notamment émotionnels et de sommeil, sont associés à une moins bonne qualité de vie.",
+"limites": [
+"dessin transversal",
+"unicentrique"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Intéressant pour la prise en charge des patients stomisés et la gestion de la charge symptomatique.",
+"mots_cles_fr": [
+"stomie",
+"cancer du rectum",
+"qualité de vie",
+"symptômes"
+],
+"titre_court": "Symptômes et qualité de vie après stomie",
+"conclusion_simple": "Le fardeau symptomatique et les troubles émotionnels sont associés à une altération de la qualité de vie des stomisés.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "6b61f691"
+},
 "revue_oa": "S91520407"
 },
 {
@@ -131,7 +167,42 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Une revue narrative examine la préservation d'organes dans les cancers gastro-intestinaux, soulignant le besoin de preuves prospectives.",
+"type_etude": "revue narrative",
+"design": [
+"synthèse de la littérature",
+"période de 2010 à 2026"
+],
+"population": "patients atteints de cancers gastriques, œsophagiens, colorectaux et pancréatiques",
+"intervention": "stratégies de préservation d'organes vs résection radicale",
+"resultats_cles": [
+"la surveillance active œsophagienne atteint un critère de non-infériorité à deux ans mais le long terme reste incertain",
+"les technologies émergentes nécessitent des preuves prospectives de utilité clinique"
+],
+"conclusion": "La préservation d'organes est pertinente mais exige une validation rigoureuse avant l'intégration clinique généralisée.",
+"limites": [
+"synthèse interprétative et non directive formelle",
+"hétérogénéité des contextes oncologiques"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors champ clinique direct de la psychogastroentérologie.",
+"mots_cles_fr": [
+"oncologie",
+"préservation d'organe",
+"chirurgie"
+],
+"titre_court": "Préservation d'organes en oncologie digestive",
+"conclusion_simple": "Revue narrative explorant la préservation d'organes en oncologie digestive, sans impact direct sur la pratique psychologique.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "185cd23f"
+},
 "revue_oa": "S91520407"
 },
 {
@@ -167,7 +238,42 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "L'anastomose cécorectale latéro-latérale est associée à de meilleurs résultats fonctionnels que l'anastomose termino-latérale dans la constipation de transit.",
+"type_etude": "cohorte",
+"design": [
+"rétrospectif",
+"bicentrique"
+],
+"population": "78 femmes atteintes de constipation de transit sévère",
+"intervention": "colectomie subtotale avec anastomose latéro-latérale vs termino-latérale",
+"resultats_cles": [
+"meilleurs scores de fréquence des selles et d'incontinence dans le groupe latéro-latéral",
+"temps de vidange barytée plus court dans le groupe latéro-latéral à 1 an"
+],
+"conclusion": "L'anastomose latéro-latérale est associée à de meilleurs résultats fonctionnels et une meilleure qualité de vie.",
+"limites": [
+"effectif restreint",
+"rétrospectif"
+],
+"niveau_preuve": 3,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet connexe sur les troubles de transit sévères, mais approche purement chirurgicale.",
+"mots_cles_fr": [
+"constipation de transit",
+"chirurgie",
+"anastomose"
+],
+"titre_court": "Chirurgie de la constipation de transit",
+"conclusion_simple": "Étude rétrospective suggérant des bénéfices fonctionnels d'une technique chirurgicale pour la constipation sévère.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "1cd58ccc"
+},
 "revue_oa": "S91520407"
 },
 {
@@ -197,7 +303,42 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Un protocole de récupération améliorée après chirurgie est associé à une meilleure récupération et moins d'anxiété après chirurgie colorectale complexe.",
+"type_etude": "essai non randomisé",
+"design": [
+"comparaison de groupes non ran",
+"180 patients"
+],
+"population": "180 patients opérés d'un cancer colorectal complexe (grades III-IV)",
+"intervention": "soins périopératoires ERAS vs soins habituels",
+"resultats_cles": [
+"récupération gastro-intestinale plus rapide et séjour hospitalier plus court dans le groupe ERAS",
+"scores d'anxiété et de dépression plus bas dans le groupe ERAS"
+],
+"conclusion": "Le protocole ERAS améliore la récupération, le contrôle de la douleur et le bien-être psychologique après chirurgie complexe.",
+"limites": [
+"absence de tirage au sort explicite",
+"biais de prise en charge"
+],
+"niveau_preuve": 3,
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "ERAS improves recovery, pain control, safety, and satisfaction after complex surgeries for CRC.",
+"pertinence": 3,
+"pertinence_raison": "Intéressant pour la prise en charge globale et la baisse de l'anxiété péri-chirurgicale en oncologie digestive.",
+"mots_cles_fr": [
+"chirurgie colorectale",
+"ERAS",
+"anxiété"
+],
+"titre_court": "Récupération améliorée en chirurgie colorectale",
+"conclusion_simple": "Suggère un bénéfice des protocoles ERAS sur la récupération physique et psychologique après chirurgie colorectale.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "4dfe4b00"
+},
 "revue_oa": "S91520407"
 },
 {
@@ -453,7 +594,43 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Chez les patients atteints de polykystose rénale autosomique dominante, les symptômes gastro-intestinaux sont associés à l'anxiété mais pas au volume des organes.",
+"type_etude": "transversale",
+"design": [
+"unicentrique"
+],
+"population": "48 patients atteints de polykystose rénale autosomique dominante",
+"intervention": null,
+"resultats_cles": [
+"Anxiété et dépression cliniquement significatives chez 39,6 % et 41,7 % des patients.",
+"Score GSRS total associé aux scores d'anxiété et de dépression HADS.",
+"Seule l'anxiété reste associée au score GSRS en analyse multivariée (p < 0,001)."
+],
+"conclusion": "Les symptômes gastro-intestinaux sont liés à l'anxiété et non au volume des organes, soulignant l'intérêt de l'évaluation psychologique.",
+"limites": [
+"petit effectif",
+"étude transversale"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 5,
+"pertinence_raison": "Lien direct entre anxiété et symptômes digestifs en psychogastroentérologie.",
+"mots_cles_fr": [
+"symptômes gastro-intestinaux",
+"anxiété",
+"polykystose",
+"psychogastroentérologie"
+],
+"titre_court": "Symptômes digestifs et anxiété dans la polykystose rénale",
+"conclusion_simple": "Les symptômes digestifs sont liés à l'anxiété et non au volume des organes, justifiant une prise en charge psychologique.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "0cdba466"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-27"
 },
@@ -552,7 +729,43 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "La chirurgie pancréatique soulage la douleur chez la majorité des patients atteints de pancréatite chronique.",
+"type_etude": "cohorte",
+"design": [
+"prospective",
+"monocentrique"
+],
+"population": "80 adultes souffrant de pancréatite chronique",
+"intervention": "procédures chirurgicales",
+"resultats_cles": [
+"Douleur abdominale présente chez 100 pour cent des patients",
+"Procédure de Frey utilisée dans 37.5 pour cent des cas",
+"Soulagement complet de la douleur chez 60 pour cent des patients"
+],
+"conclusion": "L'intervention chirurgicale offre un soulagement efficace de la douleur réfractaire dans la pancréatite chronique.",
+"limites": [
+"petit effectif",
+"étude observationnelle sans groupe contrôle"
+],
+"niveau_preuve": 3,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors champ clinique (chirurgie viscérale).",
+"mots_cles_fr": [
+"pancréatite chronique",
+"chirurgie",
+"douleur"
+],
+"titre_court": "Chirurgie dans la pancréatite chronique",
+"conclusion_simple": "La chirurgie permet un soulagement de la douleur dans la pancréatite chronique.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "0a613d76"
+},
 "revue_oa": "S4387289984"
 },
 {
@@ -740,7 +953,40 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Une monographie aborde les liens entre métaux, axe gut-brain et maladies neurodégénératives.",
+"type_etude": "revue narrative",
+"design": [
+"compilation d'ouvrages collect"
+],
+"population": "modèles pathologiques et données neurodégénératives",
+"intervention": "analyse des interactions métaux et microbiote",
+"resultats_cles": [
+"exploration des amyloïdes microbiens et de la barrière hémato-encéphalique",
+"revue des pathologies neurodégénératives associées"
+],
+"conclusion": "Volume thématique explorant la métallomique microbienne et l'axe intestin-cerveau.",
+"limites": [
+"format éditorial sans méthodologie d'essai clinique"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet voisin sur l'axe intestin-cerveau, mais axé sur la neurodégénérescence et la biochimie.",
+"mots_cles_fr": [
+"axe intestin-cerveau",
+"métallomique",
+"microbiote"
+],
+"titre_court": "Métallomique microbienne et maladies neurodégénératives",
+"conclusion_simple": "Ouvrage thématique sur l'axe intestin-cerveau et les métaux, sans données cliniques directes en gastro-entérologie fonctionnelle.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "d1702e85"
+},
 "revue_oa": "S7407064157"
 },
 {
@@ -870,7 +1116,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Éviter le gluten est indispensable pour la maladie cœliaque mais n'apporte pas de bénéfice prouvé pour la santé générale des autres.",
+"type_etude": "revue narrative",
+"design": [
+"synthèse critique de la littér"
+],
+"population": "population générale et patients cœliaques ou sensibles",
+"intervention": "évitement du gluten vs régime standard",
+"resultats_cles": [
+"le soulagement chez les non-cœliaques s'explique souvent par l'effet nocebo ou d'autres composants du blé",
+"risque de carences en fibres et d'amplification des troubles alimentaires restrictifs"
+],
+"conclusion": "L'évitement du gluten est justifié dans la maladie cœliaque mais présente des limites et des risques psychologiques en dehors de celle-ci.",
+"limites": [
+"hétérogénéité des études incluses",
+"présence de biais observationnels"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 4,
+"pertinence_raison": "Au cœur des problématiques d'évitement alimentaire et de restriction dans les troubles fonctionnels intestinaux.",
+"mots_cles_fr": [
+"gluten",
+"évitement",
+"troubles alimentaires"
+],
+"titre_court": "Évitement du gluten et santé",
+"conclusion_simple": "Rappelle les risques psychologiques et nutritionnels des régimes sans gluten non médicalement justifiés.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "d4bbdd92"
+},
 "revue_oa": "S7407155198"
 },
 {
@@ -966,7 +1246,37 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Cette revue narrative synthétise les rôles de Faecalibacterium prausnitzii et ses mécanismes potentiels dans les maladies neuropsychiatriques.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Faecalibacterium prausnitzii est abondant dans le microbiote intestinal.",
+"Son rôle est principalement étudié dans l'inflammation intestinale.",
+"Des pistes thérapeutiques visent sa colonisation comme probiotique de nouvelle génération."
+],
+"conclusion": "La revue comble les lacunes actuelles sur le rôle de F. prausnitzii et propose des pistes pour les interventions microbiennes de précision.",
+"limites": [],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet proche sur le microbiote, mais centré sur la psychiatrie et sans données cliniques directes.",
+"mots_cles_fr": [
+"microbiote",
+"Faecalibacterium prausnitzii",
+"axe intestin-cerveau"
+],
+"titre_court": "Faecalibacterium prausnitzii et psychiatrie",
+"conclusion_simple": "Une revue explorant le rôle potentiel de F. prausnitzii dans les troubles neuropsychiatriques via l'axe intestin-cerveau.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "29e7f293"
+},
 "revue_oa": "S4210222090"
 },
 {
@@ -1056,7 +1366,38 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Cette monographie théorique propose un cadre opérationnel unifié reliant la thermodynamique, la biophysique et la conscience.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Formalisme théorique de la conscience basé sur la thermodynamique du non-équilibre.",
+"Pont établi entre signalisation quantique subcellulaire et physiologie macroscopique."
+],
+"conclusion": "Cette monographie propose un cadre biophysique unifié pour appréhender l'origine et la mesure de la conscience.",
+"limites": [
+"Absence de validation empirique directe."
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet, spéculation philosophique et biophysique théorique sans lien avec la clinique.",
+"mots_cles_fr": [
+"conscience",
+"thermodynamique",
+"biophysique"
+],
+"titre_court": "Évolution de la conscience biologique",
+"conclusion_simple": "Un essai théorique et philosophique sur la conscience, sans application clinique directe en psychogastroentérologie.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "2a135e81"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -1088,7 +1429,42 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Les enfants et adolescents avec TOC ou trichotillomanie présentent des performances neuropsychologiques partiellement partagées et distinctes.",
+"type_etude": "transversale",
+"design": [
+"comparatif",
+"contrôlé"
+],
+"population": "77 participants âgés de 6 à 18 ans (27 TOC, 21 trichotillomanie, 29 contrôles sains)",
+"intervention": null,
+"resultats_cles": [
+"Les deux groupes cliniques commettent plus d'erreurs de commission Go/No-Go que les contrôles.",
+"Le groupe TOC montre plus d'erreurs d'omission et une exécution plus lente au TMT-A."
+],
+"conclusion": "Les profils neuropsychologiques pédiatriques du TOC et de la trichotillomanie comportent des altérations communes et spécifiques.",
+"limites": [
+"Effectif restreint."
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Intéressant pour la compréhension des troubles apparentés aux TOC et des fonctions exécutives.",
+"mots_cles_fr": [
+"TOC",
+"trichotillomanie",
+"neuropsychologie",
+"pédiatrie"
+],
+"titre_court": "Neuropsychologie pédiatrique du TOC et TTM",
+"conclusion_simple": "Le TOC et la trichotillomanie partagent certains déficits d'inhibition, mais le TOC se distingue par des atteintes attentionnelles.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "946bc3e6"
+},
 "revue_oa": "S135453612"
 },
 {
@@ -1123,7 +1499,43 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "La prévalence de l'utilisation de médicaments pour la douleur est élevée chez les adultes indiens âgés souffrant de douleurs limitant l'activité.",
+"type_etude": "transversale",
+"design": [
+"nationale",
+"analytique"
+],
+"population": "15 587 adultes âgés de 45 ans et plus",
+"intervention": "Enquête nationale transversale (LASI)",
+"resultats_cles": [
+"Prévalence globale de l'usage de médicaments : 76,6%",
+"Analgésiques oraux : 46,02%",
+"Applications locales : 45,21%"
+],
+"conclusion": "Plus des trois quarts des adultes âgés indiens utilisent des médicaments pour la douleur limitant l'activité.",
+"limites": [
+"Données déclaratives"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors champ clinique direct (épidémiologie de la douleur en Inde).",
+"mots_cles_fr": [
+"Douleur",
+"Sujets âgés",
+"Médicaments",
+"Prévalence"
+],
+"titre_court": "Médicaments de la douleur chez les sujets âgés en Inde",
+"conclusion_simple": "L'usage de traitements pour la douleur est très fréquent chez les adultes âgés indiens souffrant de douleurs limitantes.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "62f31241"
+},
 "revue_oa": "S4210204300",
 "libre_verifie": "2026-12-27"
 },
@@ -1228,7 +1640,42 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Le taux de colonies de Bifidobacterium spp. est positivement associé aux scores de devenir neurologique précoce dans les infections du SNC.",
+"type_etude": "transversale",
+"design": [
+"analytique"
+],
+"population": "30 patients consécutifs hospitalisés pour infection du système nerveux central",
+"intervention": null,
+"resultats_cles": [
+"Corrélation positive modérée et significative entre Bifidobacterium spp. et scores GOS (r = 0,457; p = 0,011).",
+"Corrélation faible et non significative pour Lactobacillus spp. (r = 0,267; p = 0,154)."
+],
+"conclusion": "Il existe une association entre le microbiote intestinal et les résultats neurologiques précoces dans les infections du SNC.",
+"limites": [
+"Faible effectif",
+"Étude transversale sans inférence causale"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet sur l'axe intestin-cerveau, mais appliqué aux infections du SNC, éloigné de la pratique quotidienne.",
+"mots_cles_fr": [
+"microbiote",
+"Bifidobacterium",
+"infection SNC",
+"devenir neurologique"
+],
+"titre_court": "Microbiote et infections du SNC",
+"conclusion_simple": "Un taux élevé de Bifidobacterium est associé à de meilleurs scores neurologiques précoces dans les infections du SNC.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "25034933"
+},
 "revue_oa": "S4210223630"
 },
 {
@@ -1264,7 +1711,44 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Le lait fermenté aux graines de chanvre riche en GABA prolonge le sommeil et réduit l'anxiété chez la souris.",
+"type_etude": "expérimentale",
+"design": [
+"animal",
+"in vivo"
+],
+"population": "souris",
+"intervention": "lait fermenté aux graines de chanvre riche en GABA",
+"resultats_cles": [
+"Augmentation de la durée du sommeil induit",
+"Réduction des comportements anxieux",
+"Modification du microbiote intestinal"
+],
+"conclusion": "Ce produit possède un potentiel fonctionnel pour améliorer le sommeil via l'axe microbiote-intestin-cerveau.",
+"limites": [
+"modèle animal",
+"extrapolation humaine incertaine"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Intéressant pour le lien anxiété, sommeil et microbiote.",
+"mots_cles_fr": [
+"sommeil",
+"GABA",
+"anxiété",
+"microbiote"
+],
+"titre_court": "Chanvre fermenté, sommeil et anxiété chez la souris",
+"conclusion_simple": "Ce lait fermenté améliore le sommeil et l'anxiété chez la souris, via le microbiote.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "299f07ca"
+},
 "revue_oa": "S2764902628"
 },
 {
@@ -1400,7 +1884,38 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Cette revue systématique évalue l'apport de l'intelligence artificielle et des technologies innovantes dans la prise en charge de la maladie de Parkinson.",
+"type_etude": "revue systématique",
+"design": [
+"synthèse d'essais cliniques"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Les algorithmes de machine learning améliorent la précision diagnostique précoce.",
+"La rééducation robotique combinée à la réalité virtuelle améliore la motricité."
+],
+"conclusion": "Les technologies multimodales transforment la prise en charge et le phénotypage numérique de la maladie de Parkinson.",
+"limites": [],
+"niveau_preuve": 5,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet, concerne la neurologie et la maladie de Parkinson.",
+"mots_cles_fr": [
+"maladie de Parkinson",
+"intelligence artificielle",
+"technologie"
+],
+"titre_court": "IA et technologies dans Parkinson",
+"conclusion_simple": "Une revue soulignant le potentiel de l'IA et de la robotique pour le suivi et la rééducation dans la maladie de Parkinson.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "03981d63"
+},
 "revue_oa": "S4210206754"
 },
 {
@@ -1456,7 +1971,43 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "La psychothérapie psychodynamique montre une efficacité comparable à la TCC pour la dépression selon la recherche.",
+"type_etude": "revue narrative",
+"design": [
+"entretien d'experte"
+],
+"population": null,
+"intervention": "psychothérapie psychodynamique versus TCC",
+"resultats_cles": [
+"Efficacité comparable à la TCC dans la dépression",
+"Besoin d'essais cliniques rigoureux",
+"Importance des caractéristiques des patients et des effets thérapeutes"
+],
+"conclusion": "Davantage d'essais randomisés ciblés sont nécessaires pour assurer l'avenir de la psychothérapie psychodynamique.",
+"limites": [
+"avis d'expert",
+"absence de données quantitatives originales"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet connexe sur la psychothérapie et la dépression.",
+"mots_cles_fr": [
+"psychothérapie",
+"dépression",
+"TCC",
+"recherche"
+],
+"titre_court": "Avenir de la psychothérapie psychodynamique",
+"conclusion_simple": "La psychothérapie psychodynamique nécessite plus d'essais rigoureux pour valider son efficacité.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "5cb0cc37"
+},
 "revue_oa": "S5406972089"
 },
 {
@@ -1489,7 +2040,44 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Le deuil anticipé est associé à la charge des aidants, aux symptômes dépressifs, au fardeau et à un faible soutien social.",
+"type_etude": "revue systématique",
+"design": [
+"PRISMA 2020",
+"synthèse narrative"
+],
+"population": "environ 1 370 aidants familiaux dans neuf pays",
+"intervention": "mesures et interventions du deuil anticipé",
+"resultats_cles": [
+"13 rapports inclus de 11 études",
+"plus forte charge liée à la dépression, fardeau et faible soutien",
+"interventions de dignité et réminiscence réduisant le deuil à deux semaines"
+],
+"conclusion": "Le deuil anticipé est lié à des facteurs modifiables chez les aidants de patients en fin de vie.",
+"limites": [
+"majorité d'études transversales",
+"hétérogénéité des instruments de mesure"
+],
+"niveau_preuve": 5,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Utile pour comprendre le deuil anticipé chez les proches de patients graves.",
+"mots_cles_fr": [
+"deuil anticipé",
+"aidants",
+"fin de vie",
+"fardeau"
+],
+"titre_court": "Deuil anticipé chez les aidants : revue",
+"conclusion_simple": "Le deuil anticipé est lié au fardeau des aidants et à des facteurs modifiables, nécessitant un repérage adapté.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "40c80899"
+},
 "revue_oa": "S7407080704"
 },
 {
@@ -1518,7 +2106,42 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Une revue met en évidence un fardeau psychologique élevé chez les soignants et liste diverses interventions organisationnelles et de soutien.",
+"type_etude": "revue narrative",
+"design": [
+"revue de la littérature"
+],
+"population": "soignants",
+"intervention": null,
+"resultats_cles": [
+"Burnout rapporté chez jusqu'à 45,8 % des soignants.",
+"Anxiété à 44,3 % et dépression à 53,6 %."
+],
+"conclusion": "Le bien-être des soignants reste menacé, nécessitant des réformes organisationnelles et de meilleures formations.",
+"limites": [
+"hétérogénéité des données",
+"formations inégales"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Concerne la santé mentale des soignants, hors pratique clinique directe en psychogastroentérologie.",
+"mots_cles_fr": [
+"soignants",
+"burnout",
+"santé mentale",
+"revue"
+],
+"titre_court": "Santé mentale des soignants en milieu hospitalier",
+"conclusion_simple": "Les soignants présentent un fardeau psychologique important nécessitant des interventions de soutien adaptées.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "a2706855"
+},
 "revue_oa": "S5407049300"
 },
 {
@@ -1548,7 +2171,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Les concepts de Pierre Janet offrent des perspectives théoriques pour comprendre le traumatisme complexe et les troubles dissociatifs.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"analyse des notions de l'automatisme psychologique de Janet",
+"application au stress post-traumatique et aux troubles dissociatifs"
+],
+"conclusion": "L'œuvre de Janet apporte une contribution précieuse à la compréhension moderne des troubles traumatiques.",
+"limites": [
+"revue narrative théorique sans données empiriques"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Intérêt historique et conceptuel pour les psychotraumatismes et la dissociation.",
+"mots_cles_fr": [
+"Pierre Janet",
+"traumatisme",
+"dissociation",
+"histoire de la psychiatrie"
+],
+"titre_court": "Pierre Janet et le traumatisme complexe",
+"conclusion_simple": "Les concepts historiques de Janet enrichissent la compréhension clinique des troubles dissociatifs actuels.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "f5226b21"
+},
 "revue_oa": "S2764735208"
 },
 {
@@ -1608,7 +2263,43 @@
 "sii"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Un algorithme diagnostique multimodal non invasif montre de bonnes performances pour différencier les MII du syndrome de l'intestin irritable.",
+"type_etude": "cohorte",
+"design": [
+"prospective",
+"unicentrique"
+],
+"population": "84 patients suspectés de maladies inflammatoires de l'intestin",
+"intervention": "algorithme multimodal incluant calprotectine fécale, sérologie, échographie intestinale et entérographie MSCT",
+"resultats_cles": [
+"Calprotectine fécale > 100 µg/g : sensibilité 93,8 %, spécificité 88,1 %.",
+"Forte corrélation entre calprotectine et score endoscopique (r=0,78, p<0,01)."
+],
+"conclusion": "L'approche multimodale non invasive améliore la précision du diagnostic précoce des MII.",
+"limites": [
+"effectif restreint",
+"étude unicentrique"
+],
+"niveau_preuve": 3,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Utile pour le diagnostic différentiel entre SII et MII en gastroentérologie.",
+"mots_cles_fr": [
+"calprotectine fécale",
+"MII",
+"SII",
+"diagnostic"
+],
+"titre_court": "Diagnostic multimodal des MII et SII",
+"conclusion_simple": "L'algorithme non invasif aide à différencier maladies inflammatoires et troubles fonctionnels intestinaux.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "4f1bf35d"
+},
 "revue_oa": "S4210214918"
 },
 {
@@ -1670,7 +2361,43 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Une revue systématique suggère que les interventions psychosociales infirmières ciblées peuvent améliorer certains symptômes et comportements de santé.",
+"type_etude": "revue systématique",
+"design": [
+"synthèse narrative",
+"recherche Europe PMC"
+],
+"population": "patients souffrant de troubles de santé mentale",
+"intervention": "interventions psychosociales menées par des infirmiers",
+"resultats_cles": [
+"Réductions de l'anxiété avec la psychoéducation et la relaxation.",
+"Amélioration de l'adhérence aux antirétroviraux avec la TCC."
+],
+"conclusion": "Les programmes infirmiers améliorent des symptômes et comportements spécifiques selon l'adéquation de l'intervention.",
+"limites": [
+"qualité méthodologique variable",
+"contextes cliniques hétérogènes"
+],
+"niveau_preuve": 5,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Axé sur la psychiatrie générale et les soins infirmiers, lien distant avec la psychogastroentérologie.",
+"mots_cles_fr": [
+"interventions infirmières",
+"santé mentale",
+"observance",
+"revue systématique"
+],
+"titre_court": "Interventions psychosociales infirmières",
+"conclusion_simple": "Le soutien psychosocial infirmier ciblé améliore l'observance et réduit l'anxiété chez certains patients.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "b99d96f8"
+},
 "revue_oa": "S5407049300"
 },
 {
@@ -2851,7 +3578,43 @@
 "sii"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "Une étude transversale montre des liens complexes entre canaux bancaires électroniques et satisfaction client au Népal.",
+"type_etude": "transversale",
+"design": [
+"descriptive et causale-compara",
+"questionnaire par enquête"
+],
+"population": "80 clients actifs de services bancaires électroniques au Népal",
+"intervention": "utilisation de six canaux e-banking et mesure de la satisfaction",
+"resultats_cles": [
+"Corriliations positives fortes entre les canaux et la satisfaction (r = 0,872 à 0,924, p < 0,001).",
+"Effets positifs directs des DAB, cartes de débit et crédit sur la satisfaction."
+],
+"conclusion": "La fiabilité et la sécurité des services électroniques sont cruciales pour éviter la disconfirmation négative des attentes.",
+"limites": [
+"petit effectif",
+"contexte géographique restreint"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet clinique (technologie bancaire).",
+"mots_cles_fr": [
+"e-banking",
+"satisfaction client",
+"népal",
+"technologie"
+],
+"titre_court": "E-banking et satisfaction client au Népal",
+"conclusion_simple": "La sécurité et la fiabilité des services bancaires électroniques influencent la satisfaction des clients.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "94dc248f"
+},
 "revue_oa": "S4210212248"
 },
 {
@@ -5483,7 +6246,41 @@
 "sii"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "Une souche spécifique de Lactobacillus plantarum soulage la douleur et les ballonnements du syndrome de l'intestin irritable.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "adultes",
+"intervention": "Lactobacillus plantarum versus placebo",
+"resultats_cles": [
+"Preuve la plus forte pour les symptômes intestinaux avec une souche",
+"Effets modérés sur le fer, la glycémie et le stress",
+"Effets dépendants de la souche et données limitées pour la longévité"
+],
+"conclusion": "L'efficacité est spécifique à la souche et principalement démontrée pour les symptômes intestinaux et certains paramètres métaboliques.",
+"limites": [
+"biais d'éditeurs et de financement",
+"hétérogénéité des souches"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 4,
+"pertinence_raison": "Au cœur de la prise en charge du syndrome de l'intestin irritable.",
+"mots_cles_fr": [
+"probiotiques",
+"intestin irritable",
+"souche",
+"longévité"
+],
+"titre_court": "Lactobacillus plantarum et santé",
+"conclusion_simple": "Une souche spécifique peut soulager les douleurs de l'intestin irritable, mais les effets ne se généralisent pas.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "e31cedda"
+},
 "revue_oa": "S7407155198"
 },
 {
@@ -5851,7 +6648,41 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "L'article présente une revue introductive de l'axe intestin-cerveau et du système dopaminergique sans fournir de résultats expérimentaux originaux.",
+"type_etude": "revue narrative",
+"design": [
+"modèle animal",
+"données de la littérature"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Rôle de l'axe intestin-cerveau dans les troubles neurologiques et psychiatriques",
+"Implication du système dopaminergique dans le système nerveux central et entérique"
+],
+"conclusion": "Les mécanismes moléculaires intestinaux restent sous-explorés malgré leur rôle dans l'axe intestin-cerveau et la neurodégénérescence.",
+"limites": [
+"absence de données expérimentales originales"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet, se concentre sur la neurodégénérescence animale et la biologie moléculaire.",
+"mots_cles_fr": [
+"axe intestin-cerveau",
+"dopamine",
+"système nerveux entérique"
+],
+"titre_court": "Axe intestin-cerveau et dopamine",
+"conclusion_simple": "Revue théorique sur l'axe intestin-cerveau, sans application clinique directe pour l'hypnothérapie.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "9882c338"
+},
 "revue_oa": "S4306481687",
 "libre_verifie": "2026-12-26"
 },
@@ -5881,7 +6712,41 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "La biotransformation des plantes ayurvédiques par le microbiote intestinal module l'axe intestin-cerveau et les neuroinflammations.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "phytothérapie ayurvédique et microbiote",
+"resultats_cles": [
+"Faible biodisponibilité orale des composés",
+"Transformation par le microbiote en métabolites bioactifs",
+"Régulation des acides gras à chaîne courte"
+],
+"conclusion": "La modulation du microbiote est essentielle pour l'efficacité des plantes ayurvédiques malgré des problèmes de biodisponibilité.",
+"limites": [
+"manque de standardisation phytochimique",
+"hétérogénéité des données"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Lien direct avec l'axe intestin-cerveau et la phytothérapie.",
+"mots_cles_fr": [
+"axe intestin-cerveau",
+"biodisponibilité",
+"microbiote",
+"phytothérapie"
+],
+"titre_court": "Plantes ayurvédiques et axe intestin-cerveau",
+"conclusion_simple": "Le microbiote transforme les composés végétaux pour agir sur l'axe intestin-cerveau.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "e3a8aa3c"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -6383,7 +7248,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "La toxicité cardiorénale et gastro-intestinale des AINS nécessite une stratification rigoureuse du risque en soins primaires.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"risque gastro-focalisé chez le sujet âgé et avec antécédents d'ulcère",
+"insuffisance rénale aiguë lors d'associations avec IEC/ARA2 et diurétiques"
+],
+"conclusion": "Une stratification des risques et des prescriptions prudentes minimisent la toxicité des AINS.",
+"limites": [
+"absence de méthodologie de recherche systématique détaillée"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors champ de la psychogastroentérologie.",
+"mots_cles_fr": [
+"AINS",
+"toxicité",
+"soins primaires",
+"effets indésirables"
+],
+"titre_court": "Toxicité des AINS en soins primaires",
+"conclusion_simple": "La prescription d'AINS requiert une évaluation stricte des risques cardiorénaux et digestifs.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "ace75e26"
+},
 "revue_oa": "S5406959368"
 },
 {
@@ -6479,7 +7376,39 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "L'isotrétinoïne orale reste le traitement de référence de l'acné sévère, posant des questions de posologie et de sécurité.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"absence de consensus universel sur le seuil cumulatif",
+"absence de lien causal établi avec les troubles psychiatriques ou inflammatoires intestinaux"
+],
+"conclusion": "L'isotrétinoïne nécessite un traitement individualisé et une prévention rigoureuse de la tératogénicité.",
+"limites": [
+"revue narrative sans description exhaustive de la sélection des sources"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors champ clinique direct.",
+"mots_cles_fr": [
+"isotrétinoïne",
+"acné",
+"sécurité",
+"posologie"
+],
+"titre_court": "Isotrétinoïne orale dans l'acné",
+"conclusion_simple": "L'usage de l'isotrétinoïne doit être individualisé, sous surveillance stricte de la tératogénicité.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "de21613c"
+},
 "revue_oa": "S2764585087"
 },
 {
@@ -6511,7 +7440,42 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "Les psychobiotiques montrent un effet modéré sur la dépression, l'anxiété et le stress perçu, modulé par le niveau de détresse.",
+"type_etude": "revue systématique",
+"design": [
+"analyse d'études contrôlées pa"
+],
+"population": "patients présentant des paramètres psycho-émotionnels",
+"intervention": "probiotiques (Lactobacillus et Bifidobacterium) versus placebo",
+"resultats_cles": [
+"effet modéré sur les symptômes anxio-dépressifs et le cortisol",
+"relation entre microbiote et sévérité de la détresse psychologique"
+],
+"conclusion": "Les psychobiotiques sont une approche adjuvante prometteuse pour les troubles affectifs et liés au stress.",
+"limites": [
+"base de données probantes fragmentaire",
+"hétérogénéité méthodologique"
+],
+"niveau_preuve": 5,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 5,
+"pertinence_raison": "Au cœur de la psychogastroentérologie et de l'axe intestin-cerveau.",
+"mots_cles_fr": [
+"psychobiotiques",
+"microbiote intestinal",
+"anxiété",
+"dépression"
+],
+"titre_court": "Psychobiotiques et santé mentale",
+"conclusion_simple": "Les psychobiotiques offrent un soutien adjuvant intéressant pour l'anxiété et la dépression, malgré une hétérogénéité des données.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "217bea81"
+},
 "revue_oa": "S2764564091",
 "libre_verifie": "2026-12-26"
 },
@@ -91299,34 +92263,42 @@
 ],
 "ajoute_le": "2026-12-10",
 "fiche": {
-"verdict": "Protocole ou résumé d'intention sans résultats sur la stimulation du nerf vague et l'axe microbiote-intestin-cerveau dans les troubles cognitifs vasculaires.",
-"type_etude": "autre",
-"design": [],
-"population": null,
-"intervention": "Stimulation transcutanée auriculaire du nerf vague (taVNS)",
-"resultats_cles": [
-"Aucun résultat présenté dans l'abstract",
-"Objectif : évaluer l'homéostasie immunitaire périphérique-centrale via l'axe microbiote-intestin-cerveau"
+"verdict": "Chez le rat, la stimulation vagale auriculaire transcutanée améliore la cognition et module le microbiote et l'immunité.",
+"type_etude": "expérimentale",
+"design": [
+"modèle animal",
+"chez le rat"
 ],
-"conclusion": "Aucune conclusion disponible.",
+"population": "Rats soumis à une occlusion des carotides",
+"intervention": "Stimulation vagale auriculaire transcutanée (taVNS) vs contrôles",
+"resultats_cles": [
+"Amélioration des performances cognitives (P < 0.001)",
+"Modification du microbiote et hausse des acides gras à chaîne courte",
+"Effets atténués par la vagotomie"
+],
+"conclusion": "La taVNS améliore la cognition chez le rat via des mécanismes vagaux et microbiens.",
 "limites": [
-"Abstract réduit à une seule phrase d'objectif",
-"Aucune donnée méthodologique ou de résultat"
+"Modèle animal (rat)",
+"Transposabilité à l'humain non démontrée"
 ],
 "niveau_preuve": 1,
-"qualite_methodo": "non évaluable",
-"pertinence": 2,
-"pertinence_raison": "Évoque nerf vague et axe intestin-cerveau, mais hors champ clinique digestif et sans résultats.",
+"critere_principal": "significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Étude animale fondamentale, sans lien direct avec la pratique clinique en gastroentérologie.",
 "mots_cles_fr": [
-"nerf vague",
-"axe microbiote-intestin-cerveau",
-"troubles cognitifs vasculaires"
+"stimulation vagale",
+"microbiote",
+"cognition",
+"rat"
 ],
-"titre_court": "Stimulation du nerf vague et axe intestin-cerveau",
-"conclusion_simple": "Simple intention d'étude sans résultat ; aucune implication clinique possible à ce stade.",
-"modele": "gemini-4-hydrogen",
-"date": "2026-12-13",
-"abstract": "a3295d82"
+"titre_court": "Stimulation vagale, microbiote et cognition chez le rat",
+"conclusion_simple": "Étude animale suggérant un lien entre nerf vague, microbiote et cognition, non transposable directement en clinique.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "b293df65"
 },
 "revue_oa": "S7407050937"
 },
