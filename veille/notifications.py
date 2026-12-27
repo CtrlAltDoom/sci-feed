@@ -37,15 +37,44 @@ def _sauver_etat(etat: dict):
 
 
 # ---------------------------------------------------------------- déjà vus dans l'appli
-def gist_configure() -> bool:
-    return bool(os.environ.get("SYNC_GIST_ID", "").strip())
+def etat_configure() -> bool:
+    """L'état de l'appli est-il lisible ? Coffre privé (DONNEES_TOKEN) ou, à défaut, ancien gist
+    de synchronisation (SYNC_GIST_ID)."""
+    from . import coffre
+    return coffre.configure() or bool(os.environ.get("SYNC_GIST_ID", "").strip())
+
+
+gist_configure = etat_configure     # ancien nom
 
 
 def etat_appli() -> dict | None:
-    """Lus, favoris, masqués… de l'appli, d'après le gist de synchronisation (None si illisible).
+    """Lus, favoris, masqués… de l'appli (None si illisible).
 
-    Le gist est secret (non listé) mais lisible sans jeton par qui connaît son identifiant :
-    l'identifiant est donc dans le secret GitHub SYNC_GIST_ID, jamais dans le dépôt public."""
+    Lus dans le coffre privé (veille/coffre.py, secret DONNEES_TOKEN). Tant que l'appli n'y a rien
+    écrit (passage depuis l'ancien gist en cours), ou sans coffre, on lit l'ancien gist de
+    synchronisation : secret (non listé) mais lisible sans jeton par qui connaît son identifiant,
+    d'où le secret GitHub SYNC_GIST_ID, jamais dans le dépôt public."""
+    from . import coffre
+    if coffre.configure():
+        try:
+            _, texte = coffre.lire(coffre.SYNCHRO)
+        except coffre.Illisible as ex:
+            log.warning("État de l'appli (coffre privé) illisible : %s", ex)
+            return None
+        if texte is not None:
+            try:
+                return json.loads(texte or "{}")
+            except ValueError as ex:
+                log.warning("État de l'appli (coffre privé) abîmé : %s", ex)
+                return None
+        if not os.environ.get("SYNC_GIST_ID", "").strip():
+            log.warning("Coffre privé encore vide : connectez l'appli au coffre (Personnaliser > Synchronisation)")
+            return None
+        log.info("Coffre privé encore vide : lecture de l'ancien gist de synchronisation")
+    return _etat_gist()
+
+
+def _etat_gist() -> dict | None:
     gist = os.environ.get("SYNC_GIST_ID", "").strip().rsplit("/", 1)[-1]
     if not gist:
         return None
@@ -68,9 +97,9 @@ def etat_appli() -> dict | None:
 
 
 def deja_vus_dans_l_appli() -> set[str]:
-    """Articles lus, favoris ou masqués dans l'appli. Sans le secret SYNC_GIST_ID, ou si GitHub
+    """Articles lus, favoris ou masqués dans l'appli. Sans coffre ni gist, ou si GitHub
     ne répond pas, rien n'est exclu (on ne bloque jamais l'envoi)."""
-    if not gist_configure():
+    if not etat_configure():
         return set()
     etat = etat_appli()
     if etat is None:
@@ -155,7 +184,7 @@ def resume_semaine(cfg: dict, base, etat: dict, maintenant: dt.datetime, essai: 
     if etat.get("dernier_hebdo") == jour and not essai:
         return 0
     masques: set[str] = set()
-    if gist_configure():
+    if etat_configure():
         masques = {k for k, v in ((etat_appli() or {}).get("masques") or {}).items() if v}
     depuis = (aujourd_hui() - dt.timedelta(days=7)).isoformat()
     infos = revues.charger()
@@ -330,6 +359,28 @@ def moment_de_livraison(cfg: dict, maintenant: dt.datetime) -> dt.datetime | Non
     return dt.datetime.combine(demain, dt.time(h, m), tzinfo=maintenant.tzinfo)
 
 
+def _point_dossiers(cfg: dict, base, etat: dict, jour: dt.date, livraison: dt.datetime | None, vus: set[str], essai: bool):
+    """Point du lundi sur les dossiers de preuves : une notification au plus, à la même heure que les autres,
+    envoyée après elles (si elle échoue, rien d'autre n'est perdu ; elle repartira le lundi suivant)."""
+    try:
+        from . import dossiers
+        nouvel_etat = json.loads(json.dumps(etat))
+        m = dossiers.point_du_lundi(cfg, base, nouvel_etat, jour, vus, essai)
+        if not m:
+            return
+        ancre = m.pop("ancre")
+        if essai:
+            print(f"\n[{m['title']}]\n{m['message']}")
+            return
+        site = adresse_site(cfg)
+        envoyer(cfg, [dict(m, tags=["card_index_dividers"], **({"click": site + ancre} if site else {}))], livraison)
+        etat.update(nouvel_etat)
+        _sauver_etat(etat)
+        log.info("Point du lundi sur les dossiers : envoyé.")
+    except Exception as ex:
+        log.warning("Point du lundi sur les dossiers en échec : %s", ex)
+
+
 def notifier(cfg: dict, essai: bool = False, forcer: bool = False, client=None,
              maintenant: dt.datetime | None = None) -> int:
     n = cfg.get("notifications", {})
@@ -386,13 +437,13 @@ def notifier(cfg: dict, essai: bool = False, forcer: bool = False, client=None,
         resume_semaine(cfg, base, etat, maintenant, essai, livraison)
     except Exception as ex:           # le résumé de la semaine ne bloque jamais les notifications du jour
         log.warning("Résumé de la semaine en échec : %s", ex)
-    exclus = set(etat.get("envoyes", {}))
-    if n.get("ignorer_deja_vus", True):
-        exclus |= deja_vus_dans_l_appli()
+    vus = deja_vus_dans_l_appli() if n.get("ignorer_deja_vus", True) else set()
+    exclus = set(etat.get("envoyes", {})) | vus
     choix = selection_de_la_nuit(cfg, base, set(etat.get("envoyes", {})), maintenant.date()) \
         or selectionner(cfg, base, exclus)
     if not choix:
         log.info("Notifications : aucun nouvel article à signaler.")
+        _point_dossiers(cfg, base, etat, jour_envoi, livraison, vus, essai)
         return 0
     if textes_courts(cfg, [a for a, _, _ in choix], client):
         pipeline.sauvegarder(base)          # les textes courts servent aussi au site
@@ -421,6 +472,7 @@ def notifier(cfg: dict, essai: bool = False, forcer: bool = False, client=None,
     if essai:
         for m in messages:
             print(f"\n[{m['title']}]\n{m['message']}\n→ {m['click']}")
+        _point_dossiers(cfg, base, etat, jour_envoi, livraison, vus, essai)
         return len(messages)
     envoyer(cfg, messages, livraison)
     for a, _, _ in choix:
@@ -433,4 +485,5 @@ def notifier(cfg: dict, essai: bool = False, forcer: bool = False, client=None,
         log.info("Notifications : %d programmée(s) pour le %s.", len(messages), livraison.strftime("%d/%m à %H:%M"))
     else:
         log.info("Notifications : %d envoyée(s).", len(messages))
+    _point_dossiers(cfg, base, etat, jour_envoi, livraison, vus, essai)
     return len(messages)

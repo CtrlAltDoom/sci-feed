@@ -37,7 +37,7 @@ jobs:
   notifier:
     # après la veille : seulement une vraie collecte réussie (pas un simple changement de code,
     # ni le rattrapage automatique des fiches IA du soir, reconnu à son nom)
-    if: github.event_name != 'workflow_run' || (github.event.workflow_run.event != 'push' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.display_title != 'Rattrapage automatique des fiches IA')
+    if: github.repository != 'CtrlAltDoom/scifeed' && (github.event_name != 'workflow_run' || (github.event.workflow_run.event != 'push' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.display_title != 'Rattrapage automatique des fiches IA'))
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -82,6 +82,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           SYNC_GIST_ID: ${{ secrets.SYNC_GIST_ID }}     # facultatif : ne pas notifier ce qui est déjà lu
+          DONNEES_TOKEN: ${{ secrets.DONNEES_TOKEN }}        # coffre privé (favoris, lus, sujets…) : remplace les gists
+          COFFRE: ${{ vars.COFFRE }}                         # facultatif : autre nom que <vous>/sci-feed-donnees
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           if [ "${{ inputs.forcer }}" = "true" ]; then

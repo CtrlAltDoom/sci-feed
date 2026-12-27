@@ -11,6 +11,7 @@ from pathlib import Path
 from unittest import mock
 
 from veille import core, pipeline, recherche, stockage
+EXEMPLE = Path(__file__).resolve().parent / "config_exemple.yaml"   # thèmes d'exemple (le config.yaml du moteur est vide)
 
 RACINE = Path(__file__).resolve().parent.parent
 
@@ -155,7 +156,7 @@ class TestStockage(unittest.TestCase):
             self.assertEqual(len(json.loads((self.d / "2026-04.json").read_text("utf-8"))), 2)
         with mock.patch.object(pipeline, "FICHIER", self.f), mock.patch.object(pipeline, "ETAT", self.tmp / "etat.json"), \
              mock.patch.object(pipeline, "DATA", self.tmp), self.assertRaises(stockage.BaseIllisible):
-            pipeline.collecter(core.charger_config())                                         # avant toute requête
+            pipeline.collecter(core.charger_config(EXEMPLE))                                         # avant toute requête
 
     def test_reunion_de_deux_versions_d_un_article(self):
         a, b = art(1, "2026-03-02", fiche={"verdict": "complète"}), art(1, "2026-03-02", fiche={"titre_court": "T", "conclusion_simple": "C"})

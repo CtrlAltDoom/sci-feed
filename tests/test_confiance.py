@@ -13,6 +13,7 @@ import yaml
 from veille import controle, core, notifications, pipeline, resume_ia, selection, site
 
 RACINE = Path(__file__).resolve().parent.parent
+EXEMPLE = RACINE / "tests" / "config_exemple.yaml"   # thèmes d'exemple (le config.yaml du moteur est vide)
 J = lambda n: (core.aujourd_hui() - dt.timedelta(days=n)).isoformat()
 
 
@@ -113,7 +114,7 @@ class TestControle(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d, mock.patch.object(site, "SORTIE", Path(d) / "site"), \
                 mock.patch.object(pipeline, "DATA", Path(d)):
             a = dict(self.A, fiche=fiche(verdict="1 phrase (max 25 mots) : gain de 77 %", abstract="x"))
-            site.construire(core.charger_config(), articles=[a, art("Correction to: Gut study")])
+            site.construire(core.charger_config(EXEMPLE), articles=[a, art("Correction to: Gut study")])
             s = {x["titre"]: x for x in json.loads((Path(d) / "site/data.json").read_text(encoding="utf-8"))["articles"]}
         self.assertEqual(s[a["titre"]]["fiche"]["verdict"], "Gain de 77 %")
         self.assertEqual(s[a["titre"]]["fiche"]["a_verifier"], ["77"])
@@ -159,7 +160,7 @@ class TestFichesARefaire(unittest.TestCase):
 class TestSelection(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
-        self.cfg = core.charger_config()
+        self.cfg = core.charger_config(EXEMPLE)
         p = mock.patch.object(pipeline, "DATA", self.tmp)
         p.start()
         self.addCleanup(p.stop)
@@ -210,7 +211,7 @@ class TestHeureDeLivraison(unittest.TestCase):
         self.paris = ZoneInfo("Europe/Paris")
         self.tmp = Path(tempfile.mkdtemp())
         self.addCleanup(shutil.rmtree, self.tmp)
-        self.cfg = core.charger_config()
+        self.cfg = core.charger_config(EXEMPLE)
         self.cfg["notifications"].update(programmer_a="07:00", hebdo={"actif": False}, ignorer_deja_vus=False)
         for p in (mock.patch.object(pipeline, "DATA", self.tmp), mock.patch.object(pipeline, "FICHIER", self.tmp / "articles.json"),
                   mock.patch.object(pipeline, "ETAT", self.tmp / "etat.json"),

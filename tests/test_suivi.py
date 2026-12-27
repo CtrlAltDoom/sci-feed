@@ -10,6 +10,8 @@ from unittest import mock
 
 from veille import audio, core, notifications, pipeline, sante, site, suivi
 
+EXEMPLE = Path(__file__).with_name("config_exemple.yaml")   # thèmes d'exemple (le config.yaml du moteur est vide)
+
 try:
     from playwright.sync_api import sync_playwright
 except ImportError:          # pragma: no cover
@@ -124,7 +126,7 @@ class TestSuivi(unittest.TestCase):
                   mock.patch("time.sleep", lambda s: None)):
             p.start()
             self.addCleanup(p.stop)
-        self.cfg = core.charger_config()
+        self.cfg = core.charger_config(EXEMPLE)
         self.s = FauxServices()
 
     def passage(self, *articles):

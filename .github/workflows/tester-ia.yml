@@ -11,6 +11,8 @@ permissions:
 
 jobs:
   tester:
+    # le moteur partagé (CtrlAltDoom/scifeed) ne fait pas de veille : seulement les copies
+    if: github.repository != 'CtrlAltDoom/scifeed'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

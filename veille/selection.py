@@ -115,7 +115,7 @@ def recevable(a: dict) -> bool:
 def gouts_du_lecteur(cfg: dict, base) -> dict | None:
     """Goûts appris, en mémoire seulement : jamais écrits, jamais dans les journaux (dépôt public)."""
     from . import notifications
-    if not (cfg.get("interet") or {}).get("apprentissage_matin", False) or not notifications.gist_configure():
+    if not (cfg.get("interet") or {}).get("apprentissage_matin", False) or not notifications.etat_configure():
         return None
     try:
         return gouts.depuis_etat(base.articles, notifications.etat_appli(),

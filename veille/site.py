@@ -7,7 +7,7 @@ import html
 import json
 import shutil
 
-from . import audio, controle, methode, recherche, revues, suivi, texte_integral
+from . import audio, controle, dossiers, methode, recherche, revues, suivi, texte_integral
 from .core import (RACINE, aujourd_hui, avis, bonus_serieux, contient, interet, log, themes_correspondants,
                    url_sure)
 from .pipeline import ETAT, charger
@@ -194,12 +194,15 @@ def construire(cfg: dict, inline: bool = False, articles: list[dict] | None = No
         # informations sur les revues, une seule fois par revue (et non recopiées dans chaque article)
         "revues": {a["revue_oa"]: a["revue_info"] for a in articles if a.get("revue_oa") and a.get("revue_info")},
     }
+    if (cfg.get("site") or {}).get("ancien_gist"):
+        meta["ancien_gist"] = True                 # l'appli accepte aussi une clé « gist » (veille d'avant le coffre privé)
     eps = audio.episodes() if mp3 else []          # audios du jour (5 articles de la notification)
     if eps:
         meta["podcast"] = "podcast.xml"
         v = eps[0]
         meta["audio_jour"] = {"fichier": f"audio/{v['fichier']}", "jour": v["jour"], "duree": v.get("duree", 0),
                               "titres": v.get("titres", [])}
+    preuves = dossiers.ajouter_au_site(articles, meta)       # dossiers de preuves (dossiers/*.json), s'il y en a
     if any(a.get("libre") for a in articles):
         ids = {t["id"] for t in meta["themes"]}
         for a in articles:
@@ -218,6 +221,8 @@ def construire(cfg: dict, inline: bool = False, articles: list[dict] | None = No
     ecrire = lambda chemin, d: chemin.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     if inline:
         donnees = {"meta": meta, "articles": [leger(a, avec_details=True) for a in articles]}
+        if preuves:
+            donnees["dossiers"] = {d["id"]: d for d in preuves}
         page = (SORTIE / "index.html").read_text(encoding="utf-8")
         script = "<script>window.VEILLE_DATA=" + json.dumps(donnees, ensure_ascii=False).replace(
             "</", "<\\/") + ";</script>"
@@ -239,6 +244,10 @@ def construire(cfg: dict, inline: bool = False, articles: list[dict] | None = No
             meta["recherche"].append(f"recherche/{mois}.json")
             ecrire(SORTIE / "recherche" / f"{mois}.json", contenu)
         ecrire(SORTIE / "data.json", {"meta": meta, "articles": recents})
+        if preuves:                                  # chargés à l'ouverture d'un dossier
+            (SORTIE / "dossiers").mkdir()
+            for d in preuves:
+                ecrire(SORTIE / "dossiers" / f"{d['id']}.json", d)
         (SORTIE / "details").mkdir()
         for nom, contenu in paquets.items():
             ecrire(SORTIE / "details" / f"{nom}.json", contenu)

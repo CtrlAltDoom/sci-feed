@@ -1,0 +1,41 @@
+name: Moteur partagé (tests et page d'installation)
+
+# Seulement sur le moteur partagé CtrlAltDoom/scifeed : à chaque changement, tous les tests, puis
+# publication d'un site vide (page d'installation, écran d'accueil). Ne fait aucune veille.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  tests:
+    if: github.repository == 'CtrlAltDoom/scifeed'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt "playwright>=1.49,<2"
+      - run: python -m playwright install --with-deps chromium
+      - run: python -m unittest discover tests
+      - name: Site vide (page d'installation)
+        if: github.event_name != 'pull_request'
+        run: python -m veille site
+      - if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v6
+      - if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - if: github.event_name != 'pull_request'
+        uses: actions/deploy-pages@v5

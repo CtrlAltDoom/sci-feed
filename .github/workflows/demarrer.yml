@@ -1,0 +1,70 @@
+name: Démarrer ma veille
+
+# À lancer UNE fois, juste après avoir créé votre veille à partir du modèle SciFeed (ou d'une copie) :
+# la veille repart à vide, à votre nom, sans les thèmes, les mots-clés ni les articles de la veille
+# d'origine. Vos thèmes se choisissent ensuite dans l'appli (écran d'accueil).
+# Onglet Actions › « Démarrer ma veille » › Run workflow, puis écrire OUI.
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirmer:
+        description: "Écrire OUI pour repartir à vide (thèmes, mots-clés et articles de la veille d'origine effacés de VOTRE copie)"
+        required: true
+        default: ""
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  demarrer:
+    # le moteur partagé (CtrlAltDoom/scifeed) ne fait pas de veille : seulement les copies
+    if: github.repository != 'CtrlAltDoom/scifeed'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Vérifications
+        env:
+          CONFIRMER: ${{ inputs.confirmer }}
+        run: |
+          if [ "$(echo "$CONFIRMER" | tr '[:lower:]' '[:upper:]')" != "OUI" ]; then
+            echo "::error::Rien n'a été fait : écrivez OUI dans la case pour confirmer."; exit 1
+          fi
+          case "${GITHUB_REPOSITORY,,}" in
+            ctrlaltdoom/sci-feed|ctrlaltdoom/scifeed)
+              echo "::error::Ceci est la veille d'origine ou le moteur partagé : jamais remis à zéro."; exit 1;;
+          esac
+
+      - uses: actions/checkout@v7
+
+      - name: Repartir à vide, à votre nom
+        run: |
+          cp modele/config.yaml config.yaml
+          sed -i "s/^proprietaire: \"\"/proprietaire: \"${GITHUB_REPOSITORY_OWNER}\"/" config.yaml
+          # revues.json (notoriété des revues) est générique : on le garde
+          for f in articles etat notifications sante selection-du-jour; do rm -f "data/$f.json"; done
+          rm -rf data/articles     # la base, un fichier par mois
+          git config user.name "veille-bot"
+          git config user.email "veille-bot@users.noreply.github.com"
+          git add -A config.yaml data/
+          git commit -q -m "Démarrage : veille remise à vide pour ${GITHUB_REPOSITORY_OWNER}" || echo "déjà à vide"
+          git push -q
+
+      - name: Lancer la première collecte
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run veille.yml --repo "$GITHUB_REPOSITORY" --ref main || echo "::warning::Lancez « Veille quotidienne » à la main (Actions › Run workflow)."
+
+      - name: Et maintenant ?
+        run: |
+          {
+            echo "### ✅ Votre veille est prête"
+            echo "1. Ouvrez votre site : https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/"
+            echo "2. L'écran d'accueil vous demande vos thèmes de recherche et vos mots-clés de tri."
+            echo "3. La collecte de la nuit cherche ensuite vos thèmes chaque jour."
+          } >> "$GITHUB_STEP_SUMMARY"

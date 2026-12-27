@@ -22,6 +22,7 @@ concurrency:
 
 jobs:
   suivi:
+    if: github.repository != 'CtrlAltDoom/scifeed'      # le moteur n'a pas d'articles
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -44,6 +45,8 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}          # un favori publié est signalé
           NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
           SYNC_GIST_ID: ${{ secrets.SYNC_GIST_ID }}      # favoris de l'appli
+          DONNEES_TOKEN: ${{ secrets.DONNEES_TOKEN }}        # coffre privé (favoris, lus, sujets…) : remplace les gists
+          COFFRE: ${{ vars.COFFRE }}                         # facultatif : autre nom que <vous>/sci-feed-donnees
           GITHUB_TOKEN: ${{ github.token }}
         run: python -m veille suivi
 

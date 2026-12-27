@@ -523,7 +523,7 @@ def signaler(cfg: dict, suivi: dict, base: list[dict]) -> bool:
         return False
     from . import notifications, retractions, sante      # imports locaux : ces modules dépendent de pipeline
     favoris = retractions.favoris()
-    if favoris is None and notifications.gist_configure():
+    if favoris is None and notifications.etat_configure():
         return False                   # favoris illisibles aujourd'hui : on retentera
     concernes = [(a, a_dire[a["id"]][0]) for a in base if a["id"] in a_dire and a["id"] in (favoris or set())]
     envoye = False

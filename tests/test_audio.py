@@ -9,6 +9,7 @@ from urllib.parse import unquote
 from unittest import mock
 
 from veille import audio, core, notifications, pipeline, site
+EXEMPLE = Path(__file__).resolve().parent / "config_exemple.yaml"   # thèmes d'exemple (le config.yaml du moteur est vide)
 
 J = lambda n: (core.aujourd_hui() - dt.timedelta(days=n)).isoformat()
 FICHE = {"titre_court": "Hypnose digestive en groupe", "verdict": "Double le taux de répondeurs",
@@ -43,7 +44,7 @@ class FausseVoix:
 class _Bac(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
-        self.cfg = core.charger_config()
+        self.cfg = core.charger_config(EXEMPLE)
         self.cfg["audio"] = {"actif": True, "jours_conserves": 7, "max_par_jour": 25, "pertinence_min": 4}
         self.cfg["notifications"]["score_min"] = -99      # ici, toujours cinq articles (le tri est testé à part)
         self.patches = [mock.patch.object(audio, "DOSSIER", self.tmp / "audio"),

@@ -2,7 +2,10 @@
    Le réseau d'abord (toujours la dernière version), mais pas plus de 1,5 s : ensuite, on sert ce qu'on
    a déjà et le téléchargement continue derrière. Un réseau présent mais muet (métro, wifi d'hôtel)
    ne laisse donc plus l'écran vide. Le cache sert aussi si le site répond par une erreur. */
-const CACHE = "veille-v26", DELAI = 1500;
+const VERSION = "veille-v29", DELAI = 1500;
+// un cache par site (plusieurs SciFeed peuvent partager un domaine : compte.github.io/sci-feed/, /scifeed/…)
+const DOSSIER = new URL(self.registration.scope).pathname;
+const CACHE = VERSION + ":" + DOSSIER;
 const COQUILLE = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "logo.png", "icone-192.png", "favicon-64.png"];
 
 self.addEventListener("install", (e) => {
@@ -14,11 +17,13 @@ self.addEventListener("activate", (e) => {
     // les articles déjà téléchargés passent dans le nouveau cache : sans cela, perdre le réseau juste après
     // une mise à jour de l'appli laissait l'écran vide
     const neuf = await caches.open(CACHE);
-    for (const k of (await caches.keys()).filter((x) => x !== CACHE)) {
+    // seulement les caches de ce site, et ceux d'avant la séparation par site (sans « : »)
+    for (const k of (await caches.keys()).filter((x) => x !== CACHE && (x.endsWith(":" + DOSSIER) || !x.includes(":")))) {
       try {
         const vieux = await caches.open(k);
         for (const r of await vieux.keys()) {
-          if (/\/(data|archive)\.json$|\/recherche\//.test(new URL(r.url).pathname) && !(await neuf.match(r))) await neuf.put(r, await vieux.match(r));
+          const chemin = new URL(r.url).pathname;
+          if (chemin.startsWith(DOSSIER) && /\/(data|archive)\.json$|\/(recherche|dossiers)\//.test(chemin) && !(await neuf.match(r))) await neuf.put(r, await vieux.match(r));
         }
       } catch (err) { /* place insuffisante : tout sera téléchargé de nouveau */ }
       await caches.delete(k);

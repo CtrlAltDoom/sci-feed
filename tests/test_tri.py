@@ -17,6 +17,7 @@ from pathlib import Path
 from unittest import mock
 
 from veille import audio, core, gouts, notifications, pipeline, selection, site
+EXEMPLE = Path(__file__).resolve().parent / "config_exemple.yaml"   # thèmes d'exemple (le config.yaml du moteur est vide)
 
 try:
     from playwright.sync_api import sync_playwright
@@ -102,7 +103,7 @@ class TestMatin(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
         self.addCleanup(shutil.rmtree, self.tmp)
-        self.cfg = core.charger_config()
+        self.cfg = core.charger_config(EXEMPLE)
         self.cfg["interet"]["apprentissage_matin"] = True
         self.cfg["notifications"]["score_min"] = -9
         self.lire = mock.Mock()
@@ -132,7 +133,7 @@ class TestMatin(unittest.TestCase):
         return [a["titre"] for a, _, _ in selection.choisir(self.cfg, self.base, set())]
 
     def test_coupe_par_defaut(self):
-        self.assertFalse(core.charger_config()["interet"]["apprentissage_matin"])   # la liste du matin est publique
+        self.assertFalse(core.charger_config(EXEMPLE)["interet"]["apprentissage_matin"])   # la liste du matin est publique
         del self.cfg["interet"]["apprentissage_matin"]
         self.choisir()
         self.lire.assert_not_called()
@@ -175,7 +176,7 @@ class TestAppli(unittest.TestCase):
             a["themes"] = ["sii"]
         with mock.patch.object(site, "SORTIE", self.tmp / "site"), mock.patch.object(site, "ETAT", self.tmp / "etat.json"), \
                 mock.patch.object(audio, "DOSSIER", self.tmp / "audio"):
-            site.construire(core.charger_config(), articles=self.arts)
+            site.construire(core.charger_config(EXEMPLE), articles=self.arts)
         s = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Silencieux, directory=str(self.tmp / "site")))
         threading.Thread(target=s.serve_forever, daemon=True).start()
         self.addCleanup(lambda: (s.shutdown(), s.server_close()))
@@ -231,6 +232,7 @@ class TestAppli(unittest.TestCase):
         p = ctx.new_page()                                     # sans service worker : ses requêtes échappent à route()
         p.on("pageerror", lambda e: self.erreurs.append(str(e)))
         p.goto(self.url)
+        p.wait_for_selector(".carte")
         p.evaluate("e => localStorage.setItem('veille-etat-v1', JSON.stringify({...e, triV: 2}))", etat_net(self.arts))
         p.route("**/archive.json", lambda r: attente.append(r))
         p.reload()

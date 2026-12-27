@@ -1,0 +1,212 @@
+{
+ "id": "exemple-fictif",
+ "titre": "Exemple FICTIF",
+ "question": "[Fictif] L'hypnose soulage-t-elle mieux le SII que les soins habituels ?",
+ "maj": "2026-01-01",
+ "relu_par": "",
+ "resume": [
+  {
+   "texte": "[Fictif] Première phrase, appuyée sur deux études <b>.",
+   "etudes": [
+    "doi:10.9999/fictif.1",
+    "doi:10.9999/fictif.2"
+   ]
+  },
+  {
+   "texte": "[Fictif] Chez l'enfant, l'effet paraît plus net.",
+   "etudes": [
+    "pmid:99999901"
+   ]
+  }
+ ],
+ "etudes": [
+  {
+   "id": "doi:10.9999/fictif.1",
+   "ref": "Alpha 2006",
+   "titre": "[FICTITIOUS] Study by Alpha 2006 about gut-directed hypnotherapy",
+   "annee": 2006,
+   "revue": "Revue fictive",
+   "url": "https://exemple.org/2006",
+   "type": "essai randomisé",
+   "population": "adultes",
+   "effectif": 81,
+   "comparateur": "soins habituels",
+   "critere": "soulagement suffisant",
+   "moment": "12 mois",
+   "effet": {
+    "mesure": "RR",
+    "valeur": 1.4,
+    "bas": 0.95,
+    "haut": 2.1,
+    "sens": "favorable si plus grand",
+    "texte": "54 % contre 39 %"
+   },
+   "significatif": false,
+   "position": "pas de différence",
+   "cle": true,
+   "note": "Note fictive : petit effectif, un seul centre.",
+   "source": "abstract",
+   "citation": "This sentence is fictitious and only illustrates the layout."
+  },
+  {
+   "id": "doi:10.9999/fictif.2",
+   "ref": "Bravo 2019",
+   "titre": "[FICTITIOUS] Study by Bravo 2019 about gut-directed hypnotherapy",
+   "annee": 2019,
+   "revue": "Revue fictive",
+   "url": "https://exemple.org/2019",
+   "type": "essai randomisé",
+   "population": "adultes",
+   "effectif": 354,
+   "comparateur": "éducation",
+   "critere": "soulagement suffisant",
+   "moment": "3 mois",
+   "effet": {
+    "mesure": "RR",
+    "valeur": 1.55,
+    "bas": 1.1,
+    "haut": 2.2,
+    "sens": "favorable si plus grand",
+    "texte": "40 % contre 26 %"
+   },
+   "significatif": true,
+   "position": "en faveur",
+   "cle": true,
+   "note": "Note fictive : petit effectif, un seul centre.",
+   "source": "abstract",
+   "citation": "This sentence is fictitious and only illustrates the layout."
+  },
+  {
+   "id": "doi:10.9999/fictif.3",
+   "ref": "Charlie 2021",
+   "titre": "[FICTITIOUS] Study by Charlie 2021 about gut-directed hypnotherapy",
+   "annee": 2021,
+   "revue": "Revue fictive",
+   "url": "https://exemple.org/2021",
+   "type": "méta-analyse",
+   "population": "mixte",
+   "effectif": 1200,
+   "comparateur": "tous comparateurs",
+   "critere": "réponse au traitement",
+   "moment": "fin de traitement",
+   "effet": {
+    "mesure": "RR",
+    "valeur": 1.67,
+    "bas": 1.2,
+    "haut": 2.4,
+    "sens": "favorable si plus grand",
+    "texte": ""
+   },
+   "significatif": true,
+   "position": "en faveur",
+   "cle": false,
+   "note": "Note fictive : petit effectif, un seul centre.",
+   "source": "abstract",
+   "citation": "This sentence is fictitious and only illustrates the layout."
+  },
+  {
+   "id": "pmid:99999901",
+   "ref": "Delta 2013",
+   "titre": "[FICTITIOUS] Study by Delta 2013 about gut-directed hypnotherapy",
+   "annee": 2013,
+   "revue": "Revue fictive",
+   "url": "https://exemple.org/2013",
+   "type": "essai randomisé",
+   "population": "enfants",
+   "effectif": 52,
+   "comparateur": "liste d'attente",
+   "critere": "score de douleur, échelle de 0 à 10",
+   "moment": "fin de traitement",
+   "effet": {
+    "mesure": "DMS",
+    "valeur": -0.6,
+    "bas": -1.1,
+    "haut": -0.1,
+    "sens": "favorable si plus petit",
+    "texte": ""
+   },
+   "significatif": true,
+   "position": "en faveur",
+   "cle": false,
+   "note": "Note fictive : petit effectif, un seul centre.",
+   "source": "abstract",
+   "citation": "This sentence is fictitious and only illustrates the layout."
+  },
+  {
+   "id": "doi:10.9999/fictif.5",
+   "ref": "Écho 2024",
+   "titre": "[FICTITIOUS] Study by Écho 2024 about gut-directed hypnotherapy",
+   "annee": 2024,
+   "revue": "Revue fictive",
+   "url": "https://exemple.org/2024",
+   "type": "recommandation",
+   "population": "adultes",
+   "effectif": null,
+   "comparateur": "",
+   "critere": "",
+   "moment": "",
+   "effet": null,
+   "significatif": null,
+   "position": "contexte",
+   "cle": false,
+   "note": "Note fictive : petit effectif, un seul centre.",
+   "source": "abstract",
+   "citation": "This sentence is fictitious and only illustrates the layout."
+  },
+  {
+   "id": "doi:10.9999/fictif.6",
+   "ref": "Foxtrot 2016",
+   "titre": "[FICTITIOUS] Study by Foxtrot 2016 about gut-directed hypnotherapy",
+   "annee": 2016,
+   "revue": "Revue fictive",
+   "url": "https://exemple.org/2016",
+   "type": "essai randomisé",
+   "population": "adultes",
+   "effectif": 100,
+   "comparateur": "relaxation",
+   "critere": "soulagement suffisant",
+   "moment": "fin de traitement",
+   "effet": {
+    "mesure": "OR",
+    "valeur": 0.8,
+    "bas": 0.4,
+    "haut": 1.6,
+    "sens": "favorable si plus grand",
+    "texte": ""
+   },
+   "significatif": false,
+   "position": "contre",
+   "cle": false,
+   "note": "Note fictive : petit effectif, un seul centre.",
+   "source": "abstract",
+   "citation": "This sentence is fictitious and only illustrates the layout."
+  }
+ ],
+ "desaccords": [
+  {
+   "texte": "[Fictif] Alpha et Bravo ne mesurent pas le même moment.",
+   "etudes": [
+    "doi:10.9999/fictif.1",
+    "doi:10.9999/fictif.2"
+   ]
+  }
+ ],
+ "inconnues": [
+  "[Fictif] La durée de l'effet au-delà d'un an."
+ ],
+ "suivi": {
+  "tous": [
+   [
+    "hypno*"
+   ],
+   [
+    "irritable bowel",
+    "ibs",
+    "functional abdominal pain",
+    "functional dyspepsia",
+    "functional gastrointestinal",
+    "gut-brain"
+   ]
+  ]
+ }
+}

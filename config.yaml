@@ -260,6 +260,7 @@ interet:
 site:
   jours_recents: 30        # articles ajoutés depuis N jours : chargés tout de suite
   details_par_fichier: 100 # abstracts regroupés par paquets de N (par jour d'ajout)
+  ancien_gist: true        # la synchronisation par gist (clé ghp_…) reste acceptée par l'appli ; false après le passage au coffre privé
 
 # ------------------------------------------------------------
 #  FICHES EN MP3 (bouton « 🎧 Écouter » : la lecture continue écran éteint)
@@ -337,6 +338,16 @@ sante:
   depot_max_mo: 500        # prévenir si le dépôt GitHub dépasse cette taille (0 = ne pas surveiller)
 
 # ------------------------------------------------------------
+#  DOSSIERS DE PREUVES (dossiers/*.json) : rien ne se passe tant qu'il n'y en a pas.
+# ------------------------------------------------------------
+dossiers:
+  ia_max: 5                # nouveaux articles comparés au dossier par passage de l'IA, en une question (0 = tout reste « à lire »)
+  citations: true          # chercher qui cite les études clés (OpenAlex)
+  citations_jours: 7       # tous les N jours
+  point_hebdo: true        # une notification courte, seulement s'il y a du nouveau dans un dossier
+  jour: 0                  # 0 = lundi … 6 = dimanche
+
+# ------------------------------------------------------------
 #  FAVORIS RÉTRACTÉS : chaque jour, vos favoris sont revérifiés (OpenAlex / Retraction Watch).
 #  Un favori nouvellement rétracté est marqué sur le site et signalé sur ntfy.
 #  Nécessite la synchronisation de l'appli (secret SYNC_GIST_ID).
@@ -349,7 +360,7 @@ retractions:
 #  Chaque dimanche (.github/workflows/suivi.yml, à part de la collecte), on cherche la publication des
 #  essais (numéro NCT) et la version publiée des preprints (relation entre DOI). La fiche affiche
 #  « Résultats publiés : … » ou « Publié depuis : … » ; un favori publié est signalé sur ntfy
-#  (nécessite le secret SYNC_GIST_ID). Un service en panne est ignoré jusqu'à la semaine suivante.
+#  (nécessite le coffre privé, ou l'ancien gist). Un service en panne est ignoré jusqu'à la semaine suivante.
 # ------------------------------------------------------------
 suivi:
   actif: true              # false : plus de recherche ni d'affichage

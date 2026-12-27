@@ -523,6 +523,8 @@ def resumer(cfg: dict, client=None) -> int:
     duree_max = ia.get("duree_max_minutes", 25) * 60
     client.echeance = debut + duree_max + 120       # deux minutes pour finir la dernière réponse
     log.info("IA : %d articles en attente, %d fiches à refaire, %d lots prévus", len(attente), len(refaire), len(lots))
+    from . import dossiers       # import local : dossiers se sert de ce module
+    dossiers.proposer(cfg, base, client)            # une question au plus, seulement s'il y a du nouveau dans un dossier
     for n, lot in enumerate(lots):
         if time.time() - debut > duree_max:
             log.info("IA : durée maximale atteinte, la suite au prochain lancement")
