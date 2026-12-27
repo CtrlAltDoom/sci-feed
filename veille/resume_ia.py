@@ -147,6 +147,25 @@ class PlusDeModele(RuntimeError):
         self.quota = quota
 
 
+def _poster(url: str, en_tetes: dict, corps: dict, delai: float):
+    """POST avec une vraie durée maximale. Le délai de requests ne compte que le silence entre deux paquets :
+    OpenRouter envoie des espaces pour garder la connexion ouverte, une réponse pouvait durer sans fin
+    (27/12/2026 : 21 minutes pour cinq articles)."""
+    fin = time.monotonic() + delai
+    r = requests.post(url, headers=en_tetes, json=corps, timeout=delai, stream=True)
+    if isinstance(r, requests.Response):
+        morceaux = []
+        try:
+            for m in r.iter_content(1):          # octet par octet : jamais bloqué à attendre un gros paquet
+                morceaux.append(m)
+                if time.monotonic() > fin:
+                    raise requests.ReadTimeout(f"réponse trop longue (plus de {delai:.0f} s)")
+        finally:
+            r.close()
+        r._content = b"".join(morceaux)
+    return r
+
+
 class ClientLLM:
     def __init__(self, ia: dict):
         self.url = ia.get("base_url", "https://openrouter.ai/api/v1").rstrip("/") + "/chat/completions"
@@ -234,8 +253,7 @@ class ClientLLM:
                     raise PlusDeModele(f"aucun modèle disponible (temps imparti écoulé ; {erreur or 'aucun essai'})")
                 corps = self._corps(m, systeme, utilisateur)
                 try:
-                    r = requests.post(self.url, headers=en_tetes, json=corps,
-                                      timeout=min(self.delai, self._reste()))
+                    r = _poster(self.url, en_tetes, corps, min(self.delai, self._reste()))
                 except (requests.Timeout, requests.ConnectionError) as ex:
                     # panne réseau ou délai dépassé : comme un 5xx, on réessaie en patientant
                     erreur = ex
@@ -245,6 +263,8 @@ class ClientLLM:
                         self.lents.add(m)
                         if m != modeles[-1]:
                             log.info("IA : %s ne répond pas à temps, modèle suivant", m)
+                            break
+                        if essai >= 1:       # seul modèle : un second essai, pas trois
                             break
                     if essai < 2:
                         self._patienter(15 * 2 ** essai)

@@ -569,6 +569,11 @@ class TestVeille(unittest.TestCase):
             self.assertEqual(notifications.resume_semaine(self.cfg, base, etat, dimanche - dt.timedelta(days=1)), 0)  # samedi
             self.assertEqual(notifications.resume_semaine(self.cfg, base, etat, dimanche), 1)
             self.assertEqual(notifications.resume_semaine(self.cfg, base, etat, dimanche), 0)  # une seule fois
+            # tâche lancée samedi soir, livraison dimanche à 7 h : le résumé part avec les autres, pas à minuit
+            sept_h = dimanche.replace(hour=7, minute=0)
+            self.assertEqual(notifications.resume_semaine(self.cfg, base, {}, dimanche - dt.timedelta(hours=12),
+                                                          livraison=sept_h), 1)
+            self.assertEqual(envois.pop()["delay"], str(int(sept_h.timestamp())))
         self.assertEqual(len(envois), 1)
         m = envois[0]["message"]
         self.assertEqual(envois[0]["title"], "SciFeed : les 8 articles de la semaine")  # 7 derniers jours (0 à 7)
@@ -618,6 +623,9 @@ class TestVeille(unittest.TestCase):
         self.assertIn("429", p["ia"])
         self.assertNotIn("ia", sante.problemes([passage(fiches=0, attente=0)] * 2, self.cfg))
         self.assertIn("collecte", sante.problemes([passage(nouveaux=0)] * 3, self.cfg))
+        self.assertIn("expirée", sante.problemes([passage(favoris_erreur="401 Client Error")], self.cfg)["favoris"])
+        self.assertNotIn("favoris", sante.problemes([passage(favoris_erreur="délai dépassé")], self.cfg))
+        self.assertIn("favoris", sante.problemes([passage(favoris_erreur="délai dépassé")] * 2, self.cfg))
 
         envois = []
         with mock.patch.dict("os.environ", {"NTFY_TOPIC": "canal-test"}), \
@@ -902,7 +910,40 @@ class TestRattrapageIA(unittest.TestCase):
             appels.clear()                               # seul modèle : il garde ses trois essais
             with self.assertRaises(RuntimeError):
                 resume_ia.ClientLLM({"modeles": ["lent"], "base_url": "https://exemple.org/v1"}).completer("s", "u")
-            self.assertEqual(appels, ["lent"] * 3)
+            self.assertEqual(appels, ["lent"] * 2)
+
+    def test_reponse_sans_fin_coupee(self):
+        """Un service qui envoie des espaces pour garder la connexion ouverte n'est pas attendu sans fin."""
+        import http.server
+        import threading
+        import time as horloge
+        class Service(http.server.BaseHTTPRequestHandler):
+            def do_POST(self):
+                self.rfile.read(int(self.headers["Content-Length"]))
+                self.send_response(200)
+                self.end_headers()
+                try:
+                    if self.path == "/bavard":
+                        for _ in range(100):
+                            self.wfile.write(b" ")
+                            self.wfile.flush()
+                            threading.Event().wait(0.05)      # time.sleep est neutralisé dans ces tests
+                    self.wfile.write(b'{"ok": 1}')
+                except OSError:
+                    pass
+            def log_message(self, *a):
+                pass
+        serveur = http.server.ThreadingHTTPServer(("127.0.0.1", 0), Service)
+        self.addCleanup(serveur.server_close)
+        self.addCleanup(serveur.shutdown)
+        threading.Thread(target=serveur.serve_forever, daemon=True).start()
+        base = f"http://127.0.0.1:{serveur.server_port}"
+        with mock.patch.dict("os.environ", {"NO_PROXY": "127.0.0.1", "no_proxy": "127.0.0.1"}):
+            debut = horloge.monotonic()
+            with self.assertRaises(core.requests.ReadTimeout):
+                resume_ia._poster(base + "/bavard", {}, {}, 0.4)
+            self.assertLess(horloge.monotonic() - debut, 2)
+            self.assertEqual(resume_ia._poster(base + "/bref", {}, {}, 5).json(), {"ok": 1})
 
     def test_panne_persistante_n_est_pas_un_quota(self):
         self.base(10)

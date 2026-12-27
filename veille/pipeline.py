@@ -37,6 +37,7 @@ def proteger_favoris(base: Base, etat: dict | None) -> set[str] | None:
             gist_id, copie = secours.lire()
         except secours.Illisible as ex:
             log.warning("Copie de secours des favoris illisible : %s", ex)
+            sante.noter(favoris_erreur=str(ex)[:120])
             return None
     change = False
     favs: set[str] = set()

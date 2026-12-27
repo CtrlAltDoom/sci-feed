@@ -142,11 +142,13 @@ def audio_du_jour_en_ligne(cfg: dict, jour: dt.date) -> str:
 
 
 # ---------------------------------------------------------------- résumé de la semaine
-def resume_semaine(cfg: dict, base, etat: dict, maintenant: dt.datetime, essai: bool = False) -> int:
+def resume_semaine(cfg: dict, base, etat: dict, maintenant: dt.datetime, essai: bool = False,
+                   livraison: dt.datetime | None = None) -> int:
     """Le jour choisi (dimanche par défaut) : les N articles les plus marquants des 7 derniers jours,
-    en une seule notification. Sans IA (titres courts et verdicts déjà rédigés) : rien de plus qui puisse casser."""
+    en une seule notification, qui sonne à la même heure que celles du matin (livraison). Sans IA (titres courts et verdicts déjà rédigés) : rien de plus qui puisse casser."""
     n = cfg.get("notifications", {})
     h = n.get("hebdo") or {}
+    maintenant = livraison or maintenant         # le jour qui compte est celui où elle sonne
     if not h.get("actif", True) or maintenant.weekday() != int(h.get("jour", 6)):
         return 0
     jour = maintenant.date().isoformat()
@@ -182,7 +184,7 @@ def resume_semaine(cfg: dict, base, etat: dict, maintenant: dt.datetime, essai: 
         print(f"\n[{titre}]\n{corps}")
         return 1
     from . import sante
-    if sante.envoyer_ntfy(cfg, titre, corps, int(h.get("priorite", 3)), ["calendar"], adresse_site(cfg)):
+    if sante.envoyer_ntfy(cfg, titre, corps, int(h.get("priorite", 3)), ["calendar"], adresse_site(cfg), livraison):
         etat["dernier_hebdo"] = jour
         _sauver_etat(etat)
         log.info("Résumé de la semaine envoyé (%d articles).", len(lignes))
@@ -381,7 +383,7 @@ def notifier(cfg: dict, essai: bool = False, forcer: bool = False, client=None,
 
     base = pipeline.charger()
     try:
-        resume_semaine(cfg, base, etat, maintenant, essai)
+        resume_semaine(cfg, base, etat, maintenant, essai, livraison)
     except Exception as ex:           # le résumé de la semaine ne bloque jamais les notifications du jour
         log.warning("Résumé de la semaine en échec : %s", ex)
     exclus = set(etat.get("envoyes", {}))

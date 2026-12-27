@@ -94,6 +94,13 @@ def problemes(passages: list[dict], cfg: dict) -> dict[str, str]:
         raison = derniers[-1].get("ia_erreur") or "aucune réponse exploitable"
         out["ia"] = f"Fiches IA : 0 depuis {jours_ia} passages ({raison[:120]})"
 
+    # copie de secours des favoris : une clé refusée ne se répare pas seule, le reste peut être passager
+    pannes = [p.get("favoris_erreur") or "" for p in complets[-2:]]
+    if pannes and "401" in pannes[-1]:
+        out["favoris"] = "Copie de secours des favoris : clé GitHub refusée (sans doute expirée), à renouveler"
+    elif len(pannes) == 2 and all(pannes):
+        out["favoris"] = "Copie de secours des favoris illisible depuis 2 passages"
+
     # plus aucun nouvel article depuis plusieurs jours
     derniers = complets[-jours_vide:]
     if len(derniers) == jours_vide and all(p["nouveaux"] == 0 for p in derniers):
@@ -140,7 +147,8 @@ def depot_trop_gros(cfg: dict) -> dict[str, str]:
 
 
 # ---------------------------------------------------------------- alerte
-def envoyer_ntfy(cfg: dict, titre: str, message: str, priorite: int = 4, tags=None, click: str = ""):
+def envoyer_ntfy(cfg: dict, titre: str, message: str, priorite: int = 4, tags=None, click: str = "",
+                 a_partir_de: dt.datetime | None = None):
     canal = os.environ.get("NTFY_TOPIC", "")
     if not canal:
         return False
@@ -149,6 +157,8 @@ def envoyer_ntfy(cfg: dict, titre: str, message: str, priorite: int = 4, tags=No
     corps = {"topic": canal, "title": titre, "message": message, "priority": priorite, "tags": tags or []}
     if click:
         corps["click"] = click
+    if a_partir_de is not None:            # livraison programmée chez ntfy, comme les notifications du matin
+        corps["delay"] = str(int(a_partir_de.timestamp()))
     r = requests.post(serveur, json=corps, headers=en_tetes, timeout=30)
     r.raise_for_status()
     return True
