@@ -1,4 +1,4 @@
-{"maj": "2026-12-26", "articles": {
+{"maj": "2026-12-27", "articles": {
 "doi:10.12688/f1000research.192797.1": {"verifie": "2026-12-26"},
 "doi:10.17605/osf.io/4uvnq": {"verifie": "2026-12-26"},
 "doi:10.17605/osf.io/5wy6h": {"liens": [{"genre": "version", "doi": "10.1080/00049530.2026.2757893", "revue": "Australian Journal of Psychology", "date": "2026-12-14", "par": "openalex", "trouve": "2026-12-26"}], "verifie": "2026-12-26"},
@@ -302,6 +302,7 @@
 "doi:10.5281/zenodo.25503534": {"verifie": "2026-12-26"},
 "doi:10.5281/zenodo.25518178": {"verifie": "2026-12-26"},
 "doi:10.5281/zenodo.25553044": {"verifie": "2026-12-26"},
+"doi:10.5281/zenodo.25617389": {"verifie": "2026-12-27"},
 "doi:10.6084/m9.figshare.34999609": {"verifie": "2026-12-26"},
 "doi:10.6084/m9.figshare.35007598": {"verifie": "2026-12-26"},
 "doi:10.6084/m9.figshare.35032399": {"verifie": "2026-12-26"},
