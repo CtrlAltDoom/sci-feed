@@ -11975,7 +11975,7 @@
 "date": "2026-11-27"
 },
 "revue_oa": "S85201822",
-"libre_verifie": "2026-11-27"
+"libre_verifie": "2026-12-27"
 },
 {
 "id": "doi:10.1002/jpn3.70639",
@@ -12072,7 +12072,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43098435/",
-"url_libre": "",
+"url_libre": "https://doi.org/10.1016/j.nbd.2026.107697",
 "types": [],
 "preprint": false,
 "retracte": false,
@@ -12118,7 +12118,7 @@
 "date": "2026-11-28"
 },
 "revue_oa": "",
-"libre_verifie": "2026-11-27"
+"libre_verifie": "2026-12-27"
 },
 {
 "id": "doi:10.1016/j.envres.2026.126297",
@@ -12187,7 +12187,7 @@
 "date": "2026-11-27"
 },
 "revue_oa": "",
-"libre_verifie": "2026-11-27"
+"libre_verifie": "2026-12-27"
 },
 {
 "id": "doi:10.1016/j.bbi.2026.107287",
@@ -12250,7 +12250,7 @@
 "date": "2026-11-28"
 },
 "revue_oa": "",
-"libre_verifie": "2026-11-27"
+"libre_verifie": "2026-12-27"
 },
 {
 "id": "doi:10.1016/j.ebiom.2026.106580",
@@ -12351,7 +12351,7 @@
 "date": "2026-11-27"
 },
 "revue_oa": "S121125331",
-"libre_verifie": "2026-11-27"
+"libre_verifie": "2026-12-27"
 },
 {
 "id": "doi:10.1080/0167482x.2026.2711672",
@@ -12368,7 +12368,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43095808/",
-"url_libre": "",
+"url_libre": "https://www.tandfonline.com/doi/pdf/10.1080/0167482X.2026.2711672?needAccess=true",
 "types": [
 "Review"
 ],
@@ -12416,7 +12416,7 @@
 "date": "2026-11-28"
 },
 "revue_oa": "",
-"libre_verifie": "2026-11-27"
+"libre_verifie": "2026-12-27"
 },
 {
 "id": "doi:10.1515/biol-2025-1405",
@@ -12664,7 +12664,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43098197/",
-"url_libre": "",
+"url_libre": "https://www.brainstimjrnl.com/article/S1935-861X(26)00240-8/pdf",
 "types": [
 "Letter"
 ],
@@ -12681,7 +12681,7 @@
 "ajoute_le": "2026-11-27",
 "fiche": null,
 "revue_oa": "",
-"libre_verifie": "2026-11-27"
+"libre_verifie": "2026-12-27"
 },
 {
 "id": "doi:10.21203/rs.3.rs-11627500/v1",
@@ -13125,7 +13125,7 @@
 "date": "2026-11-27"
 },
 "revue_oa": "S108301449",
-"libre_verifie": "2026-11-27"
+"libre_verifie": "2026-12-27"
 },
 {
 "id": "doi:10.1038/s41380-026-03968-8",
@@ -13201,7 +13201,7 @@
 "date": "2026-11-27"
 },
 "revue_oa": "S71149355",
-"libre_verifie": "2026-11-27"
+"libre_verifie": "2026-12-27"
 },
 {
 "id": "doi:10.20944/preprints202611.2551.v1",
@@ -13602,7 +13602,7 @@
 "date": "2026-11-27"
 },
 "revue_oa": "S4306463409",
-"libre_verifie": "2026-11-27"
+"libre_verifie": "2026-12-27"
 },
 {
 "id": "doi:10.3389/fmicb.2026.2034621",
@@ -14929,7 +14929,7 @@
 "date": "2026-11-27"
 },
 "revue_oa": "",
-"libre_verifie": "2026-11-27"
+"libre_verifie": "2026-12-27"
 },
 {
 "id": "doi:10.32383/appdr/242023",
@@ -15264,7 +15264,7 @@
 "date": "2026-11-27"
 },
 "revue_oa": "",
-"libre_verifie": "2026-11-27"
+"libre_verifie": "2026-12-27"
 },
 {
 "id": "doi:10.1364/oe.616213",
@@ -15692,7 +15692,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43096115/",
-"url_libre": "",
+"url_libre": "https://storage.imrpress.com/IMR/2122601569673257000/application/1757-448X-25-11-55300.pdf",
 "types": [],
 "preprint": false,
 "retracte": false,
@@ -15740,7 +15740,7 @@
 "date": "2026-11-28"
 },
 "revue_oa": "",
-"libre_verifie": "2026-11-27"
+"libre_verifie": "2026-12-27"
 },
 {
 "id": "doi:10.3390/cimb48111222",
@@ -16700,7 +16700,7 @@
 "date": "2026-11-27"
 },
 "revue_oa": "",
-"libre_verifie": "2026-11-27"
+"libre_verifie": "2026-12-27"
 },
 {
 "id": "doi:10.3390/mi17111272",
@@ -17367,7 +17367,7 @@
 "date": "2026-11-27"
 },
 "revue_oa": "S2764745268",
-"libre_verifie": "2026-11-27"
+"libre_verifie": "2026-12-27"
 },
 {
 "id": "doi:10.1159/pps/aemag021",
@@ -17393,7 +17393,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43097418/",
-"url_libre": "",
+"url_libre": "https://doi.org/10.1159/pps/aemag021",
 "types": [],
 "preprint": false,
 "retracte": false,
@@ -17441,7 +17441,7 @@
 "date": "2026-11-28"
 },
 "revue_oa": "S184803288",
-"libre_verifie": "2026-11-27"
+"libre_verifie": "2026-12-27"
 },
 {
 "id": "doi:10.1186/s41232-026-00442-4",

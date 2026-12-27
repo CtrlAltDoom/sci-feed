@@ -1,5 +1,1844 @@
 [
 {
+"id": "doi:10.1111/psyp.70487",
+"titre": "Heartbeat Perception Is Dissociable Into Subjective Detection and Temporal Judgment",
+"resume": "Heartbeat perception is widely studied as a behavioral index of interoception, yet different cardiac tasks share little variance, and what each task measures remains unclear. We developed the oneshot heartbeat detection task, in which each trial yields a subjective heartbeat detection response (a keypress upon first feeling a heartbeat) and, after a variable waiting interval, a cardiovisual synchrony judgment. As an exteroceptive control, the same trial structure was also implemented in a matched sound condition. Across three experiments (n = 43, 24, 21), subjective heartbeat detection on a given trial increased confidence in the synchrony judgment but not accuracy. Synchrony sensitivity (discrimination of synchrony from delayed visual cues) remained stable across waiting intervals from 2 to 22 heartbeats. Cross-study analysis revealed that heartbeat counting performance was related to how frequently participants subjectively detected heartbeats and to how readily they endorsed synchrony, but not to synchrony sensitivity. In Experiment 1, the analogous indices in a matched sound condition showed no such relation. These data show that subjective detection and temporal judgment of heartbeats are dissociable components of heartbeat perception. We argue that weak convergence across cardiac paradigms may reflect this component structure rather than failures of measurement.",
+"auteurs": [
+"Haruki Y",
+"Suzuki K",
+"Terasawa Y",
+"Ogawa K",
+"Blanke O",
+"Yotsumoto Y"
+],
+"revue": "Psychophysiology",
+"date": "2027-01-01",
+"doi": "10.1111/psyp.70487",
+"pmid": "43242227",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43242227/",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"alexithymie"
+],
+"ajoute_le": "2026-12-27",
+"fiche": {
+"verdict": "La perception cardiaque intéroceptive se sépare en deux composantes indépendantes : la détection subjective et le jugement temporel de synchronie.",
+"type_etude": "expérimentale",
+"design": [],
+"population": "88 sujets sains (exp 1: n=43, exp 2: n=24, exp 3: n=21)",
+"intervention": "Tâche de détection cardiaque one-shot vs condition contrôle auditive",
+"resultats_cles": [
+"La détection subjective d'un battement augmente la confiance du jugement, mais pas son exactitude.",
+"La sensibilité à la synchronie reste stable de 2 à 22 battements d'attente.",
+"Le comptage cardiaque dépend de la fréquence de détection subjective et de l'adhésion à la synchronie, non de la sensibilité exacte."
+],
+"conclusion": "La détection subjective et le jugement temporel des battements cardiaques sont des composantes dissociables de l'intéroception.",
+"limites": [
+"Petits effectifs par expérience",
+"Sujets sains uniquement"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 4,
+"pertinence_raison": "Éclaire la mesure de l'intéroception, concept clé dans l'hypervigilance et les troubles digestifs fonctionnels.",
+"mots_cles_fr": [
+"intéroception",
+"perception cardiaque",
+"hypervigilance"
+],
+"titre_court": "Dissociation des composantes de l'intéroception",
+"conclusion_simple": "Sentir son cœur et juger précisément sa fréquence sont deux processus distincts, éclairant les biais d'évaluation de l'intéroception.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "35987c0c"
+},
+"revue_oa": "",
+"libre_verifie": "2026-12-27"
+},
+{
+"id": "doi:10.4240/wjgs.129333",
+"titre": "Symptom clusters and quality of life in patients with an ostomy after rectal cancer surgery: A cross-sectional study",
+"resume": "BACKGROUND Patients with an ostomy after rectal cancer surgery frequently experience multiple concurrent symptoms that interact and amplify one another. Symptom clusters better reflect the overall symptom burden than isolated symptoms, yet systematic evidence on symptom clusters and their association with quality of life (QOL) in this population remains limited. AIM To describe the prevalence of symptoms and the level of QOL, to identify characteristic symptom clusters, and to explore the factors associated with QOL in patients with an ostomy after rectal cancer surgery. METHODS A cross-sectional survey was conducted among 163 patients with a permanent ostomy following rectal cancer surgery at a tertiary grade A hospital in Suzhou, China. A symptom assessment scale (severity and interference rated 0-10) and the Stoma-QOL scale were administered. Symptom clusters were extracted by exploratory factor analysis (principal component extraction with Varimax rotation). Group comparisons were performed using t tests and one-way ANOVA, correlations were examined with Pearson analysis, and factors independently associated with QOL were identified by multiple linear stepwise regression. RESULTS The prevalence of the 18 assessed symptoms ranged from 85.9% to 95.7%, with a mean of 16.36 ± 2.27 symptoms per patient. Four symptom clusters were extracted—the fatigue-general, gastrointestinal, emotional-sleep, and pain-neurological clusters—explaining 67.31% of the total variance. The mean total Stoma-QOL score was 51.04 ± 6.43. All four symptom clusters were negatively correlated with QOL (r = -0.164 to -0.295, P < 0.05). The stepwise regression model explained 55.5% of the variance in QOL (adjusted R 2 = 0.555, F = 21.24, P < 0.001). History of stoma complications, radiotherapy or chemotherapy, ileostomy, dependence on professional stoma care, and low family income were associated with poorer QOL, whereas self-care and higher income were associated with higher QOL. The emotional-sleep symptom cluster was independently associated with lower QOL; the association for the fatigue-general cluster was borderline (P = 0.051). CONCLUSION Patients with an ostomy after rectal cancer surgery have a substantial symptom burden organized into four exploratory symptom clusters. Symptom clusters, together with clinical and socio-economic factors, are associated with QOL. Cluster-based nursing assessment—emphasizing complication prevention, self-care support, and management of fatigue, sleep, and emotional symptoms—may help inform care, but longitudinal and interventional studies are needed to confirm these findings.",
+"auteurs": [
+"Qian Zhang",
+"Zu-Jing Wang",
+"Yu Ma",
+"Chao Gu",
+"Lihong Yang",
+"Wei Shen"
+],
+"revue": "World Journal of Gastrointestinal Surgery",
+"date": "2026-12-27",
+"doi": "10.4240/wjgs.129333",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.4240/wjgs.129333",
+"url_libre": "https://doi.org/10.4240/wjgs.129333",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S91520407"
+},
+{
+"id": "doi:10.4240/wjgs.126223",
+"titre": "Risk-adapted organ preservation in gastrointestinal cancer surgery",
+"resume": "Radical resection remains necessary for many gastrointestinal cancers, but loss of swallowing, nutrition, continence, endocrine function, and quality of life has made organ preservation a relevant oncologic endpoint. This narrative minireview synthesizes selected PubMed/MEDLINE literature from January 2010 to September 2026, supplemented by guidelines and reference lists, across gastric, esophageal, colorectal, and pancreatic settings. Its broad scope supports cross-organ comparison rather than exhaustive disease-specific guidance. Established approaches include curative endoscopic resection of superficial tumors with low nodal risk. Function-preserving operations offer procedure-specific benefits that must be balanced against morbidity and regional control. Rectal watch-and-wait is guideline-supported for selected complete responders within experienced multidisciplinary programs. Esophageal active surveillance met a prespecified two-year survival non-inferiority criterion, but long-term equivalence remains unproven. Sentinel-node-guided gastric preservation has not established oncologic non-inferiority. Pancreatic surveillance or parenchyma-sparing surgery primarily concerns selected premalignant, benign, or low-grade lesions and should not be extrapolated to pancreatic ductal adenocarcinoma. The proposed framework links staging and selection to response verification, surveillance, and timely curative salvage. It is an interpretive synthesis, not a formal guideline. Circulating tumor DNA, radiomics, and artificial intelligence require prospective evidence of clinical utility before they can independently justify treatment omission.",
+"auteurs": [
+"Xin Du",
+"Xiao-Tong Zhang",
+"Yan Jiao",
+"Bin Zhang",
+"He-Lei Wang"
+],
+"revue": "World Journal of Gastrointestinal Surgery",
+"date": "2026-12-27",
+"doi": "10.4240/wjgs.126223",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.4240/wjgs.126223",
+"url_libre": "https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&typeid=2&id=126223&filepath=8E31D0401EB18CD6271A9142AB7E05E3C2A234C1ED90F25370D8B539C9159E2693A528E7C889CC34",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S91520407"
+},
+{
+"id": "doi:10.4240/wjgs.124976",
+"titre": "Subtotal colectomy with antiperistaltic cecorectal anastomosis for slow-transit constipation: Side-to-side vs end-to-side",
+"resume": "BACKGROUND Surgery is indicated for slow-transit constipation (STC) after failed conservative treatment. Traditional total or subtotal colectomy with various anastomoses carries postoperative complications. We adopted a new side-to-side anastomosis method with good efficacy. AIM To compare clinical outcomes of laparoscopic subtotal colectomy using side-to-side cecorectal anastomosis (SC-ACRA-SS) vs end-to-side anastomosis (SC-ACRA-ES) for STC. METHODS This dual-centre retrospective cohort study included 78 STC patients from two centres. All patients were married females aged ≥ 25 years who met the Rome IV criteria for constipation; confirmed diagnosis of STC; had failed non-surgical treatment for > 5 years; and had a Wexner constipation score (WCS) ≥ 15. Thirty-nine patients treated with laparoscopic SC-ACRA-ES were included in the end-to-side anastomosis (ES) group and 39 patients with laparoscopic SC-ACRA-SS were included in the side-to-side anastomosis (SS) group. Efficacy was compared between the groups, including daily bowel frequency and Wexner Incontinence Scale score at 3, 6, and 12 months postoperatively; WCS, Gastrointestinal Quality of Life Index (GIQLI), abdominal pain intensity [numerical rating scale (NRS)], abdominal pain frequency score, and abdominal bloating frequency score before surgery and at 3, 6, 12, and 24 months postoperatively; postoperative complications; and barium emptying time on barium meal examination at 1 year after surgery. RESULTS Baseline characteristics were comparable (all P > 0.05) with no significant differences in operative time, blood loss, or hospital stay. Both groups showed significant improvements in WCS, GIQLI, abdominal pain frequency, and bloating frequency at 3, 6, 12, 24 months vs baseline, but ES group had no abdominal pain frequency improvement at 3 months. SS group had significant NRS improvement at 12 months and 24 months (P < 0.05). Daily bowel frequency and Wexner Incontinence Scale were better in SS at 3, 6, 12 months, and in WCS, GIQLI, and bloating frequency at all postoperative time points. Abdominal pain frequency and NRS were similar at 3 months but significantly better in SS at 6, 12, 24 months. Barium emptying time was shorter in SS at 12 months. Grade ≥ 2 complications occurred in 4 SS patients and 5 ES patients. CONCLUSION SC-ACRA-SS was associated with better functional outcomes and quality of life compared with SC-ACRA-ES in this selected cohort. However, these preliminary findings require validation in a prospective randomised controlled trial before broader clinical adoption can be recommended.",
+"auteurs": [
+"Zhi-Biao Mei",
+"Xuke Liu",
+"Yong-Li Cao",
+"Shen Tian",
+"Qingli Liu",
+"Shi-You Xu",
+"Jiang-fan MA",
+"Dong Wei"
+],
+"revue": "World Journal of Gastrointestinal Surgery",
+"date": "2026-12-27",
+"doi": "10.4240/wjgs.124976",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.4240/wjgs.124976",
+"url_libre": "https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&typeid=2&id=124976&filepath=8E31D0401EB18CD6271A9142AB7E05E3C6E224A7005E47B6DD3F3F127A111FC6C2E13E3E8599FD57",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S91520407"
+},
+{
+"id": "doi:10.4240/wjgs.123942",
+"titre": "Effect of enhanced recovery after surgery in the perioperative period of grade III–IV complex colorectal cancer surgery",
+"resume": "BACKGROUND The enhanced recovery after surgery (ERAS) protocol benefits rehabilitation and hospital stay reduction in patients undergoing colorectal cancer (CRC) surgery through optimized perioperative care. However, relevant evidence remains insufficient for grade III–IV complex cases with severe surgical trauma, strong stress responses, high complication risks, and slow recovery under routine nursing. We hypothesized that ERAS-based perioperative nursing would facilitate postoperative recovery, reduce complications, and improve the nutritional and mental status of patients. AIM To explore ERAS efficacy in the perioperative care of patients undergoing grade III-IV complex surgery for CRC. METHODS A total of 180 patients who underwent grade III-IV complex surgery for CRC were enrolled and divided into an observation group (n = 90) and a control group (n = 90) according to different perioperative nursing strategies. Postoperative gastrointestinal function recovery indicators, pain degree, inflammatory indicators, incidence of complications, rehabilitation and hospitalization-related indicators, nutritional status, mental state, and nursing satisfaction level were compared between the two groups. RESULTS Compared to the control group, the observation group exhibited a significantly faster gastrointestinal recovery and a shorter time to first flatus, defecation, and oral intake (all P < 0.001). The observation group also had lower Visual Analogue Scale scores and shorter peak pain durations than the control group (P < 0.01). The complication rate declined significantly with the implementation of the ERAS protocol, with no severe adverse events. Early ambulation, catheter removal, shorter hospital stay, and lower hospitalization costs were observed in the observation group (all P < 0.001). Additionally, the observation group exhibited higher serum nutritional indices, lower Self-Rating Anxiety Scale and Self-Rating Depression Scale scores, and higher nursing satisfaction than the control group. CONCLUSION ERAS improves recovery, pain control, safety, and satisfaction after complex surgeries for CRC.",
+"auteurs": [
+"Xing Gao",
+"Jia-Lin Ge"
+],
+"revue": "World Journal of Gastrointestinal Surgery",
+"date": "2026-12-27",
+"doi": "10.4240/wjgs.123942",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.4240/wjgs.123942",
+"url_libre": "https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&typeid=2&id=123942&filepath=8E31D0401EB18CD6271A9142AB7E05E35E9DEACB5673F9C0F60F9E8906175216638C6381EACF52AC",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S91520407"
+},
+{
+"id": "doi:10.1177/10738584261510981",
+"titre": "Vagus Nerve Stimulation: From Implantable Devices to Non-Invasive Neuromodulation and Precision Bioelectronic Medicine",
+"resume": "Vagus nerve stimulation (VNS) has evolved from an implantable therapy for drug-resistant epilepsy and treatment-resistant depression into a rapidly expanding platform for bioelectronic medicine. The emergence of non-invasive VNS (nVNS), particularly transauricular VNS, has accelerated this transformation by removing surgical constraints while enabling modulation of central autonomic pathways. Concurrent advances in systems neuroscience, neuroimmunology, autonomic physiology, and microbiota-gut-brain research have further redefined the vagus nerve as a major regulator of whole-body homeostasis, integrating neural, autonomic, immune, inflammatory, and metabolic processes. This Progress in Clinical Neuroscience article proposes that nVNS represents more than a technological innovation: it constitutes a paradigm shift from device-centered stimulation toward mechanism-driven precision neuromodulation. We review the neurobiological foundations of vagal neuromodulation and emerging translational evidence across neurological, psychiatric, inflammatory, gastrointestinal, autonomic, and rehabilitation disorders. We also examine current challenges, including heterogeneity of stimulation protocols, incomplete target-engagement validation, limited biomarker standardization, and insufficient large-scale clinical evidence. Future development will require rigorous randomized trials, disease-specific stimulation protocols, predictive biomarkers, wearable physiological monitoring, and adaptive closed-loop approaches integrating artificial intelligence. Together, these advances may establish nVNS as a personalized, multimodal therapeutic platform within precision bioelectronic medicine.",
+"auteurs": [
+"Azabou E"
+],
+"revue": "The Neuroscientist : a review journal bringing neurobiology, neurology and psychiatry",
+"date": "2026-12-26",
+"doi": "10.1177/10738584261510981",
+"pmid": "43242345",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43242345/",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"europepmc",
+"pubmed"
+],
+"themes": [
+"psy_digestif",
+"psychogastro"
+],
+"ajoute_le": "2026-12-27",
+"fiche": {
+"verdict": "La stimulation du nerf vague évolue vers des approches non invasives ciblées, mais manque encore de preuves cliniques de fort niveau.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "Stimulation du nerf vague non invasive (nVNS) vs invasive / contrôle",
+"resultats_cles": [
+"La nVNS transauriculaire permet de moduler les voies autonomes centrales sans chirurgie.",
+"Consensus émergent sur le rôle du nerf vague dans l'homéostasie axe intestin-cerveau et l'inflammation.",
+"Obstacles actuels : hétérogénéité des protocoles, manque de biomarqueurs et d'essais cliniques à grande échelle."
+],
+"conclusion": "La nVNS représente un changement de paradigme vers la neuromodulation de précision, nécessitant des essais randomisés rigoureux.",
+"limites": [
+"Manque de preuves cliniques à grand effectif",
+"Hétérogénéité des protocoles de stimulation"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Utile pour comprendre les perspectives technologiques de neuromodulation de l'axe gut-brain.",
+"mots_cles_fr": [
+"stimulation nerf vague",
+"axe intestin-cerveau",
+"neuromodulation"
+],
+"titre_court": "Stimulation non invasive du nerf vague",
+"conclusion_simple": "La stimulation vagale non invasive est prometteuse pour l'axe intestin-cerveau mais nécessite des essais cliniques plus solides.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "fbc4394a"
+},
+"revue_oa": "",
+"libre_verifie": "2026-12-27"
+},
+{
+"id": "doi:10.1136/bmjopen-2026-123246",
+"titre": "Cost-effectiveness of internet-delivered exposure therapy versus healthy lifestyle promotion for patients with persistent physical symptoms: secondary analysis of the SOMEX1 randomised controlled trial",
+"resume": "OBJECTIVES: To evaluate the cost-effectiveness of internet-delivered exposure therapy versus internet-delivered healthy lifestyle promotion for patients with persistent physical symptoms. DESIGN: Cost-effectiveness evaluation based on randomised controlled trial. SETTING: Primary care centre in Stockholm, Sweden. PARTICIPANTS: Adults with persistent physical symptoms, for example, cardiopulmonary symptoms, fatigue, gastrointestinal symptoms or pain. These symptoms could be medically explained or not. The trial did not include participants whose principal clinical problem was a non-somatoform psychiatric disorder or health anxiety. INTERVENTIONS: Internet-delivered exposure therapy (n=80) versus internet-delivered healthy lifestyle promotion (n=81) for 10 weeks. PRIMARY AND SECONDARY OUTCOME MEASURES: Societal and healthcare perspectives were explored. Patient-reported resource use (Trimbos/iMTA questionnaire for costs associated with psychiatric illness), healthcare tariffs and listed market prices were used to estimate costs. The primary analysis of cost-effectiveness focused on somatic symptom burden (Patient Health Questionnaire 15) as the effect outcome. Secondary analyses focused on reactivity to symptoms (Somatic Symptom Disorder B-criteria scale 12) and quality-adjusted life years. RESULTS: From a societal perspective, focusing on the primary cost-effectiveness analysis of net societal costs in relation to the rate of minimal clinically important improvement in somatic symptom burden, exposure therapy was associated with both lower per-patient costs (€-1466) and higher effect (absolute risk difference of 0.21) and was thus dominant. From a healthcare perspective, the result was similar but with a smaller difference in per-patient costs (€-280). Focusing instead on quality of life, the primary societal-perspective analysis was indicative of lower per-patient costs (€-1466) combined with higher mean quality-adjusted life years (0.02). At the primary willingness-to-pay threshold of €23 293 per QALY, exposure therapy had a 69% probability of cost-effectiveness vs healthy lifestyle promotion. CONCLUSIONS: Internet-delivered exposure therapy is probably more cost-effective than internet-delivered healthy lifestyle promotion for patients with persistent physical symptoms. TRIAL REGISTRATION NUMBER: NCT04942028.",
+"auteurs": [
+"Hybelius J",
+"Af Winklerfelt Hammarberg S",
+"Lorentzson M",
+"Fotoohi H",
+"Kjellvén Sjöberg V",
+"Axelsson E"
+],
+"revue": "BMJ open",
+"date": "2026-12-26",
+"doi": "10.1136/bmjopen-2026-123246",
+"pmid": "43243330",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43243330/",
+"url_libre": "",
+"types": [
+"Comparative Study",
+"Randomized Controlled Trial"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psy_digestif",
+"psychotherapies"
+],
+"ajoute_le": "2026-12-27",
+"fiche": {
+"verdict": "L'exposition via internet est dominante et probablement plus coût-efficace que la promotion d'un mode de vie sain dans les symptômes physiques persistants.",
+"type_etude": "cohorte",
+"design": [
+"analyse secondaire",
+"essai randomisé"
+],
+"population": "161 adultes avec symptômes physiques persistants (80 exposition, 81 contrôle)",
+"intervention": "Thérapie d'exposition par internet (10 sem) vs promotion d'un mode de vie sain par internet (10 sem)",
+"resultats_cles": [
+"Économie nette de 1466 € par patient et gain d'efficacité (différence de risque absolu de 0,21) pour l'exposition (perspective sociétale).",
+"69 % de probabilité d'être coût-efficace au seuil de 23 293 €/QALY."
+],
+"conclusion": "L'exposition par internet est probablement plus coût-efficace que la promotion d'un mode de vie sain pour les patients ayant des symptômes physiques persistants.",
+"limites": [
+"Coûts rapportés par les patients",
+"Analyse secondaire d'essai"
+],
+"niveau_preuve": 3,
+"critere_principal": "significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Démontre l'intérêt économique et l'efficacité de l'exposition (TCC) dans les troubles somatiques fonctionnels.",
+"mots_cles_fr": [
+"symptômes physiques persistants",
+"thérapie d'exposition",
+"coût-efficacité",
+"TCC en ligne"
+],
+"titre_court": "Coût-efficacité de l'exposition web dans les somatisations",
+"conclusion_simple": "La thérapie d'exposition en ligne semble plus coût-efficace que la promotion de la santé pour traiter les symptômes physiques persistants.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "35dea42c"
+},
+"revue_oa": "",
+"libre_verifie": "2026-12-27"
+},
+{
+"id": "doi:10.1136/bmjopen-2026-120831",
+"titre": "Mainstreaming genetics: can a digital platform scale and spread oncologist-initiated genetic testing? A protocol for a Canadian pragmatic randomised controlled trial",
+"resume": "BACKGROUND: To reduce pressure on genetics clinics and increase efficiency, some cancer centres are mainstreaming genetic testing. This can lead to significant practice variation, lack of coordinated care and negative psychological effects on patients. A digital platform can provide a more efficient, standardised approach to delivering mainstream cancer genetic testing. We adapted the validated Genetics Adviser for Mainstream care (GA-Mainstream), a patient-centred digital health platform serving as an adjunct to usual care. This work will evaluate the effectiveness of the GA-Mainstream in improving patients' psychological outcomes, knowledge and empowerment by supporting clinical delivery of genetic test results in oncology. METHODS: A mixed-methods pragmatic randomised controlled superiority trial will be conducted with ~180 English-speaking adults referred for mainstream genetic testing related to ovarian, pancreatic, breast, prostate or gastrointestinal cancers in Ontario, Canada. Participants will be randomised; the intervention group will use the GA-Mainstream to support the delivery of their genetic testing. The control group will receive standard of care. The primary outcome is test-specific distress measured using the Multidimensional Impact of Cancer Risk Assessment (MICRA) scale. Secondary outcomes include knowledge, empowerment, generalised distress, risk perception, quality of life and intended health behaviour change. Data will be collected from all participants at baseline and three additional time points. Intervention arm participants will complete two additional questionnaires, once after each use of the platform. Mean test-specific distress scores at two weeks post-result disclosure will be calculated using a t-test following the intention-to-treat approach. Secondary analyses will evaluate differences in test-specific distress between arms at various time points. A subset of participants will be interviewed to explore their experiences, and data will be analysed using interpretive description. ETHICS AND DISSEMINATION: This study has been approved by the Clinical Trials Ontario Research Ethics Board (CTO#4066). Findings will be presented to study participants, patients, clinicians, academic and decision-maker audiences. TRIAL REGISTRATION NUMBER: NCT07387263.",
+"auteurs": [
+"Assamad D",
+"Clausen M",
+"Chang K",
+"Kodida R",
+"Graham T",
+"Ott K",
+"Panchal S",
+"Piccinin C",
+"Bell K",
+"Eisen A",
+"Elser C",
+"Scheer A"
+],
+"revue": "BMJ open",
+"date": "2026-12-26",
+"doi": "10.1136/bmjopen-2026-120831",
+"pmid": "43243302",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43243302/",
+"url_libre": "",
+"types": [
+"Pragmatic Clinical Trial",
+"Randomized Controlled Trial"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "",
+"libre_verifie": "2026-12-27"
+},
+{
+"id": "doi:10.1016/j.urology.2026.12.022",
+"titre": "Holmium Laser Enucleation Before Definitive Radiotherapy for Prostate Cancer: Prospective Functional and Toxicity Outcomes",
+"resume": "OBJECTIVE: To evaluate urinary functional outcomes and radiotherapy-related toxicity after holmium laser enucleation of the prostate (HoLEP) before definitive radiotherapy in patients with prostate cancer and significant bladder outlet obstruction. METHODS: This prospective single-center study included 37 men with localized or locally advanced prostate adenocarcinoma, prostate volume ≥60 g, and symptomatic benign prostatic obstruction who underwent HoLEP followed by definitive external beam radiotherapy. The primary endpoint was change in International Prostate Symptom Score (IPSS) from baseline to 1 year after HoLEP. Secondary outcomes included quality of life, continence, maximum urinary flow rate (Qmax), postvoid residual volume (PVR), prostate volume, prostate-specific antigen (PSA), and RTOG/EORTC radiotherapy-related toxicity. RESULTS: Mean follow-up was 21.5±6.7 months. At 1 year, mean IPSS decreased from 20.0±7.9 to 9.3±6.7, Qmax increased from 7.6±3.8 to 17.7±9.2mL/s, PVR decreased from 100.7±79.7 to 20.3±18.5mL, and prostate volume decreased from 118.4±54.2 to 15.1±10.6g (all P<.001). Functional outcomes remained stable between 8 weeks and 1 year, and all patients achieved social continence. PSA decreased significantly during follow-up (P<.0001), with no biochemical recurrence observed. Acute grade 1 and 2 genitourinary toxicity occurred in 24.3% and 18.9% of patients, respectively, while gastrointestinal toxicity occurred in 16.2% and 5.4%, respectively. No grade ≥3 acute toxicity occurred. CONCLUSION: HoLEP before definitive prostate radiotherapy was associated with sustained improvement in urinary function, preserved continence, and no severe acute radiation-related toxicity. These prospective findings support HoLEP as a potential strategy for selected patients with significant bladder outlet obstruction before radiotherapy.",
+"auteurs": [
+"Diniz VS",
+"Gabrich PN",
+"Favorito LA",
+"Lara CMC",
+"Damião R"
+],
+"revue": "Urology",
+"date": "2026-12-26",
+"doi": "10.1016/j.urology.2026.12.022",
+"pmid": "43243249",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43243249/",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "",
+"libre_verifie": "2026-12-27"
+},
+{
+"id": "doi:10.1093/joneph/aajag320",
+"titre": "Gastrointestinal Symptoms in ADPKD: Associations with Kidney-Liver Volume, Psychosocial Factors, and Dietary Patterns[1]",
+"resume": "BACKGROUND: Gastrointestinal (GI) symptoms are common in autosomal dominant polycystic kidney disease (ADPKD) and are often attributed to organ enlargement, although the contribution of psychological and dietary factors remains unclear. We examined associations between GI symptoms and organ volumes, anxiety, depression, Mediterranean diet adherence, and tolvaptan use in ADPKD patients. METHODS: We conducted a cross-sectional study of 48 patients with ADPKD. GI symptoms were assessed with the Gastrointestinal Symptom Rating Scale (GSRS), anxiety and depression with the Hospital Anxiety and Depression Scale (HADS), and dietary patterns with the Mediterranean Diet Adherence Screener (MEDAS). Kidney and liver volumes were measured by magnetic resonance imaging and adjusted for height. RESULTS: Mean age was 44.0 ± 9.0 years, 60.4% were male, and mean estimated glomerular filtration rate was 75.0 ± 31.8 mL/min/1.73 m2. Clinically significant anxiety and depression were present in 39.6% and 41.7% of patients, respectively. Mean MEDAS score was 6.35 ± 1.94, and 50% of patients showed adequate Mediterranean diet adherence. GSRS total score was not associated with height-adjusted kidney, liver, or combined kidney-liver volume, or with MEDAS score. In contrast, GSRS total score correlated with HADS anxiety and depression scores. In multivariable analysis, only anxiety remained independently associated with GSRS total score (β = 0.025, p < 0.001). Patients receiving tolvaptan had larger kidney volumes but similar GSRS scores compared with non-users. CONCLUSIONS: In ADPKD, GI symptoms were associated with anxiety but not with organ volume, highlighting the potential value of psychological assessment in comprehensive patient care.",
+"auteurs": [
+"Ozcan SG",
+"Ersoy Y",
+"Tekgol NC",
+"Sirolu S",
+"Atli Z",
+"Murt A",
+"Dincer MT",
+"Trabulus S",
+"Seyahi N"
+],
+"revue": "Journal of nephrology",
+"date": "2026-12-26",
+"doi": "10.1093/joneph/aajag320",
+"pmid": "43242305",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43242305/",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"europepmc",
+"pubmed"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "",
+"libre_verifie": "2026-12-27"
+},
+{
+"id": "doi:10.1177/08862605261517271",
+"titre": "Reducing Depression and Anxiety in Iranian Women Experiencing Intimate Partner Violence: Effects of a Brief ACT Intervention Focused on Repetitive Negative Thinking",
+"resume": "Intimate partner violence (IPV) profoundly affects Iranian women's mental health, yet cultural stigma, legal barriers, and structural obstacles often limit access to effective treatment for related depression and anxiety. This study provides initial evidence for a culturally sensitive, brief acceptance and commitment therapy (ACT) protocol targeting repetitive negative thinking (RNT) as a key cognitive process maintaining these disorders. A single-subject, multiple-baseline design across participants was implemented with eight adult Iranian women recruited through legal and welfare referral pathways. All participants met inclusion criteria for severe depression and anxiety on the Depression Anxiety and Stress Scale-21 and reported IPV severity above threshold on the Haj-Yahia Violence Against Women Questionnaire. Following a stable 4-week baseline phase, participants received three individually delivered ACT sessions targeting cognitive defusion, values clarification, and committed action, supplemented by daily audio-guided practice exercises and a 4-week follow-up period. Depression and anxiety were assessed weekly throughout all phases. Visual analysis, percentage of nonoverlapping data, and Tau-U statistics showed robust and sustained reductions in symptoms, with mean improvements of over 40% for depression and 35% for anxiety from baseline to postintervention, largely maintained at follow-up. These preliminary findings suggest that a brief, three-session RNT-focused ACT protocol could provide an accessible, scalable, and culturally adaptable option for improving mental health outcomes among IPV survivors in low-resource settings. Given the small, culturally specific sample and absence of a control group, replication in larger randomized controlled trials and diverse real-world community contexts is recommended to confirm effectiveness, generalizability, and cultural adaptability across different populations of IPV survivors.",
+"auteurs": [
+"Moodi S",
+"Soleimanian AA",
+"Mohammadzadeh Ebrahimi A"
+],
+"revue": "Journal of interpersonal violence",
+"date": "2026-12-26",
+"doi": "10.1177/08862605261517271",
+"pmid": "43242521",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43242521/",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"europepmc",
+"pubmed"
+],
+"themes": [
+"psychotherapies"
+],
+"ajoute_le": "2026-12-27",
+"fiche": {
+"verdict": "Une intervention ACT brève sur la rumination va de pair avec des réductions durables de l'anxiété et de la dépression chez 8 femmes victimes de violences.",
+"type_etude": "expérimentale",
+"design": [
+"cas uniques multiples",
+"ligne de base multiple"
+],
+"population": "8 femmes iraniennes victimes de violences conjugales, anxieuses et dépressives",
+"intervention": "3 séances d'ACT ciblant les pensées négatives répétitives (défusion, valeurs, action engagée) + audios quotidiens",
+"resultats_cles": [
+"Réduction moyenne des symptômes de > 40 % pour la dépression et 35 % pour l'anxiété à post-intervention.",
+"Améliorations maintenues au suivi à 4 semaines (analyses visuelles et Tau-U)."
+],
+"conclusion": "Un protocole ACT court ciblant la rumination pourrait améliorer la santé mentale de femmes victimes de violences conjugales.",
+"limites": [
+"Très petit effectif (n=8)",
+"Absence de groupe contrôle"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Utile pour la pratique de l'ACT brève ciblée sur la rumination/catastrophisation.",
+"mots_cles_fr": [
+"ACT",
+"rumination",
+"anxiété",
+"dépression"
+],
+"titre_court": "ACT brève et rumination chez des femmes victimes de violences",
+"conclusion_simple": "Un format ACT très court ciblant la rumination montre des résultats prometteurs mais préliminaires sur l'anxiété et la dépression.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "622b98de"
+},
+"revue_oa": "",
+"libre_verifie": "2026-12-27"
+},
+{
+"id": "doi:10.59551/ijhmp/25832069/2026.7.3/4.101",
+"titre": "INDICATIONS OF SURGICAL PROCEDURES AND THEIR OUTCOMES IN PATIENTS WITH CHRONIC PANCREATITIS - A PROSPECTIVE OBSERVATIONAL STUDY IN A TERTIARY CARE CENTRE IN CENTRAL INDIA",
+"resume": "Introduction: Chronic pancreatitis is a complex and debilitating disease associated with significant morbidity and reduced quality of life. In many patients, surgery is performed after prolonged periods of medical or endoscopic treatment, which may lead to advanced pancreatic damage and poorer outcomes. Additionally, the choice of surgical procedure often depends on individual patient characteristics and disease patterns, making it important to evaluate the effectiveness of different surgical approaches. This study aims to access the indications and outcomes of surgical interventions in patients with chronic pancreatitis. Methods and Materials: A prospective observational study of 80 adult patients, undergoing surgical procedures for chronic pancreatitis, was performed in Department of General Surgery of Government Medical College and Hospital, Nagpur for a period of 18 months (From December 2024 to June 2026). Results: The majority of patients were males (77.5%), with the highest proportion belonging to the 31-40 years age group (27.5%). Most patients originated from rural areas (65.0%). Alcohol consumption and smoking were identified as major risk factors, being present in 70.0% and 60.0% of patients, respectively. Abdominal pain was the universal presenting symptom occurring in all patients (100%). Preoperative endocrine and exocrine dysfunction were observed in 30.0% and 32.5% of patients, respectively. Pancreatic ductal dilatation as the most common radiological finding (72.5%), followed by pancreatic calcifications (62.5%). Intraoperatively, dilated main pancreatic duct (70.0%), dense peripancreatic adhesions (57.5%) and pancreatic calcifications (52.5%) were the predominant findings. The most common indication for surgical intervention was intractable abdominal pain (42.5%), followed by pancreatic ductal obstruction (20.0%). Frey procedure was the most frequently utilized operation (37.5%), followed by lateral pancreaticojejunostomy (27.5%). Complete pain relief was achieved in 60.0% of patients, while an additional 27.5% experienced partial relief, resulting in IJHMP 2",
+"auteurs": [
+"Kartik Sharma"
+],
+"revue": "Indian Journal of Health Care Medical & Pharmacy Practice",
+"date": "2026-12-26",
+"doi": "10.59551/ijhmp/25832069/2026.7.3/4.101",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.59551/ijhmp/25832069/2026.7.3/4.101",
+"url_libre": "https://doi.org/10.59551/ijhmp/25832069/2026.7.3/4.101",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S4387289984"
+},
+{
+"id": "doi:10.1111/joor.70416",
+"titre": "Oral Health-Related Quality of Life in Older Adults Using Dental Prostheses: Associations With Prosthesis Type, Chewing Function, Appetite and Gastrointestinal Symptoms",
+"resume": "BACKGROUND: The relationships among prosthesis type, chewing function, appetite, nutritional status, gastrointestinal symptoms and oral health-related quality of life in older adults using dental prostheses remain unclear. OBJECTIVE: To examine the associations of prosthesis type, self-reported chewing function, nutritional indicators and gastrointestinal symptom burden with oral health-related quality of life in adults aged 60 years and older using dental prostheses. METHODS: This cross-sectional study included 283 adults aged 60 years and older using four dental prosthesis types at the Faculty of Dentistry, İnönü University. Oral health-related quality of life was assessed using the Oral Health Impact Profile-14 (OHIP-14). Other measures included the Gastrointestinal Symptom Rating Scale (GSRS), Simplified Nutritional Appetite Questionnaire (SNAQ), Mini Nutritional Assessment-Short Form (MNA-SF), self-reported chewing function, anthropometry and 24-hour dietary recall. Associations were examined using adjusted multivariable linear regression with HC3-robust standard errors. RESULTS: Among 283 participants (mean age 67.4 years, 55.5% women), a 0.5-point higher chewing score corresponded to a 5.22-point lower OHIP-14 score (95% CI 3.41-7.04 points lower). A one-point higher SNAQ score corresponded to a 1.10-point lower OHIP-14 score and a 10-point higher GSRS score corresponded to a 1.70-point higher OHIP-14 score. The full model explained 41.2% of the variance. Prosthesis-group estimates were imprecise. CONCLUSION: Participants who reported easier chewing, better appetite or fewer gastrointestinal symptoms also reported better oral health-related quality of life. These cross-sectional associations were observed across a clinic sample using four prosthesis types.",
+"auteurs": [
+"Ustundag I",
+"Toguc H",
+"Ozbek H",
+"Hokelek B",
+"Cavdar M"
+],
+"revue": "Journal of oral rehabilitation",
+"date": "2026-12-25",
+"doi": "10.1111/joor.70416",
+"pmid": "43242106",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43242106/",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"europepmc",
+"pubmed"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "",
+"libre_verifie": "2026-12-27"
+},
+{
+"id": "doi:10.68270/9avd-5fu7",
+"titre": "Hormonal Fluctuations and Their Effects on the Gut Ecosystem",
+"resume": "Bowel symptoms can change within a menstrual cycle and again during the menopausal transition. Oestradiol and progesterone both support epithelial tight junctions, yet their effects on visceral sensitivity differ. Oestradiol can increase mast cell activation and sensitivity to intestinal stimuli. Progesterone relaxes smooth muscle, slows transit and attenuates mast cell activation. Histamine, tryptase and prostaglandins released by mast cells link these hormonal changes to intestinal pain. During menstruation, falling progesterone concentrations reduce the inhibition of intestinal motility. Prostaglandin E2 further stimulates motility and sensitises pain pathways, helping to explain the concurrence of diarrhoea and abdominal cramps. In the luteal phase, rising progesterone can favour constipation. When the rise is insufficient relative to oestrogen exposure, visceral hypersensitivity, bloating and painful contractions may persist. Experimental comparisons in female rats illustrate the interaction between these hormones. Colorectal hyperalgesia was transient in intact animals but persisted for at least four hours in ovariectomised rats receiving oestradiol despite comparable oestrogen concentrations. Adding progesterone attenuated the effect of oestradiol on colorectal sensitivity (Ji et al., 2005). The intestinal microbiota also influences systemic oestrogen exposure. The oestrobolome comprises intestinal bacteria capable of metabolising oestrogens. Bacterial β-glucuronidase deconjugates oestrogens, allowing their reabsorption through enterohepatic circulation. Reduced oestrobolome activity may accentuate the decline in oestrogen availability after menopause. Falling ovarian hormone concentrations may in turn increase intestinal permeability and alter microbial diversity. Irritable bowel syndrome (IBS) becomes less prevalent after menopause, although affected women may experience more severe symptoms. Constipation also becomes more frequent. In an observational comparison, IBS incidence was 3.8 per 1,000 person-years among menopausal hormone therapy users and 1.7 among non-users (Ruigómez et al., 2003). More frequent medical visits among users could increase detection. Individual responses to hormone therapy range from symptom relief to worsening, making the timing and pattern of digestive complaints central to assessment.",
+"auteurs": [
+"Christian Boyer"
+],
+"revue": "",
+"date": "2026-12-25",
+"doi": "10.68270/9avd-5fu7",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.68270/9avd-5fu7",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychogastro",
+"sii"
+],
+"ajoute_le": "2026-12-27",
+"fiche": {
+"verdict": "Synthèse narrative des mécanismes d'action des fluctuations hormonales sexuelles sur la sensibilité viscérale, la motilité digestive et le microbiota.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"L'œstradiol augmente la sensibilité intestinale et l'activation des mastocytes ; la progestérone ralentit le transit et atténue les mastocytes.",
+"La chute de progestérone et la hausse de PGE2 à la menstruation favorisent la concomitance diarrhée-crampes.",
+"L'œstrobolome (β-glucuronidase bactérienne) régule le recyclage des œstrogènes."
+],
+"conclusion": "La chronologie des troubles digestifs est centrale pour évaluer le rôle des hormones chez la femme.",
+"limites": [
+"Revue narrative",
+"Données animales incluses"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 4,
+"pertinence_raison": "Fondamental pour expliquer l'intéroception et les variations des symptômes digestifs selon le cycle ou la ménopause.",
+"mots_cles_fr": [
+"hormones",
+"hypersensibilité viscérale",
+"SII",
+"axe intestin-cerveau"
+],
+"titre_court": "Impact des fluctuations hormonales sur l'écosystème digestif",
+"conclusion_simple": "Les hormones sexuelles et le microbiote modulent la sensibilité viscérale et le transit, éclairant les variations cycliques du SII.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "e7b0e15a"
+},
+"revue_oa": "",
+"libre_verifie": "2026-12-27"
+},
+{
+"id": "doi:10.63002/asrp.406.1913",
+"titre": "Unraveling the Intricacies of Gut Health: Dietary Patterns and their Influence on Leaky Gut Syndrome in Humans",
+"resume": "Background: This is now widely accepted thought that the human gut microbiota have got strongly concerned with the dietary patterns of an individual which in turn sometimes developed leaky gut syndrome and diseases in humans. Most specifically the diets rich in processed foods, refined sugars and unhealthy fats might cause the disruption of gut microbiota developing leaky gut. On the contrary, the diets rich in high fiber, whole grains, fruits and vegetables can support the growth of beneficial bacteria improving gut health. Aims: Recently, the link between the pattern of diet, the composition of gut microbiota and the gut-brain axis has also been an active area of research highlighting the impact of diet on developing diseases in humans. The present paper is an attempt to discuss the role of diet patterns on gut microbiome dysbiosis and the development of diseases in humans in the light of recent researches done so far in the field of medical microbiology and gastroenterology. Methodology: The present review is prepared on the basis of researches done so far in the field of dietary patterns and their influence on leaky gut syndrome. Several research papers were consulted in order to explore the data found therein and have been discussing in the light of recent researches. Results: A leaky gut syndrome is an outcome of several gastrointestinal disorders being influenced by the dietary factors. It happens due to the gut microbiota dysbiosis by enhancing the intestinal permeability. Reduced dietary fibers, high saturated fats, simple sugars and the milk fat decrease the good intestinal probiotic bacteria by enhancing the growth of toxic bacteria damaging the epithelial cells. Conclusion: Diets play an important role in shaping the gut microbiota in human. Unhealthy lifestyle with extreme dietary changes cause dysbiosis developing a variety of diseases including cancer in humans. Gut microbiota dysbiosis have linked to various gastrointestinal disorders including IBS, IBD, obesity, diabetes, arthritis, psoriasis, emotional, psychological and neurological brain disorders. The present review is an attempt to discuss the various diet patterns influencing the gut microbiota and the development of diseases in humans.",
+"auteurs": [
+"Mohammad Salim"
+],
+"revue": "Applied Sciences Research Periodicals",
+"date": "2026-12-25",
+"doi": "10.63002/asrp.406.1913",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.63002/asrp.406.1913",
+"url_libre": "https://doi.org/10.63002/asrp.406.1913",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychogastro",
+"sii"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S4404664348"
+},
+{
+"id": "doi:10.83376/mm.v2.ch1",
+"titre": "The Gut-Brain Axis, Microbial Amyloids, and Metal Catalysis",
+"resume": "Chapter 1 of Microbial Metallomics, Volume 2: Neurodegenerative Disease, edited by Karen Pendergrass and published by the Institute of Contaminant Standards.",
+"auteurs": [
+"Karen Pendergrass"
+],
+"revue": "Heavy Metal Index",
+"date": "2026-12-25",
+"doi": "10.83376/mm.v2.ch1",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.83376/mm.v2.ch1",
+"url_libre": "https://doi.org/10.83376/mm.v2.ch1",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychogastro"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S7407064157"
+},
+{
+"id": "doi:10.83376/mm.v2",
+"titre": "Microbial Metallomics",
+"resume": "Volume 2 of the Microbial Metallomics series, Neurodegenerative Disease, edited by Karen Pendergrass and published by the Institute of Contaminant Standards. Metals, the gut-brain axis, microbial amyloids, blood-brain barrier vulnerability, ferroptosis, cuproptosis, Parkinson disease, Alzheimer disease, multiple sclerosis, and sparse neurodegenerative conditions, each claim graded at the study design that produced it.",
+"auteurs": [
+"Karen Pendergrass"
+],
+"revue": "Heavy Metal Index",
+"date": "2026-12-25",
+"doi": "10.83376/mm.v2",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.83376/mm.v2",
+"url_libre": "https://doi.org/10.83376/mm.v2",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychogastro"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S7407064157"
+},
+{
+"id": "doi:10.84066/ijarv3i82026339",
+"titre": "MICROPLASTIC INDUCED OXIDATIVE STRESS AND COGNITIVE DYSFUNCTION: IMPLICATIONS FOR BRAIN HEALTH: A REVIEW",
+"resume": "The prevalent manufacture, use and stability of plastic materials have led to the beginning of microplastics as environmental pollutants. The failure of bigger plastic goods, industrial processes, textiles, packaging and other sources can all introduce these particles into environmental systems. Microplastics can enter the human body by eating, inhalation and other means. A growing body of experimental data specifies that micro and nanoplastics may relate with biological tissues and cause harm to a number of organs, including the nervous system. Because normal cognitive function depends on carefully regulated neural communication, mitochondrial energy production, synaptic plasticity, and antioxidant defense, the brain is particularly important. Revelation to microplastics has been connected in recent experiments to oxidative stress, mitochondrial dysfunction, neuroinflammation, disruption of the blood brain barrier, altered neurotransmitter activity, abnormalities in synapses, and behavioral alterations. Because coverage can raise reactive oxygen species, lipid peroxidation, and other signs of cellular damage while dropping antioxidant defenses like glutathione, oxidative stress is observed as one of the key reasons. Additional research has recognized altered glutamatergic signaling, neuroinflammation, microglial initiation, and dendritic structural shifts. Moreover, current studies have shown that even in cases where the particles themselves are not obvious in the brain, neurological influences may occur indirectly through the gut-brain axis. Then, changes in colonic permeability, tryptophan metabolism, gut microbiota and microglial function may be complex in cognitive impacts. While these results offer a biologically reasonable link between disclosure to microplastics, oxidative stress and cognitive damage, there is still not enough nonstop human evidence. Revelation, brain transport, oxidative stress, mitochondrial dysfunction, neuroinflammation, neuronal and synaptic damage, neurotransmitter changes, gut brain connections, learning and memory impairment, and significances for human brain health are all comprised in this study. The connection between oxidative stress and cognitive dysfunction, as well as important research gaps that require long-term human studies and environmentally true exposure models are given special devotion.",
+"auteurs": [
+"Khadija Zia",
+"Razia Iqbal",
+"Shahid Mahmood",
+"Tayyaba Saif",
+"Amna Mubashar",
+"Eba Rameen",
+"Halima Sadia",
+"Ayesha Saddiqa",
+"Momina Kashif",
+"Malaika Shahid"
+],
+"revue": "International Journal of Advanced Research",
+"date": "2026-12-25",
+"doi": "10.84066/ijarv3i82026339",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.84066/ijarv3i82026339",
+"url_libre": "https://ijournalar.com/site/index.php/ijar/article/download/2334/1807",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychogastro"
+],
+"ajoute_le": "2026-12-27",
+"fiche": {
+"verdict": "La revue synthétise les preuves expérimentales montrant que les microplastiques induisent du stress oxydatif et des altérations neuro-digestives potentiellement liées au déclin cognitif.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "exposition aux micro et nanoplastiques",
+"resultats_cles": [
+"Mise en évidence de stress oxydatif, neuroinflammation et perturbations synaptiques liés aux microplastiques.",
+"Impact indirect possible sur le cerveau via l'axe intestin-cerveau (perméabilité colique, microbiote, métabolisme du tryptophane)."
+],
+"conclusion": "Les données expérimentales suggèrent un lien entre microplastiques, stress oxydatif et dysfonction cognitive, mais les preuves directes chez l'humain restent insuffisantes.",
+"limites": [
+"Manque de données directes et à long terme chez l'humain",
+"Modèles d'exposition expérimentaux parfois éloignés de la réalité environnementale"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet périphérique (axe intestin-cerveau, toxicologie), sans application clinique directe en psychogastroentérologie.",
+"mots_cles_fr": [
+"microplastiques",
+"axe intestin-cerveau",
+"stress oxydatif",
+"cognition"
+],
+"titre_court": "Microplastiques, axe intestin-cerveau et cognition",
+"conclusion_simple": "Les microplastiques pourraient altérer le cerveau via l'axe intestin-cerveau, mais les données humaines manquent encore.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "1938644a"
+},
+"revue_oa": "S7407162598"
+},
+{
+"id": "doi:10.68270/9v8c-gea6",
+"titre": "Persistent digestive symptoms in coeliac disease with dermatitis herpetiformis · A case report",
+"resume": "An adult with coeliac disease reported recurrent digestive symptoms despite gluten avoidance. Dapsone had already relieved much of the pruritus associated with dermatitis herpetiformis. A three-month programme combined attention to eating habits and sleep with nutritional and hormonal support. At review, the patient felt better, thyroid autoantibody concentrations and C-reactive protein had fallen, and the index of insulin resistance had improved. The clinical response informed the transition to maintenance.",
+"auteurs": [
+"Gérard Garofalo"
+],
+"revue": "",
+"date": "2026-12-25",
+"doi": "10.68270/9v8c-gea6",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.68270/9v8c-gea6",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "",
+"libre_verifie": "2026-12-27"
+},
+{
+"id": "doi:10.83333/evipedia.3139-2969",
+"titre": "Avoiding Gluten for Health & Longevity",
+"resume": "Avoiding gluten means removing wheat, barley and rye from the diet. Its value depends almost entirely on who is doing it. For people with celiac disease, avoidance is the treatment, and the evidence that it heals the gut and eases symptoms is strong. The same holds, on thinner evidence, for rarer gluten-driven conditions affecting balance and, in people with schizophrenia who show an immune reaction to gluten, mental health. For health-focused adults without such a diagnosis, the picture is different. Some feel less bloated, yet studies in which participants did not know what they ate suggest that other wheat components and expectation explain most of this. Large long-term studies show no protection of the heart, brain or lifespan, while lower whole-grain intake has been linked to a higher chance of type 2 diabetes. Avoidance also tends to cut fibre and fortified nutrients, can raise exposure to arsenic from rice-based substitutes, and can deepen anxious or restrictive eating. A further practical cost is that removing gluten before testing can hide celiac disease, which is common enough that this cost is not trivial. The evidence base mixes a few strong trials in celiac disease with small trials, self-selected groups and studies that only observe people's eating habits, so uncertainty remains about a gluten-sensitive minority and about long-term metal exposure. Commercial interests appear on several sides: the gluten-free food market, advocates who sell supplements or tests, and specialist societies whose members perform the procedures their guidance recommends.",
+"auteurs": [
+"Forever Healthy Foundation"
+],
+"revue": "evipedia.ai",
+"date": "2026-12-25",
+"doi": "10.83333/evipedia.3139-2969",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.83333/evipedia.3139-2969",
+"url_libre": "https://doi.org/10.83333/evipedia.3139-2969",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S7407155198"
+},
+{
+"id": "doi:10.83333/evipedia.3803-6969",
+"titre": "Avoiding Tyramine for Health & Longevity",
+"resume": "Avoiding tyramine means limiting aged, fermented, cured and spoiled protein foods. Its value depends almost entirely on whether a person takes a medicine that blocks the gut and liver enzyme that clears tyramine. For people on the older antidepressants of this type, and on higher doses of some related drugs, keeping tyramine low prevents dangerous blood-pressure surges, the one benefit with strong, replicated evidence. For most newer drugs, which at usual doses leave the gut's tyramine defense largely intact, only the very richest foods matter. For people with migraine, the evidence is weak and conflicting: early supportive work came from one laboratory, and controlled feeding tests and diet trials mostly found no effect. For healthy adults taking none of these medicines, the body clears dietary tyramine efficiently, and no human evidence links avoiding it to better health or longer life; the longevity idea rests only on worm studies of the animal's own tyramine. The costs are modest but real: the loss of aged cheese and other fermented foods that are associated in population studies with slightly lower mortality, and over-strict food lists that can discourage useful antidepressant treatment. Much of the evidence from tests that gave tyramine to volunteers was produced by drug makers seeking to show their products need no diet, a conflict of interest that runs through this evidence base. Overall, the evidence supports targeted avoidance of a few high-risk foods for people on enzyme-blocking medicines and gives little reason for broad avoidance by anyone else.",
+"auteurs": [
+"Forever Healthy Foundation"
+],
+"revue": "evipedia.ai",
+"date": "2026-12-25",
+"doi": "10.83333/evipedia.3803-6969",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.83333/evipedia.3803-6969",
+"url_libre": "https://doi.org/10.83333/evipedia.3803-6969",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S7407155198"
+},
+{
+"id": "doi:10.68270/keak-7bfv",
+"titre": "How Does the Microbiota Influence Your Hormones?",
+"resume": "Gut microorganisms influence endocrine function through three processes. Their enzymes transform hormone conjugates, their metabolism of dietary amino acids alters the availability of hormone precursors, and their interactions with the intestinal mucosa can sustain low-grade inflammation. Oestrogen metabolism and autoimmune thyroiditis illustrate how these processes interact. The hepatic metabolism of oestrogens includes hydroxylation at positions 2, 4 and 16, followed by conjugation. In the intestine, the bacteria that constitute the estrobolome produce β-glucuronidases and sulfatases. By releasing oestrogens from their conjugates, these enzymes allow renewed absorption and signalling through oestrogen receptors α and β. High deconjugating activity may increase exposure in endometriosis or endometrial hyperplasia. Conversely, low activity could contribute to a weak clinical response to oral oestrogen replacement. The same enzymes act on conjugated soy isoflavones. Gut bacteria can also convert daidzein into the more oestrogenically active metabolite equol. Three proposed mechanisms may explain the inverse association between phytoestrogen intake and breast cancer observed in human cohorts. Phytoestrogens compete with endogenous oestrogens for receptor binding, influence methylation processes involved in the control of cell proliferation and exert antioxidant effects. Microbial metabolism can influence the availability of tyrosine for thyroid hormone synthesis and the intestinal reabsorption of thyroxine. Thyroid hormones, in turn, regulate intestinal motility. A meta-analysis of studies in autoimmune thyroid disease linked microbial changes to disease severity and antibody titres. In mice, altering the microbiota could aggravate or attenuate autoimmune disease. Reduced butyrate production, increased exposure to lipopolysaccharide and changes in secondary bile acids may alter intestinal permeability and favour T helper 17 cells over regulatory T cells. In a double-blind trial, 64 women with Hashimoto’s thyroiditis followed a Mediterranean-style diet for 12 weeks. One group also received Lactobacillus plantarum 299v and the other a placebo. Both groups reported better quality of life. Scores improved in 12 of 14 quality-of-life domains with the probiotic and in three with placebo. Anti-TPO antibody titres remained unchanged despite symptomatic improvement (Osowiecka et al., 2025).",
+"auteurs": [
+"Serge Balon-Perin"
+],
+"revue": "",
+"date": "2026-12-25",
+"doi": "10.68270/keak-7bfv",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.68270/keak-7bfv",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "",
+"libre_verifie": "2026-12-27"
+},
+{
+"id": "doi:10.3390/microorganisms0004766685",
+"titre": "Roles of Faecalibacterium prausnitzii in Neuropsychiatric Diseases: Mechanistic Insights and Therapeutic Potential",
+"resume": "Gut microbiota alterations are recognized as key contributors to neuropsychiatric diseases. Although extensive research on Firmicutes at the phylum level has been conducted, the mental adjustment roles of specific members in this phylum, especially the Faecalibacterium prausnitzii, which have high abundance but unclear mechanisms, remains unclear. It is worth noting that research on F. prausnitzii has largely focused on intestinal inflammation, and its progress in neuropsychiatric diseases such as depression has not been comprehensively reviewed. Herein, we summarize current evidence describing the roles of F. prausnitzii in neuropsychiatric disorders. We start by examining the associations between F. prausnitzii abundance and neuropsychiatric disorders that have been reported in existing studies. Next, we synthesize the mechanisms regarding the beneficial effects of F. prausnitzii across neuropsychiatric diseases. Finally, we discuss therapeutic methods for the colonization of F. prausnitzii in the gut, including its role as a next-generation probiotic and the translational challenges of clinical application. Together, this review fills the current knowledge gaps and points out promising directions for precision microbiome interventions in neuropsychiatric diseases.",
+"auteurs": [
+"Li-Sile Hou",
+"Yanyan Su",
+"Ruining Xie",
+"Weizhi Lv",
+"Rongyue Zhang",
+"Wenqi Zhu",
+"Ping Sun",
+"Feng-Xiang Zhang",
+"Yi Qiao"
+],
+"revue": "Microorganisms",
+"date": "2026-12-25",
+"doi": "10.3390/microorganisms0004766685",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.3390/microorganisms0004766685",
+"url_libre": "https://www.mdpi.com/2076-2607/15/1/40/pdf",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S4210222090"
+},
+{
+"id": "doi:10.5281/zenodo.25624754",
+"titre": "Pet Stain and Odour Removal Guide for Long Island Homes",
+"resume": "Pet Stain and Odour Removal Guide for Long Island Homes Pets bring companionship, comfort, and plenty of personality into a home, but accidents on carpet are almost inevitable, especially with puppies, senior animals, illness, anxiety, or a change in routine. A small spot can quickly become a lingering odour if urine, vomit, mud, or other organic matter sinks through the carpet fibres into the backing and padding below. Long Island homes face an added challenge because humidity, closed windows in winter, and busy family living areas can trap smells and make a room feel less fresh even after the visible stain has faded. This guide explains how to respond quickly, how to avoid common mistakes that spread or set a stain, and when professional treatment is the safer choice for protecting both your carpet and the air quality in your home. Acting quickly gives you the best chance of complete removal. First, remove any solid material carefully with a spoon or dull edge, working from the outside toward the centre so the affected area does not grow. Blot liquid with clean white towels or paper towels, pressing firmly and replacing them as they become saturated. Avoid rubbing, because friction can damage carpet pile, push contamination deeper, and turn a contained spot into a larger, lighter patch. Continue blotting until very little moisture transfers to the towel. If the accident is fresh, a small amount of cool water can help dilute residue, but flooding the carpet is counterproductive because excess water carries contamination into the pad and can create a musty smell as it dries slowly. Ventilate the room, use a fan, and keep pets away from the area until it is fully dry. Finding every source of odour is just as important as treating the spot you can see. Pets often return to the same place because their sense of smell detects residue that people miss. In a darkened room, a handheld ultraviolet light may reveal older urine deposits as dull yellow or green areas, although some cleaning products and carpet dyes can also fluoresce, so use the light as a guide rather than proof. Check corners, doorways, the edges of rugs, areas beside furniture, and places where a pet sleeps or waits by a door. Mark suspected spots lightly and treat a slightly wider area than the visible stain, since liquid spreads outward in the backing. If odour is strongest near walls or baseboards, contamination may have reached materials beneath the carpet, and surface cleaning alone may not solve the problem. Choose cleaning products carefully and always test them in an inconspicuous place first. Enzyme-based pet odour treatments are designed to break down organic compounds that cause lingering smells, but they need adequate contact time and must not be mixed with harsh disinfectants that can stop the enzymes from working. Follow the label exactly, apply enough product to reach the contaminated fibres, and allow the area to remain damp for the recommended period before blotting and drying. Avoid steam or very hot water on a fresh urine stain before proper treatment, because heat can help bind proteins and odour into fibres. Also avoid heavily perfumed sprays that merely mask the smell for people while leaving the source that attracts a pet back to the same location. Baking soda can absorb mild surface odour after cleaning and drying, but it is not a substitute for removing urine salts and bacteria from deeper layers. Professional cleaning is recommended when stains are old, repeated, widespread, or accompanied by a strong ammonia smell, discoloration, or damp padding. A trained technician can inspect the carpet type, identify likely contamination, pre-treat affected areas, and use controlled hot-water extraction to rinse residues without over-wetting the floor. For severe cases, lifting the carpet, treating or replacing a section of pad, sealing the subfloor, and then cleaning the carpet from both sides may be necessary to stop odour permanently. Professional treatment options are linked below. A professional assessment also helps determine whether a delicate wool carpet, a patterned rug, or a synthetic family-room carpet needs a different method to prevent colour loss, shrinkage, or texture change. Prevention makes future accidents easier to manage. Keep a simple pet-cleaning kit ready with white towels, disposable gloves, an enzyme treatment approved for your carpet, and a small fan. Maintain regular veterinary checks, because sudden accidents can signal a urinary, digestive, or anxiety-related issue that cleaning alone cannot address. Provide frequent outdoor breaks, clean litter boxes promptly, and place washable mats near doors, feeding areas, and favourite resting spots. Vacuum slowly and often to remove hair and dander before they work into the pile, and schedule routine professional carpet cleaning before odours become embedded. After any accident, reward your pet for using the correct place and avoid punishment, which can increase anxiety and encourage hidden accidents in bedrooms, closets, or behind furniture where stains may go unnoticed for weeks. For additional background in this series, see the previous guide linked below. For general information about the company, its services, and how to arrange help for carpets, rugs, and upholstery across the region, visit the homepage linked below. Whether you are dealing with one fresh accident or a room that still smells after repeated home treatments, a methodical approach, patient drying, and honest advice about the condition of the carpet and padding will give you the best result and help your home feel clean, comfortable, and welcoming again for both people and pets. Useful links: https://longislandcarpetscleaning.com/ https://longislandcarpetscleaning.com/pet-stain-odor-removal/ https://hackmd.io/@long-island-carpet-cleaners/ryLBLYjbXl Long Island Carpet Cleaners, 29 Sylvia Ln, Medford, NY 11763, (631) 717 5817, longislandcarpetscleaning@gmail.com, 8 AM–8 PM, 7 days a week, Nassau, Suffolk and the East End, since 2007 family-run.",
+"auteurs": [
+"Long Island Carpet Cleaners"
+],
+"revue": "Zenodo (CERN European Organization for Nuclear Research)",
+"date": "2026-12-25",
+"doi": "10.5281/zenodo.25624754",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.5281/zenodo.25624754",
+"url_libre": "https://doi.org/10.5281/zenodo.25624754",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S4306400562"
+},
+{
+"id": "doi:10.5498/wjp.126956",
+"titre": "Unspoken wounds: Exploring the interplay of alexithymia and burnout in post-deployment military reintegration",
+"resume": "Alexithymia, characterized by difficulty identifying and expressing emotions, exhibits a significant relationship with burnout, particularly within the context of post-deployment military reintegration. This review aims to investigate the complex relationship between alexithymia and burnout among military personnel following deployment, highlighting the potential for these factors to impede successful reintegration into civilian life and contribute to unseen psychological wounds. A structured literature search was conducted between June 2025 and January 2026 in PubMed, Web of Science, Scopus, and ScienceDirect. The final corpus comprised 49 empirical articles, theoretical, review, and guideline sources in our study. Our literature review clarifies that the interaction of military culture, alexithymia, and burnout presents a unique challenge for service members. The suppression of emotions encouraged by military culture might lead to alexithymia, thereby impeding emotional processing and help-seeking behaviors, potentially leading to burnout. Further research is needed to explore effective interventions, such as mind-fitness or emotion-recognition training, that address these interconnected factors and promote the well-being of military personnel.",
+"auteurs": [
+"Elif Saraç",
+"Esra Yıldız"
+],
+"revue": "World Journal of Psychiatry",
+"date": "2026-12-25",
+"doi": "10.5498/wjp.126956",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.5498/wjp.126956",
+"url_libre": "https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&typeid=2&id=126956&filepath=8E31D0401EB18CD6271A9142AB7E05E3250EBCE723445220F555C2F83CCB114E51BD4FFDBA127932",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"alexithymie"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S2764369821"
+},
+{
+"id": "doi:10.5281/zenodo.25617389",
+"titre": "The Evolution of Consciousness in a Biological Universe",
+"resume": "In Part I (The Biological Framework for a Mathematical Universe, v4.37), reality was established as a scale-invariant architecture governed by energy and its various forms, behaviors, and properties—an organizational design whose shape, purpose, and functioning across all existence can be seen, mapped, and measured through non-equilibrium thermodynamics, topology, and Dedre Gentner’s Structure-Mapping Theory (Gentner, 1983). However, modern neuroscience and philosophy of mind remain deadlocked over the origin, measurement, and evolutionary purpose of consciousness—treating subjective awareness either as an unmeasurable metaphysical anomaly or as an accidental byproduct of neural complexity. This monograph proposes a unified operational framework for consciousness across systems philosophy and cognitive biophysics. Rather than emerging separately from dead matter, consciousness and the physical creation of life are one and the same phenomenon: while every non-living particle and energetic gradient participates in reality’s scale-invariant Architectural Coherence (Relational Order), Alive Consciousness ignites in living organisms whose non- equilibrium thermodynamic infrastructure actively senses, encodes, and navigates that order. Life itself is the visible, physical representation of the invisible organizational phenomenon we call consciousness. Living organisms are gestated within a functionally biological environment that acts as an inverse template—a “Sandcastle Mold”—whose structural complexity and accessible gradient variety bound the maximum order of life and awareness it can sustain (formalized via the Mold-Complexity Coupling Principle in bits and thermodynamic transduction capacity, with worked biophysical boundary examples). Across all scales, functional consciousness is measured strictly through demonstrated, cumulative action and finite homeostatic buffer capacity (integrity) across dual cooperative- versus-defensive operational modes: distinguishing Primary Consciousness (actions aligned with healthy biological patterns and thermodynamic efficiency) from Subset Consciousness (domain-specific pattern mastery such as baseball or economics). If a living system—regardless of its abstract intelligence or subjective chatter—cannot navigate its environment to stay alive, calling it functionally conscious is a contradiction in terms. Bridging subcellular quantum- optical signaling (tryptophan network superradiance operating near fundamental quantum speed limits; Kurian, 2025) to macroscopic physiology, this architecture maps directly in human neurobiology onto predictive allostasis, insular interoception, and the dynamic balance between the Default Mode Network (DMN) and Salience/Executive networks, quantifiable via regional metabolic efficiency (local CMRO2) and EEG neural criticality. Resolving Donald Hoffman’s Interface Theory of Perception by showing that evolutionary fitness is relational truth compressed into topologically fault-tolerant, actionable verbs (Peters et al., 2026), establishing falsifiable neurobiological predictions, and mapping six environment-guided attractor regimes as a Nested Labyrinth—where maze walls represent real environmental constraints whose crossing triggers necrotic rupture or regulated phase-transition resets, so only traversing the labyrinth evolves the physical and pattern-recognition capacities needed to explore reality, execute intentional institutional reconfiguration, and recognize its universal architecture epitomized in living physiology—this monograph concludes with a Philosophical Horizon examining long-term stewardship, compressed epistemic seeds, and off-world ecosystem engineering.",
+"auteurs": [
+"Ronald Williams"
+],
+"revue": "Zenodo (CERN European Organization for Nuclear Research)",
+"date": "2026-12-25",
+"doi": "10.5281/zenodo.25617389",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.5281/zenodo.25617389",
+"url_libre": "https://doi.org/10.5281/zenodo.25617389",
+"types": [
+"preprint"
+],
+"preprint": true,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"alexithymie"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S4306400562"
+},
+{
+"id": "doi:10.1016/j.ijchp.2026.100756",
+"titre": "Shared and disorder-specific neuropsychological differences in children and adolescents with obsessive-compulsive disorder and trichotillomania",
+"resume": "Background Neuropsychological findings in pediatric obsessive-compulsive disorder (OCD) and trichotillomania (hair-pulling disorder; TTM) remain inconsistent, and direct comparisons are scarce. This study examined shared and distinct patterns of neuropsychological task performance across these disorders. Methods Seventy-seven participants aged 6–18 years (OCD, n = 27; TTM, n = 21; healthy controls, n = 29) completed measures of cognitive flexibility, response inhibition, working memory, planning, attention, and processing speed. Nine primary outcomes were examined, adjusting for age where appropriate and applying Holm correction. Sensitivity analyses considered IQ, anxiety, depressive symptoms, and sex. Associations with symptom severity, psychiatric comorbidity, and psychotropic medication were explored. Results Both clinical groups made more Go/No-Go commission errors and obtained lower Stroop interference and Porteus Maze scores than healthy controls. Participants with OCD made more omission errors and showed slower Trail Making Test Part A (TMT-A) performance than both comparison groups. Group differences in TMT-B performance varied with age. Most primary findings remained significant after adjustment for IQ, anxiety, and depressive symptoms, whereas overlapping clinical–control differences were less robust after adjustment for sex. Severity associations survived correction for eight outcomes in TTM but none in OCD. Conclusions Pediatric OCD and TTM showed partially overlapping and distinct patterns of neuropsychological performance. Differences in sustained attention and processing speed distinguished OCD from both comparison groups across sensitivity analyses. These findings support considering diagnostic, developmental, and individual clinical characteristics when examining neuropsychological functioning.",
+"auteurs": [
+"Maria Dolores García-Hernández",
+"Sergio Martínez-Murillo",
+"Ángel Rosa‐Alcázar",
+"Ana Isabel Rosa Alcázar"
+],
+"revue": "International Journal of Clinical and Health Psychology",
+"date": "2026-12-25",
+"doi": "10.1016/j.ijchp.2026.100756",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.1016/j.ijchp.2026.100756",
+"url_libre": "https://doi.org/10.1016/j.ijchp.2026.100756",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"arfid_toc"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S135453612"
+},
+{
+"id": "doi:10.1136/spcare-2025-005816",
+"titre": "Pain medications in older adults with activity-limiting pain: prevalence and correlates - Indian national survey",
+"resume": "Objectives This study aimed to estimate the prevalence of pain medication use and to examine associated factors among older adults with activity-limiting pain. Methods We conducted a cross-sectional analytical study using data from Longitudinal Ageing Study in India (LASI Wave 1, 2017-2018). Adults aged ≥45 years who reported pain interfering with usual activities in the past month were included (N=15 587, females 64.2%). Descriptive statistics and weighted log-binomial regression models using survey weights were applied for the analysis. Results The prevalence of pain medication use was 76.6% (n=11 694; 95% CI 75.5% to 77.7%). Analgesics were the most used (46.02%; CI 44.68% to 47.35%), followed by local/external applications (45.21%; CI 43.85% to 46.58%) and therapy-based interventions (8.06%; CI 7.48% to 8.69%). Analgesic use ranged from 3.33% in Sikkim to 68.33% in Telangana. Medication use for pain was higher among those aged 60-74 years (prevalence ratio (PR): 1.05; CI 1.00 to 1.10), richest wealth quintile (PR: 1.12; CI 1.07 to 1.17), urban residents (PR: 1.05; CI 1.01 to 1.09), Hindus (PR: 1.17; CI 1.09 to 1.26) and those with bone/joint disease (PR: 1.10; CI 1.07 to 1.13). Analgesic use was higher among those aged 45-59 years, rural residents, middle wealth quintile, Muslims and those with gastrointestinal disorders. Conclusions Over three-fourths of older Indian adults with activity-limiting pain reported using medications. Strengthening equitable access to comprehensive, multimodal pain-management approaches within supportive and palliative care frameworks is essential to improve quality of life in this population.",
+"auteurs": [
+"Olickal JJ",
+"Subakathulla S",
+"Syed Ansar Ahamed SE",
+"Ali SM",
+"Patanwala AM",
+"Devasia J",
+"Thankappan KR"
+],
+"revue": "BMJ supportive & palliative care",
+"date": "2026-12-24",
+"doi": "10.1136/spcare-2025-005816",
+"pmid": "41345026",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.1136/spcare-2025-005816",
+"url_libre": "https://spcare.bmj.com/content/bmjspcare/early/2025/12/04/spcare-2025-005816.full.pdf",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"europepmc"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S4210204300",
+"libre_verifie": "2026-12-27"
+},
+{
+"id": "doi:10.26599/fshw.2027.9251450",
+"titre": "The personalized effect of Lacticaseibacillus paracasei 207-27 on functional constipation is associated with unique microbiome signatures",
+"resume": "Functional constipation (FC) is a prevalent gastrointestinal disorder characterized by substantial interindividual variability in response to probiotic interventions, yet the microbiome-level determinants of this heterogeneity remain poorly understood. Here, we conducted a prospective intervention study combined with post-hoc multi-omics analyses to investigate whether baseline gut ecosystem states encode individualized responses to Lacticaseibacillus paracasei 207-27. Participants with FC received a 4-week probiotic intervention followed by a 2-week follow-up. Clinical outcomes were assessed alongside shotgun metagenomic sequencing and non-targeted fecal metabolomics. Although probiotic administration improved complete spontaneous bowel movements (CSBM), Bristol Stool Scale (BSS) scores, and quality of life at the population level, only 60.6% of participants achieved a clinically meaningful response. Notably, responder and non-responder states were already distinguishable at baseline by distinct microbial and metabolic configurations. Responders harbored a metabolically plastic gut ecosystem enriched in carbohydrate-fermenting taxa and central carbon metabolism pathways. Probiotic intervention in this group induced coordinated enhancement of short-chain fatty acid production and secondary bile acid metabolism, which was associated with improved bowel motility. In contrast, non-responders exhibited a metabolically rigid ecosystem dominated by protein fermentation pathways and inflammation-associated taxa, and probiotic intake resulted in unfavorable metabolic remodeling characterized by accumulation of histamine and impaired bile acid transformation. Importantly, a random forest model based solely on baseline microbiome features accurately predicted clinical response across multiple symptom domains (AUC > 0.92), demonstrating that probiotic efficacy is strongly constrained by pre-existing gut ecological states. Together, these findings indicate that probiotic responses in FC are not strain-intrinsic but emerge from interactions between the administered microbe and the host’s baseline gut ecosystem. Our study provides a functional ecological framework for predicting probiotic responsiveness and highlights the necessity of ecosystem-aware, precision microbiome interventions for functional bowel disorders.",
+"auteurs": [
+"Jingyu Sun",
+"Shuaicheng Mu",
+"Di Wang",
+"Xin Zhang",
+"Jian Li",
+"Jun Li",
+"程琨",
+"Zhiquan Song",
+"Yiru Liu",
+"Su Yao",
+"Yongxiang Fan",
+"Yajun Lin"
+],
+"revue": "Food Science and Human Wellness",
+"date": "2026-12-24",
+"doi": "10.26599/fshw.2027.9251450",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.26599/fshw.2027.9251450",
+"url_libre": "https://www.sciopen.com/local/article_pdf/10.26599/FSHW.2027.9251450.pdf",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif",
+"sii"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S2764902628"
+},
+{
+"id": "doi:10.1177/20420188261521858",
+"titre": "The gut–metabolism axis in children and adolescents: insulin resistance linking digestive and endocrine comorbidity",
+"resume": "The prevalence of co-occurring metabolic and digestive disorders in children and adolescents — including obesity, adolescent type 2 diabetes mellitus (T2DM), metabolic dysfunction–associated steatotic liver disease (MASLD), pubertal polycystic ovary syndrome (PCOS) and functional gastrointestinal disorders — has risen sharply over recent decades. Unlike adults, children exhibit developmental immaturity of the intestinal barrier, an evolving gut microbiota, ongoing maturation of enteroendocrine cells and incompletely established immune–metabolic homeostasis, rendering the gut–metabolism axis dynamically regulated and age-specific. Accumulating clinical and mechanistic evidence supports a bidirectional interaction between metabolic disturbance and gastrointestinal dysfunction: insulin resistance, lipotoxicity and hormonal imbalance compromise intestinal integrity, microbiota composition and motility, while barrier leakage, dysbiosis and altered gut-hormone secretion in turn aggravate systemic metabolic disorders and multi-organ comorbidity. In this narrative review, we summarize the developmental characteristics of the pediatric gut–metabolism axis; appraise epidemiological and preliminary genetic (Mendelian randomization) evidence linking childhood insulin resistance to several pediatric digestive diseases; outline mechanisms of intestinal barrier injury, microbial dysbiosis, short-chain fatty acid and bile-acid signaling, and microbiota–interstitial cell of Cajal (ICC) axis dysfunction; and discuss the efficacy and gastrointestinal safety of glucagon-like peptide-1 receptor agonists (GLP-1RAs) in children and adolescents. We further consider comorbidity mechanisms and multidisciplinary management of pediatric MASLD with insulin resistance, visceral hypersensitivity in pediatric thyroid disease and pubertal PCOS, and candidate non-invasive biomarkers — including gut-microbiome signatures — for predicting fatty-liver progression and adolescent diabetic gastrointestinal autonomic dysfunction. Finally, we highlight pediatric-specific research challenges and propose priorities for precise microbiota intervention, age-stratified GLP-1RA use and standardized co-management to optimize early screening, risk stratification and individualized treatment.",
+"auteurs": [
+"Yang Jing",
+"Aiying Gu",
+"Yang Yu"
+],
+"revue": "Therapeutic Advances in Endocrinology and Metabolism",
+"date": "2026-12-24",
+"doi": "10.1177/20420188261521858",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.1177/20420188261521858",
+"url_libre": "https://doi.org/10.1177/20420188261521858",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychogastro",
+"sii"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S114986954"
+},
+{
+"id": "t:gutmicrobiotaandoutcomesincnsinfectionquantitativeassessmentoflactobacillussppandbifidobacteriumspp",
+"titre": "GUT MICROBIOTA AND OUTCOMES IN CNS INFECTION: QUANTITATIVE ASSESSMENT OF LACTOBACILLUS spp. AND BIFIDOBACTERIUM spp",
+"resume": "Introduction: The microbiota–gut–brain axis (MGBA) mediates bidirectional communication between the gut and central nervous system (CNS), with Lactobacillus spp. and Bifidobacterium spp. playing key roles in maintaining its balance. Aim: This study aimed to evaluate the correlation between Lactobacillus spp. and Bifidobacterium spp. colony count and early neurological outcomes measured by the Glasgow Outcome Scale (GOS) at discharge in patients with CNS infections. Methods: This analytic cross-sectional study was conducted at Adam Malik General Hospital, Medan, from March to October and included 30 consecutive patients with CNS infections who met predefined inclusion and exclusion criteria. Fecal samples were collected during hospitalization, and colony counts were quantified using total plate count methods and expressed as colony-forming units (CFU). Neurological outcomes were assessed at discharge using the GOS. Spearman correlation analysis was performed with p < 0.05 considered statistically significant. Results: A moderate, statistically significant positive correlation was found between Bifidobacterium spp. colony counts and GOS scores (r = 0.457; p = 0.011). In contrast, Lactobacillus spp. colony counts showed a weak, non-significant correlation with GOS scores (r = 0.267; p = 0.154). Discussion: This finding indicates an association between gut microbiota and early neurological outcomes in CNS infections; however, further longitudinal and interventional studies are still needed to confirm these findings and clarify potential causal relationships. Keywords: CNS infections; Glasgow Outcome Scale, microbiota–gut–brain axis",
+"auteurs": [
+"Erlina Theovani Damanik",
+"Kiking Ritarwan",
+"Alfansuri Kadri"
+],
+"revue": "Majalah Kedokteran Neurosains Perhimpunan Dokter Spesialis Saraf Indonesia",
+"date": "2026-12-24",
+"doi": "",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychogastro"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S4210223630"
+},
+{
+"id": "doi:10.26599/fshw.2026.9251386",
+"titre": "Effect of γ -aminobutyric Acid-Containing Fire Hemp Seed Protein-Fermented Milk on Improving Sleep and Its in Vivo Mechanism of Action",
+"resume": "Fire hemp seeds, as a distinctive medicinal and edible resource, was rich in protein, and could be prepared fermented milk containing gamma-aminobutyric acid (GABA) through probiotic fermentation. In this study, the sleep-promoting effect was investigated in the protein-fermented milk through animal experiment. After 14 days of oral administration, no direct sleep induction was observed; however, it significantly increases the sleep induction rate and prolongs sleep duration in sodium pentobarbital-treated mice (P < 0.05). It also effectively alleviates anxiety-like behaviors in the open field and elevated plus maze tests. Furthermore, the protein-fermented milk significantly increased the levels of inhibitory neurotransmitters GABA and 5-HT in mouse brains (P < 0.01), while simultaneously reducing the levels of excitatory neurotransmitter Glu (P < 0.01). The high-dose group could increased beneficial HDL-C levels (P < 0.05), without causing histopathological damage in hypothalamic tissue. Gut microbiota analysis revealed that high-dose protein-fermented milk increased the Bacteroidetes/Firmicutes ratio and enriched beneficial genera such as Blautia and Peptococcus, while suppressing the Alistipes genus associated with negative emotions. Pearson correlation analysis further verified that key genera including Anaerotruncus and Bilophila were significantly correlated with sleep parameters, anxiety-related behaviors, and neurotransmitter levels, thereby supporting the mechanism of action via the microbiota–gut–brain axis. This study confirms that the protein-fermented milk has potential value as a functional food for improving sleep quality.",
+"auteurs": [
+"Wenxing Du",
+"Yuhang Peng",
+"Yaozhu Fan",
+"Guangqiang Wei",
+"Yufang Li",
+"Li Shi",
+"Xuefeng Wang"
+],
+"revue": "Food Science and Human Wellness",
+"date": "2026-12-24",
+"doi": "10.26599/fshw.2026.9251386",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.26599/fshw.2026.9251386",
+"url_libre": "https://www.sciopen.com/local/article_pdf/10.26599/FSHW.2026.9251386.pdf",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif",
+"psychogastro"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S2764902628"
+},
+{
+"id": "doi:10.26599/fshw.2026.9251376",
+"titre": "Dietary alkaloids and common human diseases: The perspective of biological activity and toxicity",
+"resume": "The potential value of food-derived components in disease prevention and treatment has attracted considerable attention, especially in addressing three major globally prevalent diseases: cancer, neurodegenerative diseases (NDs), and type 2 diabetes mellitus. Although conventional therapeutic approaches can alleviate symptoms to a certain extent, they are often limited by high toxicity, severe side effects, and exorbitant economic costs. In this context, the \"medicine-food homology\" (MFH) paradigm offers unique advantages. Dietary alkaloids—bioactive nitrogen-containing compounds inherently present in daily culinary spices and edible plants—have emerged as a research focal point as safe, multi-target interventions. This review comprehensively compiles robust in vivo evidence and ongoing clinical trials to elucidate their specific therapeutic mechanisms. Notably, in NDs, dietary alkaloids exert profound neuroprotection primarily by mitigating oxidative stress (e.g., via the Nrf2 pathway), suppressing neuroinflammation, and modulating the gut-brain axis. For diabetes, they restore metabolic homeostasis largely by triggering AMPK signaling to reverse insulin resistance and remodeling gut microbiota. Parallel multi-target efficacies in oncology are also evaluated. Furthermore, to optimize their clinical utility, we critically assess toxicity profiles and traditional detoxification strategies, such as processing (Paozhi) and compatibility (Peiwu), which markedly reduce toxicity and modify bioavailability. Collectively, these findings highlight the immense potential of dietary alkaloids as functional medicinal agents, emphasizing the necessity for rigorous safety assessments to successfully achieve clinical translation.",
+"auteurs": [
+"Leyi He",
+"多丽娅",
+"Ruonan Zhao",
+"Yang Bai",
+"Hongyuan Lu"
+],
+"revue": "Food Science and Human Wellness",
+"date": "2026-12-24",
+"doi": "10.26599/fshw.2026.9251376",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.26599/fshw.2026.9251376",
+"url_libre": "https://www.sciopen.com/local/article_pdf/10.26599/FSHW.2026.9251376.pdf",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychogastro"
+],
+"ajoute_le": "2026-12-27",
+"fiche": {
+"verdict": "Les alcaloïdes alimentaires présentent un potentiel neuroprotecteur et métabolique multi-cible, notamment en modulant le stress oxydatif, l'inflammation et l'axe intestin-cerveau.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "alcaloïdes alimentaires",
+"resultats_cles": [
+"Effets neuroprotecteurs via la voie Nrf2, la baisse de la neuroinflammation et la modulation de l'axe intestin-cerveau.",
+"Restauration de l'homéostasie métabolique du diabète via AMPK et le remodelage du microbiote."
+],
+"conclusion": "Les alcaloïdes alimentaires constituent des agents fonctionnels prometteurs exigeant une évaluation rigoureuse de leur sécurité avant translation clinique.",
+"limites": [
+"Données principalement précliniques (in vivo)",
+"Nécessité de valider les stratégies de détoxification et la biodisponibilité"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Évoque l'axe intestin-cerveau sous l'angle de la pharmacologie nutritionnelle générale, loin de la prise en charge TCC/hypnose.",
+"mots_cles_fr": [
+"alcaloïdes alimentaires",
+"axe intestin-cerveau",
+"neuroprotection",
+"microbiote"
+],
+"titre_court": "Alcaloïdes alimentaires et axe intestin-cerveau",
+"conclusion_simple": "Les alcaloïdes alimentaires agissent sur l'axe intestin-cerveau en préclinique, mais des validations cliniques restent nécessaires.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "5534b43d"
+},
+"revue_oa": "S2764902628"
+},
+{
+"id": "doi:10.5281/zenodo.25587750",
+"titre": "PREreview of \"Gut Microbiome, Blood–Brain Barrier, and Psychiatric Disease: A Translational Review of Microbial Control of Neurovascular Function\"",
+"resume": "This Zenodo record is a permanently preserved version of a PREreview. You can view the complete PREreview at https://prereview.org/reviews/1bf70568-0070-46e0-b33f-a88d5ee658c4. Summary: The paper talks about how the gut microbiome influences brain health by regulating the blood brain barrier. Beneficial gut bacteria and their metabolites, especially the fatty acids that help maintain the blood brain barrier, while harmful microbial products can increase barrier permeability and inflammation. It plays an important role in psychiatric disorders, but further research is needed to establish relationships and develop effective microbiota-based treatments. Based on our review, we noticed some strengths and suggestions to make the paper stronger, listed below. Strengths: Abstract: Clear organization and structure, as the abstract is divided into background, objective, results, and conclusions. The objective also does a good job of clearly identifying the research objective: how gut microorganisms and their metabolites influence blood-brain barrier structure and function) for the viewer. The abstract references multiple styles of scientific evidence (animal models, in vivo studies, human observational studies, and clinical studies). All of which help establish translational relevance of the topic, connecting laboratory findings to potential human applications. Introduction: The introduction provides a strong scientific background, identifies a gap in existing research, clearly states the central research question, establishes clinical relevance, and provides a roadmap for the paper. Section 3: There are multiple independent models that come together to prove a point, and having findings that are reversible strengths the causation argument Table 1 is clear and condenses the models, findings, and mechanisms into one place Section 4: There is a lot of details on the mechanisms of SCFAs across the cells lines and rat model It combines the protective SCFA with LPS and TMAO The tryptophan section lays out different routes and ties inflammation to a shift towards kynurenine SCFA mechanisms are clearly explained (GPCRs, HDAC inhibition, NFkB/Nrf2) Many types of models are used to support the main idea (in vitro, germ free, ischemia) Section 5: Does a good job at pointing out differences between sexes and time dependence on the results Results from the different animal models all agree with each other Section 6: Very thorough with multiple regions, cohorts, markers, etc. Includes a contradictory study to add credibility and admit shortcomings There is a clear link to treatment (imipramine) Section 7: Mix of case control, meta analysis, and transplant data to reinforce results The caveats section is very honest and transparent Suggestions: Abstract: The abstract does not sufficiently describe the methodology in enough detail, as no databases, search terms, publication-date ranges, or inclusion and exclusion criteria are provided. Ultimately, the author identifies the paper as a narrative review, but does not explain how the studies were selected. The abstract also contains too much technical information. Specifically, the results section has information about numerous proteins, metabolites, and signaling pathways (G-protein-coupled receptors, histone deacetylase inhibition, etc.), which makes the abstract difficult for readers to understand without a background in molecular neuroscience or related fields. Introduction: The introduction does not properly explain BBB physiology in depth. It introduces it and touches on its role between circulation and the central nervous system, but its basic structure and function are not explained in much detail. The limitations and alternative explanations in the introduction are not introduced early enough in the introduction. The introduction discusses microbiota-driven neuroinflammation without discussing the possibility of reverse causation. If the paper briefly acknowledged the bidirectional relationship and challenges in establishing causation, there would be a more balanced foundation for the review. Section 3: There are some details missing like permeability methods, and some parts of the section is overstated Confounding variables and the antibiotic vs low-dose penicillin contradiction isn't addressed anywhere Section 4: TMAO and peptidoglycan claims don't have much supporting data, and some parts of the claim is too definitive without data or reference supporting it There isn't much relevance in the gut serotonin statistic, and weak BBB relevance as well In 4.2, \"with abnormal activation… with increased toxic metabolites\" repeats \"with\" In 4.2, \"Over 90% of the body's serotonin is produced in the gut, chiefly by enterochromaffin cells, giving the microbiome an indispensable role in the gut–brain axis [15].\" makes a logical jump because serotonin is made by host cells and gut serotonin doesn't cross the BBB so there needs to be an explanation of how the gut microbiome influences serotonin production and how that reaches the brain indirectly Most results are from animal and lab cells without human proof that the SCFAs affect the barrier The tryptophan section never links back to the BBB \"Brain disrupting metabolites\" only covers TMAI but p cresol and indoxyl sulfate are missing Stroke and age related cognition discussion seems unrelated to the overall focus of psychiatric issues Section 5: \"Its immune sentinels\" is unclear about who \"its\" is \"Early, pre-, and adult phases\" is unclear, write it out fully The section is not very well connected to the BB so it seems like a separate topic Says \"specific bacteria\" drive the effect but the proof uses a mix of different SCFAs The same cells are described in conflicting ways like \"immature\" and \"immunosuppressive\" Section 6: In 6.1, \"translating to loss\" should be \"matching\" or maybe \"along with\" In 6.2, \"13 were consistently altered, characterized by…\" sounds confusing and it should say something like \"the 13 taxa that changed consistently were…\" Human and mouse results are mixed together in the same sentences which makes it confusing Does not explain how claudin 5 is high in the blood but low in the brain No tests mentioned in living people like brain scans Says \"other disorders\" but only covers schizophrenia Section 7: In 7.1, \"umbrella/updated\" should be one clear word Numbers contradict each other because a 59 study analysis is mentioned but a 44 study analysis is called the \"largest\" \"13 out of 428\" means most results did not repeat Competing interests The authors declare that they have no competing interests. Use of Artificial Intelligence (AI) The authors declare that they did not use generative AI to come up with new ideas for their review.",
+"auteurs": [
+"Santhosh Diravidamani",
+"Ryan Ram",
+"Anu"
+],
+"revue": "Zenodo (CERN European Organization for Nuclear Research)",
+"date": "2026-12-24",
+"doi": "10.5281/zenodo.25587750",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.5281/zenodo.25587750",
+"url_libre": "https://doi.org/10.5281/zenodo.25587750",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychogastro"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S4306400562"
+},
+{
+"id": "doi:10.31435/ijitss.4(52).2026.6703",
+"titre": "THE INTEGRATION OF ARTIFICIAL INTELLIGENCE, ROBOTICS, AND DIGITAL BIOMARKERS IN THE MANAGEMENT OF PARKINSON’S DISEASE: A COMPREHENSIVE REVIEW",
+"resume": "Parkinson’s disease (PD) is the second most common neurodegenerative disorder globally, characterized by a complex interplay of motor and non-motor symptoms that severely impact the quality of life. Traditional clinical assessments often rely on subjective rating scales, which may lack the sensitivity required to detect subtle disease progression or preclinical manifestations. In recent years, the convergence of healthcare and innovative technologies - ranging from artificial intelligence (AI) and machine learning (ML) to robotic-assisted rehabilitation and virtual reality (VR) - has revolutionized the paradigm of PD management. This comprehensive review synthesizes findings from 30 recent high-impact clinical trials, meta-analyses, and systematic reviews to evaluate the efficacy of these technological interventions. The analysis demonstrates that ML algorithms applied to neuroimaging, electroencephalography, and multi-omics (such as the gut microbiome and DNA methylation) offer unprecedented accuracy in early diagnosis and cognitive impairment prediction. Furthermore, robotic-assisted gait and upper-limb training, integrated with VR and wearable sensors, significantly enhance motor performance, postural stability, and the management of freezing of gait (FoG). This paper highlights the transformative potential of digital phenotyping and AI-driven precision medicine, underscoring the necessity of adopting multimodal technological frameworks to optimize therapeutic outcomes and improve health-related quality of life for individuals with PD.",
+"auteurs": [
+"Ewelina Sapała",
+"Jakub Skrzeczyna",
+"Marcela Noworolska",
+"Daria Wojtaszkiewicz",
+"Nina Ciećkiewicz",
+"Julia Zurek",
+"Klaudia Bednarska",
+"Magdalena Bulenda",
+"Martyna Wiśniewska",
+"Natalia Strugała",
+"Michał Kostrzewski"
+],
+"revue": "International Journal of Innovative Technologies in Social Science",
+"date": "2026-12-24",
+"doi": "10.31435/ijitss.4(52).2026.6703",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.31435/ijitss.4(52).2026.6703",
+"url_libre": "https://doi.org/10.31435/ijitss.4(52).2026.6703",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S4210206754"
+},
+{
+"id": "doi:10.1002/adon.70015",
+"titre": "Correction to “Efficacy of Mindfulness and Cognitive Behavioral Therapies for Depression and Anxiety in Individuals With Cancer: A Meta‐Analysis”",
+"resume": "",
+"auteurs": [],
+"revue": "Advanced Oncology",
+"date": "2026-12-24",
+"doi": "10.1002/adon.70015",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.1002/adon.70015",
+"url_libre": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adon.70015",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychotherapies"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S7407062619"
+},
+{
+"id": "doi:10.70839/2xzjtj64",
+"titre": "“More research is needed if psychodynamic psychotherapy is to survive” – An interview with Ellen Driessen",
+"resume": "In this interview, Ellen Driessen, PhD, assistant professor at Radboud University in the Netherlands and specialist in depression research, discusses the current state and future of psychodynamic psychotherapy research. Initially trained in cognitive behavioral therapy (CBT), Driessen reflects on her surprising shift in perspective after discovering that psychodynamic therapy demonstrated comparable efficacy to CBT in treating depression. She emphasizes the importance of rigorous randomized controlled trials to strengthen psychodynamic psychotherapy’s evidence base, highlighting gaps in research on relapse prevention and treatment-resistant depression. Additionally, Driessen advocates for research exploring patient characteristics – such as episode duration – that might predict who benefits most from psychodynamic treatments. She concludes by emphasizing emerging research into therapist effects, suggesting that matching patients with therapists based on prior outcomes could significantly enhance treatment efficacy, making a compelling case for further investment in targeted, personalized psychotherapeutic approaches. Over the past decade, Driessen has published over 80 scientific papers.",
+"auteurs": [
+"Thomas Hesslow"
+],
+"revue": "Journal of Contemporary ISTDP",
+"date": "2026-12-24",
+"doi": "10.70839/2xzjtj64",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.70839/2xzjtj64",
+"url_libre": "https://archive.istdpjournal.com/index.php/jci/article/download/37/31",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychotherapies"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S5406972089"
+},
+{
+"id": "t:anticipatorygriefamongfamilycaregiversofpatientswithlifelimitingillnessasystematicreview",
+"titre": "Anticipatory Grief among Family Caregivers of Patients with Life-Limiting Illness: A Systematic Review",
+"resume": "Background: Family caregivers of patients with life-limiting illness often begin grieving before the death occurs. Evidence on how this anticipatory grief is measured, what factors accompany it and which interventions reduce it remains scattered across disease groups. Objective: To synthesis primary evidence on the measurement, associated factors, outcomes and interventions of anticipatory grief among family caregivers of patients with life-limiting illness. Methods: This systematic review followed the PRISMA 2020 statement. Scopus and PubMed were searched in November 2026 for articles published between 2016 and 2026. Primary quantitative, qualitative and mixed-methods studies that measured or explored anticipatory or pre-death grief among family caregivers were included. Methodological quality was appraised with the Mixed Methods Appraisal Tool, and findings were synthesized narratively. Results: Of 65 records, 13 reports from 11 studies (approximately 1,370 caregivers in nine countries) were included, seven of them in dementia care. Five grief instrument families were used in eight versions, and only one study evaluated psychometric properties. Higher anticipatory grief was associated with caregiver burden, depressive symptoms, poorer functional status of the patient, unmet family needs, low social support and dysfunctional coping, and pre-loss grief predicted post-loss grief. Family-based dignity intervention and digital reminiscence reduced anticipatory grief at two weeks, whereas three acceptance and commitment therapy trials showed delayed or non-significant effects. Conclusion: Anticipatory grief was linked, mainly in cross-sectional studies, to modifiable caregiving stressors. Nurses may consider including it in palliative family assessment, while larger trials with longer follow-up and studies from Asian settings, including Indonesia, are needed.",
+"auteurs": [
+"Lutfiasih Rahmawati",
+"Ika Adelia Susanti",
+"Farida Nur Qomariyah"
+],
+"revue": "HEALTH SCIENCE & BIOMEDICAL JOURNAL",
+"date": "2026-12-24",
+"doi": "",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "",
+"url_libre": "https://linespublishing.com/index.php/hsbj/article/view/39",
+"types": [
+"review"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychotherapies"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S7407080704"
+},
+{
+"id": "doi:10.17762/jidmis.v2.7529",
+"titre": "Beyond Burnout: The Dual Role of Healthcare Workers in Hospital Mental Health Management: A Comprehensive Review",
+"resume": "The mental health of healthcare workers has become one of the most persistent problems facing hospitals. The COVID-19 pandemic made the scale of the problem hard to ignore; by April 2021, the virus had claimed more than 2.85 million lives, and the pressure on staff has not eased since. This review looks at the roles healthcare workers play in mental health management in hospitals. These roles include direct patient care, self-care, and organizational work aimed at reducing psychological distress. It also considers how workload, exposure to infection, shortages of resources, and the demands of the public affect staff well-being. Evidence from systematic reviews, meta-analyses, cross-sectional studies, and qualitative research points to a heavy burden. Burnout has been reported in up to 45.8% of healthcare workers in some regions, with anxiety at 44.3%, depression at 53.6%, insomnia at 41.1%, and post-traumatic stress disorder also documented. The review assesses interventions such as mindfulness-based stress reduction, peer support, reflective practice groups, resilience training, and co-production models in which staff and patients work as partners. It pays particular attention to low-resource settings. In Kenya, for example, only 34% of healthcare workers receive formal mental health training after basic education. Several gaps remain. Training is uneven, resources are poorly distributed, and systemic interventions are limited. The review recommends stronger training programs, organizational reform, and the development of psychosocial safety climates that reduce burnout and support resilience. Until these issues are addressed, the well-being of healthcare workers will remain at risk, and so will the quality of care they provide.",
+"auteurs": [
+"Mansour Husayni D Althubyani"
+],
+"revue": "Journal of Intelligent Decision Making and Information Science",
+"date": "2026-12-24",
+"doi": "10.17762/jidmis.v2.7529",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.17762/jidmis.v2.7529",
+"url_libre": "https://www.jidmis.org/index.php/jidmis/article/download/7529/3521",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychotherapies"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S5407049300"
+},
+{
+"id": "doi:10.32111/sas.2026.6.2.4",
+"titre": "“A Great City Buried Under the Ashes”",
+"resume": "Pierre Janet, together with Théodule Ribot and Alfred Binet, is one of the three physician-philosophers of nineteenth-century French psychiatry, which contributed to the affirmation, in the scientific culture of the time, of the idea that the psyche is not a unity at all, but an articulated multiplicity of centers endowed with autonomy (Bodei, 2002, pp. 65-69). Once the identification between psyche and consciousness – which had inaugurated modernity – ceased, the latter thus comes to be only a first among equals between a plurality of instances, united in health, split in illness (Bodei, 2002, pp. 70-82). Below we will first examine Janet's contribution, at least in the essential notions proposed by the publication of Psychological automatism (1889) and of Neuroses (1909) to 1926. Considering Janet renaissance in progress (Orbecchi, 2014, p. 29), the matter may be of interest not only from a historical point of view, but above all from a theoretical and clinical one. Janet's concepts offer a worthy contribution to the understanding of post-traumatic stress disorder, developmental traumatic disorder (Van der Kolk, 2015), of the so-called “complex trauma” (Herman, 2005). But also, on a broader spectrum, the dissociative disorders described in the DSM-5, obsessive-compulsive disorder, and, finally, psychosis. A very broad perspective worth rediscovering.",
+"auteurs": [
+"Shady Dell’Amico",
+"Corrado Schiavetto"
+],
+"revue": "International journal of psychoanalysis and education",
+"date": "2026-12-24",
+"doi": "10.32111/sas.2026.6.2.4",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.32111/sas.2026.6.2.4",
+"url_libre": "https://doi.org/10.32111/sas.2026.6.2.4",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"arfid_toc"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S2764735208"
+},
+{
+"id": "doi:10.24061/2413-0737.30.4.120.2026.8",
+"titre": "GUT MICROBIOTA IN IRRITABLE BOWEL SYNDROME: CHARACTERISTICS AND CLINICAL SIGNIFICANCE",
+"resume": "Aim – to comprehensively analyze and synthesize up-to-date evidence concerning structural and functional alterations of the intestinal microbiota in patients with irritable bowel syndrome (IBS), to evaluate the pathophysiological relevance of these changes, and to assess current possibilities for their therapeutic modulation based on systematic reviews, meta-analyses and clinical guidelines. Materials and Methods. A narrative review of the literature was performed. Systematic reviews, meta-analyses, clinical practice guidelines and key original studies published mainly between 2017 and 2025 were analyzed. Data on epidemiology of IBS, microbial signatures, α-diversity, butyrate-producing bacteria, small intestinal bacterial overgrowth (SIBO), methane and hydrogen sulfide production, bile acid metabolism, low-FODMAP diet, probiotics and fecal microbiota transplantation were summarized. Results. Patients with IBS consistently demonstrate gut dysbiosis characterized by reduced α-diversity, decreased abundance of butyrate-producing bacteria (particularly Faecalibacterium), shifts in the Firmicutes/Bacteroidetes ratio and relative increase of certain pathobionts. Subtype-specific microbial alterations and associations with symptom severity have been confirmed. The microbiota contributes to pathogenesis via the microbiota–gut–brain axis, production of methane and hydrogen sulfide, and disturbances of bile acid metabolism. LowFODMAP diet and selected probiotic strains show moderate clinical efficacy. Results of fecal microbiota transplantation remain heterogeneous and depend on donor characteristics, route of administration and IBS subtype. Conclusions. Patients with IBS exhibit dysbiosis with subtype-specific microbial changes and reduced microbial diversity. The microbiota participates in disease pathogenesis through the microbiota-gut-brain axis. Dietary and microbiomeoriented interventions demonstrate therapeutic potential; however, further highquality studies are required to define optimal indications, protocols and patient selection criteria.",
+"auteurs": [
+"О.В. Андрусяк",
+"В.С. Гурик"
+],
+"revue": "Bukovinian Medical Herald",
+"date": "2026-12-23",
+"doi": "10.24061/2413-0737.30.4.120.2026.8",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.24061/2413-0737.30.4.120.2026.8",
+"url_libre": "https://doi.org/10.24061/2413-0737.30.4.120.2026.8",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychogastro",
+"sii"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S4210214918"
+},
+{
+"id": "doi:10.24061/2413-0737.30.4.120.2026.1",
+"titre": "DIAGNOSIS OF INFLAMMATORY BOWEL DISEASES: A MODERN VIEW",
+"resume": "Aim. To evaluate the diagnostic accuracy, specificity, and clinical utility of a multimodal approach (fecal calprotectin quantification, serological profiling, intestinal ultrasound, and MSCT enterography) for comprehensive primary verification and differential diagnosis of Crohn's disease and ulcerative colitis. Materials and Methods. 84 patients with suspected inflammatory bowel disease (IBD) were enrolled in a prospective study. The diagnostic algorithm included clinical and biochemical blood tests, fecal calprotectin (FC) measurement, serum pANCA and ASCA profiling, intestinal ultrasound (IUS), ileocolonoscopy with multiple biopsies, and MSCT enterography. Results. An FC cutoff value of >100 μg/g demonstrated high sensitivity (93.8%) and specificity (88.1%) for differentiating IBD from irritable bowel syndrome.FC levels positively correlated with endoscopic activity scores (SES-CD and Mayo) (r=0.78, p<0.01). Intestinal ultrasound showed high concordance withMSCT enterography in detecting bowel wall thickening (>3.0 mm) and hyperemia (88.2%). The serological profile ASCA+/pANCA- confirmed high specificity for Crohn's disease (88.6%), whereas the pANCA+/ASCA- pattern was highly specific for ulcerative colitis (84.2%). Conclusions. Implementing a non-invasive diagnostic algorithm combining biomarkers (FC, pANCA/ASCA) and Point-of-Care IUS significantly improves the accuracy of early IBD detection, reduces the need for frequent invasive procedures, and provides optimal conditions for achieving transmural healing targets.",
+"auteurs": [
+"Тетяна Анатоліївна Заєць"
+],
+"revue": "Bukovinian Medical Herald",
+"date": "2026-12-23",
+"doi": "10.24061/2413-0737.30.4.120.2026.1",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.24061/2413-0737.30.4.120.2026.1",
+"url_libre": "https://doi.org/10.24061/2413-0737.30.4.120.2026.1",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"sii"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S4210214918"
+},
+{
+"id": "doi:10.1177/20451253261518421",
+"titre": "The resident’s survival guide to lithium treatment: practical initiation, monitoring, and management of common problems – A narrative review",
+"resume": "Lithium remains a first-line maintenance treatment for bipolar disorder and an established option for acute mania and antidepressant augmentation in treatment-resistant unipolar depression. Nevertheless, many early-career clinicians hesitate to use it because safe prescribing requires therapeutic drug monitoring, patient education, and active management of adverse effects. This narrative review translates current evidence and expert consensus into a practical approach for residents. It explains how to select patients, complete a pre-treatment assessment, initiate and titrate lithium, interpret a correctly timed serum concentration, establish monitoring, anticipate interactions, and respond to suspected toxicity. It also provides practical management of renal, thyroid, parathyroid, neurological, gastrointestinal, cardiac, dermatological, metabolic, and cognitive concerns. The central principle is that lithium is not simply a drug one prescribes; it is a treatment one follows. Most complications can be anticipated, detected early, and managed without automatically discontinuing an otherwise effective treatment. Safe use depends on an individualized target concentration, consistent 12-hour sampling, attention to hydration, kidney function and concomitant medication, and explicit shared responsibility among the patient and clinical team.",
+"auteurs": [
+"René Ernst Nielsen"
+],
+"revue": "Therapeutic Advances in Psychopharmacology",
+"date": "2026-12-23",
+"doi": "10.1177/20451253261518421",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.1177/20451253261518421",
+"url_libre": "https://doi.org/10.1177/20451253261518421",
+"types": [
+"review"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S2765027927"
+},
+{
+"id": "doi:10.17762/jidmis.v2.7271",
+"titre": "The Effectiveness of Nurse-Led Psychosocial Interventions in Reducing Psychological Distress, Improving Treatment Adherence, and Promoting Recovery Among Patients with Mental Health Disorders: A Systematic Review",
+"resume": "Background. Nurses provide psychological and social support during hospital admission and after discharge. Patients may experience less distress, participate more actively in treatment or regain independence, but these outcomes do not always change together. Aim. To evaluate the effectiveness of nurse-led psychosocial interventions in reducing psychological distress, improving treatment adherence and promoting recovery among patients with mental health disorders. Methods. Eight Europe PMC searches identified 167 open-access records published from 2021 through 2025. After removal of 31 duplicates, 136 records were screened and 33 reports were assessed in full. Sixteen studies met the inclusion criteria. A narrative synthesis compared outcomes by intervention, clinical population, measurement method and follow-up. Results. Outpatients who received psychoeducation and relaxation reported larger reductions in anxiety than controls. A small inpatient study of behavioural activation found no statistically significant change in depression. In a randomised trial involving adults with depression and HIV, nurse-delivered cognitive behavioural therapy improved electronically monitored antiretroviral adherence by 23.56 percentage points across follow-ups. In a cluster trial of 164 people with schizophrenia, individualised home care improved personal recovery, hope and medication adherence at three months after treatment. Psychotic symptoms showed no clear differential change. Family interventions produced mixed findings for functioning and hospitalisation. Conclusion. Nurse-led programmes can improve specific symptoms, treatment behaviours and aspects of recovery. The clearest evidence supports matching the intervention to a defined difficulty and measuring that outcome directly. Differences in study quality, clinical context and follow-up limit conclusions about sustained effects across diagnoses.",
+"auteurs": [
+"Wael Habib Alanazi"
+],
+"revue": "Journal of Intelligent Decision Making and Information Science",
+"date": "2026-12-23",
+"doi": "10.17762/jidmis.v2.7271",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.17762/jidmis.v2.7271",
+"url_libre": "https://www.jidmis.org/index.php/jidmis/article/download/7271/3310",
+"types": [
+"review"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychotherapies"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S5407049300"
+},
+{
+"id": "doi:10.1016/j.nut.2026.113493",
+"titre": "Nutritional strategies to counteract appetite dysregulation and weight regain after weight loss: a narrative review",
+"resume": "Weight regain following weight loss represents a major challenge in obesity management and is increasingly recognized as a biologically driven process rather than solely a consequence of behavioral non-adherence. A range of physiological adaptations, including reduced energy expenditure, neuroendocrine alterations in appetite regulation, and adipose tissue remodeling, act synergistically to promote weight restoration. In particular, changes in appetite-regulating hormones, such as decreased leptin and increased ghrelin levels, contribute to increased hunger and reduced satiety following weight loss. Additionally, emerging evidence highlights the role of adipose tissue remodeling and metabolic memory in sustaining susceptibility to weight regain. Nutritional factors may play a critical role in modulating these biological mechanisms. Dietary protein, fiber intake, glycemic responses, and overall dietary patterns have been shown to influence appetite regulation through interactions with gut-derived hormones, postprandial metabolism, and central appetite pathways. These effects suggest that dietary composition, beyond caloric restriction alone, may be a key determinant of long-term weigh maintenance. The effectiveness of these nutritional strategies may vary according to individual appetite responses, metabolic characteristics, dietary preferences, and long-term adherence, supporting the need for a personalized approach to weight-loss maintenance. Despite growing evidence, findings remain heterogeneous, and the long-term effectiveness of specific dietary strategies is not fully established. Accordingly, individualized approaches incorporating satiety-promoting strategies, such as adequate protein intake, fiber-rich foods, and appropriate carbohydrate quality, should consider individual biological responses, dietary preferences, and long-term adherence. In conclusion, rather than relying on a single dietary strategy, individualized and sustainable nutritional approaches targeting post-weight-loss appetite dysregulation and metabolic adaptations may help reduce susceptibility to weight regain and support long-term weight maintenance.",
+"auteurs": [
+"Mısırlıoğlu E"
+],
+"revue": "Nutrition (Burbank, Los Angeles County, Calif.)",
+"date": "2026-12-09",
+"doi": "10.1016/j.nut.2026.113493",
+"pmid": "43243055",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43243055/",
+"url_libre": "https://www.preprints.org/frontend/manuscript/406877b92b646065137296ad79962ab2/download_pub",
+"types": [
+"Review"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psychogastro"
+],
+"ajoute_le": "2026-12-27",
+"fiche": {
+"verdict": "La reprise de poids post-amaigrissement découle d'adaptations neuroendocriniennes et métaboliques que des stratégies nutritionnelles personnalisées axées sur la satiété cherchent à atténuer.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "stratégies nutritionnelles (protéines, fibres, qualité des glucides)",
+"resultats_cles": [
+"Régulation de l'appétit perturbée après perte de poids (baisse de leptine, hausse de gréline).",
+"Les régimes riches en protéines et fibres modulent les hormones intestinales et les voies centrales de la satiété."
+],
+"conclusion": "Des approches nutritionnelles individualisées et durables ciblent la dysrégulation de l'appétit pour soutenir le maintien du poids à long terme.",
+"limites": [
+"Hétérogénéité des données publiées",
+"Efficacité à long terme des stratégies spécifiques non pleinement établie"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Utile pour comprendre les mécanismes neurobiologiques du comportement alimentaire et de la satiété (en lien avec TCC/TCA/ARFID).",
+"mots_cles_fr": [
+"appétit",
+"satiété",
+"hormones digestives",
+"maintien pondéral"
+],
+"titre_court": "Régulation neurobiologique de l'appétit post-régime",
+"conclusion_simple": "La reprise de poids est biologique ; adapter les nutriments aide à réguler la satiété, mais l'efficacité individuelle varie.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "3c9a9ab8"
+},
+"revue_oa": "S59739785",
+"libre_verifie": "2026-12-27"
+},
+{
+"id": "doi:10.1111/nmo.70536",
+"titre": "Patient Involvement in Neurogastroenterology and Motility: From Invited Guests to Equal Partners",
+"resume": "In neurogastroenterology and motility, the patient's experience largely defines the disease. Disorders of gut-brain interaction lack validated biomarkers, so diagnosis and treatment endpoints depend on patient-reported symptoms, while in motility disorders, objective measurements do not necessarily reflect patient experience. Many patients also face stigma. Positive examples show that patient involvement can change research, including patient-focused meetings of the US Food and Drug Administration on gastroparesis, a James Lind Alliance priority setting partnership for irritable bowel syndrome, and a core outcome set and European guideline for fecal incontinence developed with patients. Involvement has also been associated with better trial enrollment. Yet it often remains consultative, starts after key decisions are made, or merely meets formal requirements. Moreover, no European patient organization focuses primarily on neurogastroenterology or motility disorders. The launch of the Patient Representatives Advisory Board of United European Gastroenterology raises the question of what it would take, and above all what it would yield, to make patients genuine structural partners in our field. Five steps are proposed: involve patients from the design stage, co-design outcome measures with patients, give patient representatives a seat on guideline panels and committees, ensure fair remuneration, and require reporting of patient involvement in publications.",
+"auteurs": [
+"Mujagić Z"
+],
+"revue": "Neurogastroenterology and motility",
+"date": "2026-12-01",
+"doi": "10.1111/nmo.70536",
+"pmid": "43242341",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43242341/",
+"url_libre": "",
+"types": [
+"Review",
+"Editorial"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"sii"
+],
+"ajoute_le": "2026-12-27",
+"fiche": {
+"verdict": "Article d'opinion décrivant les initiatives et proposant 5 étapes pour inclure structurellement les patients dans la recherche en neurogastroentérologie.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Absence de biomarqueurs validés dans les troubles de l'interaction intestin-cerveau (DIIH) rend la parole du patient primordiale.",
+"Proposition de 5 étapes : co-design dès le départ, critères jugés par les patients, siège dans les recommandations, rémunération et publication obligatoire."
+],
+"conclusion": "Cinq étapes sont nécessaires pour transformer les patients en partenaires structurels en neurogastroentérologie.",
+"limites": [
+"Article de position/éditorial",
+"Pas de données empiriques"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet périphérique (méthodologie de recherche en neurogastroentérologie).",
+"mots_cles_fr": [
+"engagement des patients",
+"neurogastroentérologie",
+"DIIH"
+],
+"titre_court": "Partenariat patient en neurogastroentérologie",
+"conclusion_simple": "Un plaidoyer pour inclure activement les patients souffrant de troubles de l'interaction intestin-cerveau dans la recherche.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "8081e3f3"
+},
+"revue_oa": "",
+"libre_verifie": "2026-12-27"
+},
+{
+"id": "doi:10.1016/j.aca.2026.346600",
+"titre": "Cascade-activated fluorescent probe for imaging of inflammatory bowel disease",
+"resume": "Inflammatory bowel disease (IBD) is an autoimmune disease primarily characterized by chronic intestinal inflammation, it seriously affects patients' quality of life and increases the risk of complications. Compared with traditional imaging, fluorescence (FL) imaging can reveal the occurrence and development process of inflammation at the molecular level and provide crucial information for IBD. Cascade-activated molecular probes initiate signals under the tandem responses of multiple biomarkers, which are suitable for precise imaging in complex biological systems. To our knowledge, the cascade-activated fluorescent probes for imaging of IBD are rarely reported. Herein, we develop a cascade-activated fluorescent probe (P-Cy-RGD) based on alkaline phosphatase (ALP) and viscosity for precise imaging of IBD. P-Cy without RGD group is a control probe. In vitro, P-Cy-RGD or P-Cy notably increases FL intensity by 4.8-fold or 4.3-fold after activation by ALP with the recovered intramolecular charge transfer (ICT) effect and further enhances FL intensity by 2.2-fold or 2.3-fold after activation by viscosity with the suppressed twisted intramolecular charge transfer (TICT) effect. Moreover, with the help of RGD targeting group, P-Cy-RGD displays superior imaging sensitivity to P-Cy in living cells and in vivo. The average FL intensity of P-Cy-RGD or P-Cy increases by 5.8-fold or 3.9-fold in lipopolysaccharide (LPS)-stimulated inflammation cell model. In dextran sulfate sodium (DSS)-induced IBD mice model, the average FL intensity of P-Cy-RGD or P-Cy enhances by 4.1-fold or 3.0-fold. Therefore, P-Cy-RGD can sensitively monitor inflammatory changes in living cells and in vivo. We envision that the cascade-activated strategy will be a promising tool for precise disease diagnosis in clinic.",
+"auteurs": [
+"Zhang R",
+"Yu M",
+"Liu W",
+"Ren X",
+"Li J",
+"Hai Z"
+],
+"revue": "Analytica chimica acta",
+"date": "2026-11-30",
+"doi": "10.1016/j.aca.2026.346600",
+"pmid": "43243345",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43243345/",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"pubmed"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-27",
+"fiche": null,
+"revue_oa": "S192559872",
+"libre_verifie": "2026-12-27"
+},
+{
 "id": "doi:10.1016/j.brainresbull.2026.112287",
 "titre": "Cellular and molecular mechanisms underlying the potential use of vagus nerve stimulation in Parkinson's disease and Alzheimer's disease",
 "resume": "Vagus nerve stimulation (VNS) can engage ascending sensory pathways and peripheral immune circuits. This narrative review compares implanted cervical, transcutaneous auricular and transcutaneous cervical VNS in Parkinson's disease (PD) and Alzheimer's disease (AD). In parkinsonian rats, blocking tropomyosin receptor kinase B (TrkB) prevented preservation of nigrostriatal markers, yet locomotor improvement persisted. In a mouse model of amyloid pathology, pharmacological experiments implicated hippocampal P2X7 receptors in the memory response to auricular stimulation. In PD, pooled estimates favored auricular stimulation for motor scores and stride length, while effects on gait speed and sustained mobility remain uncertain. In AD, two early reports of implanted VNS drew on overlapping cohorts and lacked controls, thus stable cognitive scores cannot be attributed to stimulation. Adequately powered, sham-controlled trials should assess sustained mobility in PD and memory and daily function in biomarker-confirmed AD, with long-term follow-up and objective measures of target engagement. Clinical evidence remains preliminary to demonstrate whether VNS intervention and physical therapy improve treatment of PD and AD.",
@@ -94,13 +1933,14 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43241502/",
-"url_libre": "",
+"url_libre": "https://doi.org/10.1080/19490976.2026.2777051",
 "types": [],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -144,7 +1984,7 @@
 "consignes": 3,
 "abstract": "c52078ea"
 },
-"revue_oa": "",
+"revue_oa": "S2764770702",
 "libre_verifie": "2026-12-26"
 },
 {
@@ -163,13 +2003,14 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43241279/",
-"url_libre": "",
+"url_libre": "https://doi.org/10.1097/cm9.0000000000004393",
 "types": [],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -210,7 +2051,7 @@
 "consignes": 3,
 "abstract": "6da09c5e"
 },
-"revue_oa": "",
+"revue_oa": "S22240167",
 "libre_verifie": "2026-12-26"
 },
 {
@@ -307,13 +2148,15 @@
 "url": "https://pubmed.ncbi.nlm.nih.gov/43241347/",
 "url_libre": "",
 "types": [
-"Review"
+"Review",
+"review"
 ],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -354,7 +2197,7 @@
 "consignes": 3,
 "abstract": "9e2e57f8"
 },
-"revue_oa": "",
+"revue_oa": "S175204640",
 "libre_verifie": "2026-12-26"
 },
 {
@@ -387,6 +2230,8 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -3507,7 +5352,44 @@
 "sii"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "La collaboration en ligne chez des dyades de designers est associée à une synchronie inter-cérébrale supérieure à la présence physique, liée à la satisfaction.",
+"type_etude": "transversale",
+"design": [
+"mesures répétées",
+"imagerie fNIRS"
+],
+"population": "n=30 (10 groupes de 3 personnes, dyades évaluées)",
+"intervention": "conception collaborative en ligne vs en personne",
+"resultats_cles": [
+"Synchronie inter-cérébrale (IBS) globale plus élevée en condition en ligne (effet principal de la condition).",
+"IBS accrue en ligne dans le cortex frontopolaire (BA10) et prémoteur (BA6) pendant la génération d'idées.",
+"IBS corrélerait avec la satisfaction collaborative, mais pas avec la performance de design."
+],
+"conclusion": "Les environnements virtuels et en personne diffèrent dans la localisation de la coordination neurale, particulièrement durant l'idéation divergente.",
+"limites": [
+"Ordre des conditions fixe (protocole non contrebalancé)",
+"Petit effectif (n=30)"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Ergonomie, ergonomie cognitive et neurosciences de la collaboration en ligne. Hors sujet clinique.",
+"mots_cles_fr": [
+"hyperscanning",
+"fNIRS",
+"synchronie cérébrale",
+"travail en ligne"
+],
+"titre_court": "Synchronie cérébrale en travail collaboratif en ligne",
+"conclusion_simple": "Travailler en ligne modifie la synchronie cérébrale des équipes, mais ces résultats expérimentaux n'ont pas d'impact clinique.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "a105f287"
+},
 "revue_oa": "S165559636"
 },
 {
@@ -3761,7 +5643,41 @@
 "sii"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "La méthode de transfert nucléaire de cellules somatiques chez le mouton Tan permet d'obtenir des agneaux clonés viables avec une haute concordance génétique.",
+"type_etude": "expérimentale",
+"design": [],
+"population": "36 brebis receveuses, 38 embryons transférés",
+"intervention": "transfert nucléaire de cellules somatiques (SCNT)",
+"resultats_cles": [
+"25 grossesses obtenues (62,5%) et 12 agneaux nés vivants (31,58% des embryons transférés).",
+"3 agneaux ont survécu jusqu'à 35 jours (7,89% des embryons transférés).",
+"Concordance génotypique de 98,9 à 99,3% entre le donneur et les clones."
+],
+"conclusion": "Le SCNT est faisable pour la conservation ex situ du mouton Tan de Ningxia, avec confirmation de la proximité génétique.",
+"limites": [
+"Mortalité néonatale élevée (9 agneaux morts sur 12)",
+"Faible taux de survie à 35 jours (3/38 embryons)"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Biotechnologie animale et clonage ovin. Totalement hors sujet pour un clinicien.",
+"mots_cles_fr": [
+"clonage",
+"mouton",
+"génétique",
+"SCNT"
+],
+"titre_court": "Clonage et profil génétique chez le mouton Tan",
+"conclusion_simple": "Le clonage d'ovins est faisable avec une bonne fidélité génétique, mais la mortalité néonatale reste forte.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "3578269a"
+},
 "revue_oa": "S4210168508"
 },
 {
@@ -3792,7 +5708,41 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "La littérature narrative montre un manque de preuves cliniques directes reliant la modulation du microbiote par les adaptogènes à la réduction du stress.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "Adaptogènes (Panax ginseng, Withania somnifera, Rhodiola rosea) vs non précisé",
+"resultats_cles": [
+"Interactions microbiote-plante les mieux documentées pour Panax ginseng.",
+"Preuves sur la salidroside (Rhodiola) principalement précliniques.",
+"Aucune étude clinique n'établit de médiation par le microbiote dans la réduction du stress."
+],
+"conclusion": "Les adaptogènes peuvent affecter l'axe intestin-cerveau, mais le niveau de preuve varie selon la plante et nécessite des études cliniques conjointes.",
+"limites": [
+"Données principalement précliniques pour la microbiote",
+"Absence d'études démontrant la médiation chez l'humain"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet périphérique sur l'axe intestin-cerveau, aucune donnée clinique utilisable en psychogastroentérologie.",
+"mots_cles_fr": [
+"adaptogènes",
+"axe intestin-cerveau",
+"microbiote",
+"stress"
+],
+"titre_court": "Adaptogènes et axe intestin-cerveau",
+"conclusion_simple": "Les preuves actuelles ne permettent pas d'affirmer que les adaptogènes agissent sur le stress via la modification du microbiote intestinal.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "348e1769"
+},
 "revue_oa": "S4210200321"
 },
 {
@@ -4028,7 +5978,39 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "La privation de sommeil est associée à une neuroinflammation microgliale et à des altérations de l'axe vagal hépatique.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Rôle de la neuroinflammation médiée par la microglie dans la perturbation du contrôle métabolique central.",
+"Impact de la privation de sommeil sur le nerf vague afférent hépatique."
+],
+"conclusion": "La privation de sommeil induit des troubles métaboliques via des mécanismes neuroimmuns et l'axe intestin-cerveau.",
+"limites": [
+"Revue narrative sans méthodologie systématique déclarée"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Revue théorique orientée métabolisme et sommeil, éloignée de la pratique clinique directe.",
+"mots_cles_fr": [
+"privation de sommeil",
+"axe intestin-cerveau",
+"neuroinflammation",
+"nerf vague"
+],
+"titre_court": "Privation de sommeil et axe intestin-cerveau",
+"conclusion_simple": "La privation de sommeil est liée à une inflammation cérébrale et des anomalies vagales, sans application clinique directe immédiate.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "2ff1ed5a"
+},
 "revue_oa": "S207438450"
 },
 {
@@ -4324,7 +6306,44 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "Chez les seniors multimorbides, la présence de maladies digestives va de pair avec des profils dépressifs sévères caractérisés par l'effort ou la peur.",
+"type_etude": "transversale",
+"design": [
+"longitudinale",
+"analyse de profils latents"
+],
+"population": "5534 adultes ≥ 60 ans multimorbides (Chine)",
+"intervention": "Maladies chroniques (dont digestives) vs profils dépressifs",
+"resultats_cles": [
+"Identification de 4 profils dépressifs : symptômes faibles (56,1%), modérés (7,7%), élevés à prédominance d'effort (19,1%), élevés à prédominance de peur (17,2%).",
+"4+ maladies chroniques associées aux profils élevés d'effort (OR=1,46) et de peur (OR=1,72).",
+"Les maladies digestives sont associées aux deux profils dépressifs sévères."
+],
+"conclusion": "Les symptômes dépressifs sont hétérogènes chez les âgés multimorbides et associés au type de maladie chronique, notamment digestive.",
+"limites": [
+"Données transversales (pas de lien causal)",
+"Biais d'auto-déclaration possible"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Souligne le lien fort entre pathologies digestives et profils symptomatiques dépressifs spécifiques.",
+"mots_cles_fr": [
+"dépression",
+"maladies digestives",
+"multimorbidité",
+"intéroception"
+],
+"titre_court": "Profils dépressifs et maladies digestives seniors",
+"conclusion_simple": "La présence de troubles digestifs chez le senior multimorbide est associée à des formes de dépression plus sévères centrées sur la peur ou l'effort.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "f7e8d906"
+},
 "revue_oa": "S2597052008"
 },
 {
@@ -6231,7 +8250,38 @@
 "sii"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "L'article analyse l'impact de la réforme fiscale brésilienne (Amendement 132/2023) sur le fédéralisme et la gouvernance intergouvernementale.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Passage d'un modèle de compétences fiscales fragmentées à une gouvernance partagée.",
+"Questionnement sur la compatibilité entre coopération fédérale et autonomie des États/Municipalités."
+],
+"conclusion": "La réforme fiscale inaugure une reconfiguration du fédéralisme brésilien vers une gouvernance partagée.",
+"limites": [
+"Hors domaine médical/psychologique"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet total (droit fiscal brésilien). Homonymie de sigle (IBS = Imposto sobre Bens e Serviços).",
+"mots_cles_fr": [
+"droit fiscal",
+"fédéralisme",
+"Brésil"
+],
+"titre_court": "Réforme fiscale et fédéralisme au Brésil",
+"conclusion_simple": "Article de droit fiscal brésilien sans aucun rapport avec la santé ou le syndrome de l'intestin irritable.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "ae09caa5"
+},
 "revue_oa": "S4210220346"
 },
 {
@@ -6260,7 +8310,41 @@
 "sii"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "L'exclusion des taxes IBS et CBS du calcul du profit présumé est juridiquement défendable mais reste contestée.",
+"type_etude": "revue narrative",
+"design": [
+"analyse juridique"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"l'exclusion repose sur la non-cumulativité et le paiement fractionné",
+"le fournisseur reste redevable des soldes résiduels",
+"la condition de simple dépositaire n'est pas toujours remplie"
+],
+"conclusion": "L'exclusion est défendable mais le sujet reste disputé.",
+"limites": [
+"absence de données empiriques"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet, concerne le droit fiscal brésilien.",
+"mots_cles_fr": [
+"droit fiscal",
+"taxe",
+"brésil"
+],
+"titre_court": "Taxes IBS et CBS et profit présumé au Brésil",
+"conclusion_simple": "Étude juridique sur l'exclusion de taxes brésiliennes, sans rapport avec la psychogastroentérologie.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "8ec1f455"
+},
 "revue_oa": "S4210220346"
 },
 {
@@ -6289,7 +8373,40 @@
 "sii"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "La réforme de la TVA au Brésil génère des défis procéduraux nécessitant une coordination institutionnelle pour limiter le contentieux.",
+"type_etude": "revue narrative",
+"design": [
+"analyse juridique"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"compétences partagées entre tribunaux fédéraux et étatiques",
+"création d'un comité transjudiciaire proposée"
+],
+"conclusion": "Une action coordonnée est nécessaire pour éviter la prolifération des litiges fiscaux.",
+"limites": [
+"absence de données empiriques"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet, droit fiscal brésilien.",
+"mots_cles_fr": [
+"contentieux",
+"tva",
+"brésil"
+],
+"titre_court": "Contentieux fiscal et TVA au Brésil",
+"conclusion_simple": "Analyse juridique sur le contentieux fiscal brésilien.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "49493abb"
+},
 "revue_oa": "S4210220346"
 },
 {
@@ -6319,7 +8436,40 @@
 "sii"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "L'interdiction des avantages fiscaux par la réforme constitutionnelle viole le pacte fédératif brésilien selon l'analyse.",
+"type_etude": "revue narrative",
+"design": [
+"analyse constitutionnelle"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"violation de l'autonomie financière des entités subnationales",
+"atteinte aux politiques publiques extrafiscales"
+],
+"conclusion": "La suppression du pouvoir fiscal inductif est une intervention inconstitutionnelle.",
+"limites": [
+"absence de données empiriques"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet, droit constitutionnel fiscal.",
+"mots_cles_fr": [
+"fédéralisme",
+"impôt",
+"brésil"
+],
+"titre_court": "Réforme fiscale et pacte fédératif au Brésil",
+"conclusion_simple": "Étude sur la constitutionnalité de la réforme fiscale brésilienne.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "66644900"
+},
 "revue_oa": "S4210220346"
 },
 {
@@ -6348,7 +8498,40 @@
 "sii"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "Le remplacement des taxes par l'IBS impacte l'équilibre financier des contrats de concession de services publics.",
+"type_etude": "revue narrative",
+"design": [
+"recherche qualitative"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"impact non uniformé sur les contrats",
+"nécessité de preuves techniques pour le rééquilibrage"
+],
+"conclusion": "Le rééquilibrage contractuel dépend de preuves techniques pour préserver la sécurité juridique.",
+"limites": [
+"absence de données empiriques"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet, contrats administratifs et fiscalité.",
+"mots_cles_fr": [
+"services publics",
+"contrats",
+"brésil"
+],
+"titre_court": "Impact fiscal sur les services publics au Brésil",
+"conclusion_simple": "Analyse juridique des contrats de concession face à la réforme fiscale.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "069063d4"
+},
 "revue_oa": "S4210220346"
 },
 {
@@ -6377,7 +8560,40 @@
 "sii"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "Le nouveau modèle de taxe sur la consommation présente des avancées mais soulève des questions non résolues.",
+"type_etude": "revue narrative",
+"design": [
+"analyse dogmatique"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"critique du système dual et des régimes de faveur",
+"proposition d'un mécanisme de cashback"
+],
+"conclusion": "Le système nécessite des ajustements pour garantir une non-cumulativité effective.",
+"limites": [
+"absence de données empiriques"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet, droit fiscal.",
+"mots_cles_fr": [
+"taxe",
+"consommation",
+"brésil"
+],
+"titre_court": "Nouveau modèle de taxation de la consommation",
+"conclusion_simple": "Analyse critique du modèle de taxation de la consommation au Brésil.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-27",
+"consignes": 3,
+"abstract": "08d4a291"
+},
 "revue_oa": "S4210220346"
 },
 {
@@ -7722,15 +9938,17 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43240975/",
-"url_libre": "",
+"url_libre": "https://bmjopen.bmj.com/content/bmjopen/16/12/e126984.full.pdf",
 "types": [
-"Systematic Review"
+"Systematic Review",
+"review"
 ],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -7773,7 +9991,7 @@
 "modele": "nvidia/nemotron-3.5-super-vl:free",
 "date": "2026-12-25"
 },
-"revue_oa": "",
+"revue_oa": "S79054089",
 "libre_verifie": "2026-12-25"
 },
 {
@@ -7863,7 +10081,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43241107/",
-"url_libre": "",
+"url_libre": "https://www.ajnr.org/content/ajnr/early/2026/12/24/ajnr.A9776.full.pdf",
 "types": [],
 "preprint": false,
 "retracte": false,
@@ -10144,6 +12362,7 @@
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -10182,7 +12401,7 @@
 "modele": "gemini-4-hydrogen",
 "date": "2026-12-24"
 },
-"revue_oa": "",
+"revue_oa": "S185787987",
 "libre_verifie": "2026-12-24"
 },
 {
@@ -16157,13 +18376,14 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43228156/",
-"url_libre": "",
+"url_libre": "https://doi.org/10.1016/j.jep.2026.122814",
 "types": [],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -16206,7 +18426,7 @@
 "modele": "gemini-4-hydrogen",
 "date": "2026-12-23"
 },
-"revue_oa": "",
+"revue_oa": "S29564236",
 "libre_verifie": "2026-12-23"
 },
 {
@@ -26970,7 +29190,8 @@
 "modele": "recursive/flint-v1.1:free",
 "date": "2026-12-21"
 },
-"revue_oa": "S108427512"
+"revue_oa": "S108427512",
+"integral_vu": "2026-12-27"
 },
 {
 "id": "doi:10.1177/20552076261508264",
@@ -89044,14 +91265,23 @@
 {
 "id": "doi:10.57760/sciencedb.01dgz",
 "titre": "Vagal and microbiota-associated mechanisms contribute to the cognitive and neuroimmune effects of transcutaneous auricular vagus nerve stimulation in vascular cognitive impairment",
-"resume": "To determine whether transcutaneous auricular vagus nerve stimulation (taVNS) improves vascular cognitive impairment (VCI) by restoring peripheral-to-central immune homeostasis through the microbiota-gut-brain axis.",
+"resume": "OBJECTIVE: To investigate the cognitive and neuroimmune effects of transcutaneous auricular vagus nerve stimulation (taVNS) in vascular cognitive impairment (VCI), with a focus on vagal signalling and microbiota-associated mechanisms. METHODS: Rats underwent transient bilateral common carotid artery occlusion (tBCCAO) to induce VCI, followed by taVNS. Cognitive performance was assessed using the Morris water maze and novel object recognition test. We assessed brain injury, gut microbiota composition, intestinal barrier integrity, microbial metabolites, peripheral inflammation, the Th17/Treg balance, hippocampal microglial polarisation, complement and C/EBPβ signalling, blood-brain barrier integrity, neurovascular markers, neurotrophic factors and synaptic proteins. Subdiaphragmatic vagotomy, faecal microbiota transplantation (FMT) and direct short-chain fatty acid (SCFA) supplementation were used to assess the respective contributions of vagal signalling, the gut microbiota and its metabolites. RESULTS: In tBCCAO rats, taVNS shortened escape latency, increased platform crossings and improved novel object discrimination (all P < 0.001). Microbial richness increased (F(3, 44) = 38.51, η2 = 0.72), and microbial community structure differed significantly among groups (PERMANOVA R2 = 0.264, P = 0.001). ANCOM-BC2 showed that 17 of the 24 genera altered by tBCCAO changed in the opposite direction following taVNS (q < 0.05). Acetate, propionate and butyrate concentrations increased in faeces, serum and brain tissue. These changes were accompanied by a reduction in the peripheral Th17/Treg ratio (P < 0.001), lower hippocampal C/EBPβ expression and complement-associated signals, and higher expression of neurotrophic and synaptic markers. Vagotomy attenuated several of these responses, whereas FMT from taVNS-treated donors partially reproduced the neuroprotective effects and increased brain butyrate concentrations (P = 0.007). Direct SCFA supplementation increased brain acetate, propionate and butyrate concentrations (all P < 0.05), reduced hippocampal IL-1β levels and C/EBPβ protein expression, and increased BDNF and VEGF expression. MOFA2 revealed two distinct patterns of variation associated with host inflammation and behaviour (group effect, η2 = 0.65) and microbial composition (group effect, η2 = 0.58). Exploratory mediation analysis estimated a combined indirect effect through Lactobacillus of - 0.92 SD (95% CI [-1.83, -0.08]), corresponding to 67% of the estimated total effect of taVNS on escape latency. CONCLUSION: taVNS improved cognitive performance in tBCCAO rats, accompanied by changes in gut microbial composition, SCFA metabolism, peripheral immune responses and hippocampal neuroinflammation. Findings from vagotomy, faecal microbiota transplantation and targeted SCFA supplementation further supported the involvement of vagal signalling and microbiota-associated mechanisms in these effects. Integrative analyses identified potential links between gut microbiota, SCFA metabolism and cognitive outcomes, providing a basis for further mechanistic investigation.",
 "auteurs": [
-"Yan Long"
+"Yan L",
+"Li H",
+"Qian Y",
+"Fan L",
+"Sun R",
+"Liu Q",
+"Li S",
+"Cong S",
+"Wang M",
+"Yu T"
 ],
 "revue": "ScienceDB",
 "date": "2026-12-07",
 "doi": "10.57760/sciencedb.01dgz",
-"pmid": "",
+"pmid": "43243252",
 "pmcid": "",
 "nct": "",
 "url": "https://doi.org/10.57760/sciencedb.01dgz",
@@ -89061,7 +91291,8 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "psychogastro"
@@ -89094,7 +91325,8 @@
 "titre_court": "Stimulation du nerf vague et axe intestin-cerveau",
 "conclusion_simple": "Simple intention d'étude sans résultat ; aucune implication clinique possible à ce stade.",
 "modele": "gemini-4-hydrogen",
-"date": "2026-12-13"
+"date": "2026-12-13",
+"abstract": "a3295d82"
 },
 "revue_oa": "S7407050937"
 },

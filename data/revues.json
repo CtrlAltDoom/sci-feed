@@ -17158,5 +17158,181 @@
 "domaine": "Pédiatrie",
 "articles_par_an": 34,
 "maj": "2026-12-26"
+},
+"S192559872": {
+"nom": "Analytica Chimica Acta",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 6.14,
+"h_index": 314,
+"editeur": "Elsevier BV",
+"domaine": "Analytical Chemistry",
+"articles_par_an": 1385,
+"maj": "2026-12-27"
+},
+"S185787987": {
+"nom": "Fish & Shellfish Immunology",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 4.71,
+"h_index": 209,
+"editeur": "Elsevier BV",
+"domaine": "Immunologie",
+"articles_par_an": 890,
+"maj": "2026-12-27"
+},
+"S22240167": {
+"nom": "Chinese Medical Journal",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 5.07,
+"h_index": 105,
+"editeur": "Lippincott Williams & Wilkins",
+"domaine": "Cardiology and Cardiovascular Medicine",
+"articles_par_an": 583,
+"maj": "2026-12-27"
+},
+"S4210204300": {
+"nom": "BMJ Supportive & Palliative Care",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.67,
+"h_index": 80,
+"editeur": "BMJ",
+"domaine": "Santé publique",
+"articles_par_an": 945,
+"maj": "2026-12-27"
+},
+"S4210214918": {
+"nom": "Bukovinian Medical Herald",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.38,
+"h_index": 12,
+"editeur": "Bukovyna State Medical University",
+"domaine": "Education",
+"articles_par_an": 99,
+"maj": "2026-12-27"
+},
+"S5407049300": {
+"nom": "Journal of Intelligent Decision Making and Information Science",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 3.94,
+"h_index": 11,
+"editeur": "",
+"domaine": "Computer Vision and Pattern Recognition",
+"articles_par_an": 1571,
+"maj": "2026-12-27"
+},
+"S114986954": {
+"nom": "Therapeutic Advances in Endocrinology and Metabolism",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 9.91,
+"h_index": 69,
+"editeur": "SAGE Publishing",
+"domaine": "Endocrinologie",
+"articles_par_an": 103,
+"maj": "2026-12-27"
+},
+"S4210223630": {
+"nom": "Majalah Kedokteran Neurosains Perhimpunan Dokter Spesialis Saraf Indonesia",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.11,
+"h_index": 8,
+"editeur": "",
+"domaine": "Clinical Neurology",
+"articles_par_an": 83,
+"maj": "2026-12-27"
+},
+"S7407064157": {
+"nom": "Heavy Metal Index",
+"type": "repository",
+"doaj": false,
+"citations_2ans": 0,
+"h_index": 1,
+"editeur": "",
+"domaine": "Pollution",
+"articles_par_an": 291,
+"maj": "2026-12-27"
+},
+"S4404664348": {
+"nom": "Applied Sciences Research Periodicals",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.39,
+"h_index": 5,
+"editeur": "Head Start Network for Education and Research",
+"domaine": "Astronomy and Astrophysics",
+"articles_par_an": 138,
+"maj": "2026-12-27"
+},
+"S2764735208": {
+"nom": "International journal of psychoanalysis and education",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 0.48,
+"h_index": 8,
+"editeur": "Associazione di Psicoanalisi della Relazione Educativa",
+"domaine": "Psychologie clinique",
+"articles_par_an": 12,
+"maj": "2026-12-27"
+},
+"S4387289984": {
+"nom": "Indian Journal of Health Care Medical & Pharmacy Practice",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.36,
+"h_index": 5,
+"editeur": "",
+"domaine": "Plant Science",
+"articles_par_an": 153,
+"maj": "2026-12-27"
+},
+"S7407162598": {
+"nom": "International Journal of Advanced Research",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0,
+"h_index": 0,
+"editeur": "",
+"domaine": "Clinical Neurology",
+"articles_par_an": 153,
+"maj": "2026-12-27"
+},
+"S5406972089": {
+"nom": "Journal of Contemporary ISTDP",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0,
+"h_index": 2,
+"editeur": "",
+"domaine": "Psychologie clinique",
+"articles_par_an": 18,
+"maj": "2026-12-27"
+},
+"S7407080704": {
+"nom": "HEALTH SCIENCE & BIOMEDICAL JOURNAL",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0,
+"h_index": 1,
+"editeur": "",
+"domaine": "Food Science",
+"articles_par_an": 16,
+"maj": "2026-12-27"
+},
+"S7407062619": {
+"nom": "Advanced Oncology",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0,
+"h_index": 2,
+"editeur": "Wiley",
+"domaine": "Oncology",
+"articles_par_an": 17,
+"maj": "2026-12-27"
 }
 }
