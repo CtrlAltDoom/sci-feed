@@ -219,40 +219,40 @@
 ],
 "ajoute_le": "2026-12-28",
 "fiche": {
-"verdict": "L'inuline offre des effets métaboliques modestes mais augmente les inconforts digestifs, en particulier dans le syndrome de l'intestin irritable.",
+"verdict": "L'inuline améliore modestement transit, poids, lipides et glycémie, mais aggrave les ballonnements du syndrome de l'intestin irritable ; preuve longévité absente.",
 "type_etude": "revue narrative",
-"design": [
-"analyse de la littérature"
-],
-"population": "Adultes cherchant à améliorer leur santé, patients souffrant de troubles intestinaux",
-"intervention": "Supplémentation en inuline (fibre de chicorée)",
+"design": [],
+"population": null,
+"intervention": "Inuline (fibre de racine de chicorée) vs placebo (non précisé)",
 "resultats_cles": [
-"Effets modestes sur la glycémie, le poids et les lipides",
-"Augmentation des gaz et des ballonnements, aggravée dans le syndrome de l'intestin irritable"
+"Selles plus molles, légère perte de poids et de tour de taille, cholestérol et lipides sanguins légèrement plus bas, meilleure glycémie à long terme si glycémie déjà élevée",
+"Ballonnements et gaz dose-dépendants, pires chez syndrome de l'intestin irritable et formes à chaînes courtes ; réactions allergiques sévères rares (cas isolés)",
+"Aucune donnée humaine sur les événements de maladie ou la longévité ; signal cancer du foie chez la souris seulement"
 ],
-"conclusion": "L'inuline présente des bénéfices métaboliques limités mais majore les symptômes digestifs chez les sujets sensibles.",
+"conclusion": "Preuve modeste pour confort digestif, poids, lipides et glycémie ; preuve insuffisante pour la longévité ; effets indésirables digestifs fréquents chez syndrome de l'intestin irritable.",
 "limites": [
-"études souvent de petite taille",
-"conflits d'intérêts industriels potentiels"
+"Études surtout petites et courtes, certitude faible, financement par les fabricants d'inuline",
+"Aucune donnée sur événements cliniques ou durée de vie"
 ],
 "niveau_preuve": 1,
 "critere_principal": null,
 "conclusion_favorable": "non",
 "citation": null,
 "pertinence": 4,
-"pertinence_raison": "Directement lié aux symptômes du SII et aux conseils diététiques en gastroentérologie.",
+"pertinence_raison": "Inuline et ballonnements chez le syndrome de l'intestin irritable",
 "mots_cles_fr": [
 "inuline",
-"fibres",
 "syndrome de l'intestin irritable",
-"ballonnements"
+"ballonnements",
+"fibre"
 ],
-"titre_court": "Effets et limites de l'inuline",
-"conclusion_simple": "L'inuline améliore certains paramètres métaboliques mais aggrave les ballonnements dans le SII.",
-"modele": "gemini-3.5-flash-lite",
+"titre_court": "Inuline et symptômes digestifs chez l'adulte",
+"conclusion_simple": "L'inuline peut aider le transit et la glycémie, mais aggrave souvent les ballonnements du syndrome de l'intestin irritable ; preuve sur la longévité absente.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
 "date": "2026-12-28",
 "consignes": 3,
-"abstract": "23091972"
+"abstract": "23091972",
+"refaite": true
 },
 "revue_oa": "S7407155198"
 },
@@ -940,42 +940,41 @@
 ],
 "ajoute_le": "2026-12-28",
 "fiche": {
-"verdict": "Les enfants souffrant de troubles spécifiques des apprentissages présentent davantage de symptômes d'évitement et de restriction alimentaire (ARFID).",
+"verdict": "Les enfants avec SLD sont associés à des symptômes d'évitement/réstriction plus élevés que les contrôles.",
 "type_etude": "transversale",
 "design": [
-"comparaison de groupes",
-"ajustement sociodémographique"
+"transversale"
 ],
-"population": "128 enfants (64 avec trouble spécifique des apprentissages, 64 contrôles) âgés de 8 à 14 ans",
-"intervention": "Évaluation par questionnaires parents/enfants des conduites alimentaires, de la sensibilité et des symptômes psychiatriques",
+"population": "64 enfants par groupe (SLD vs contrôles), âgés 8–14 ans",
+"intervention": "Évitement/réstriction, eating émotionnel, comportements alimentaires globaux ; groupe de contrôle",
 "resultats_cles": [
-"ARFID identifié chez 21,9% des enfants avec trouble des apprentissages versus les contrôles",
-"Scores de sélectivité et de peur alimentaire significativement plus élevés dans le groupe trouble des apprentissages",
-"Corrélations entre scores NIAS, problèmes sociaux et anxiété au sein du groupe trouble des apprentissages"
+"ARFID identifié chez 21,9 % (14/64) des enfants avec SLD.",
+"Chez les enfants avec SLD, picky eating, poor appetite, fear-related eating et NIAS total étaient plus élevés que contrôles (FDR P < .001 ; r = .347, .410, .359, .438).",
+"Aucune différence significative entre groupes pour eating émotionnel ; NIAS total corrélé avec problèmes sociaux, symptômes psychosomatiques, internalisation et anxiété/faiblesse au sein du groupe SLD."
 ],
-"conclusion": "Les enfants avec des troubles des apprentissages ont plus de symptômes d'évitement et de restriction alimentaire, nécessitant confirmation sur de plus grands échantillons.",
+"conclusion": "Les enfants avec SLD ont montré des symptômes d'évitement/réstriction plus élevés dans cette étude, mais les résultats nécessitent confirmation dans des échantillons plus grands.",
 "limites": [
-"petit effectif",
-"design transversal"
+"Échantillon de 64 par groupe",
+"Résultats à confirmer dans des échantillons plus grands"
 ],
 "niveau_preuve": 2,
 "critere_principal": null,
-"conclusion_favorable": "non",
+"conclusion_favorable": "indéterminé",
 "citation": null,
 "pertinence": 4,
-"pertinence_raison": "Au cœur des sujets ARFID, évitement et comorbidités anxieuses chez l'enfant.",
+"pertinence_raison": "ARFID, eating restrictif/évitement chez enfants avec troubles d'apprentissage spécifiques et liens avec symptômes psychologiques.",
 "mots_cles_fr": [
 "ARFID",
-"troubles des apprentissages",
-"sélectivité alimentaire",
-"anxiété"
+"restriction",
+"troubles d'apprentissage spécifiques"
 ],
-"titre_court": "Symptômes ARFID dans les troubles des apprentissages",
-"conclusion_simple": "Les troubles des apprentissages vont de pair avec une fréquence accrue de symptômes d'évitement et de restriction alimentaire.",
-"modele": "gemini-3.5-flash-lite",
+"titre_court": "Évitement/réstriction et troubles d'apprentissage",
+"conclusion_simple": "Enfants avec troubles d'apprentissage spécifiques : symptômes d'évitement/réstriction plus élevés, à confirmer.",
+"modele": "recursive/flint-v1.1:free",
 "date": "2026-12-28",
 "consignes": 3,
-"abstract": "ee8b1331"
+"abstract": "ee8b1331",
+"refaite": true
 },
 "revue_oa": "S4210198841"
 },
@@ -2182,41 +2181,41 @@
 ],
 "ajoute_le": "2026-12-27",
 "fiche": {
-"verdict": "Chez les patients atteints de polykystose rénale autosomique dominante, les symptômes gastro-intestinaux sont associés à l'anxiété mais pas au volume des organes.",
+"verdict": "Les symptômes gastro-intestinaux de l'ADPKD sont associés à l'anxiété, mais pas au volume rénal, hépatique ou combiné.",
 "type_etude": "transversale",
 "design": [
-"unicentrique"
+"transversale"
 ],
-"population": "48 patients atteints de polykystose rénale autosomique dominante",
-"intervention": null,
+"population": "48 patients atteints d'ADPKD",
+"intervention": "GSRS, HADS, MEDAS, volumes IRM ; tolvaptan vs non-utilisation",
 "resultats_cles": [
-"Anxiété et dépression cliniquement significatives chez 39,6 % et 41,7 % des patients.",
-"Score GSRS total associé aux scores d'anxiété et de dépression HADS.",
-"Seule l'anxiété reste associée au score GSRS en analyse multivariée (p < 0,001)."
+"GSRS total non associé au volume rénal, hépatique ou combiné ajusté, ni à MEDAS.",
+"GSRS total corrélé avec HADS anxiété et dépression ; en multivariable, seul l'anxiété indépendamment associé (β = 0,025, p < 0,001).",
+"Tolvaptan : volumes rénaux plus grands mais GSRS similaires."
 ],
-"conclusion": "Les symptômes gastro-intestinaux sont liés à l'anxiété et non au volume des organes, soulignant l'intérêt de l'évaluation psychologique.",
+"conclusion": "Dans l'ADPKD, les symptômes gastro-intestinaux sont associés à l'anxiété mais pas au volume organique, soulignant la valeur de l'évaluation psychologique.",
 "limites": [
-"petit effectif",
+"Échantillon de 48 patients",
 "étude transversale"
 ],
 "niveau_preuve": 2,
 "critere_principal": null,
-"conclusion_favorable": "non",
+"conclusion_favorable": "indéterminé",
 "citation": null,
-"pertinence": 5,
-"pertinence_raison": "Lien direct entre anxiété et symptômes digestifs en psychogastroentérologie.",
+"pertinence": 4,
+"pertinence_raison": "Sujet proche : symptômes gastro-intestinaux dans l'ADPKD associés à l'anxiété et valeur de l'évaluation psychologique.",
 "mots_cles_fr": [
 "symptômes gastro-intestinaux",
-"anxiété",
-"polykystose",
-"psychogastroentérologie"
+"ADPKD",
+"anxiété"
 ],
-"titre_court": "Symptômes digestifs et anxiété dans la polykystose rénale",
-"conclusion_simple": "Les symptômes digestifs sont liés à l'anxiété et non au volume des organes, justifiant une prise en charge psychologique.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-27",
+"titre_court": "Symptômes gastro-intestinaux et anxiété",
+"conclusion_simple": "Dans l'ADPKD, les symptômes gastro-intestinaux sont associés à l'anxiété, pas au volume organique.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-28",
 "consignes": 3,
-"abstract": "0cdba466"
+"abstract": "0cdba466",
+"refaite": true
 },
 "revue_oa": "S201014839",
 "libre_verifie": "2026-12-27"
@@ -2809,39 +2808,39 @@
 ],
 "ajoute_le": "2026-12-27",
 "fiche": {
-"verdict": "Éviter le gluten est indispensable pour la maladie cœliaque mais n'apporte pas de bénéfice prouvé pour la santé générale des autres.",
+"verdict": "Chez les adultes sans diagnostic, l'évitement de gluten est associé à moins de protection, perte de fibres et nutriments, arsenic et évitement/réstriction.",
 "type_etude": "revue narrative",
-"design": [
-"synthèse critique de la littér"
-],
-"population": "population générale et patients cœliaques ou sensibles",
-"intervention": "évitement du gluten vs régime standard",
+"design": [],
+"population": "Adultes sans diagnostic de maladie cœliaque ou de réaction au gluten",
+"intervention": "Évitement de gluten ; adultes sans diagnostic",
 "resultats_cles": [
-"le soulagement chez les non-cœliaques s'explique souvent par l'effet nocebo ou d'autres composants du blé",
-"risque de carences en fibres et d'amplification des troubles alimentaires restrictifs"
+"Aucune protection de la santé (cœur, cerveau, durée de vie) chez les adultes sans diagnostic.",
+"Évitement associé à perte de fibres et nutriments, exposition à arsenic, et possible évitement/réstriction.",
+"Pour les personnes avec maladie cœliaque ou réaction au gluten, évitement est le traitement et l'évidence est forte."
 ],
-"conclusion": "L'évitement du gluten est justifié dans la maladie cœliaque mais présente des limites et des risques psychologiques en dehors de celle-ci.",
+"conclusion": "L'évitement de gluten n'apporte pas de bénéfice pour la santé chez les adultes sans diagnostic, mais il est le traitement chez les personnes cœliaques ou avec réaction au gluten.",
 "limites": [
-"hétérogénéité des études incluses",
-"présence de biais observationnels"
+"Peu d'essais forts",
+"Groupes auto-sélectionnés"
 ],
 "niveau_preuve": 1,
 "critere_principal": null,
 "conclusion_favorable": "non",
 "citation": null,
-"pertinence": 4,
-"pertinence_raison": "Au cœur des problématiques d'évitement alimentaire et de restriction dans les troubles fonctionnels intestinaux.",
+"pertinence": 3,
+"pertinence_raison": "Lien avec les troubles d'alimentation restrictive et l'ARFID, mais sujet large.",
 "mots_cles_fr": [
-"gluten",
-"évitement",
-"troubles alimentaires"
+"évitement de gluten",
+"adultes sans diagnostic",
+"maladie cœliaque"
 ],
-"titre_court": "Évitement du gluten et santé",
-"conclusion_simple": "Rappelle les risques psychologiques et nutritionnels des régimes sans gluten non médicalement justifiés.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-27",
+"titre_court": "Évitement de gluten et santé chez les adultes",
+"conclusion_simple": "Chez les adultes sans diagnostic, l'évitement de gluten n'apporte pas de bénéfice pour la santé.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-28",
 "consignes": 3,
-"abstract": "d4bbdd92"
+"abstract": "d4bbdd92",
+"refaite": true
 },
 "revue_oa": "S7407155198"
 },
@@ -3739,7 +3738,41 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Préreview d’une revue narrative sur microbiome, barrière hématoencéphalique et troubles psychiatriques ; aucune donnée originale.",
+"type_etude": "autre",
+"design": [
+"préreview"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Points forts : organisation claire, modèles variés, tableau synthétique.",
+"Suggestions : méthodologie de recherche insuffisamment décrite, abstract trop technique.",
+"Pas de données originales."
+],
+"conclusion": "Les relecteurs jugent la revue utile mais demandent plus de précisions méthodologiques et moins de jargon.",
+"limites": [
+"Aucune donnée originale ; commentaire d’une revue narrative."
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Microbiome et psychiatrie, hors psychogastro clinique.",
+"mots_cles_fr": [
+"microbiome",
+"barrière hématoencéphalique",
+"psychiatrie"
+],
+"titre_court": "Préreview microbiome et barrière cérébrale",
+"conclusion_simple": "Commentaire d’une revue narrative sur le microbiome et le cerveau, sans données cliniques nouvelles.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "b4c93672"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -4258,7 +4291,40 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Revue narrative pratique sur l’initiation, la surveillance et la gestion des complications du lithium.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "Lithium ; comparateur non applicable.",
+"resultats_cles": [
+"Revue narrative sans données originales.",
+"Propose sélection, bilan prétraitement, titration, dosage à 12 h et surveillance.",
+"Gestion des effets rénaux, thyroïdiens, neurologiques, digestifs et autres."
+],
+"conclusion": "Le lithium est un traitement à suivre, pas seulement à prescrire ; les complications sont souvent anticipables.",
+"limites": [
+"Revue narrative, pas de recherche systématique.",
+"Pas de données quantitatives."
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Psychopharmacologie hors psychogastro, mais effets digestifs du lithium.",
+"mots_cles_fr": [
+"lithium",
+"surveillance",
+"effets indésirables"
+],
+"titre_court": "Revue pratique sur le lithium pour résidents",
+"conclusion_simple": "Guide pratique pour prescrire et surveiller le lithium, sans données originales.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "af70449b"
+},
 "revue_oa": "S2765027927"
 },
 {
@@ -5344,38 +5410,38 @@
 ],
 "ajoute_le": "2026-12-26",
 "fiche": {
-"verdict": "Le psyllium améliore la régularité intestinale et réduit le cholestérol, avec des résultats mitigés sur le côlon irritable.",
+"verdict": "La psillium est associée à des intestins plus réguliers et à un léger effet sur les lipoprotéines cholériques.",
 "type_etude": "revue narrative",
 "design": [],
-"population": null,
-"intervention": "Supplémentation en psyllium",
+"population": "Adultes en bonne santé",
+"intervention": "Psillium seed husk",
 "resultats_cles": [
-"Amélioration constante de la régularité et du cholestérol",
-"Résultats mitigés sur les symptômes du côlon irritable"
+"Plus de régularité et de facilité pour les mouvements intestinaux ; effet modéré sur les lipoprotéines cholériques.",
+"Perte de poids non démontrée ; pas de test sur prévention de l'AVC ou longévité."
 ],
-"conclusion": "Les preuves sont solides pour la régularité et le cholestérol, mais mitigées pour le syndrome de l'intestin irritable.",
+"conclusion": "La psillium est associée à des intestins plus réguliers et à un léger effet sur les lipoprotéines cholériques, mais les preuves pour la longévité et la perte de poids sont faibles.",
 "limites": [
-"Biais de financement potentiels",
-"Absence de grands essais indépendants"
+"Peu de grands essais indépendants",
+"Recherche largement financée par l'industrie"
 ],
 "niveau_preuve": 1,
 "critere_principal": null,
-"conclusion_favorable": "non",
+"conclusion_favorable": "indéterminé",
 "citation": null,
-"pertinence": 4,
-"pertinence_raison": "Concerne directement les troubles fonctionnels intestinaux et la fibre.",
+"pertinence": 3,
+"pertinence_raison": "Sujet voisin : fonctions intestinales, IBS et lipides, mais produit non spécialisé.",
 "mots_cles_fr": [
-"psyllium",
-"transit intestinal",
-"syndrome de l'intestin irritable",
-"cholestérol"
+"psillium",
+"régularité intestinale",
+"lipoprotéines cholériques"
 ],
-"titre_court": "Psyllium et santé digestive",
-"conclusion_simple": "Le psyllium régule bien le transit et le cholestérol, mais son efficacité sur l'intestin irritable reste incertaine.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-26",
+"titre_court": "Psillium : régularité intestinale et lipides",
+"conclusion_simple": "La psillium soutient la régularité intestinale et les lipides, mais les preuves sur la longévité sont faibles.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-28",
 "consignes": 3,
-"abstract": "b0be7606"
+"abstract": "b0be7606",
+"refaite": true
 },
 "revue_oa": "S7407155198"
 },
@@ -5615,7 +5681,41 @@
 "sii"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "Supplément de figures et tableaux sur PCA et simulations de génétique des populations ; aucun résultat clinique.",
+"type_etude": "autre",
+"design": [
+"supplément"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Figures et tableaux supplémentaires sur PCA et structure spatiale.",
+"Simulations de génétique des populations.",
+"Aucune donnée clinique ou psychologique."
+],
+"conclusion": "Matériel supplémentaire d’une étude de génétique des populations.",
+"limites": [
+"Hors champ clinique."
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Génétique des populations, aucun lien avec la pratique.",
+"mots_cles_fr": [
+"génétique des populations",
+"PCA",
+"simulations"
+],
+"titre_court": "Supplément de génétique des populations",
+"conclusion_simple": "Matériel supplémentaire de génétique des populations, sans application clinique.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "c119acff"
+},
 "revue_oa": "S4377196282"
 },
 {
@@ -7841,7 +7941,43 @@
 "sii"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "Analyse juridique et économique du cashback fiscal brésilien ; effet modéré sur la régressivité, sans étude clinique.",
+"type_etude": "autre",
+"design": [
+"analyse juridique"
+],
+"population": null,
+"intervention": "Cashback sur IBS/CBS ; comparateur non applicable.",
+"resultats_cles": [
+"Cashback cible les familles jusqu’à 0,5 salaire minimum par tête.",
+"Retourne 20–28 % de la taxe payée dans les scénarios testés.",
+"Dépend de l’identification fiscale sur factures, moins fréquente en zone pauvre."
+],
+"conclusion": "Le cashback est l’instrument le mieux ciblé mais son effet sur la régressivité reste modéré.",
+"limites": [
+"Effet modéré ; dépend de l’identification des contribuables.",
+"Analyse juridique et économique, pas évaluation clinique."
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Acronyme IBS sans lien avec l’intestin irritable.",
+"mots_cles_fr": [
+"fiscalité",
+"cashback",
+"inégalités",
+"Brésil"
+],
+"titre_court": "Cashback fiscal et inégalités au Brésil",
+"conclusion_simple": "Analyse du cashback fiscal brésilien : ciblage correct mais effet modéré sur les inégalités.",
+"modele": "particle-ai/particle-1:free",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "3ca9c04c"
+},
 "revue_oa": "S4306489615"
 },
 {
@@ -8147,41 +8283,41 @@
 ],
 "ajoute_le": "2026-12-26",
 "fiche": {
-"verdict": "Un algorithme diagnostique multimodal non invasif, incluant calprotectine fécale et échographie intestinale, différencie efficacement les MICI et le syndrome de l'intestin irritable.",
+"verdict": "L'algorithme multimodal est associé à une précision diagnostique élevée et à un besoin moindre de procédures invasives.",
 "type_etude": "cohorte",
 "design": [
 "prospective"
 ],
-"population": "84 patients suspectés de maladies inflammatoires de l'intestin (MICI)",
-"intervention": "Algorithme combinant calprotectine fécale, sérologie (pANCA/ASCA), échographie intestinale, entérographie TDM et iléocolonoscopie avec biopsies",
+"population": "84 patients avec suspicion de MBD",
+"intervention": "Algorithme multimodal (FC, pANCA/ASCA, IUS, MSCT enterography)",
 "resultats_cles": [
-"Calprotectine >100 µg/g : sensibilité 93,8 %, spécificité 88,1 % pour différencier MICI et SII.",
-"Corrélation positive entre calprotectine et scores endoscopiques (r=0,78, p<0,01).",
-"Profil ASCA+/pANCA- spécifique de la maladie de Crohn (88,6 %), pANCA+/ASCA- de la rectocolite hémorragique (84,2 %)."
+"FC >100 μg/g : sensibilité 93,8 % et spécificité 88,1 % pour différencier MBD d'IBS.",
+"IUS concordance 88,2 % avec MSCT pour épaississement (>3,0 mm) et hyperémie ; ASCA+/pANCA- spécifique Crohn (88,6 %), pANCA+/ASCA- spécifique rectocolite (84,2 %).",
+"FC corrélé avec scores d'activité endoscopique (r=0,78, p<0,01)."
 ],
-"conclusion": "L'algorithme non invasif combinant biomarqueurs et échographie améliore la précision diagnostique précoce des MICI et réduit les procédures invasives.",
+"conclusion": "Les auteurs concluent que l'algorithme multimodal non invasif associé à des biomarqueurs et à une IUS point-of-care est associé à une précision diagnostique élevée et à un besoin moindre de procédures invasives.",
 "limites": [
-"Effectif limité",
-"Étude prospective monocentrique"
+"Échantillon de 84 patients",
+"Pas de groupe contrôle mentionné"
 ],
 "niveau_preuve": 3,
-"critere_principal": "significatif",
-"conclusion_favorable": "non",
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
 "citation": null,
-"pertinence": 4,
-"pertinence_raison": "Crucial pour le différentiel diagnostique entre troubles fonctionnels (SII) et organiques (MICI).",
+"pertinence": 3,
+"pertinence_raison": "Sujet voisin : diagnostic de MBD et rectocolite, liens avec procédures digestives.",
 "mots_cles_fr": [
-"MICI",
-"syndrome de l'intestin irritable",
-"calprotectine",
-"échographie intestinale"
+"algorithme multimodal",
+"coloscopie",
+"maladie inflammatoire intestinale"
 ],
-"titre_court": "Diagnostic multimodal des MICI vs SII",
-"conclusion_simple": "Un dosage de calprotectine fécale couplé à l'échographie intestinale aide à distinguer SII et MICI de façon fiable.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-26",
+"titre_court": "Algorithme multimodal pour le diagnostic du MBD",
+"conclusion_simple": "Un algorithme multimodal associé à des biomarqueurs et à une IUS donne une précision diagnostique élevée, mais l'étude est limitée à 84 patients.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-28",
 "consignes": 3,
-"abstract": "4f1bf35d"
+"abstract": "4f1bf35d",
+"refaite": true
 },
 "revue_oa": "S4377196123"
 },
@@ -8212,39 +8348,40 @@
 ],
 "ajoute_le": "2026-12-26",
 "fiche": {
-"verdict": "Une souche spécifique de Lactobacillus plantarum soulage la douleur et les ballonnements du syndrome de l'intestin irritable.",
+"verdict": "L'inuline améliore modestement transit, poids, lipides et glycémie, mais aggrave les ballonnements du syndrome de l'intestin irritable ; preuve longévité absente.",
 "type_etude": "revue narrative",
 "design": [],
-"population": "adultes",
-"intervention": "Lactobacillus plantarum versus placebo",
+"population": null,
+"intervention": "Lactobacillus plantarum (souche spécifique), parfois associé au fer",
 "resultats_cles": [
-"Preuve la plus forte pour les symptômes intestinaux avec une souche",
-"Effets modérés sur le fer, la glycémie et le stress",
-"Effets dépendants de la souche et données limitées pour la longévité"
+"Soulagement douleur et ballonnements du syndrome de l'intestin irritable (une souche), résultats variables, réponse placebo importante",
+"Avec le fer : amélioration de l'absorption et des réserves de fer",
+"Aucune donnée humaine sur la longévité ; effets indésirables digestifs fréquents et infections rares chez sujets vulnérables"
 ],
-"conclusion": "L'efficacité est spécifique à la souche et principalement démontrée pour les symptômes intestinaux et certains paramètres métaboliques.",
+"conclusion": "L'effet est souche-dépendant ; preuve la plus forte pour les symptômes intestinaux avec une seule souche, modérée pour le fer, la glycémie, les lipides, le stress, l'endurance et les rhumes, faible ou mitigée pour le reste.",
 "limites": [
-"biais d'éditeurs et de financement",
-"hétérogénéité des souches"
+"Preuves fragmentaires, souvent un seul groupe de recherche, parfois liées aux fabricants des souches, non reproduites par des essais ultérieurs",
+"Aucune donnée humaine sur la durée de vie"
 ],
 "niveau_preuve": 1,
 "critere_principal": null,
 "conclusion_favorable": "non",
 "citation": null,
-"pertinence": 4,
-"pertinence_raison": "Au cœur de la prise en charge du syndrome de l'intestin irritable.",
+"pertinence": 3,
+"pertinence_raison": "Symptômes digestifs du syndrome de l'intestin irritable, lien intestin-cerveau adjacent",
 "mots_cles_fr": [
-"probiotiques",
-"intestin irritable",
-"souche",
-"longévité"
+"probiotique",
+"syndrome de l'intestin irritable",
+"fer",
+"souche"
 ],
-"titre_court": "Lactobacillus plantarum et santé",
-"conclusion_simple": "Une souche spécifique peut soulager les douleurs de l'intestin irritable, mais les effets ne se généralisent pas.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-27",
+"titre_court": "Lactobacillus plantarum et symptômes digestifs",
+"conclusion_simple": "Preuve surtout pour douleurs et ballonnements du syndrome de l'intestin irritable avec une souche précise ; effet sur la longévité non démontré chez l'humain.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-28",
 "consignes": 3,
-"abstract": "e31cedda"
+"abstract": "e31cedda",
+"refaite": true
 },
 "revue_oa": "S7407155198"
 },
@@ -9406,40 +9543,40 @@
 ],
 "ajoute_le": "2026-12-26",
 "fiche": {
-"verdict": "Les psychobiotiques montrent un effet modéré sur la dépression, l'anxiété et le stress perçu, modulé par le niveau de détresse.",
-"type_etude": "revue systématique",
-"design": [
-"analyse d'études contrôlées pa"
-],
-"population": "patients présentant des paramètres psycho-émotionnels",
-"intervention": "probiotiques (Lactobacillus et Bifidobacterium) versus placebo",
+"verdict": "Les psychobiotiques montrent un effet modéré sur l'anxiété, la dépression et le stress, mais les preuves restent fragmentaires et hétérogènes.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "Psychobiotiques (Lactobacillus, Bifidobacterium) vs placebo dans les études citées",
 "resultats_cles": [
-"effet modéré sur les symptômes anxio-dépressifs et le cortisol",
-"relation entre microbiote et sévérité de la détresse psychologique"
+"Effet modéré sur dépression, anxiété, réactivité cognitive à l'humeur négative, stress perçu et cortisol",
+"Effets dépendent de la détresse initiale, des caractéristiques de l'échantillon et des facteurs comportementaux",
+"Relation entre diversité du microbiote (alpha et bêta) et sévérité de la détresse psychologique"
 ],
-"conclusion": "Les psychobiotiques sont une approche adjuvante prometteuse pour les troubles affectifs et liés au stress.",
+"conclusion": "Les psychobiotiques sont une approche prometteuse en complément, pas un substitut aux traitements psychologiques et pharmacologiques ; preuves fragmentaires et hétérogènes.",
 "limites": [
-"base de données probantes fragmentaire",
-"hétérogénéité méthodologique"
+"Base de preuves fragmentaire et méthodologiquement hétérogène",
+"Aucune méta-analyse propre à l'article ; il synthétise des revues et essais existants"
 ],
-"niveau_preuve": 5,
+"niveau_preuve": 1,
 "critere_principal": null,
 "conclusion_favorable": "non",
 "citation": null,
-"pertinence": 5,
-"pertinence_raison": "Au cœur de la psychogastroentérologie et de l'axe intestin-cerveau.",
+"pertinence": 4,
+"pertinence_raison": "Psychobiotiques, anxiété, dépression, microbiote : cœur de la psychogastroentérologie",
 "mots_cles_fr": [
-"psychobiotiques",
-"microbiote intestinal",
+"psychobiotique",
 "anxiété",
-"dépression"
+"dépression",
+"microbiote"
 ],
-"titre_court": "Psychobiotiques et santé mentale",
-"conclusion_simple": "Les psychobiotiques offrent un soutien adjuvant intéressant pour l'anxiété et la dépression, malgré une hétérogénéité des données.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-27",
+"titre_court": "Psychobiotiques et santé mentale : revue des preuves",
+"conclusion_simple": "Les psychobiotiques montrent un effet modéré sur l'anxiété et la dépression, mais restent un complément, pas un substitut à la psychothérapie.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-28",
 "consignes": 3,
-"abstract": "217bea81"
+"abstract": "217bea81",
+"refaite": true
 },
 "revue_oa": "S2764564091",
 "libre_verifie": "2026-12-26"
@@ -10683,41 +10820,44 @@
 ],
 "ajoute_le": "2026-12-26",
 "fiche": {
-"verdict": "Une application de TCC basée sur l'IA améliore durablement la détresse psychologique malgré un désengagement précoce.",
+"verdict": "L'application d'IA améliore la santé mentale à 6 mois malgré un fort désengagement ; le bénéfice persiste après l'arrêt de l'usage.",
 "type_etude": "essai randomisé",
 "design": [
-"multicentrique",
-"groupe attente à 6 mois"
+"randomisé",
+"liste d'attente",
+"longitudinale"
 ],
-"population": "1964 femmes mexicaines souffrant de détresse psychologique légère",
-"intervention": "application mobile Mindsurf (TCC par IA) vs liste d'attente à 6 mois",
+"population": "n = 1 964 femmes, Mexique, 18-50 ans, ménages à faible revenu, détresse psychologique au moins légère",
+"intervention": "Application Mindsurf (IA, TCC, exercices guidés, journal d'humeur) vs liste d'attente (accès différé 6 mois)",
 "resultats_cles": [
-"Baisse de l'utilisation de l'application à 8 semaines (36 %) puis 12 semaines (22 %)",
-"Amélioration persistante de la santé mentale à 6 mois (différence de 0,246 écart-type)"
+"À 6 mois : meilleure santé mentale dans le groupe application vs liste d'attente",
+"Différence entre groupes : 0,306 écart-type à 1 mois, 0,324 à 2 mois, 0,246 à 6 mois",
+"Utilisation : 82 % semaine 1, ~36 % semaine 8, ~22 % semaine 12 ; désengagement plus marqué que perte de bénéfice"
 ],
-"conclusion": "L'arrêt de l'utilisation d'une application de santé mentale ne reflète pas nécessairement l'échec de l'intervention.",
+"conclusion": "Le désengagement de l'application ne signifie pas nécessairement l'échec de l'intervention ; il faut des moyens d'observation indépendants de l'intervention évaluée.",
 "limites": [
-"population spécifique (femmes à faible revenu au Mexique)",
-"pertes de suivi potentiel"
+"Pas d'aveugle mentionné",
+"Population spécifique (femmes, faible revenu, Mexique) ; suivi à 6 mois"
 ],
 "niveau_preuve": 4,
-"critere_principal": "significatif",
+"critere_principal": null,
 "conclusion_favorable": "non",
 "citation": null,
-"pertinence": 4,
-"pertinence_raison": "Au cœur des outils numériques de TCC et de l'adhésion des patients aux interventions psychologiques.",
+"pertinence": 3,
+"pertinence_raison": "Désengagement numérique et TCC, adjacent à la pratique",
 "mots_cles_fr": [
-"intelligence artificielle",
-"TCC",
-"application mobile",
-"adhésion"
+"application IA",
+"désengagement",
+"santé mentale",
+"TCC"
 ],
-"titre_court": "Application TCC par IA et persistance des effets",
-"conclusion_simple": "Une application de TCC par IA apporte des bénéfices durables même après l'arrêt de son utilisation régulière.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-26",
+"titre_court": "Application IA et désengagement femmes détresse",
+"conclusion_simple": "Une appli d'IA basée sur la TCC peut garder un effet bénéfique après l'arrêt de son usage ; le désengagement ne signe pas l'échec.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-28",
 "consignes": 3,
-"abstract": "ef1cea9c"
+"abstract": "ef1cea9c",
+"refaite": true
 },
 "revue_oa": "S4306400562"
 },

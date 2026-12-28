@@ -28952,39 +28952,44 @@
 ],
 "ajoute_le": "2026-11-24",
 "fiche": {
-"verdict": "Les interventions psychologiques pour la douleur chronique impliquent des modifications cérébrales convergentes, notamment une régulation préfrontale accrue et un traitement affectif de la douleur réduit.",
+"verdict": "L'hypnose et la TCC modifient le traitement cérébral de la douleur, notamment le catastrophisme, sans prouver un mécanisme commun ni guider le choix des patients.",
 "type_etude": "revue systématique",
 "design": [
-"revue systématique",
-"synthèse narrative"
+"systématique",
+"neuroimagerie",
+"narrative"
 ],
-"population": "843 adultes souffrant de douleur chronique non cancéreuse",
-"intervention": "interventions psychologiques (TCC, pleine conscience, hypnose, neurofeedback) avec neuroimagerie",
+"population": "n = 843, adultes 18-64 ans, douleur chronique non cancéreuse",
+"intervention": "Interventions psychologiques (mindfulness, TCC, hypnose, neurofeedback, autres) avec neuroimagerie",
 "resultats_cles": [
-"implication constante de l'insula antérieure et du cortex cingulaire",
-"la TCC réduit le couplage somatosensoriel-limbique et renforce l'engagement préfrontal",
-"l'hypnose dissocie le traitement somatosensoriel du traitement affectif de la douleur"
+"19 études (n = 843) : 15 essais randomisés, 3 intra-sujet, 1 pilote non randomisé",
+"Insula antérieure, cingulaire, cortex préfrontal et cortex somatosensoriel primaire le plus souvent impliqués",
+"Hypnose : dissociation du traitement somatosensoriel et affectif de la douleur ; corrélations surtout avec catastrophisme, auto-efficacité et anxiété"
 ],
-"conclusion": "Ces résultats soutiennent l'approche clinique ciblant les réponses cognitivo-affectives à la douleur, sans établir de mécanisme causal partagé.",
+"conclusion": "Les interventions psychologiques modulent les réseaux préfrontaux et affectifs de la douleur ; plausibilité neurobiologique pour cibler le catastrophisme et l'évitement de la peur, mais pas de mécanisme causal partagé ni de stratification des patients.",
 "limites": [
-"hétérogénéité méthodologique empêchant une méta-analyse"
+"Hétérogénéité empêchant la méta-analyse ; synthèse narrative",
+"Inclusion d'études non randomisées et pilote ; pas de preuve de causalité"
 ],
 "niveau_preuve": 5,
-"qualite_methodo": "non évaluable",
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
 "pertinence": 4,
-"pertinence_raison": "Mécanismes neurobiologiques de la TCC et de l'hypnose dans la douleur, utiles en psychogastroentérologie.",
+"pertinence_raison": "Hypnose, TCC, catastrophisme et douleur : mécanismes pertinents pour l'hypnose digestive",
 "mots_cles_fr": [
+"hypnose",
 "douleur chronique",
-"neuroimagerie",
-"TCC",
-"hypnose"
+"catastrophisme",
+"neuroimagerie"
 ],
-"titre_court": "Neuroimagerie et psychothérapie de la douleur chronique",
-"conclusion_simple": "Les psychothérapies modulent les réseaux cérébraux de la douleur, renforçant le contrôle préfrontal et réduisant le traitement affectif.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-25",
-"consignes": 2,
-"abstract": "1d8fc1b4"
+"titre_court": "Imagerie cérébrale, hypnose et douleur chronique",
+"conclusion_simple": "L'hypnose et la TCC modifient le traitement cérébral de la douleur, notamment le catastrophisme, sans prouver un mécanisme commun ni guider le choix des patients.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "1d8fc1b4",
+"refaite": true
 },
 "revue_oa": "S194302669",
 "libre_verifie": "2026-12-24"
@@ -29793,40 +29798,43 @@
 ],
 "ajoute_le": "2026-11-24",
 "fiche": {
-"verdict": "L'ajout d'enzymes digestives à un régime pauvre en FODMAP réduit davantage les symptômes du syndrome de l'intestin irritable.",
+"verdict": "Enzyme supplementation added to low-FODMAP diet significantly reduced IBS symptoms compared with diet alone.",
 "type_etude": "essai randomisé",
 "design": [
-"multicentrique",
-"randomisé",
-"contrôlé"
+"prospective",
+"multicentrique"
 ],
-"population": "300 adultes souffrant du syndrome de l'intestin irritable (critères Rome IV)",
-"intervention": "régime pauvre en FODMAP seul versus régime plus supplément d'enzymes (galactosidases et prolyl endopeptidase) pendant 14 jours",
+"population": "300 adultes avec syndrome de l'intestin irritable (Rome IV)",
+"intervention": "low-FODMAP diet plus enzyme supplement versus low-FODMAP diet alone",
 "resultats_cles": [
-"réductions des symptômes plus importantes dans le groupe enzymes (ballonnements, flatulences, douleurs)",
-"interactions temps x groupe significatives pour la plupart des scores de symptômes",
-"amélioration du bien-être gastro-intestinal rapporté par les patients"
+"Réduction plus grande des symptômes (bloating, flatulence, douleurs abdominales) avec enzymes vs diet seule",
+"Interactions temps×groupe significatives pour bloating, flatulence, douleurs, évacuation, BSS, diarrhée",
+"Amélioration du bien‑être gastro‑intestinal rapporté, sans effet modérateur de l’âge ou du sexe"
 ],
-"conclusion": "L'ajout d'enzymes digestives apporte un bénéfice clinique supplémentaire dans le SII en complément du régime pauvre en FODMAP.",
+"conclusion": "Adding enzymes to low-FODMAP diet provides additional clinical benefit for IBS symptoms, especially bloating, flatulence, abdominal discomfort, and pain.",
 "limites": [
-"suivi court de 14 jours"
+"suivi court de 14 jours",
+"absence de description de double aveugle"
 ],
 "niveau_preuve": 4,
-"qualite_methodo": "non évaluable",
-"pertinence": 4,
-"pertinence_raison": "Stratégie complémentaire directe pour les patients souffrant du syndrome de l'intestin irritable.",
+"critere_principal": "significatif",
+"conclusion_favorable": "oui",
+"citation": "Adding α- and β-galactosidases plus an Aspergillus niger -derived prolyl endopeptidase to a low-FODMAP diet provided additional clinical benefit in adults with Rome IV IBS, particularly for bloating, flatulence, abdominal discomfort, and abdominal pain.",
+"pertinence": 5,
+"pertinence_raison": "Étude RCT solide montrant un bénéfice additif d'enzymes sur le régime pauvre en FODMAP",
 "mots_cles_fr": [
-"syndrome de l'intestin irritable",
-"FODMAP",
-"enzymes digestives",
-"ballonnements"
+"IBS",
+"enzymes",
+"régime FODMAP",
+"complément"
 ],
-"titre_court": "Enzymes digestives et régime FODMAP dans le SII",
-"conclusion_simple": "L'ajout d'enzymes digestives au régime FODMAP améliore significativement les ballonnements et douleurs du SII à court terme.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-25",
-"consignes": 2,
-"abstract": "71b8106b"
+"titre_court": "Enzymes digestives au régime pauvre FODMAP chez IBS",
+"conclusion_simple": "Les enzymes ajoutées au régime pauvre en FODMAP peuvent diminuer ballonnements et douleurs abdominales.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "71b8106b",
+"refaite": true
 },
 "revue_oa": "S2596909297"
 },
@@ -95987,34 +95995,36 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "Une revue cartographie les liens entre microbiote, métabolites et SII, soulignant le manque de biomarqueurs validés pour la pratique clinique.",
+"verdict": "Review maps microbiota metabolites to IBS outcomes, emphasizing need for reproducible human evidence and validated biomarkers.",
 "type_etude": "revue narrative",
 "design": [],
-"population": "Patients souffrant du syndrome de l'intestin irritable (SII)",
-"intervention": "Évaluation des signalisations microbiote-métabolites (acides biliaires, AGCC, etc.)",
-"resultats_cles": [
-"Les acides biliaires offrent la connexion la plus avancée entre physiologie et clinique",
-"La plupart des métabotypes restent des construits de recherche sans validation externe"
-],
-"conclusion": "Les métabotypes microbiens restent des outils de recherche nécessitant une validation rigoureuse avant un usage clinique.",
+"population": null,
+"intervention": null,
+"resultats_cles": [],
+"conclusion": "Les metabotypes proposés restent des constructions de recherche et nécessitent des liens humains et prédictifs pour une utilisation clinique.",
 "limites": [
-"Revue narrative sujette au biais de sélection",
-"Absence de méta-analyse quantitative"
+"absence de classification externe validée",
+"manque de preuve prospective de bénéfice symptomatique"
 ],
 "niveau_preuve": 1,
-"qualite_methodo": "non évaluable",
-"pertinence": 4,
-"pertinence_raison": "Éclairage précieux sur l'axe intestin-cerveau et le SII pour la psychogastroentérologie.",
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Réview sur les mécanismes microbiote-métabolite et les biomarqueurs pour l'IBS.",
 "mots_cles_fr": [
-"syndrome de l'intestin irritable",
 "microbiote",
 "métabolites",
+"IBS",
 "biomarqueurs"
 ],
-"titre_court": "Microbiote et métabolites dans le SII",
-"conclusion_simple": "Les biomarqueurs microbiens du SII restent au stade de la recherche et ne guident pas encore la pratique.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Microbiote et métabolites dans l'IBS",
+"conclusion_simple": "La revue souligne les gaps entre mécanismes microbiote-métabolite et application clinique de l'IBS.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "fdf54d73",
+"refaite": true
 },
 "revue_oa": "S4210222090"
 },
@@ -111698,36 +111708,36 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "La différenciation entre et au sein des catégories de valence est associée au biais d'interprétation des stimuli ambigus.",
-"type_etude": "transversale",
-"design": [
-"validation de tâche",
-"évaluation par paradigme EmoMa"
-],
-"population": "Non précisée explicitement dans l'abstract (adultes)",
-"intervention": "Tâche EmoMap modifiée pour évaluer la différenciation de valence et le biais d'interprétation.",
+"verdict": "Task-based EmoMap validated to assess valence differentiation and its link to valence bias.",
+"type_etude": "expérimentale",
+"design": [],
+"population": null,
+"intervention": "Évaluation de la différenciation émotionnelle via EmoMap",
 "resultats_cles": [
-"Moins de différenciation entre stimuli ambigus et positifs, et plus de différenciation interne, liés à un biais positif.",
-"Validation partielle de la tâche via alexithymie et régulation émotionnelle."
+"Moins de différenciation entre stimuli ambigus et positifs → biais positif",
+"Plus de différenciation au sein des catégories positives → biais positif"
 ],
-"conclusion": "Avoir des concepts émotionnels qui se chevauchent favorise des interprétations positives face à l'ambiguïté au quotidien.",
-"limites": [
-"Design transversal ne prouvant pas la causalité"
-],
+"conclusion": "Une meilleure conceptualisation de l'ambiguïté et de la positivité favorise l'interprétation positive de l'ambiguïté émotionnelle.",
+"limites": [],
 "niveau_preuve": 2,
-"qualite_methodo": "non évaluable",
-"pertinence": 4,
-"pertinence_raison": "Lien direct avec l'hypervigilance, la catastrophisation et la régulation émotionnelle.",
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "Having rich conceptualizations of ambiguity and positivity that overlap may allow individuals to more readily produce positive interpretations of emotional ambiguity in daily life.",
+"pertinence": 3,
+"pertinence_raison": "Étude valide une méthode d'évaluation de la différenciation émotionnelle pertinente aux troubles psychogastroentérologiques.",
 "mots_cles_fr": [
-"différenciation émotionnelle",
-"biais d'interprétation",
-"alexithymie",
-"valence"
+"différenciation",
+"émotion",
+"biais",
+"évaluation"
 ],
-"titre_court": "Différenciation émotionnelle et biais",
-"conclusion_simple": "La capacité à nuancer les émotions module la tendance à interpréter l'ambiguïté de façon positive ou négative.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Biais d'interprétation émotionnelle",
+"conclusion_simple": "Les conceptualisations riches de l'ambiguïté et de la positivité aident à interpréter positivement l'ambiguïté émotionnelle.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "0317ecc9",
+"refaite": true
 },
 "revue_oa": "S118198609",
 "libre_verifie": "2026-11-20"
@@ -115296,36 +115306,42 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "La perméabilité de l'intestin grêle est augmentée dans le SII, indépendamment des comorbidités psychiatriques.",
+"verdict": "Elevated small intestinal L/M ratio in IBS patients vs disease controls, driven by reduced mannitol excretion, with no difference based on comorbidities.",
 "type_etude": "cohorte",
 "design": [
-"multicentrique",
-"ajusté sur facteurs confondant"
+"multicentrique"
 ],
-"population": "418 patients SII, 200 contrôles malades, et sujets sains",
-"intervention": "Test urinaire lactulose-mannitol-sucralose d'excrétion.",
+"population": "418 patients IBS et 200 contrôles maladie",
+"intervention": "test de perméabilité intestinale (lactulose-mannitol-sucralose) vs contrôle maladie",
 "resultats_cles": [
-"Ratio lactulose/mannitol (L/M) significativement augmenté dans le SII vs contrôles (p noté significatif, piloté par baisse du mannitol).",
-"Pas de différence de L/M entre patients SII avec ou sans comorbidités psychiatriques/somatiques."
+"L/M ratio augmenté chez patients IBS vs contrôles maladie",
+"Augmentation due à une diminution de l'excrétion de mannitol",
+"Pas de différence selon présence de comorbidités psychiatriques ou somatiques"
 ],
-"conclusion": "L'altération de la perméabilité de l'intestin grêle est liée au SII en soi, plutôt qu'aux comorbidités psychiatriques.",
+"conclusion": "La perméabilité intestinale petite est augmentée chez les patients IBS et semble liée à la maladie, non aux comorbidités.",
 "limites": [
-"Variabilité géographique importante entre centres européens"
+"variabilité importante entre les centres",
+"mesure unique de la perméabilité"
 ],
 "niveau_preuve": 3,
-"qualite_methodo": "non évaluable",
-"pertinence": 5,
-"pertinence_raison": "Cœur de la psychogastroentérologie et de l'axe intestin-cerveau (SII).",
+"critere_principal": "significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Étude multicentrique sur la perméabilité intestinale chez l'IBS, utile pour comprendre la physiopathologie.",
 "mots_cles_fr": [
-"syndrome de l'intestin irritable",
 "perméabilité intestinale",
-"axe intestin-cerveau",
-"comorbidités"
+"IBS",
+"cohorte",
+"variabilité"
 ],
-"titre_court": "Perméabilité intestinale dans le SII",
-"conclusion_simple": "Le syndrome de l'intestin irritable s'accompagne d'une altération de la barrière grêle propre à la pathologie.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Perméabilité intestinale chez l'IBS",
+"conclusion_simple": "La perméabilité intestinale petite est augmentée chez les patients IBS, indiquant un lien avec la maladie, non avec les comorbidités.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "86156f71",
+"refaite": true
 },
 "revue_oa": "S2764702794"
 },
@@ -118669,39 +118685,40 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "La boulimie est associée à une réduction du volume du noyau accumbens et de la surface corticale temporale (consortium ENIGMA).",
+"verdict": "Localized brain structural alterations, mainly reduced surface area of superior and transverse temporal cortices, associated with bulimia nervosa and symptom severity.",
 "type_etude": "méta-analyse",
-"design": [
-"multicentrique",
-"cas-témoins",
-"imagerie structurelle T1"
-],
-"population": "369 femmes avec boulimie et 417 contrôles sains (13 sites internationaux)",
-"intervention": "Imagerie par résonance magnétique structurelle (IRM) et analyse des corrélations symptomatiques.",
+"design": [],
+"population": "369 participants boulimie nervosa et 417 contrôles sains",
+"intervention": null,
 "resultats_cles": [
-"Volume du noyau accumbens réduit (d = -0.20) dans la boulimie.",
-"Surface corticale temporale supérieure diminuée (d = -0.26).",
-"Corriliations entre fréquence des crises et altérations de l'insula et du cortex orbitofrontal."
+"Baisse du volume du nucleus accumbens (d -0.20) chez boulimie",
+"Baisse de la surface corticale du cortex temporal supérieur et transverse (d -0.26, -0.24)",
+"Sévérité de la boulimie liée à une moindre surface corticale de plusieurs régions"
 ],
-"conclusion": "Des altérations structurelles localisées, notamment dans les circuits de récompense et intéroceptifs, caractérisent la boulimie.",
+"conclusion": "Des altérations structurales cérébrales localisées, surtout en surface, sont associées à la boulimie nervosa et à ses symptômes.",
 "limites": [
-"Population exclusivement féminine",
-"Design observationnel"
+"variabilité entre cohortes",
+"population uniquement féminine"
 ],
 "niveau_preuve": 5,
-"qualite_methodo": "non évaluable",
-"pertinence": 4,
-"pertinence_raison": "Implication des circuits de récompense et de l'insula (intéroception) pertinents pour les TCA.",
+"critere_principal": "significatif",
+"conclusion_favorable": "oui",
+"citation": "This case-control study found that localized brain structural alterations, mostly in SA, were associated with BN and BN symptoms.",
+"pertinence": 2,
+"pertinence_raison": "Étude neuroimaging sur la boulimie, peu directement liée à l'IBS.",
 "mots_cles_fr": [
 "boulimie",
-"neuro-imagerie",
-"insula",
-"noyau accumbens"
+"cerveau",
+"structure",
+"surface"
 ],
-"titre_court": "Corrélats cérébraux structurels de la boulimie",
-"conclusion_simple": "La boulimie implique des anomalies structurelles des circuits de la récompense et de l'intéroception.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Corrélations cérébrales de la boulimie nervosa",
+"conclusion_simple": "Des altérations cérébrales localisées, surtout en surface, sont liées à la boulimie nervosa et à sa sévérité.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "16e2cb44",
+"refaite": true
 },
 "revue_oa": "S2495708506",
 "libre_verifie": "2026-11-20"
