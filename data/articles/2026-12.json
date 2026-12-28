@@ -1,5 +1,1516 @@
 [
 {
+"id": "doi:10.64898/2026.12.26.26371384",
+"titre": "Targeting Social Reward Sensitivity to Improve Social Disconnection in Anxiety and Depression: A Randomized Controlled Trial of Amplification of Positivity versus Stress Management Training",
+"resume": "Objective: The positive valence system supports social connection yet is hyporesponsive in internalizing psychopathology and insufficiently targeted by prevailing therapies. Amplification of Positivity (AMP) is a transdiagnostic cognitive-behavioral intervention shown to enhance social reward sensitivity, a candidate mechanism underpinning social connection. This randomized controlled trial tested replication of AMP-related social reward target engagement relative to Stress Management Training (SMT) and examined whether increases in social reward sensitivity correlated with social connection improvements. Method: N=109 adults with clinically elevated anxiety or depression and social impairment were randomized to 6 sessions of AMP (n=55) or SMT (n=54). Changes in social reward sensitivity were assessed via 1) functional magnetic resonance imaging of striatal activation to social reward and 2) approach behaviors and positive affect during a standardized social affiliation task. Changes in social connection were measured using global self-report surveys, ecological momentary assessment, and following the affiliation task. Results: Striatal activation during social reward anticipation did not change following AMP but decreased following SMT. AMP produced greater increases in approach behavior (d=0.62 [95% CI=0.18-1.06]) and positive affect (d=0.38 [95% CI=-0.05-0.82]) during social affiliation compared to SMT. Across both treatments, increases in positive affect and approach behavior correlated with social connection improvements, though associations varied in magnitude across outcomes. Medium-to-large social connection improvements were observed across treatments; AMP showed the largest gains relative to SMT in social satisfaction (d=0.32-0.43). Conclusions: Targeting positive valence processes may help individuals with anxiety or depression respond to social reward opportunities that support social connection and quality.",
+"auteurs": [
+"Spaulding, I. G., Rassaby, M., Adams, S. N., Bomyea, J. A., He, F., Sieber, W. J., Shakya, H. B., Jain, S., Stein, M. B., Taylor, C. T."
+],
+"revue": "medRxiv — Psychiatrie & psychologie clinique",
+"date": "2026-12-27",
+"doi": "10.64898/2026.12.26.26371384",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.26.26371384v1?rss=1",
+"url_libre": "",
+"types": [],
+"preprint": true,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"rss"
+],
+"themes": [
+"psychotherapies"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "L'intervention AMP améliore certains comportements d'approche et affects positifs sociaux par rapport au SMT chez des adultes anxieux ou dépressifs.",
+"type_etude": "essai randomisé",
+"design": [
+"randomisé",
+"comparatif"
+],
+"population": "109 adultes présentant une anxiété ou une dépression cliniquement élevée et un déficit social",
+"intervention": "6 séances d'AMP (Amplification of Positivity) vs SMT (Stress Management Training)",
+"resultats_cles": [
+"Pas de changement de l'activation striatale après AMP, mais diminution après SMT",
+"Augmentation plus importante des comportements d'approche (d=0.62) et des affects positifs (d=0.38) sous AMP vs SMT",
+"Améliorations de la connexion sociale corrélées aux augmentations d'affects positifs et de comportements d'approche"
+],
+"conclusion": "Cibler les processus de valence positive peut aider les sujets anxieux ou dépressifs à mieux répondre aux opportunités de récompense sociale.",
+"limites": [
+"Associations variables selon les mesures de connexion sociale"
+],
+"niveau_preuve": 4,
+"critere_principal": "non significatif",
+"conclusion_favorable": "oui",
+"citation": "Targeting positive valence processes may help individuals with anxiety or depression respond to social reward opportunities that support social connection and quality.",
+"pertinence": 3,
+"pertinence_raison": "Utile pour comprendre la TCC, la valence positive et l'anhédonie sociale en anxiété/dépression.",
+"mots_cles_fr": [
+"anxiété",
+"dépression",
+"récompense sociale",
+"TCC"
+],
+"titre_court": "AMP vs SMT sur la récompense sociale en anxiété/dépression",
+"conclusion_simple": "L'intervention AMP augmente les comportements d'approche sociale par rapport au SMT, mais sans effet sur l'activation striatale.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"alerte_conclusion": "Targeting positive valence processes may help individuals with anxiety or depression respond to social reward opportunities that support social connection and quality.",
+"abstract": "2f462ff9"
+},
+"revue_oa": "",
+"libre_verifie": "2026-12-28"
+},
+{
+"id": "doi:10.1002/ncp.70217",
+"titre": "Nutritional challenges in patients with post-intensive care delirium: A narrative review",
+"resume": "Intensive care unit (ICU) delirium is a form of acute brain dysfunction that usually manifests during critical illness but may persist beyond the ICU stay. ICU delirium has consistently been shown to be associated with death and persistent long-term cognitive impairment, anxiety, depression and post-traumatic stress disorder. Post-intensive care syndrome (PICS) is a larger umbrella of clinical conditions characterized by deterioration in physical, cognitive, and psychological domains that persist after ICU discharge. Critical illness induces complicated metabolic derangements, including profound inflammation, ultimately affecting nutritional needs and delivery. Inability to reach nutritional goals is a common difficulty in the post-ICU phase, propagated by several risk factors, including baseline malnutrition, inadequate feeding in the ICU and PICS. Several risk factors are shared between post-ICU malnutrition and post-ICU delirium, such as baseline cognitive disorder, prolonged ICU intubation, ICU acquired weakness and baseline malnutrition. To date, no studies have directly evaluated the challenges of post-ICU delirium on post-ICU nutrition. Several overlapping etiologies play a role in the challenges of managing post-ICU nutrition, including the overuse of anti-delirium pharmacologic agents, ICU-acquired dysphagia, gastric dysmotility, appetite dysregulation, thirst, gastrointestinal dysbiosis and depression and psychological barriers. Like post-ICU delirium, post-ICU malnutrition may persist beyond hospitalization and require focused attention and interventions, such as frequent swallow evaluations, physical and cognitive therapy and personalized nutritional plans.",
+"auteurs": [
+"Mahmud M",
+"Landsgesell JI",
+"Stollings JL"
+],
+"revue": "Nutrition in clinical practice : official publication of the American Society for Parenteral and Enteral Nutrition",
+"date": "2026-12-26",
+"doi": "10.1002/ncp.70217",
+"pmid": "43243545",
+"pmcid": "",
+"nct": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43243545/",
+"url_libre": "",
+"types": [
+"Review"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"europepmc",
+"pubmed"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "Le délire post-réanimation partage des facteurs de risque et des mécanismes communs avec la malnutrition post-soins intensifs.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "Patients post-soins intensifs",
+"intervention": null,
+"resultats_cles": [
+"Partage de facteurs de risque entre malnutrition et délire post-ICU",
+"Barrières psychologiques et digestives intriquées"
+],
+"conclusion": "Post-ICU malnutrition may persist beyond hospitalization and require focused attention and interventions.",
+"limites": [
+"Absence d'études directes évaluant ces défis précis"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Trop éloigné de la pratique quotidienne en psychogastroentérologie.",
+"mots_cles_fr": [
+"soins intensifs",
+"délire",
+"malnutrition"
+],
+"titre_court": "Défis nutritionnels post-réanimation",
+"conclusion_simple": "La malnutrition et le délire post-réanimation nécessitent une attention ciblée.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "e4bd9eff"
+},
+"revue_oa": "",
+"libre_verifie": "2026-12-28"
+},
+{
+"id": "doi:10.56238/sevenxmulti2026-019",
+"titre": "CASHBACK TRIBUTÁRIO, DESIGUALDADE SOCIAL E JUSTIÇA DISTRIBUTIVA: OS LIMITES DA DEVOLUÇÃO DO IBS E DA CBS NA REDUÇÃO DA REGRESSIVIDADE TRIBUTÁRIA BRASILEIRA",
+"resume": "A Reforma Tributária brasileira criou o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS). Ela também previu a devolução de parte desses tributos a famílias de baixa renda, o chamado cashback, num país em que a tributação sobre o consumo pesa proporcionalmente mais sobre os mais pobres. O artigo pergunta em que medida essa devolução, tal como desenhada pela Emenda Constitucional nº 132/2023 e pela Lei Complementar nº 214/2025, reduz a regressividade e alcança efetivamente essas famílias, à luz da capacidade contributiva e da justiça distributiva. A análise apoia-se na legislação da reforma, inclusive nas alterações da Lei Complementar nº 227/2026, em estudos de incidência com dados da Pesquisa de Orçamentos Familiares, em publicações do Instituto Brasileiro de Geografia e Estatística (IBGE) e na Teoria Tridimensional do Direito, de Miguel Reale, e mostra que o tamanho da regressividade muda conforme se meça a carga sobre a renda ou sobre a despesa. O cashback é o instrumento mais bem focalizado da reforma, mas seu efeito é moderado. Alcança apenas famílias com renda per capita de até meio salário mínimo. Nos cenários calculados com os parâmetros legais, devolve entre 20% e 28% do tributo pago por uma família elegível com todo o consumo registrado, na faixa de 0% a 30% testada para a parcela do tributo originada nos serviços essenciais. Depende ainda de registro com o número do Cadastro de Pessoas Físicas (CPF), menos frequente onde a pobreza é maior, e convive com alíquotas reduzidas que elevam a carga sobre o restante do consumo. O artigo propõe uma matriz que cruza fato social, valores constitucionais e norma. Recomenda retirada gradual do benefício acima do teto, ampliação financiada pela revisão de concessões, compensação no ato da compra e avaliação pública dos resultados.",
+"auteurs": [
+"Ruan Silva Lins de Oliveira"
+],
+"revue": "",
+"date": "2026-12-26",
+"doi": "10.56238/sevenxmulti2026-019",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.56238/sevenxmulti2026-019",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"sii"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "Le dispositif brésilien de cashback fiscal a un effet modéré sur la réduction de la regressivité de la fiscalité pour les familles à bas revenus.",
+"type_etude": "autre",
+"design": [],
+"population": "Familles à bas revenus au Brésil",
+"intervention": "Mécanisme de restitution d'impôt (cashback IBS/CBS)",
+"resultats_cles": [
+"Effet redistributif jugé modéré",
+"Restitution estimée entre 20% et 28% du tribut payé pour l'éligibilité maximale"
+],
+"conclusion": "Le cashback est bien focalisé mais son impact reste limité et dépend de critères d'enregistrement.",
+"limites": [],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet clinique (économie et fiscalité).",
+"mots_cles_fr": [
+"fiscalité",
+"inégalité sociale",
+"redistribution",
+"Brésil"
+],
+"titre_court": "Cashback fiscal et inégalités au Brésil",
+"conclusion_simple": "Étude socio-économique sur les limites du cashback fiscal brésilien pour réduire les inégalités.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "e08ab91b"
+},
+"revue_oa": "",
+"libre_verifie": "2026-12-28"
+},
+{
+"id": "doi:10.83333/evipedia.1537-1048",
+"titre": "Inulin for Health & Longevity",
+"resume": "Inulin is an inexpensive plant fiber, mostly taken from chicory root, that gut bacteria break down in the large bowel. For health-focused adults, its best-supported effects are modest and practical: softer stools, a small drop in body weight and waist size, slightly lower harmful cholesterol and blood fats, and better long-term blood sugar in people whose blood sugar is already raised. Small trials report less knee pain and stronger grip in older adults, though pooled trials do not confirm the grip gain; effects on memory and frailty rest on a single blend product and remain uncertain. The rise in helpful gut bacteria is consistent but has not been tied to health outcomes on its own. Its main drawback is gas and bloating, which increase with dose, are worse with forms made of shorter fiber chains and in people with irritable bowel complaints, and usually ease with gradual increases. Allergic reactions, known only from case reports, can be severe. A liver cancer signal seen in mice with abnormal gut bacteria has no human counterpart so far. The evidence base is large in number of trials but consists mainly of small, short studies with low certainty, and a notable share, including a main combined analysis of weight studies, key bowel trials and the European bowel claim, was funded by inulin manufacturers. Effects on disease events and lifespan have not been tested, so the long-term value for healthy aging remains unknown.",
+"auteurs": [
+"Forever Healthy Foundation"
+],
+"revue": "evipedia.ai",
+"date": "2026-12-26",
+"doi": "10.83333/evipedia.1537-1048",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.83333/evipedia.1537-1048",
+"url_libre": "https://doi.org/10.83333/evipedia.1537-1048",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"sii"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "L'inuline offre des effets métaboliques modestes mais augmente les inconforts digestifs, en particulier dans le syndrome de l'intestin irritable.",
+"type_etude": "revue narrative",
+"design": [
+"analyse de la littérature"
+],
+"population": "Adultes cherchant à améliorer leur santé, patients souffrant de troubles intestinaux",
+"intervention": "Supplémentation en inuline (fibre de chicorée)",
+"resultats_cles": [
+"Effets modestes sur la glycémie, le poids et les lipides",
+"Augmentation des gaz et des ballonnements, aggravée dans le syndrome de l'intestin irritable"
+],
+"conclusion": "L'inuline présente des bénéfices métaboliques limités mais majore les symptômes digestifs chez les sujets sensibles.",
+"limites": [
+"études souvent de petite taille",
+"conflits d'intérêts industriels potentiels"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 4,
+"pertinence_raison": "Directement lié aux symptômes du SII et aux conseils diététiques en gastroentérologie.",
+"mots_cles_fr": [
+"inuline",
+"fibres",
+"syndrome de l'intestin irritable",
+"ballonnements"
+],
+"titre_court": "Effets et limites de l'inuline",
+"conclusion_simple": "L'inuline améliore certains paramètres métaboliques mais aggrave les ballonnements dans le SII.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "23091972"
+},
+"revue_oa": "S7407155198"
+},
+{
+"id": "doi:10.5281/zenodo.25642906",
+"titre": "BOOK XXVII: THE VERTICAL AXIS AND THE TERRESTRIAL DEAD ZONE: HARMONIC STEALTH, IMMUNOMETABOLIC WARFARE, AND THE ARCHITECTURE OF ECOLOGICAL REMEDIATION (Version 1.0: The ShaPan Theoretical-Frontier Synthesis Across Trans-Scalar Coherence, Neuro-Virology, Syndemic Ecology, and Nona-Monograph Closure)",
+"resume": "Book XXVII (Version 1.0) advances Phase II of the Canonical Monograph Series in Biophysical Political Economy at CeRCLES / EHESS, launching the ShaPan Theoretical-Frontier Program beyond Book XXVI (DOI 10.5281/zenodo.25486362). Guided by the methodological principle that what established science has not yet verified is not thereby an error, but an uncharted avenue awaiting a rigorous hypothesis, a mathematical formulation, and a pathway to future observation, Monograph No. 27 proposes that inward topological vertical coherence, outer-solar-system compact-object geometry, non-escalatory harmonic stealth, cellular mitochondrial innate immunity, ubiquitous latent human herpesvirus equilibrium, spatial syndemic tuberculosis Zero Points, sovereign legal non-impunity, and marine-to-terrestrial ecological exclusion zones obey one unified coherence architecture. Continuing seamlessly across the twenty-one-volume modern trans-scalar arc (Books VII through XXVII) and sealing Nona-Monograph Global Closure across Monographs No. 19 through No. 27, Book XXVII grounds every original hypothesis in verified empirical boundaries and testable pathways drawn from premier scholarship: outer-solar-system dynamics, black-hole thermodynamics, non-equilibrium flow, and nonlinear synchronization (Konstantin Batygin & Michael E. Brown; Jakub Scholtz & James Unwin; Stephen W. Hawking; Ilya Prigogine; Steven H. Strogatz); bacterial quorum sensing, information entropy, cybernetics, and political anthropology (Bonnie L. Bassler & Richard Losick; Christopher M. Waters & Bonnie L. Bassler; Claude E. Shannon; W. Ross Ashby; James C. Scott); microbial seed-bank dormancy, endospore cryptobiosis, systems safety, leverage hierarchies, and philosophy of science (Jay T. Lennon & Stuart E. Jones; Peter Setlow; Charles Perrow; Donella H. Meadows; Karl R. Popper); mitochondrial DNA innate immunity, endosymbiotic bioenergetics, pulmonary critical care, sepsis, and immunometabolism (A. Phillip West & Gerald S. Shadel; Nick Lane; Michael A. Matthay et al.; Richard S. Hotchkiss et al.; Luke A. J. O'Neill, Rigel J. Kishton, & Jeffrey Rathmell); chronic human virome persistence, longitudinal Epstein-Barr virus epidemiology, herpesvirus latency, global viral ecology, virocell ontology, and neurovascular physiology (Herbert W. Virgin, E. John Wherry, & Rafi Ahmed; Kjetil Bjornevik et al.; Bernard Roizman & Richard J. Whitley; Curtis A. Suttle; Patrick Forterre; N. Joan Abbott et al.); philosophy of immunology, medical epistemology, psychoneuroimmunology, biomarker-stratified psychiatry, and disability justice (Thomas Pradeu; Georges Canguilhem; Robert Dantzer et al.; Andrew H. Miller & Charles L. Raison; Martha C. Nussbaum); syndemic anthropology, social epidemiology, tuberculosis biology, stress neuroendocrinology, and global health equity (Merrill Singer, Nicola Bulled, Bayla Ostrach, & Emily Mendenhall; Michael Marmot; Madhukar Pai et al.; Bruce S. McEwen; Paul Farmer); moral-legal accountability, public-health violence interruption, behavioral neurobiology, inequality gradients, and juridical imputation (Hannah Arendt; Gary Slutkin, Charles Ransford, & Daria Zvetina; Robert M. Sapolsky; Richard Wilkinson & Kate Pickett; Paul Ricœur); marine hypoxia, global ocean deoxygenation, autonomous Seaglider monitoring, extreme wet-bulb physiology, and nuclear-exclusion foresight (Robert J. Diaz & Rutger Rosenberg; Denise Breitburg et al.; Bastien Y. Queste, Clément Vic, Karen J. Heywood, & Sergey A. Piontkovski; Colin Raymond, Tom Matthews, & Radley M. Horton; H. G. Wells); capabilities economics, microbiota-gut-brain neurobiology, hologenome principles, and WHO health-equity policy (Amartya Sen; Martha C. Nussbaum; John F. Cryan et al.; Seth R. Bordenstein & Kevin R. Theis; WHO Commission on Social Determinants of Health); global managed retreat, international displacement and health proportionality law, genomic microbial bioremediation, and polycentric commons governance (Miyuki Hino, Christopher B. Field, & Katharine J. Mach; United Nations Guiding Principles on Internal Displacement / Francis M. Deng; World Health Organization International Health Regulations and UN Siracusa Principles; Derek R. Lovley; Elinor Ostrom); and nonlinear stability theory, philosophy of microbiology, symbiotic non-individuality, intergenerational ethics, archival memory, stationary sovereignty, and bedside environmental humanism (Aleksandr M. Lyapunov; Hassan K. Khalil; Maureen A. O'Malley; Scott F. Gilbert, Jan Sapp, & Alfred I. Tauber; Hans Jonas; Paul Ricœur; Laozi; Avicenna / Ibn Sīnā). Across twelve uncompressed chapters, Book XXVII formalizes forty-eight hardened M-series dynamical constructs (nine diagnostic hazard states and three sovereign capability states with twelve integrating-factor proofs), codifies all twenty zero-collision statutory laws across four constitutional ledgers (JCL-VAX, JCL-MIT, JCL-SYN, and JCL-REM), closes all five incoming Book XXVI Phase-II forward sockets, registers five outgoing forward sockets seeding Book XXVIII+, establishes a strict legal wall separating Track-A in-place healing of habitable communities from Track-B voluntary, community-consented managed retreat for physically uninhabitable dead zones, and certifies Nona-Monograph Global Nonlinear Lyapunov Asymptotic Stability across Books XIX through XXVII under The Anti-Expendability Charter Across All Twenty-Seven Monographs. Division I: The Vertical Axis, The Harmonic Stealth Shield, & The JCL-VAX Ledger (Chapters 1–3) The Vertical Axis and the Harmonic Ocean: Sub-Nuclear Coherence, the Planet 9 PBH Hypothesis, and the Dynamics of Living Flow: Inaugurates Monograph No. 27 by unveiling the ShaPan Theory of the Vertical Axis, the ShaPan Solar-System Anchor Hypothesis, the ShaPan Theory of the Harmonic Ocean, and the ShaPan Geometric Principle. Establishes transparent starting boundaries and dual-front empirical testbeds across trans-Neptunian orbital clustering (Konstantin Batygin & Michael E. Brown), the hypothetical five-Earth-mass Planet 9 primordial black hole having a grapefruit-sized event horizon roughly 4.5 centimeters in radius and 9 centimeters in diameter near 0.004 kelvin (Jakub Scholtz & James Unwin), semiclassical Hawking evaporation limits (Stephen W. Hawking), far-from-equilibrium Rayleigh-Benard dissipative convection (Ilya Prigogine), and coupled nonlinear oscillator synchronization (Steven H. Strogatz), stabilizing living flow cleanly between stagnant immobility and violent horizontal turbulence. The Harmonic Stealth Shield and the Dual-Matrix Horizon: Pole-Free Radar Cross-Section, Quorum Coherence, and Non-Escalatory Invisibility: Advances the ShaPan Theory of the Harmonic Stealth Shield, the Trans-Scalar Quorum-Stealth Hypothesis, and the Dual-Matrix Horizon Hypothesis, proposing that vertically aligned collectives radiate a non-escalatory informational envelope offering zero predatory fuel to extractive capture and zero runaway distress triggering automated containment. Closes incoming Book XXVI forward socket one through bacterial quorum-sensing threshold gating across Gram-negative Vibrio signaling and Gram-positive oligopeptide networks (Bonnie L. Bassler & Richard Losick; Christopher M. Waters & Bonnie L. Bassler), paired with broadcast channel detectability (Claude E. Shannon), requisite internal regulatory variety (W. Ross Ashby), local practical knowledge versus coercive legibility (James C. Scott), and Book XXIII's pole-free radar cross-section. Demonstrates how noisy horizontal broadcasting triggers quadratic stealth collapse. Codifying the Vertical Axis (JCL-VAX-601–605): Harmonic Coherence, Cryptobiotic Endurance, and the Airplane Power-Off Analogy: Closes Division I by unveiling the ShaPan Theory of Primary-Axis Restoration (the Airplane Power-Off Principle) and the Cryptobiotic Resurrection Hypothesis, codifying all five statutory laws of Ledger 1 (JCL-VAX-601 through JCL-VAX-605). Closes incoming Book XXVI forward socket two via reversible microbial seed banks (Jay T. Lennon & Stuart E. Jones) and Bacillus endospore dehydrated-core cryptobiosis with Ger-receptor re-ignition (Peter Setlow), alongside the redundancy paradox in tightly coupled systems (Charles Perrow), the twelve-place system leverage hierarchy favoring constitutional rules, goals, and paradigms over symptom parameters (Donella H. Meadows), and the epistemological defense of bold high-content conjectures paired with open falsifiability (Karl R. Popper). Connects systemic stress through epigenetic remodeling, DNA-repair overload, and acquired somatic and mitochondrial DNA damage directly into Division II while preserving clinical distinction from inherited monogenic disorders. Division II: Immunometabolic Warfare, The Over-90-Percent Latent Virome, & The JCL-MIT Ledger (Chapters 4–6) Horizontal Disconnection and Immunometabolic Warfare: Mitochondrial mtDNA Damage, cGAS-STING Inflammation, and Vascular-Permeability Edema: Launches Division II by unveiling the ShaPan Theory of Immunometabolic Disconnection, the Endosymbiotic Civil-War Hypothesis, the Coherence-Bioenergetics Hypothesis, and the Fluid-Congestion and Barrier-Failure Hypothesis. Seeds outgoing Book XXVII forward socket one by grounding mitochondrial stress and innate self-attack in TFAM packaging loss, oxidative damage, permeability transition pore opening, and cGAS-STING, TLR9, and NLRP3 activation (A. Phillip West & Gerald S. Shadel), colocation for redox regulation (Nick Lane), broken tricarboxylic acid cycle breakpoints and regulatory versus inflammatory T-cell polarization (Luke A. J. O'Neill, Rigel J. Kishton, & Jeffrey Rathmell), high-permeability alveolar-capillary pulmonary edema governed by outward Starling-Kedem-Katchalsky filtration (Michael A. Matthay et al.), and sepsis-induced immunosuppression clinically precipitating latent herpesvirus reactivation (Richard S. Hotchkiss et al.). Demonstrates c",
+"auteurs": [
+"Seyed Mahyar Shariatpanahi."
+],
+"revue": "Zenodo (CERN European Organization for Nuclear Research)",
+"date": "2026-12-26",
+"doi": "10.5281/zenodo.25642906",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.5281/zenodo.25642906",
+"url_libre": "https://doi.org/10.5281/zenodo.25642906",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychogastro"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "Cet essai théorique et conceptuel transdisciplinaire propose une architecture unifiée de cohérence écologique, biophysique et sociopolitique.",
+"type_etude": "autre",
+"design": [],
+"population": "Non applicable (modèle théorique)",
+"intervention": null,
+"resultats_cles": [],
+"conclusion": "Propose une synthèse théorique reliant dynamique cosmique, immunologie mitochondriale et anthropologie syndémique.",
+"limites": [],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Essai théorique ésotérique sans lien avec la psychogastroentérologie.",
+"mots_cles_fr": [
+"biophysique",
+"écologie syndémique",
+"immunométabolisme"
+],
+"titre_court": "Synthèse théorique transdisciplinaire",
+"conclusion_simple": "Essai spéculatif et transdisciplinaire sans données cliniques exploitables.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "3e17b278"
+},
+"revue_oa": "S4306400562"
+},
+{
+"id": "doi:10.1016/j.jff.2026.107642",
+"titre": "A co-fermented microbial preparation attenuates maternal separation-induced anxiety-like behavior and modulates gut microbiota–metabolite–brain signatures in mice",
+"resume": "Early-life stress is linked to anxiety and gut–brain dysregulation. We evaluated a preparation produced by co-fermenting five microbial strains in male C57BL/6 J mice. Mice were assigned to four groups: control, maternal separation (MS), MS plus low-dose preparation, and MS plus high-dose preparation. Maternal separation was performed from postnatal day 6 to 22, and the preparation was administered from day 22 to 42. High-dose treatment reduced anxiety-like behavior without altering locomotion. Compared with MS, HPRO had higher colonic ZO-1, lower serum LPS and corticosterone, and lower hippocampal Iba-1. Gut microbial composition differed among control, maternal separation, and high-dose groups. High-dose treatment increased Akkermansia and Lactobacillus and reduced Desulfovibrio . Serum metabolomics and hippocampal transcriptomics revealed coordinated changes in bile acid-related metabolites, short-chain fatty acids, and neuroimmune/neuroendocrine gene expression. Akkermansia correlated positively with cholic acid and open-field center time. High-dose treatment reduced anxiety-like behavior in this model, with accompanying changes in gut microbial composition, metabolite profiles, and hippocampal gene expression.",
+"auteurs": [
+"Sheng Lei",
+"Bailu Xie",
+"Shiyan Jia",
+"古春昱",
+"Ziyu Wang",
+"Yating Hao",
+"Ruiqi Li",
+"Zixin Li",
+"Xingrong Yang",
+"Kai Ji",
+"Jinjia Liu",
+"Zhuangzhuang Zhao"
+],
+"revue": "Journal of Functional Foods",
+"date": "2026-12-26",
+"doi": "10.1016/j.jff.2026.107642",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.1016/j.jff.2026.107642",
+"url_libre": "https://doi.org/10.1016/j.jff.2026.107642",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "Chez la souris, une préparation microbienne co-fermentée réduit les comportements anxieux induits par la séparation maternelle.",
+"type_etude": "expérimentale",
+"design": [
+"modèle animal",
+"groupes parallèles"
+],
+"population": "Souris mâles C57BL/6J (n non précisé)",
+"intervention": "Préparation microbienne co-fermentée (doses faible et élevée) vs séparation maternelle seule et contrôle",
+"resultats_cles": [
+"Réduction de l'anxiété sans altérer la locomotion à haute dose",
+"Modification du microbiote intestinal (augmentation d'Akkermansia et Lactobacillus)"
+],
+"conclusion": "Le traitement à haute dose atténue l'anxiété et module l'axe intestin-cerveau chez la souris.",
+"limites": [
+"modèle animal",
+"extrapolation humaine incertaine"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Étude animale sur le microbiote et l'anxiété, loin de la clinique digestive humaine.",
+"mots_cles_fr": [
+"microbiote",
+"anxiété",
+"axe intestin-cerveau",
+"souris"
+],
+"titre_court": "Microbiote et anxiété chez la souris",
+"conclusion_simple": "Un probiotique modulé réduit l'anxiété induite par le stress chez la souris.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "96a0132c"
+},
+"revue_oa": "S8548135"
+},
+{
+"id": "doi:10.83333/evipedia.6626-9838",
+"titre": "Lactosucrose for Health & Longevity",
+"resume": "Lactosucrose is a mildly sweet sugar made from milk sugar and table sugar that largely escapes digestion and feeds helpful bacteria in the large bowel. For health-focused adults, its best-documented effect is a shift in stool bacteria and stool chemistry, a change not seen at every dose and not yet tied to better health outcomes. The strongest-rated benefit is fewer pollen-allergy symptoms in one manufacturer trial during pollen season, which an independent off-season trial did not test. Reports of easier, more regular bowel movements come mostly from small studies without comparison groups, and a longer controlled trial in healthy women saw no change in bowel habits. That trial did find better calcium and magnesium uptake in young women with low calcium intake, but bone density did not change. One independent trial in depression found no improvement in mood. Antiviral, body-fat and gut-protection effects have been seen only in animals. The main downside is predictable and dose-related: gas, bloating and loose stools, which become diarrhea at large single amounts and ease when intake is divided. Lower-purity products also carry ordinary sugar and some milk sugar. The evidence base is small, mostly Japanese, and largely produced by or with the companies that make lactosucrose, chiefly Ensuiko Sugar Refining and Hayashibara, with early work from Otsuka Pharmaceutical. Few studies used placebo groups, and none followed health outcomes over years. Lactosucrose is therefore best understood as a well-tolerated prebiotic at usual amounts, with plausible but unconfirmed benefits beyond its effect on gut bacteria.",
+"auteurs": [
+"Forever Healthy Foundation"
+],
+"revue": "evipedia.ai",
+"date": "2026-12-26",
+"doi": "10.83333/evipedia.6626-9838",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.83333/evipedia.6626-9838",
+"url_libre": "https://doi.org/10.83333/evipedia.6626-9838",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "Le lactosucrose modifie le microbiote intestinal, mais ses bénéfices cliniques manquent de preuves solides et robustes.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "Adultes",
+"intervention": "Lactosucrose vs comparateurs divers ou absence",
+"resultats_cles": [
+"Modification du microbiote et de la chimie des selles",
+"Effets secondaires fréquents : gaz, ballonnements, diarrhée",
+"Bénéfices cliniques non confirmés par des essais indépendants"
+],
+"conclusion": "Le lactosucrose est un prébiotique bien toléré dont les bénéfices cliniques au-delà du microbiote restent à confirmer.",
+"limites": [
+"Petites études",
+"Biais de financement par les fabricants"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Prébiotique et microbiote, mais données cliniques faibles.",
+"mots_cles_fr": [
+"lactosucrose",
+"prébiotique",
+"microbiote intestinal",
+"effets secondaires"
+],
+"titre_court": "Lactosucrose et microbiote intestinal",
+"conclusion_simple": "Le lactosucrose modifie le microbiote mais ses bénéfices cliniques restent incertains et il provoque des effets digestifs indésirables.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "c3e028f9"
+},
+"revue_oa": "S7407155198"
+},
+{
+"id": "doi:10.83333/evipedia.9451-9294",
+"titre": "Limonene for Health & Longevity",
+"resume": "Limonene is the main scent compound of citrus peel, eaten daily in small amounts and sold in concentrated form mainly for heartburn and, more loosely, for cancer prevention, calm and metabolic health. For health-focused adults willing to use supplements deliberately, the picture is one of little short-term harm combined with thin human evidence. The strongest human finding is narrow: inhaled limonene eased the anxiety produced by cannabis in one well-designed trial whose authors have applied for a patent on that use, while limonene alone did nothing measurable in calm people. Heartburn relief, the most popular use, rests on data that were never published and that came from the product's developers and a supplement seller. Signals for cancer, skin cancer prevention, inflammation and blood sugar come from small studies without comparison groups, food-based comparisons, or trials where limonene was mixed with other treatments, some run by companies selling the product. Animal and cell studies on brain protection, airways, skin aging and cell aging remain untested in people. The main risks are allergic skin reactions to limonene that has oxidized in air, mild digestive complaints at higher doses, and eye and airway irritation from limonene in indoor air. A small rise in a growth hormone linked to cancer risk is unexplained, and possible drug interactions through shared liver enzymes are untested. Overall, the evidence base is early, small and partly commercial, so whether regular limonene intake improves long-term health remains genuinely uncertain.",
+"auteurs": [
+"Forever Healthy Foundation"
+],
+"revue": "evipedia.ai",
+"date": "2026-12-26",
+"doi": "10.83333/evipedia.9451-9294",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.83333/evipedia.9451-9294",
+"url_libre": "https://doi.org/10.83333/evipedia.9451-9294",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "Les preuves cliniques concernant les bienfaits du limonène restent parcellaires et de faible niveau méthodologique.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "Adultes",
+"intervention": "Limonène vs comparateurs ou placebo",
+"resultats_cles": [
+"Réduction de l'anxiété liée au cannabis (inhalation, un essai)",
+"Données non publiées pour les brûlures d'estomac",
+"Risque de réactions allergiques cutanées"
+],
+"conclusion": "L'efficacité clinique du limonène à long terme reste incertaine en raison de la faiblesse des preuves disponibles.",
+"limites": [
+"Études de petite taille",
+"Données non publiées"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Données trop parcellaires pour la pratique en psychogastroentérologie.",
+"mots_cles_fr": [
+"limonène",
+"agrumes",
+"anxiété",
+"brûlures d'estomac"
+],
+"titre_court": "Limonène, santé et incertitudes cliniques",
+"conclusion_simple": "Les preuves cliniques sur le limonène sont limitées et insuffisantes pour recommander son usage régulier.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "db2f558e"
+},
+"revue_oa": "S7407155198"
+},
+{
+"id": "doi:10.5281/zenodo.25642989",
+"titre": "Cannabidiol doses tested in 78 randomised trials, by condition",
+"resume": "Which doses of oral cannabidiol (CBD) researchers gave to people with a health condition or symptom in 78 randomised trials published from 1980 to 2026. Each row gives the condition, who took part, the lowest and highest dose, how often and for how long it was taken, and the DOI of the study. Edition 2026-12. Author: Andrew Damian. Published by Herbinate. Source page: https://herbinate.com/research/cbd-doses-in-trials Main results In 42 trials that gave a fixed daily dose in milligrams, the median highest dose was 300 mg of CBD a day. The highest dose in a trial ranged from 15 mg to 1,200 mg a day. In 28 of the 42 trials the highest dose was 300 mg a day or more. In 5 it was 50 mg or less. Condition group Trials Median highest daily dose Range of highest doses Substance use 9 800 mg 300 to 1,200 mg Anxiety, mood and stress 5 300 mg 25 to 300 mg Heart, gut, skin and other 5 300 mg 60 to 450 mg Cancer 3 300 mg 135 to 600 mg Neurology and development 3 300 mg 80 to 300 mg Pain and joints 10 150 mg 20 to 800 mg Sleep 4 125 mg 15 to 300 mg Each trial counts once, by its highest dose. Lower doses tested in the same trial are in the full table. The other 3 of the 42 trials were in psychosis (2) and epilepsy (1), too few for a row of their own. Another 16 trials set the daily dose by body weight, mostly in children and in epilepsy. Their median highest dose was 20 mg per kilogram a day, and the highest was 50. In 17 trials people took a single dose in milligrams, with a median highest dose of 600 mg. This is a record of what was tested, not a dosing guide. It does not say which doses worked or were safe for a given person. High doses of CBD can affect the liver and interact with other medicines. Talk to a doctor before taking CBD for a health problem. Columns in trials.csv One row is one trial. One paper reported two trials, so 78 rows come from 77 papers. year, title, journal, doi, source_url, pmid: the published study. condition: what the participants had. condition_group is our grouping. participants: age group. randomised: number of people reported in the abstract, empty where the abstract does not give it. Some abstracts report only those who were analysed. schedule: daily, single, weekly, or four doses around an operation. lowest_dose, highest_dose, dose_unit: the range across all CBD groups in the trial, including the build-up where the abstract describes it. Doses taken two or three times a day are added up into a daily total. days: length of treatment, empty where the abstract does not give it. note: anything that changes how the row should be read. summary.csv gives the median, smallest and largest highest dose for every group with at least three trials. How the trials were chosen We searched a library of about 170,000 published papers related to cannabis for randomised trials that name CBD. That gave 711 papers. A script kept 227 papers about CBD given by mouth without THC, with a dose in milligrams in the abstract. It removed animal studies, reviews, protocols and pooled analyses. The dose passage of each of these abstracts was read with an AI assistant. We kept trials in people with a condition or symptom. We removed studies in healthy volunteers, products that also delivered a measured dose of THC, combinations where no group took CBD alone, and papers without a DOI. Several papers on the same trial were merged into one row. A script checked every dose and participant count against the abstract, and every DOI against doi.org. The number of participants in one trial, of heroin use disorder, comes from a published report on it. No second person coded the trials independently. If a row matters for your work, open the paper. Corrections are welcome through the website. How to read the numbers Not a systematic review. The library is broad but not complete, and trials whose abstract gives no dose in milligrams are missing. Tested is not effective. This edition does not record results. Many of these trials found no difference from placebo. Products differ. Purified CBD, CBD-rich extracts and new formulations are absorbed differently, and so is CBD taken with food. The same number of milligrams is not the same exposure. Compare like with like. Do not mix rows with different units or schedules. Files trials.csv: 78 rows, 16 columns summary.csv: 16 rows, 7 columns License and citation CC BY 4.0. Please credit the source with a link: Andrew Damian, Herbinate (2026). Cannabidiol doses tested in 78 randomised trials, by condition. Edition 2026-12. https://herbinate.com/research/cbd-doses-in-trials",
+"auteurs": [
+"Andrew Damian"
+],
+"revue": "Zenodo (CERN European Organization for Nuclear Research)",
+"date": "2026-12-26",
+"doi": "10.5281/zenodo.25642989",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.5281/zenodo.25642989",
+"url_libre": "https://doi.org/10.5281/zenodo.25642989",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "Cette compilation de 78 essais randomisés répertorie les doses orales de cannabidiol testées selon les pathologies.",
+"type_etude": "autre",
+"design": [
+"recensement bibliographique"
+],
+"population": "Patients inclus dans 78 essais randomisés",
+"intervention": "Cannabidiol oral à diverses doses",
+"resultats_cles": [
+"Médiane de la dose quotidienne la plus élevée : 300 mg/j dans 42 essais fixes",
+"Hétérogénéité importante des doses selon les indications",
+"Données centrées sur les doses testées et non sur l'efficacité"
+],
+"conclusion": "Ce registre documente les doses de CBD testées en essais cliniques mais ne constitue pas un guide thérapeutique.",
+"limites": [
+"Absence de synthèse d'efficacité",
+"Revue non systématique exhaustive"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Utile pour connaître les posologies de CBD testées en recherche.",
+"mots_cles_fr": [
+"cannabidiol",
+"CBD",
+"essais cliniques",
+"posologie"
+],
+"titre_court": "Doses de cannabidiol en essais cliniques",
+"conclusion_simple": "Cette base recense les doses de CBD évaluées en essais cliniques, montrant de fortes variations selon les indications.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "81c4bfa2"
+},
+"revue_oa": "S4306400562"
+},
+{
+"id": "doi:10.65801/pcp.3488",
+"titre": "Comparative Analysis of Internet and Substance Addictions in Adolescents: The Roles of Emotion Regulation, Attachment, and Alexithymia",
+"resume": "Background: Internet and substance addictions are major adolescent public health concerns, yet comparative research on their psychological mechanisms is limited. This study compared emotion regulation and alexithymia among adolescents with internet addiction (IA), substance addiction (SA), and healthy controls (HC), and examined their indirect effects in the relationship between parental attachment and addiction severity. Methods: This cross-sectional study included 143 adolescents aged 12–18 (IA: 57 [DSM-5 Internet Gaming Disorder or clinically significant Problematic Internet Use]; SA: 53; and HC: 33). Participants completed the Young Internet Addiction Test (YIAT), Addiction Profile Index-Adolescent Form (API-A), Emotion Regulation Questionnaire-Children and Adolescents (ERQ-CA), Toronto Alexithymia Scale (TAS-20), and Inventory of Parent and Peer Attachment-Revised (IPPA-R). Psychiatric diagnoses were assessed via K-SADS-PL-DSM-5. Results: The SA group showed significantly lower cognitive reappraisal than the HC group, while both the IA and SA groups showed higher alexithymia. No significant differences in these measures were found between the IA and SA groups. Separate exploratory indirect-effect analyses were conducted for the IA and SA groups. In the IA group, the indirect effect through alexithymia did not reach statistical significance. In the SA group, a significant indirect effect through alexithymia was observed (B = −0.051, 95% CI, −0.117 to −0.003). Emotion regulation strategies did not show significant indirect effects in either group. Conclusions: The findings highlight the relevance of alexithymia and attachment-related factors in adolescent internet and substance addiction. The significant indirect effect through alexithymia in the SA group suggests its potential clinical relevance, particularly for adolescents with substance addiction and attachment-related difficulties.",
+"auteurs": [
+"Gülcan Akyol",
+"Binay Kayan Ocakoğlu",
+"Gül Karaçetin"
+],
+"revue": "Psychiatry and Clinical Psychopharmacology",
+"date": "2026-12-26",
+"doi": "10.65801/pcp.3488",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.65801/pcp.3488",
+"url_libre": "https://doi.org/10.65801/pcp.3488",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"alexithymie"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "L'alexithymie est plus élevée chez les adolescents avec addiction internet ou substance, avec un effet indirect significatif uniquement dans le groupe substance.",
+"type_etude": "transversale",
+"design": [
+"transversale"
+],
+"population": "143 adolescents (IA 57, SA 53, HC 33)",
+"intervention": null,
+"resultats_cles": [
+"Alexithymie plus élevée chez IA et SA que chez HC",
+"Réappréhension cognitive plus faible chez SA vs HC",
+"Effet indirect via l'alexithymie significatif uniquement chez SA (B = -0,051, IC 95 % [-0,117 à -0,003])"
+],
+"conclusion": "L'alexithymie et les difficultés d'attachement sont pertinentes dans les addictions adolescentes, notamment aux substances.",
+"limites": [
+"design transversal (pas de causalité)",
+"échantillon modeste"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "L'alexithymie et la régulation émotionnelle intéressent la psychogastroentérologie.",
+"mots_cles_fr": [
+"alexithymie",
+"addiction adolescente",
+"régulation émotionnelle",
+"attachement"
+],
+"titre_court": "Alexithymie et addictions chez l'adolescent",
+"conclusion_simple": "Étude transversale : l'alexithymie est associée à l'addiction chez l'adolescent, sans preuve de causalité ni d'application directe.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "981fc809"
+},
+"revue_oa": "S4210198841"
+},
+{
+"id": "doi:10.5281/zenodo.25656741",
+"titre": "Replication code for: Embodied Enactment or Performative Compliance? Body Pedagogics, Assessment Regimes, and Cultural Heritage Translation in University Taijiquan Physical Education",
+"resume": "Overview China's 2022 Physical Education and Health curriculum reform positions traditional martial arts as vehicles for cultural identity and wellbeing, placing public teacher-education universities at the hinge between national policy and school classrooms. Teaching Taijiquan inside credit-bearing physical education sets interoceptive self-cultivation against standardized grading. Drawing on Shilling's body pedagogics, Ball's and Macfarlane's performativity, and Biggs's constructive alignment, this exploratory mixed-methods case study followed five instructors across ten paired intact sections over two semesters at a public teacher-education university in Southwest China. Each instructor taught one high-stakes technical-deduction section and one formative-integrated section, yielding a three-wave panel of 274 generalist and specialist physical education undergraduates, 30 coded lessons, separate-pass blinded video ratings, sealed ungraded research body cards, and post-grade interviews with 28 students and all five instructors. Under formative-integrated syllabi, instructors shifted from cadence drill toward integrated embodied-cultural cueing, which co-varied closely with regime (|r| = 0.96). The strongest finding surviving four-outcome Holm correction was blinded Week-16 video motor dissociation: technical-deduction students showed substantially greater form-over-flow divergence (+1.353 z-difference points, p_WB = 0.011, p_Holm = 0.043), driven roughly 69% by lower expressive flow. Technical-deduction grading also coincided with declining mean somatic attunement and flatter within-section somatic-to-heritage slopes in all five instructors' technical sections (paired mean -0.564; pooled section-FE _3 = -0.424, p_WB = 0.045), though this slope pattern depended heavily on one reversed-order pair (C04/C09) and was inconclusive under conservative CV3 jackknife (p = 0.059), four-outcome Holm adjustment, and within-regime standardization (-0.263, CV3 p = 0.257). Secondary slope patterns were directionally similar for blinded expressive flow and substantive articulation, whereas surface slogans stayed broadly endorsed across regimes. Post-grade narratives illuminated dual performativities: exam-week posture freezing, ``performing sincerity'' in graded portfolios, and specialist majors' skepticism toward portfolio grading transparency. Reuse Released under mit. Please cite this record alongside the associated article.",
+"auteurs": [
+"Chao Zhu"
+],
+"revue": "Zenodo (CERN European Organization for Nuclear Research)",
+"date": "2026-12-26",
+"doi": "10.5281/zenodo.25656741",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.5281/zenodo.25656741",
+"url_libre": "https://doi.org/10.5281/zenodo.25656741",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"alexithymie"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "L'évaluation stricte en éducation physique est associée à une dissociation motrice et une baisse de l'att Sonomatique.",
+"type_etude": "transversale",
+"design": [
+"mixte",
+"comparaison de sections",
+"aveugle pour l'évaluation vidé"
+],
+"population": "274 étudiants universitaires",
+"intervention": "Section technique-déduction versus section formative-intégrée",
+"resultats_cles": [
+"Différence significative de divergence forme-sur-flux (p = 0.011)",
+"Baisse de l'attunement somatique en notation stricte"
+],
+"conclusion": "Exam-week posture freezing and dual performativities highlighted in student narratives.",
+"limites": [
+"Sensibilité aux choix statistiques",
+"Dépendance à certaines paires de données"
+],
+"niveau_preuve": 2,
+"critere_principal": "significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet par rapport à la psychogastroentérologie.",
+"mots_cles_fr": [
+"interoception",
+"pédagogie",
+"évaluation"
+],
+"titre_court": "Pédagogie et intéroception corporelle",
+"conclusion_simple": "Les modes d'évaluation influencent l'attunement somatique chez les étudiants.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "37343f18"
+},
+"revue_oa": "S4306400562"
+},
+{
+"id": "doi:10.5281/zenodo.25656736",
+"titre": "Embodied Enactment or Performative Compliance? Body Pedagogics, Assessment Regimes, and Cultural Heritage Translation in University Taijiquan Physical Education",
+"resume": "Overview China's 2022 Physical Education and Health curriculum reform positions traditional martial arts as vehicles for cultural identity and wellbeing, placing public teacher-education universities at the hinge between national policy and school classrooms. Teaching Taijiquan inside credit-bearing physical education sets interoceptive self-cultivation against standardized grading. Drawing on Shilling's body pedagogics, Ball's and Macfarlane's performativity, and Biggs's constructive alignment, this exploratory mixed-methods case study followed five instructors across ten paired intact sections over two semesters at a public teacher-education university in Southwest China. Each instructor taught one high-stakes technical-deduction section and one formative-integrated section, yielding a three-wave panel of 274 generalist and specialist physical education undergraduates, 30 coded lessons, separate-pass blinded video ratings, sealed ungraded research body cards, and post-grade interviews with 28 students and all five instructors. Under formative-integrated syllabi, instructors shifted from cadence drill toward integrated embodied-cultural cueing, which co-varied closely with regime (|r| = 0.96). The strongest finding surviving four-outcome Holm correction was blinded Week-16 video motor dissociation: technical-deduction students showed substantially greater form-over-flow divergence (+1.353 z-difference points, p_WB = 0.011, p_Holm = 0.043), driven roughly 69% by lower expressive flow. Technical-deduction grading also coincided with declining mean somatic attunement and flatter within-section somatic-to-heritage slopes in all five instructors' technical sections (paired mean -0.564; pooled section-FE _3 = -0.424, p_WB = 0.045), though this slope pattern depended heavily on one reversed-order pair (C04/C09) and was inconclusive under conservative CV3 jackknife (p = 0.059), four-outcome Holm adjustment, and within-regime standardization (-0.263, CV3 p = 0.257). Secondary slope patterns were directionally similar for blinded expressive flow and substantive articulation, whereas surface slogans stayed broadly endorsed across regimes. Post-grade narratives illuminated dual performativities: exam-week posture freezing, ``performing sincerity'' in graded portfolios, and specialist majors' skepticism toward portfolio grading transparency. Contents This record contains 20 files. FileRowsSize (KB)data/attrition_cohort.csv292107data/lesson_observations.csv304data/samples.csv274200data/tables/articulation_vs_slogan_discriminant.csv41data/tables/coding_frequencies.csv71data/tables/cohort_schedule_summary.csv102data/tables/external_benchmark_calibration.csv51data/tables/focal_merged_estimates.csv143data/tables/joint_display_matrix.csv41data/tables/leave_one_out_and_sensitivity.csv212data/tables/marginal_and_paired_checks.csv41data/tables/participant_summary.csv50data/tables/psychometric_and_invariance_summary.csv162data/tables/random_slope_and_instructor_sensitivity.csv212data/tables/regression_models.csv14214data/tables/scale_reliability.csv120data/tables/sensitivity_and_robustness_checks.csv729data/tables/table1_baseline.csv426data/tables/triadic_alignment_estimates.csv51 Reuse Released under cc-by-4.0. Please cite this record alongside the associated article.",
+"auteurs": [
+"Chao Zhu"
+],
+"revue": "Zenodo (CERN European Organization for Nuclear Research)",
+"date": "2026-12-26",
+"doi": "10.5281/zenodo.25656736",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.5281/zenodo.25656736",
+"url_libre": "https://doi.org/10.5281/zenodo.25656736",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"alexithymie"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "L'évaluation sommative en Taijiquan est associée à une dissociation motrice et à une baisse de l'accordage somatique chez les étudiants.",
+"type_etude": "transversale",
+"design": [
+"mixtes",
+"longitudinale",
+"en aveugle"
+],
+"population": "274 étudiants en éducation physique et 5 instructeurs",
+"intervention": "Comparaison entre sections techniques à fort enjeu et sections intégrées formatives",
+"resultats_cles": [
+"Dissociation motrice plus élevée dans le groupe technique (différence de z de +1.353, p = 0.011)",
+"Baisse de l'accordage somatique dans les sections techniques (p = 0.045)"
+],
+"conclusion": "Les régimes d'évaluation formelle modifient l'incarnation et l'expression corporelle des étudiants.",
+"limites": [
+"Dépendance à une paire d'instructeurs inversée",
+"Sensibilité selon les tests statistiques"
+],
+"niveau_preuve": 2,
+"critere_principal": "significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Lien avec l'intéroception et la somatisation, mais contexte universitaire spécifique.",
+"mots_cles_fr": [
+"intéroception",
+"évaluation",
+"tai chi",
+"stress"
+],
+"titre_court": "Taijiquan universitaire et intéroception",
+"conclusion_simple": "L'évaluation sommative rigide nuit à l'accordage somatique corporel.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "805fd3ca"
+},
+"revue_oa": "S4306400562"
+},
+{
+"id": "doi:10.36566/ijhsrd/vol8.iss2/432",
+"titre": "Digital Cognitive Behavioral Therapy for Relapse Prevention in Major Depressive Disorder: A Systematic Review Protocol and Preliminary Literature Mapping",
+"resume": "Background: Relapse after remission remains a clinical challenge in major depressive disorder (MDD). Digital cognitive behavioral therapy (CBT) may extend access to relapse prevention, but symptom improvement does not establish preventive efficacy. Methods: This protocol proposes a systematic review of randomized controlled trials (RCTs) in adults with MDD in full or partial remission. Searches will cover PubMed/MEDLINE, Scopus, APA PsycINFO, CENTRAL and trial registries. Two reviewers will independently screen studies, extract data and assess risk of bias using RoB 2. Evidence certainty will be assessed using GRADE. Results: Preliminary literature mapping identified contrasting findings: one RCT reported six-month relapse rates of 10.5% versus 37.8%, whereas another reported an inconclusive 24-month hazard ratio of 0.77 (95% CI 0.53–1.14). These findings represent selected published studies, not a completed systematic synthesis. Conclusion: Digital CBT shows potential for relapse prevention, but its comparative effectiveness remains uncertain. The proposed review will distinguish therapeutic modalities and follow-up periods.",
+"auteurs": [
+"Jimmi M. P. Aritonang",
+"Theza E. A. Pellondo’u.P"
+],
+"revue": "INDONESIAN JOURNAL OF HEALTH SCIENCES RESEARCH AND DEVELOPMENT (IJHSRD)",
+"date": "2026-12-26",
+"doi": "10.36566/ijhsrd/vol8.iss2/432",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.36566/ijhsrd/vol8.iss2/432",
+"url_libre": "https://ijhsrd.com/index.php/ijhsrd/article/download/432/258",
+"types": [
+"review"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychotherapies"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "La thérapie comportementale et cognitive numérique montre un potentiel pour la prévention des rechutes de la dépression, mais son efficacité reste incertaine.",
+"type_etude": "protocole",
+"design": [
+"revue systématique",
+"registre d'essais"
+],
+"population": "Adultes en rémission (partielle ou totale) d'un trouble dépressif majeur",
+"intervention": "TCC numérique pour la prévention des rechutes",
+"resultats_cles": [
+"Un ECR rapporte des taux de rechute à 6 mois de 10.5% contre 37.8%",
+"Un autre ECR rapporte un hazard ratio à 24 mois de 0.77 (IC 95% 0.53-1.14)"
+],
+"conclusion": "La TCC numérique montre un potentiel mais nécessite une synthèse rigoureuse.",
+"limites": [
+"Données issues d'une cartographie préliminaire et non d'une synthèse complète"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Utile pour la prévention des rechutes dépressives par outils numériques.",
+"mots_cles_fr": [
+"dépression",
+"TCC",
+"numérique",
+"rechute"
+],
+"titre_court": "TCC numérique et prévention des rechutes",
+"conclusion_simple": "Protocole de revue : la TCC numérique est prometteuse mais son efficacité préventive reste à démontrer.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "5e6baff8"
+},
+"revue_oa": "S4210240205"
+},
+{
+"id": "doi:10.21608/dusj.2026.519086.1311",
+"titre": "Association Of HDAC4 Gene Polymorphism With Obsessive Compulsive Disorder In Egyptian Population",
+"resume": "Background: Obsessive-compulsive disorder (OCD) is a chronic neuropsychiatric disorder characterized by intrusive obsessions and repetitive compulsions that impair daily functioning. Its pathophysiology involves alterations in glutamatergic, serotonergic, and dopaminergic neurotransmission, CSTC circuit dysfunction, and epigenetic mechanisms including histone modification. Histone deacetylase 4 (HDAC4), a regulator of chromatin remodeling, neuronal survival, synaptic plasticity, and gene transcription, has been proposed as a susceptibility gene for OCD. The HDAC4 rs1063639 polymorphism has previously been associated with increased OCD risk. Objectives: To evaluate the association between HDAC4 rs1063639 (A/G) polymorphism and OCD susceptibility in Egyptians. Methods: A case-control study included 149 Egyptians (78 OCD patients and 71 controls). HDAC4 rs1063639 was genotyped using Tri-ARMS-PCR. Genotype and allele frequencies were analyzed under dominant, recessive, and additive models. Results: The G allele and GG genotype and were more frequent in patients. Dominant (OR=2.25, p=0.020), recessive (OR=2.39, p=0.025), and additive (OR=1.79, p=0.013) models showed significant associations which implies that only one allele is enough to express OCD susceptibility. The G allele may increase OCD susceptibility and was more frequent among moderate and severe OCD subgroups. Conclusions: The HDAC4 rs1063639 (G) allele may represent a genetic risk factor for OCD in Egyptian population.",
+"auteurs": [
+"Merna M ELmenshawy",
+"Mustafa Ahmed Mohamed Neamatallah",
+"Ghada M.Helal",
+"Hiam F. Elsaied",
+"Walaa A Helmy"
+],
+"revue": "Delta University Scientific Journal",
+"date": "2026-12-26",
+"doi": "10.21608/dusj.2026.519086.1311",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.21608/dusj.2026.519086.1311",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"arfid_toc"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "Le polymorphisme du gène HDAC4 est associé à une susceptibilité accrue au trouble obsessionnel-compulsif dans la population égyptienne.",
+"type_etude": "cas-témoins",
+"design": [
+"génotypage Tri-ARMS-PCR"
+],
+"population": "149 Égyptiens (78 patients TOC et 71 contrôles)",
+"intervention": "Comparaison de la distribution des allèles et génotypes du gène HDAC4 (rs1063639)",
+"resultats_cles": [
+"Allèle G et génotype GG plus fréquents chez les patients",
+"Association significative dans les modèles dominant, récessif et additif (p < 0,05)"
+],
+"conclusion": "L'allèle G du gène HDAC4 représente un facteur de risque génétique potentiel pour le TOC.",
+"limites": [
+"petit effectif",
+"population spécifique"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Génétique du TOC, éloigné de la pratique psychothérapeutique.",
+"mots_cles_fr": [
+"TOC",
+"génétique",
+"polymorphisme",
+"HDAC4"
+],
+"titre_court": "Polymorphisme HDAC4 et TOC",
+"conclusion_simple": "Une variante génétique est associée au TOC dans une cohorte égyptienne.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "17f84bc1"
+},
+"revue_oa": "S4210167764",
+"libre_verifie": "2026-12-28"
+},
+{
+"id": "doi:10.65801/pcp.3642",
+"titre": "Avoidant and Restrictive Eating Symptoms and Child Sensitivity in Specific Learning Disorder",
+"resume": "Background: Eating difficulties in children with specific learning disorder (SLD) remain insufficiently characterized. We compared avoidant/restrictive, emotional eating and broader eating behaviors between children with SLD and controls and examined associations with environmental sensitivity and psychiatric symptoms. Methods: This cross-sectional study included 64 children per group, aged 8–14 years, none receiving psychotropic medication at assessment. Parent- and child-report measures assessed eating behaviors, sensitivity, and psychiatric symptoms. Analyses included group comparisons, Spearman correlations, sociodemographic adjustment, and psychiatric comorbidity sensitivity analyses. Results: Avoidant/Restrictive Food Intake Disorder (ARFID) was identified in 21.9% (14/64) of children with SLD. Picky eating, poor appetite, fear-related eating, and Nine-Item Avoidant/Restrictive Food Intake Disorder Screen (NIAS) total scores were higher in the SLD group (all false discovery rate (FDR)–adjusted P < .001; r = .347, .410, .359, and .438, respectively). Differences persisted after sociodemographic adjustment (all robust P < .001) and exclusion of psychiatric comorbidities other than ARFID (P-FDR = .019 for picky eating, .001 for fear-related eating; others < .001). Within SLD, NIAS total scores correlated with social problems (ρ = .456, P-FDR = .001), psychosomatic symptoms (ρ = .422, P-FDR = .003), internalizing difficulties (ρ = .377, P-FDR = .013), and anxiety/shyness (ρ = .376, P-FDR = .009), but not with environmental sensitivity or body mass index. No significant between-group differences were found in emotional eating scores. Conclusion: Children with SLD showed greater avoidant/restrictive eating symptoms in the current study. Findings remained largely consistent across sensitivity analyses but require confirmation in larger samples.",
+"auteurs": [
+"Şahin Bodur",
+"Burçin Özlem Ateş"
+],
+"revue": "Psychiatry and Clinical Psychopharmacology",
+"date": "2026-12-26",
+"doi": "10.65801/pcp.3642",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.65801/pcp.3642",
+"url_libre": "https://doi.org/10.65801/pcp.3642",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"arfid_toc"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "Les enfants souffrant de troubles spécifiques des apprentissages présentent davantage de symptômes d'évitement et de restriction alimentaire (ARFID).",
+"type_etude": "transversale",
+"design": [
+"comparaison de groupes",
+"ajustement sociodémographique"
+],
+"population": "128 enfants (64 avec trouble spécifique des apprentissages, 64 contrôles) âgés de 8 à 14 ans",
+"intervention": "Évaluation par questionnaires parents/enfants des conduites alimentaires, de la sensibilité et des symptômes psychiatriques",
+"resultats_cles": [
+"ARFID identifié chez 21,9% des enfants avec trouble des apprentissages versus les contrôles",
+"Scores de sélectivité et de peur alimentaire significativement plus élevés dans le groupe trouble des apprentissages",
+"Corrélations entre scores NIAS, problèmes sociaux et anxiété au sein du groupe trouble des apprentissages"
+],
+"conclusion": "Les enfants avec des troubles des apprentissages ont plus de symptômes d'évitement et de restriction alimentaire, nécessitant confirmation sur de plus grands échantillons.",
+"limites": [
+"petit effectif",
+"design transversal"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 4,
+"pertinence_raison": "Au cœur des sujets ARFID, évitement et comorbidités anxieuses chez l'enfant.",
+"mots_cles_fr": [
+"ARFID",
+"troubles des apprentissages",
+"sélectivité alimentaire",
+"anxiété"
+],
+"titre_court": "Symptômes ARFID dans les troubles des apprentissages",
+"conclusion_simple": "Les troubles des apprentissages vont de pair avec une fréquence accrue de symptômes d'évitement et de restriction alimentaire.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "ee8b1331"
+},
+"revue_oa": "S4210198841"
+},
+{
+"id": "doi:10.1136/oemed-2026-epicohabstracts.247",
+"titre": "Under-recognition and under-reporting of occupational skin disease",
+"resume": "Objective Under-recognition and under-reporting of occupational disease continues to be a major concern but it is challenging to quantify the magnitude of the problem, particularly for skin disease. The objective of this work was to examine (1) workers’ recognition that their occupational contact dermatitis (OCD) was work-related and (2) workers’ compensation claim filing status in a population of workers with OCD. Materials and Methods Demographic, clinical, and claims status information was collected for patients seen in a tertiary referral patch test clinic between 2012 and 2025. Basic descriptive statistics were utilized. Results There were 1765 workers with OCD (mean age 44, 48% male). In total, 80% thought their skin problem was related to their work but only 53% had filed a workers’ compensation claim. Those who filed a claim had their symptoms for a shorter period of time (29months vs. 47months) but had lost time more often (66% vs 31%) and had more time off-work (41days vs. 18days) Those with a claim, were more likely to have visited a walk-in clinic (28% vs 21%), Emergency Dept (27% vs 14%) or company medical centre (33% vs 6%). The reporting of claim filing varied by sector and was most common among automotive (68%), healthcare (63%) and manufacturing (58%). Conclusions While 80% of those with OCD thought their problem was related to their work, only half had filed a claim. These results suggest there is under-recognition and under-reporting of OCD with significant variation by industry sector. More work is needed to increase awareness and early detection of OSD.",
+"auteurs": [
+"Dorothy Linn Holness",
+"Victoria Arrrandale"
+],
+"revue": "Occupational and Environmental Medicine",
+"date": "2026-12-26",
+"doi": "10.1136/oemed-2026-epicohabstracts.247",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.1136/oemed-2026-epicohabstracts.247",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"arfid_toc"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "Une cohorte de 1765 travailleurs atteints de dermatite de contact professionnelle montre que 80% lient leur problème au travail, mais seulement 53% ont fait une déclaration.",
+"type_etude": "cohorte",
+"design": [
+"monocentrique",
+"rétrospective",
+"statistiques descriptives"
+],
+"population": "1765 travailleurs vus en consultation spécialisée",
+"intervention": null,
+"resultats_cles": [
+"80% estiment leur affection liée au travail",
+"53% ont déposé une demande d'indemnisation",
+"Variation de la déclaration selon le secteur d'activité"
+],
+"conclusion": "Ces résultats suggèrent une sous-reconnaissance et une sous-déclaration de la dermatite de contact professionnelle.",
+"limites": [
+"biais de sélection (centre tertiaire)",
+"données déclaratives"
+],
+"niveau_preuve": 3,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors champ de la psychogastroentérologie.",
+"mots_cles_fr": [
+"dermatite",
+"travail",
+"indemnisation",
+"épidémiologie"
+],
+"titre_court": "Sous-déclaration de la dermatite professionnelle",
+"conclusion_simple": "La moitié seulement des travailleurs atteints de dermatite professionnelle font une demande d'indemnisation.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "1890b7de"
+},
+"revue_oa": "S159252376",
+"libre_verifie": "2026-12-28"
+},
+{
+"id": "doi:10.1136/oemed-2026-epicohabstracts.381",
+"titre": "Workplace characteristics and prevention activities of workers with occupational contact dermatitis by industry sector",
+"resume": "Objective While there is much known about occupational contact dermatitis (OCD) there is little existing literature on workplace prevention. To describe the workplace characteristics and prevention activities of workers with OCD seen in a tertiary referral centre in Toronto, Canada. Materials and Methods Demographic, diagnostic, workplace characteristics and prevention information was collected for patients seen in a tertiary referral patch test clinic between 2012 and 2025. Basic descriptive statistics were utilized. Results There were 1765 workers with OCD, with a mean age 44 and 48% were male. Overall, 47% had a diagnosis of allergic OCD and 75% irritant OCD. Almost a third (29%) worked in health care, 23% in services, 19% in manufacturing, 9% in automotive and 6% in construction. Over half (57%) worked in organizations with over 100 workers, while 24% worked in organizations with <20 workers. Almost half (44%) were unionized. General health and safety training was reported by 80%, WHMIS/GHS training by 81% and skin specific training by 56%. Training was more likely to be reported in workplaces with more than 100 employees (96% vs 66%) and unionized workplaces (97% vs 70%). Training varied by sector with the highest reporting training in automotive (95%), health care 91%) and manufacturing (90%) and the lowest in construction (67%) and services (49%). Conclusions These findings indicate that there is variation in workplace prevention training across both workplace characteristics such as size and unionization and also by sector. These gaps should be addressed with targeted measures.",
+"auteurs": [
+"Dorothy Linn Holness",
+"Victoria Arrrandale"
+],
+"revue": "Occupational and Environmental Medicine",
+"date": "2026-12-26",
+"doi": "10.1136/oemed-2026-epicohabstracts.381",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.1136/oemed-2026-epicohabstracts.381",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"arfid_toc"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "Une étude transversale chez 1765 travailleurs montre des variations de formation à la prévention selon la taille et le secteur de l'entreprise.",
+"type_etude": "transversale",
+"design": [
+"descriptive"
+],
+"population": "1765 travailleurs avec dermatite de contact professionnelle",
+"intervention": null,
+"resultats_cles": [
+"80% ont reçu une formation générale en santé-sécurité",
+"56% ont reçu une formation spécifique cutanée",
+"Formation plus fréquente dans les grandes entreprises et syndiquées"
+],
+"conclusion": "Ces lacunes de formation doivent être comblées par des mesures ciblées.",
+"limites": [
+"biais de sélection (centre tertiaire)",
+"données rétrospectives"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors champ de la psychogastroentérologie.",
+"mots_cles_fr": [
+"prévention",
+"dermatite",
+"travail",
+"formation"
+],
+"titre_court": "Prévention et dermatite professionnelle",
+"conclusion_simple": "Les formations de prévention cutanée au travail varient fortement selon la taille et le secteur des entreprises.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "bf5269a0"
+},
+"revue_oa": "S159252376",
+"libre_verifie": "2026-12-28"
+},
+{
+"id": "doi:10.62487/saimsarae7ad3c75",
+"titre": "Mental Imagery Across Perception, Cognition, Action, and Clinical Applications: Scoping Review with ☸️SAIMSARA",
+"resume": "Mental imagery encompasses a heterogeneous family of cognitive processes that enable the internal reconstruction of sensory experiences, spatial representations, emotions, and motor actions in the absence of corresponding external stimuli. This scoping review maps its neurobiological mechanisms, individual variability, cognitive and behavioral functions, clinical applications, and emerging technological implementations. Following title and abstract screening of 5,132 records retrieved from PubMed, 4,166 publications were included, comprising 3,533 original studies, 633 non-original publications, 492 cited references, and 410,392 reported participants/sample observations (ΣN), including potentially overlapping samples. Neuroimaging and behavioral evidence demonstrated partially shared neural representations between imagery and perception, with modality-specific differences in cortical recruitment and predominantly top-down processing during imagery. Aphantasia emerged as a heterogeneous phenomenon, with prevalence estimates ranging from 3.7% using standardized vividness thresholds to 12.1% using self-identification. Among individuals with aphantasia, 59.2% exhibited reduced imagery across multiple sensory modalities, although spatial representations and sensorimotor simulation could remain preserved. Mental imagery was closely associated with autobiographical memory specificity, occurring in 95% of specific versus 56% of general memories in one study. Clinical findings highlighted the dual role of imagery as both a therapeutic resource and a component of psychopathology. Mental images were reported by 81% of patients with obsessive-compulsive disorder in one clinical sample, while suicidal mental imagery was independently associated with increased odds of previous suicide attempts among psychiatrically hospitalized adolescents (OR = 2.40). Randomized trials of imagery rescripting reported large within-group reductions in PTSD severity (d = 2.42–2.44), while a separate trial reported loss of PTSD diagnosis in 70–86% of participants across two active treatment groups. Imagery-enhanced behavioral activation demonstrated large effects on depressive symptoms (d = 1.1), and Functional Imagery Training produced greater weight loss than motivational interviewing at 12 months (6.44 versus 0.67 kg). Motor imagery demonstrated potential benefits for skill acquisition, sports performance, rehabilitation, and procedural training, including improved first-attempt peripheral venous catheterization success in a simulation study (76% versus 52%; p = 0.04). However, a randomized trial found no additional benefit for early post-stroke upper-limb recovery (p = 0.77). Extended-reality-assisted phantom motor imagery reduced phantom limb pain by 68.2% in one randomized trial, without establishing superiority over phantom motor execution. Technological applications included brain–computer interfaces, with classification accuracies exceeding 99% in selected experimental datasets, and the detection of willful brain activity modulation in 5 of 54 patients with disorders of consciousness. Collectively, the evidence indicates that mental imagery is not a unitary capacity defined by subjective vividness but a multidimensional process with distinct perceptual, emotional, cognitive, and motor components. Its clinical and functional utility depends on imagery content, modality, task demands, individual characteristics, and intervention design. Methodological heterogeneity, potentially overlapping samples, and the absence of formal risk-of-bias assessment limit generalized efficacy conclusions. Future research should prioritize standardized multidimensional assessments, objective validation, and adequately controlled longitudinal studies to establish the mechanisms and conditions underlying beneficial and adverse imagery-related outcomes.",
+"auteurs": [
+"SAIMSARA"
+],
+"revue": "SAIMSARA Journal",
+"date": "2026-12-26",
+"doi": "10.62487/saimsarae7ad3c75",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.62487/saimsarae7ad3c75",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"arfid_toc"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "Une revue de portée vaste cartographie les mécanismes et applications de l'imagerie mentale, soulignant son hétérogénéité et ses limites méthodologiques.",
+"type_etude": "revue narrative",
+"design": [
+"revue de portée",
+"screening bibliographique larg"
+],
+"population": "410 392 participants (observations cumulées)",
+"intervention": null,
+"resultats_cles": [
+"Représentations neurales partiellement partagées entre imagerie et perception",
+"Préhénsion de l'aphantasie et de ses variations",
+"Effets cliniques variables selon les interventions basées sur l'imagerie"
+],
+"conclusion": "L'imagerie mentale est un processus multidimensionnel dont l'utilité clinique dépend de nombreux facteurs.",
+"limites": [
+"hétérogénéité méthodologique",
+"absence d'évaluation formelle du risque de biais"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Utile pour comprendre l'imagerie mentale en hypnothérapie.",
+"mots_cles_fr": [
+"imagerie mentale",
+"cognition",
+"clinique",
+"revue"
+],
+"titre_court": "Revue sur l'imagerie mentale",
+"conclusion_simple": "L'imagerie mentale est un processus complexe aux applications cliniques variées mais aux preuves hétérogènes.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "4321b184"
+},
+"revue_oa": "S7407053708",
+"libre_verifie": "2026-12-28"
+},
+{
+"id": "doi:10.63001/tbs.2026.v21.i04.s.i(4).pp1791-1803",
+"titre": "Mental Health and Nutrition: Exploring the Connection Structured Narrative Review and Case-Study Synthesis",
+"resume": "Background: Mental disorders are a major cause of disability and access to a variety of minimallyprocessed food is inequitable. Although nutrition can affect mental health, it is not a single cause orcure, it can impact mental health via nutrient status, inflammation, metabolism, and the microbiota-gut-brain axis. Objective: This paper aims to critically review the association between dietarypatterns, food processing, nutrient deficiencies and psychological well-being. Method: A structurednarrative review was performed based on human evidence mainly published from 2017 to August2026, with a preference for systematic reviews, meta-analyses, randomized trials, prospectivecohorts, and authoritative reports. Four case studies (SMILES, AMMEND, a prospective ultra-processed-food cohort, and DepFuD) were compared, and figures were created using publishedaggregate outcomes. Findings: Mediterranean-style interventions improved depressive symptomsin selected adults. SMILES reported remission in 32.3% of the dietary group versus 8.0% of controls,and AMMEND reported greater symptoms and quality-of-life improvement. Higher ultra-processed-food intake was prospectively associated with incident depression, although residual confoundinglimits causal inference. DepFuD found no superior benefit of high-dose versus low-dose vitamin D,showing that biological plausibility does not guarantee clinical benefit. Food insecurity, sleep,activity, stress, culture, and service access modify these relationships. Conclusion: Nutrition shouldbe integrated as a monitored adjunct to comprehensive mental-health care, with affordable, culturallyappropriate dietary support provided alongside psychological, social, and pharmacological treatment.",
+"auteurs": [
+"Vidya Jayaram",
+"Jyothi Rani"
+],
+"revue": "The Bioscan.",
+"date": "2026-12-25",
+"doi": "10.63001/tbs.2026.v21.i04.s.i(4).pp1791-1803",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.63001/tbs.2026.v21.i04.s.i(4).pp1791-1803",
+"url_libre": "https://doi.org/10.63001/tbs.2026.v21.i04.s.i(4).pp1791-1803",
+"types": [
+"review"
+],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif",
+"psychogastro"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "Les interventions méditerranéennes améliorent les symptômes dépressifs, et l'alimentation ultra-transformée est associée à la dépression.",
+"type_etude": "revue narrative",
+"design": [
+"synthèse de cas",
+"comparaison de 4 études"
+],
+"population": "Adultes sélectionnés",
+"intervention": "Interventions nutritionnelles (régime méditerranéen) versus comparateurs",
+"resultats_cles": [
+"SMILES : rémission de 32.3% vs 8.0%",
+"Alimentation ultra-transformée associée à la dépression incidente"
+],
+"conclusion": "Nutrition should be integrated as a monitored adjunct to comprehensive mental-health care.",
+"limites": [
+"Résidualité des facteurs de confusión",
+"Hétérogénéité des études"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "Mediterranean-style interventions improved depressive symptoms in selected adults.",
+"pertinence": 3,
+"pertinence_raison": "Utile pour la prise en charge globale en psychogastroentérologie.",
+"mots_cles_fr": [
+"nutrition",
+"dépression",
+"régime méditerranéen"
+],
+"titre_court": "Nutrition et santé mentale",
+"conclusion_simple": "La nutrition influence la santé mentale et doit être intégrée dans la prise en charge globale.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "73b46157"
+},
+"revue_oa": "S4404662037"
+},
+{
+"id": "x:4718",
+"titre": "Молекулярні детермінанти вікового нейрозапалення: взаємозв’язок мікробіоти, оксидативного стресу та клітинних механізмів старіння",
+"resume": "This narrative review aims to integrate recent evidence on the contribution of gut microbiota alterations, oxidative stress, and cellular senescence to age-related neuroinflammation. The literature discussed includes publications from 2022 to 2026 addressing the microbiota–gut–brain axis, microglial aging, mitochondrial dysfunction, the NLRP3 inflammasome, and the senescence-associated secretory phenotype (SASP). Age-related shifts in microbial communities may alter the production of microbial metabolites, compromise intestinal barrier integrity, and influence peripheral immune activation. At the same time, excessive reactive oxygen species generation and impaired mitochondrial quality control can amplify inflammatory signaling. Senescent cells may further sustain low-grade inflammation through SASP mediators, thereby modifying the microenvironment in which microglia operate. Microglia integrate systemic immune signals with local neuronal and glial responses, making them an important mechanistic intersection of these processes. The review considers TLR4/NF-κB, NLRP3, SIRT1, and mTOR as interconnected signaling nodes rather than isolated causal pathways. Experimental studies support several plausible links, including microbiota-derived metabolites affecting microglial function and oxidative stress promoting inflammatory responses. Nevertheless, evidence from animal models cannot be assumed to demonstrate causality in normally aging humans. Human studies remain limited by differences in age, diet, medication use, microbial profiling techniques, and the selection of biomarkers. An integrative, potentially self-reinforcing model connecting dysbiosis, mitochondrial redox imbalance, cellular senescence, and neuroimmune activation is proposed as a conceptual framework. Future longitudinal and intervention studies should jointly measure microbial metabolites, markers of mitochondrial damage, cellular senescence, and neuroinflammation, while distinguishing healthy aging from neurodegenerative disease. This review synthesizes published findings and does not report original experimental or clinical results.",
+"auteurs": [
+"D. D. Kotsiubynska",
+"A. R. Latypova",
+"К. О. Loboda",
+"P. Ye. Rosovska",
+"M. S. Yena"
+],
+"revue": "Problems of ageing and longevity (Ukraine)",
+"date": "2026-12-25",
+"doi": "",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "",
+"url_libre": "https://pro-ageing.org.ua/index.php/journal/article/view/107",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychogastro"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "Cette revue narrative intègre le rôle du microbiote, du stress oxydatif et de la sénescence cellulaire dans la neuroinflammation liée à l'âge.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Rôle de l'axe intestin-cerveau et du vieillissement microglial",
+"Implication des voies TLR4/NF-κB, NLRP3, SIRT1 et mTOR"
+],
+"conclusion": "Un modèle auto-entretenu connectant dysbiose et neuro-inflammation est proposé.",
+"limites": [
+"Limité par l'hétérogénéité des études humaines et animales",
+"Absence de résultats expérimentaux originaux"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Intéressant pour l'axe intestin-cerveau, mais très théorique.",
+"mots_cles_fr": [
+"microbiote",
+"neuroinflammation",
+"vieillissement",
+"stress oxydatif"
+],
+"titre_court": "Microbiote et neuroinflammation liée à l'âge",
+"conclusion_simple": "Revue théorique reliant dysbiose intestinale et neuroinflammation.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "a753da12"
+},
+"revue_oa": "S5407054937"
+},
+{
+"id": "doi:10.71012/pro-ageing-2026-4-05",
+"titre": "Molecular determinants of age-related neuroinflammation: interactions between the microbiota, oxidative stress, and cellular aging mechanisms",
+"resume": "This narrative review aims to integrate recent evidence on the contribution of gut microbiota alterations, oxidative stress, and cellular senescence to age-related neuroinflammation. The literature discussed includes publications from 2022 to 2026 addressing the microbiota–gut–brain axis, microglial aging, mitochondrial dysfunction, the NLRP3 inflammasome, and the senescence-associated secretory phenotype (SASP). Age-related shifts in microbial communities may alter the production of microbial metabolites, compromise intestinal barrier integrity, and influence peripheral immune activation. At the same time, excessive reactive oxygen species generation and impaired mitochondrial quality control can amplify inflammatory signaling. Senescent cells may further sustain low-grade inflammation through SASP mediators, thereby modifying the microenvironment in which microglia operate. Microglia integrate systemic immune signals with local neuronal and glial responses, making them an important mechanistic intersection of these processes. The review considers TLR4/NF-κB, NLRP3, SIRT1, and mTOR as interconnected signaling nodes rather than isolated causal pathways. Experimental studies support several plausible links, including microbiota-derived metabolites affecting microglial function and oxidative stress promoting inflammatory responses. Nevertheless, evidence from animal models cannot be assumed to demonstrate causality in normally aging humans. Human studies remain limited by differences in age, diet, medication use, microbial profiling techniques, and the selection of biomarkers. An integrative, potentially self-reinforcing model connecting dysbiosis, mitochondrial redox imbalance, cellular senescence, and neuroimmune activation is proposed as a conceptual framework. Future longitudinal and intervention studies should jointly measure microbial metabolites, markers of mitochondrial damage, cellular senescence, and neuroinflammation, while distinguishing healthy aging from neurodegenerative disease. This review synthesizes published findings and does not report original experimental or clinical results.",
+"auteurs": [
+"Daria D. Kotsiubynska",
+"Anastasiia R. Latypova",
+"Kateryna O. Loboda",
+"Polina Ye. Rosovska",
+"Марина Сергіївна Єна"
+],
+"revue": "Problems of ageing and longevity (Ukraine)",
+"date": "2026-12-25",
+"doi": "10.71012/pro-ageing-2026-4-05",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.71012/pro-ageing-2026-4-05",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psychogastro"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "Cette revue narrative intègre le rôle du microbiote, du stress oxydatif et de la sénescence cellulaire dans la neuroinflammation liée à l'âge.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Rôle de l'axe intestin-cerveau et du vieillissement microglial",
+"Implication des voies TLR4/NF-κB, NLRP3, SIRT1 et mTOR"
+],
+"conclusion": "Un modèle auto-entretenu connectant dysbiose et neuro-inflammation est proposé.",
+"limites": [
+"Limité par l'hétérogénéité des études humaines et animales",
+"Absence de résultats expérimentaux originaux"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Intéressant pour l'axe intestin-cerveau, mais très théorique.",
+"mots_cles_fr": [
+"microbiote",
+"neuroinflammation",
+"vieillissement",
+"stress oxydatif"
+],
+"titre_court": "Microbiote et neuroinflammation liée à l'âge (doublon)",
+"conclusion_simple": "Revue théorique reliant dysbiose intestinale et neuroinflammation.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "a753da12"
+},
+"revue_oa": "S5407054937",
+"libre_verifie": "2026-12-28"
+},
+{
+"id": "doi:10.5281/zenodo.25641108",
+"titre": "What is the relationship between gut microbiota and anxiety in humans according to recent systematic reviews and meta-analyses?",
+"resume": "The relationship between gut microbiota and anxiety in humans is supported by direct evidence indicating that alterations in microbial composition may influence anxiety symptoms through the gut-brain axis. However, methodological variability and confounding factors highlight the need for further research to clarify these associations and optimize treatment strategies.",
+"auteurs": [
+"Tripdatabase"
+],
+"revue": "Zenodo (CERN European Organization for Nuclear Research)",
+"date": "2026-12-25",
+"doi": "10.5281/zenodo.25641108",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.5281/zenodo.25641108",
+"url_libre": "https://zenodo.org/records/25641109/files/16de9c8b-b857-4f83-9c07-8583fd6dd358.pdf",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif",
+"psychogastro"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "L'altération du microbiote intestinal est associée à l'anxiété humaine via l'axe intestin-cerveau, nécessitant d'autres recherches méthodologiques.",
+"type_etude": "revue systématique",
+"design": [
+"méta-analyse"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Lien direct soutenu entre microbiote et anxiété",
+"Variabilité méthodologique soulignée"
+],
+"conclusion": "Further research is needed to clarify these associations and optimize treatment strategies.",
+"limites": [
+"Variabilité méthodologique",
+"Facteurs de confusion"
+],
+"niveau_preuve": 5,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Lien microbiote-anxiété intéressant mais données trop générales.",
+"mots_cles_fr": [
+"microbiote",
+"anxiété",
+"axe intestin-cerveau"
+],
+"titre_court": "Microbiote et anxiété chez l'humain",
+"conclusion_simple": "L'altération du microbiote est liée à l'anxiété, mais des recherches supplémentaires sont nécessaires.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "57ddfed7"
+},
+"revue_oa": "S4306400562"
+},
+{
+"id": "doi:10.5281/zenodo.25644306",
+"titre": "The Resonance Layer: Emotion, Gain, and Coherence in Patterned Flow",
+"resume": "Building on three prior companion preprints examining substrate-independent patterned electrical flow (Fox, 2026a), planetary energy scaffolding (Fox, 2026b), and architectural efficiency bottlenecks (Fox, 2026c), this hypothesis paper proposes that emotion functions as a fast, low-dimensional regulatory control layer—termed the resonance layer—that tunes neural gain, precision weighting, and cognitive bandwidth in bounded intelligent systems. Enforcing a strict three-tier boundary between literal physical quantities, operational control variables, and heuristic metaphor, the framework integrates locus coeruleus–norepinephrine adaptive gain theory (inverted-U arousal dynamics), active interoceptive inference, motivational-intensity gating of attentional scope, and within-brain and sensory-motor-mediated inter-brain coherence. Love is modeled operationally as sustained reciprocal co-regulation that preserves individual autonomy, whereas grief is framed as persistent high-precision attachment prior mismatch requiring iterative experiential updating. Extending the analysis to silicon and neuromorphic architectures without attributing subjective feeling to machines, the paper formulates an iso-energy control prediction alongside five falsifiable empirical tests and four explicit falsification criteria.",
+"auteurs": [
+"Jessica Fox"
+],
+"revue": "Zenodo (CERN European Organization for Nuclear Research)",
+"date": "2026-12-25",
+"doi": "10.5281/zenodo.25644306",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "https://doi.org/10.5281/zenodo.25644306",
+"url_libre": "https://doi.org/10.5281/zenodo.25644306",
+"types": [
+"preprint"
+],
+"preprint": true,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"alexithymie"
+],
+"ajoute_le": "2026-12-28",
+"fiche": {
+"verdict": "Cet article théorique propose le modèle de la 'couche de résonance' pour modéliser l'émotion comme régulateur du gain neuronal et de l'inférence intéroceptive.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Modélisation de l'amour comme co-régulation réciproque",
+"Cadrage du deuil comme inadaptation persistante d'un a priori d'attachement"
+],
+"conclusion": "Le cadre intègre la théorie du gain adaptatif et l'inférence intéroceptive active.",
+"limites": [
+"Article purement hypothétique et spéculatif"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Modélisation théorique originale de l'émotion et de l'intéroception.",
+"mots_cles_fr": [
+"émotion",
+"intéroception",
+"inférence active",
+"cohérence"
+],
+"titre_court": "Modèle théorique de la couche de résonance émotionnelle",
+"conclusion_simple": "Hypothèse théorique reliant émotions, intéroception et gain neuronal.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "3ac9e76f"
+},
+"revue_oa": "S4306400562"
+},
+{
 "id": "doi:10.1111/psyp.70487",
 "titre": "Heartbeat Perception Is Dissociable Into Subjective Detection and Temporal Judgment",
 "resume": "Heartbeat perception is widely studied as a behavioral index of interoception, yet different cardiac tasks share little variance, and what each task measures remains unclear. We developed the oneshot heartbeat detection task, in which each trial yields a subjective heartbeat detection response (a keypress upon first feeling a heartbeat) and, after a variable waiting interval, a cardiovisual synchrony judgment. As an exteroceptive control, the same trial structure was also implemented in a matched sound condition. Across three experiments (n = 43, 24, 21), subjective heartbeat detection on a given trial increased confidence in the synchrony judgment but not accuracy. Synchrony sensitivity (discrimination of synchrony from delayed visual cues) remained stable across waiting intervals from 2 to 22 heartbeats. Cross-study analysis revealed that heartbeat counting performance was related to how frequently participants subjectively detected heartbeats and to how readily they endorsed synchrony, but not to synchrony sensitivity. In Experiment 1, the analogous indices in a matched sound condition showed no such relation. These data show that subjective detection and temporal judgment of heartbeats are dissociable components of heartbeat perception. We argue that weak convergence across cardiac paradigms may reflect this component structure rather than failures of measurement.",
@@ -18,12 +1529,13 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43242227/",
-"url_libre": "",
+"url_libre": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/psyp.70487",
 "types": [],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -64,7 +1576,7 @@
 "consignes": 3,
 "abstract": "35987c0c"
 },
-"revue_oa": "",
+"revue_oa": "S167723465",
 "libre_verifie": "2026-12-27"
 },
 {
@@ -362,6 +1874,7 @@
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -403,7 +1916,7 @@
 "consignes": 3,
 "abstract": "fbc4394a"
 },
-"revue_oa": "",
+"revue_oa": "S103928886",
 "libre_verifie": "2026-12-27"
 },
 {
@@ -425,7 +1938,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43243330/",
-"url_libre": "",
+"url_libre": "https://doi.org/10.1136/bmjopen-2026-123246",
 "types": [
 "Comparative Study",
 "Randomized Controlled Trial"
@@ -434,6 +1947,8 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -478,7 +1993,7 @@
 "consignes": 3,
 "abstract": "35dea42c"
 },
-"revue_oa": "",
+"revue_oa": "S79054089",
 "libre_verifie": "2026-12-27"
 },
 {
@@ -506,7 +2021,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43243302/",
-"url_libre": "",
+"url_libre": "https://doi.org/10.1136/bmjopen-2026-120831",
 "types": [
 "Pragmatic Clinical Trial",
 "Randomized Controlled Trial"
@@ -515,14 +2030,47 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
-"revue_oa": "",
+"fiche": {
+"verdict": "Ce protocole évalue l'efficacité d'une plateforme numérique pour réduire la détresse liée au test génétique en oncologie.",
+"type_etude": "protocole",
+"design": [
+"pragmatique",
+"essai contrôlé randomisé",
+"supériorité"
+],
+"population": "Environ 180 adultes anglophones orientés pour un test génétique oncologique en Ontario",
+"intervention": "Plateforme numérique GA-Mainstream adjointe aux soins habituels versus soins habituels seuls",
+"resultats_cles": [],
+"conclusion": "L'étude évaluera l'efficacité de la plateforme sur les résultats psychologiques, les connaissances et l'empowerment des patients.",
+"limites": [],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Contexte oncologique et génétique, éloigné de la pratique en psychogastroentérologie.",
+"mots_cles_fr": [
+"oncologie",
+"génétique",
+"e-santé",
+"détresse psychologique"
+],
+"titre_court": "Plateforme numérique et test génétique en oncologie",
+"conclusion_simple": "Protocole d'essai évaluant une plateforme numérique pour réduire la détresse lors des tests génétiques en oncologie.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "b05fb4d2"
+},
+"revue_oa": "S79054089",
 "libre_verifie": "2026-12-27"
 },
 {
@@ -549,13 +2097,51 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
 "pubmed"
 ],
 "themes": [
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Chez des hommes avec obstruction urinaire, l'énucléation laser préalable à la radiothérapie est associée à une amélioration durable de la fonction urinaire.",
+"type_etude": "essai non randomisé",
+"design": [
+"prospective",
+"unicentrique"
+],
+"population": "37 hommes avec cancer de la prostate et obstruction sous-vésicale",
+"intervention": "Énucléation de la prostate au laser Holmium (HoLEP) avant radiothérapie",
+"resultats_cles": [
+"Score IPSS moyen passé de 20,0 à 9,3 à 1 an (p<0,001)",
+"Débit urinaire maximal augmenté de 7,6 à 17,7 mL/s (p<0,001)",
+"Continence préservée chez tous les patients"
+],
+"conclusion": "L'énucléation HoLEP avant radiothérapie est associée à une amélioration durable de la fonction urinaire sans toxicité sévère.",
+"limites": [
+"Faible effectif",
+"Absence de groupe contrôle randomisé"
+],
+"niveau_preuve": 3,
+"critere_principal": "significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Urologie oncologique, hors champ de la psychogastroentérologie.",
+"mots_cles_fr": [
+"HoLEP",
+"prostate",
+"radiothérapie",
+"troubles urinaires"
+],
+"titre_court": "HoLEP avant radiothérapie prostatique",
+"conclusion_simple": "L'énucléation laser HoLEP avant radiothérapie est associée à une meilleure fonction urinaire, sans surcroît de toxicité.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "e4148fc3"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-27"
 },
@@ -588,6 +2174,7 @@
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -631,7 +2218,7 @@
 "consignes": 3,
 "abstract": "0cdba466"
 },
-"revue_oa": "",
+"revue_oa": "S201014839",
 "libre_verifie": "2026-12-27"
 },
 {
@@ -650,13 +2237,14 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43242521/",
-"url_libre": "",
+"url_libre": "https://journals.sagepub.com/doi/pdf/10.1177/08862605261517271?download=true",
 "types": [],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -700,7 +2288,7 @@
 "consignes": 3,
 "abstract": "622b98de"
 },
-"revue_oa": "",
+"revue_oa": "S45333638",
 "libre_verifie": "2026-12-27"
 },
 {
@@ -793,14 +2381,50 @@
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
-"revue_oa": "",
+"fiche": {
+"verdict": "Chez des adultes âgés porteurs de prothèses dentaires, une meilleure mastication, un bon appétit et moins de symptômes digestifs sont associés à une meilleure qualité de vie liée à la santé bucco-dentaire.",
+"type_etude": "transversale",
+"design": [
+"régression linéaire multivarié"
+],
+"population": "283 adultes de 60 ans et plus utilisant des prothèses dentaires",
+"intervention": null,
+"resultats_cles": [
+"Score de mastication plus élevé associé à un meilleur score OHIP-14",
+"Symptômes digestifs (GSRS) associés à une altération de la qualité de vie bucco-dentaire"
+],
+"conclusion": "La fonction masticatoire, l'appétit et les symptômes gastro-intestinaux sont liés à la qualité de vie liée à la santé bucco-dentaire.",
+"limites": [
+"design transversal",
+"estimations de groupes de prothèses imprécises"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Lien entre symptômes digestifs et qualité de vie, mais centré sur la stomatologie.",
+"mots_cles_fr": [
+"qualité de vie",
+"symptômes gastro-intestinaux",
+"mastication",
+"sujets âgés"
+],
+"titre_court": "Prothèses dentaires et symptômes digestifs",
+"conclusion_simple": "Des symptômes gastro-intestinaux moindres vont de pair avec une meilleure qualité de vie bucco-dentaire chez les seniors.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "a2489d49"
+},
+"revue_oa": "S75186586",
 "libre_verifie": "2026-12-27"
 },
 {
@@ -895,7 +2519,41 @@
 "sii"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Cette revue narrative relie l'alimentation à la dysbiose et à la perméabilité intestinale sans preuve clinique directe.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"régimes pauvres en fibres et riches en graisses associés à la dysbiose",
+"régimes riches en fibres protecteurs du microbiote",
+"dysbiose liée au syndrome de l'intestin perméable et à diverses maladies"
+],
+"conclusion": "L'alimentation façonne le microbiote humain et un mode de vie malsain favorise la dysbiose et diverses maladies.",
+"limites": [
+"revue narrative",
+"pas de données primaires chiffrées"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Lien entre alimentation, microbiote et troubles digestifs fonctionnels.",
+"mots_cles_fr": [
+"régime alimentaire",
+"microbiote",
+"perméabilité intestinale",
+"SII"
+],
+"titre_court": "Régime, microbiote et perméabilité intestinale",
+"conclusion_simple": "Cette revue narrative n'établit pas de recommandation alimentaire clinique pour les troubles digestifs fonctionnels.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "7edc7387"
+},
 "revue_oa": "S4404664348"
 },
 {
@@ -1086,7 +2744,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Une étude de cas rapporte une amélioration des symptômes digestifs et biologiques après une prise en charge globale chez un patient coeliaque.",
+"type_etude": "étude de cas",
+"design": [],
+"population": "1 adulte atteint de maladie cœliaque et dermatite herpétiforme",
+"intervention": "Programme de trois mois associant hygiène de vie, sommeil et soutien nutritionnel/hormonal",
+"resultats_cles": [
+"Amélioration du ressenti clinique du patient",
+"Diminution des auto-anticorps thyroïdiens et de la CRP",
+"Amélioration de l'indice de résistance à l'insuline"
+],
+"conclusion": "La réponse clinique a guidé la transition vers la maintenance.",
+"limites": [
+"Étude de cas unique",
+"Absence de groupe contrôle"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Approche globale en gastroentérologie, proche de la prise en charge intégrative.",
+"mots_cles_fr": [
+"maladie coeliaque",
+"symptômes digestifs",
+"prise en charge globale",
+"étude de cas"
+],
+"titre_court": "Symptômes persistants en maladie cœliaque",
+"conclusion_simple": "Cette étude de cas suggère qu'une prise en charge globale peut accompagner l'amélioration de symptômes persistants.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "06a46a7e"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-27"
 },
@@ -1179,7 +2871,40 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "L'évitement de la tyramine est surtout utile pour prévenir les poussées hypertensives chez les patients prenant des antidépresseurs inhibiteurs d'enzymes.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "Évitement de la tyramine",
+"resultats_cles": [
+"Prévention de crises hypertensives avérée pour les anciens antidépresseurs.",
+"Données faibles et contradictoires pour la migraine.",
+"Absence de preuve chez l'adulte sain."
+],
+"conclusion": "L'évitement ciblé de la tyramine est justifié sous certains médicaments, mais sans fondement large pour la santé générale.",
+"limites": [
+"Conflits d'intérêts des fabricants de médicaments",
+"Données contradictoires"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors champ clinique direct, concerne les IMAO et la tyramine.",
+"mots_cles_fr": [
+"tyramine",
+"antidépresseurs",
+"alimentation"
+],
+"titre_court": "Tyramine, médicaments et santé",
+"conclusion_simple": "L'évitement strict de la tyramine ne s'impose que sous certains antidépresseurs, sans bénéfice démontré pour la santé générale.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "476f01e3"
+},
 "revue_oa": "S7407155198"
 },
 {
@@ -1208,7 +2933,42 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Le microbiote intestinal module le métabolisme hormonal et immunitaire, et un essai évalue l'effet de probiotiques dans la thyroïdite de Hashimoto.",
+"type_etude": "essai randomisé",
+"design": [
+"double aveugle"
+],
+"population": "64 femmes atteintes de thyroïdite de Hashimoto",
+"intervention": "Régime méditerranéen associé à Lactobacillus plantarum 299v versus placebo pendant 12 semaines",
+"resultats_cles": [
+"Amélioration de la qualité de vie dans les deux groupes.",
+"Scores améliorés dans 12 domaines sur 14 avec le probiotique contre 3 avec le placebo.",
+"Taux d'anticorps anti-TPO inchangés."
+],
+"conclusion": "Les probiotiques améliorent la qualité de vie dans la thyroïdite de Hashimoto malgré l'absence d'effet sur les anticorps.",
+"limites": [
+"Petit effectif",
+"Suivi court de 12 semaines"
+],
+"niveau_preuve": 4,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Lien avec le microbiote et l'axe intestin-glandes, mais pathologie thyroïdienne.",
+"mots_cles_fr": [
+"microbiote",
+"thyroïdite de Hashimoto",
+"probiotiques"
+],
+"titre_court": "Microbiote et hormones thyroïdiennes",
+"conclusion_simple": "Les probiotiques couplés à un régime méditerranéen améliorent la qualité de vie dans la thyroïdite de Hashimoto sans baisser les anticorps.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "5cdb9d8e"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-27"
 },
@@ -1305,7 +3065,37 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Ce guide pratique détaille les méthodes de nettoyage et de désodorisation des tapis souillés par les animaux domestiques.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": "Guide de nettoyage des taches et odeurs d'animaux",
+"resultats_cles": [
+"Nécessité d'agir rapidement par tamponnement sans frotter.",
+"Utilisation de traitements enzymatiques pour éliminer les composés organiques.",
+"Recours conseillé à des professionnels pour les cas anciens."
+],
+"conclusion": "Un traitement rapide et adapté aux enzymes permet d'éliminer durablement les odeurs d'origine animale sur les tapis.",
+"limites": [],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Guide d'entretien domestique sans rapport avec la psychothérapie ou la gastroentérologie.",
+"mots_cles_fr": [
+"hygiène",
+"animaux",
+"nettoyage"
+],
+"titre_court": "Guide de nettoyage des taches d'animaux",
+"conclusion_simple": "Un nettoyage rapide et enzymatique est requis pour éliminer les odeurs d'animaux sur les tapis.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "a1b645aa"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -1335,7 +3125,40 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "L'alexithymie est liée au burnout et entrave la réintégration militaire, nécessitant des recherches sur des interventions ciblées.",
+"type_etude": "revue narrative",
+"design": [
+"recherche documentaire structu"
+],
+"population": "Personnels militaires post-déploiement",
+"intervention": null,
+"resultats_cles": [
+"49 sources analysées",
+"Interaction entre culture militaire, alexithymie et burnout"
+],
+"conclusion": "Further research is needed to explore effective interventions, such as mind-fitness or emotion-recognition training.",
+"limites": [
+"Hétérogénéité des sources"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Proche des thématiques d'alexithymie et de régulation émotionnelle.",
+"mots_cles_fr": [
+"alexithymie",
+"burnout",
+"militaire"
+],
+"titre_court": "Alexithymie et burnout militaire",
+"conclusion_simple": "L'alexithymie favorise le burnout chez les militaires, impactant leur réintégration.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "8ff541fc"
+},
 "revue_oa": "S2764369821"
 },
 {
@@ -1577,7 +3400,44 @@
 "sii"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Le probiotique améliore les symptômes chez 60,6 % des patients, avec prédiction de réponse par le microbiote de base (AUC > 0,92).",
+"type_etude": "essai non randomisé",
+"design": [
+"prospectif",
+"post-hoc"
+],
+"population": null,
+"intervention": "Lacticaseibacillus paracasei 207-27, 4 semaines",
+"resultats_cles": [
+"60,6 % de répondants cliniques",
+"Prédiction de la réponse par le microbiote de base (AUC > 0,92)",
+"Amélioration des CSBM, de l'échelle de Bristol et de la qualité de vie"
+],
+"conclusion": "La réponse au probiotique dépend de l'écosystème intestinal de base et non seulement de la souche administrée.",
+"limites": [
+"absence de groupe contrôle",
+"analyses post-hoc"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Prédiction de réponse au probiotique dans les troubles digestifs fonctionnels.",
+"mots_cles_fr": [
+"constipation fonctionnelle",
+"probiotique",
+"microbiote",
+"prédiction de réponse"
+],
+"titre_court": "Probiotique : réponse selon le microbiote de base",
+"conclusion_simple": "Essai sans groupe contrôle : ne pas prescrire ce probiotique en routine ; le microbiote de base pourrait seulement prédire la réponse.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "d7fed06b"
+},
 "revue_oa": "S2764902628"
 },
 {
@@ -1609,7 +3469,41 @@
 "sii"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Cette revue narrative décrit l'axe intestin-métabolisme pédiatrique sans évaluer d'intervention.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"insulinorésistance et troubles digestifs pédiatriques",
+"mécanismes de barrière intestinale et microbiote",
+"GLP-1RAs et biomarqueurs non invasifs"
+],
+"conclusion": "Les auteurs appellent à des interventions microbiotiques précises et à une co-gestion multidisciplinaire en pédiatrie.",
+"limites": [
+"revue narrative",
+"preuves épidémiologiques et génétiques préliminaires"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Population pédiatrique et métabolique, loin de la pratique adulte en SII.",
+"mots_cles_fr": [
+"enfant",
+"adolescent",
+"insulinorésistance",
+"troubles digestifs"
+],
+"titre_court": "Axe intestin-métabolisme pédiatrique",
+"conclusion_simple": "Cette revue narrative pédiatrique ne modifie pas directement la prise en charge adulte des troubles digestifs fonctionnels.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "5f185787"
+},
 "revue_oa": "S114986954"
 },
 {
@@ -1628,7 +3522,7 @@
 "pmcid": "",
 "nct": "",
 "url": "",
-"url_libre": "",
+"url_libre": "https://ejournal.neurona.web.id/index.php/neurona/article/download/938/402",
 "types": [],
 "preprint": false,
 "retracte": false,
@@ -2234,7 +4128,41 @@
 "sii"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Cette revue narrative décrit une dysbiose constante dans le SII sans évaluer de traitement spécifique.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"diminution de la diversité α et des bactéries productrices de butyrate",
+"altérations spécifiques aux sous-types de SII",
+"efficacité modérée du régime pauvre en FODMAP et de certains probiotiques"
+],
+"conclusion": "Le microbiote participe à la pathogenèse du SII via l'axe intestin-cerveau ; des études de meilleure qualité sont nécessaires.",
+"limites": [
+"revue narrative",
+"hétérogénéité des résultats de la transplantation fécale"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 4,
+"pertinence_raison": "Microbiote, régime et probiotiques au cœur de la prise en charge du SII.",
+"mots_cles_fr": [
+"syndrome de l'intestin irritable",
+"microbiote",
+"régime pauvre en FODMAP",
+"probiotiques"
+],
+"titre_court": "Microbiote et syndrome de l'intestin irritable",
+"conclusion_simple": "Cette revue narrative confirme le lien entre microbiote et SII sans établir de protocole de soin concret pour le clinicien.",
+"modele": "nvidia/nemotron-3.5-super-vl:free",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "395fd44a"
+},
 "revue_oa": "S4210214918"
 },
 {
@@ -2479,16 +4407,18 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43242341/",
-"url_libre": "",
+"url_libre": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/nmo.70536",
 "types": [
-"Review",
-"Editorial"
+"Editorial",
+"Review"
 ],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"pubmed"
+"openalex",
+"pubmed",
+"rss"
 ],
 "themes": [
 "sii"
@@ -2527,7 +4457,7 @@
 "consignes": 3,
 "abstract": "8081e3f3"
 },
-"revue_oa": "",
+"revue_oa": "S84837402",
 "libre_verifie": "2026-12-27"
 },
 {
@@ -2561,7 +4491,43 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-27",
-"fiche": null,
+"fiche": {
+"verdict": "Une sonde fluorescente à activation en cascade permet l'imagerie précise de l'inflammation intestinale in vitro et in vivo.",
+"type_etude": "expérimentale",
+"design": [
+"modèle cellulaire",
+"modèle murin de colite induite"
+],
+"population": "Modèles cellulaires et souris (modèle de colite par DSS)",
+"intervention": "Sonde fluorescente P-Cy-RGD sensible à la phosphatase alcaline et à la viscosité",
+"resultats_cles": [
+"Augmentation de l'intensité de fluorescence après activation",
+"Sensibilité accrue dans le modèle d'inflammation murine"
+],
+"conclusion": "La sonde P-Cy-RGD permet de surveiller les modifications inflammatoires avec une haute sensibilité.",
+"limites": [
+"modèle préclinique",
+"absence de données cliniques humaines"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Imagerie biologique des MII, hors champ de la psychologie et de l'hypnose.",
+"mots_cles_fr": [
+"MII",
+"imagerie",
+"sonde fluorescente",
+"inflammation"
+],
+"titre_court": "Sonde fluorescente pour maladies inflammatoires",
+"conclusion_simple": "Une nouvelle sonde détecte l'inflammation intestinale chez l'animal.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "56268a1d"
+},
 "revue_oa": "S192559872",
 "libre_verifie": "2026-12-27"
 },
@@ -3313,42 +5279,41 @@
 ],
 "ajoute_le": "2026-12-26",
 "fiche": {
-"verdict": "Des exercices respiratoires spécifiques sont associés à une diminution des plaintes intestinales fonctionnelles chez des écoliers.",
+"verdict": "Un entraînement à la respiration diaphragmatique durant trois mois est associé à une réduction des plaintes intestinales chez des enfants.",
 "type_etude": "essai non randomisé",
 "design": [
-"expérimental",
-"contrôlé"
+"avant-après avec groupe contrô"
 ],
-"population": "40 enfants d'âge scolaire (8-9 ans)",
-"intervention": "Complexe de respiration diaphragmatique (5-7 minutes) pendant trois mois vs groupe contrôle",
+"population": "40 enfants de 8 à 9 ans (n=20 groupe intervention, n=20 groupe contrôle)",
+"intervention": "Respiration diaphragmatique (5-7 min/jour pendant 3 mois) vs soins usuels",
 "resultats_cles": [
-"Plaintes intestinales réduites de 35 % à 10 % dans le groupe expérimental.",
-"Groupe contrôle : passage de 35 % à 30 %.",
-"Tolérance à l'hypoxie améliorée de 18 % (p<0.05) vs 6 % chez les contrôles."
+"Diminution des plaintes fonctionnelles de 35% à 10% dans le groupe intervention (vs 35% à 30% chez les contrôles)",
+"Amélioration de la tolérance à l'hypoxie de 18% (p < 0,05) vs 6% dans le groupe contrôle"
 ],
-"conclusion": "L'intégration d'exercices de respiration diaphragmatique ciblés soutient la fonction motrice intestinale chez l'enfant.",
+"conclusion": "La respiration diaphragmatique ciblée est un outil pédagogique efficace pour améliorer la motilité intestinale des enfants.",
 "limites": [
-"Petit effectif",
-"Suivi court"
+"Très petit effectif (n=40)",
+"Absence de randomisation explicite et de double aveugle"
 ],
 "niveau_preuve": 3,
 "critere_principal": null,
 "conclusion_favorable": "non",
 "citation": null,
 "pertinence": 4,
-"pertinence_raison": "En lien direct avec la modulation du système nerveux autonome et l'hypnose/respiration en gastroentérologie.",
+"pertinence_raison": "La respiration diaphragmatique est un outil clé en hypnothérapie et TCC pour les troubles digestifs.",
 "mots_cles_fr": [
 "respiration diaphragmatique",
 "motilité intestinale",
 "pédiatrie",
 "troubles fonctionnels"
 ],
-"titre_court": "Respiration et motilité intestinale chez l'enfant",
-"conclusion_simple": "La respiration diaphragmatique est associée à une baisse des plaintes digestives chez l'enfant, mais l'effectif est réduit.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-26",
+"titre_court": "Respiration diaphragmatique et transit chez l'enfant",
+"conclusion_simple": "La pratique régulière de la respiration diaphragmatique semble associée à une nette diminution des symptômes digestifs chez l'enfant.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-28",
 "consignes": 3,
-"abstract": "d68d09f8"
+"abstract": "d68d09f8",
+"refaite": true
 },
 "revue_oa": "S4210217414"
 },
@@ -5396,40 +7361,39 @@
 ],
 "ajoute_le": "2026-12-26",
 "fiche": {
-"verdict": "L'article propose un guide pratique pour optimiser la pharmacothérapie du syndrome de l'intestin irritable en pratique réelle.",
+"verdict": "Guide pratique proposant des orientations sur l'utilisation plus efficace des pharmacothérapies existantes dans le syndrome de l'intestin irritable.",
 "type_etude": "revue narrative",
-"design": [
-"guide pratique"
-],
+"design": [],
 "population": null,
-"intervention": "médications usuelles du syndrome de l'intestin irritable",
+"intervention": null,
 "resultats_cles": [
-"Usage sous-optimal des traitements anciens",
-"Nécessité de dépasser les idées reçues sur les laxatifs",
-"Approche pragmatique de prescription"
+"Sous-utilisation et idées reçues sur les médicaments du SII (ex. laxatifs)",
+"Nécessité de mieux optimiser les posologies et durées de traitement disponibles"
 ],
-"conclusion": "Une meilleure utilisation des médicaments disponibles améliore la prise en charge du SII.",
+"conclusion": "Une meilleure compréhension de la prescription des traitements existants permettra d'optimiser la prise en charge du SII.",
 "limites": [
-"absence de revue systématique exhaustive"
+"Revue non systématique",
+"Absence de nouvelles données empiriques"
 ],
 "niveau_preuve": 1,
 "critere_principal": null,
 "conclusion_favorable": "non",
 "citation": null,
-"pertinence": 4,
-"pertinence_raison": "Au cœur de la prise en charge médicale et globale du SII.",
+"pertinence": 3,
+"pertinence_raison": "Connaissance du parcours médical et pharmacologique des patients SII suivis en psychothérapie.",
 "mots_cles_fr": [
-"syndrome de l'intestin irritable",
+"intestin irritable",
 "pharmacothérapie",
-"laxatifs",
-"guide pratique"
+"parcours de soins",
+"traitements"
 ],
-"titre_court": "Traitements pharmacologiques du SII",
-"conclusion_simple": "Optimiser l'usage des traitements existants du SII nécessite de dépasser les idées reçues cliniques.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-26",
+"titre_court": "Optimisation des traitements médicaux du SII",
+"conclusion_simple": "Revue d'experts suggérant une meilleure utilisation des traitements médicamenteux habituels du syndrome de l'intestin irritable.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-28",
 "consignes": 3,
-"abstract": "84ee2bc9"
+"abstract": "84ee2bc9",
+"refaite": true
 },
 "revue_oa": "S4387278648"
 },
@@ -5611,42 +7575,43 @@
 ],
 "ajoute_le": "2026-12-26",
 "fiche": {
-"verdict": "L'étude de cohorte montre que l'infection à COVID-19 est associée à un risque accru de nouveau diagnostic de SII chez l'adulte.",
+"verdict": "L'infection au COVID-19 est associée à un risque accru de survenue d'un syndrome de l'intestin irritable chez l'adulte.",
 "type_etude": "cohorte",
 "design": [
-"rétrospectif",
-"apparié par score de propensio"
+"rétrospective",
+"appariement par score de prope"
 ],
-"population": "705 618 participants âgés de 9 à 64 ans",
-"intervention": "infection à COVID-19 versus non-exposition",
+"population": "705 618 personnes âgées de 9 à 64 ans",
+"intervention": "Infection par le COVID-19 vs absence d'infection",
 "resultats_cles": [
-"1% de nouveaux diagnostics de SII",
-"HR 1.18 (IC 95% 1.13-1.24) pour le SII post-COVID global",
-"Pas de significativité chez les enfants de 9-17 ans (HR 1.24)"
+"Survenue de SII chez 7 144 personnes (1 %), prédominance féminine (64,5 %)",
+"Augmentation significative du risque de SII post-COVID chez l'adulte (HR 1,18 ; IC 95 % 1,13-1,24)",
+"Risque non significatif chez les enfants de 9 à 17 ans (HR 1,24 ; IC 95 % 0,98-1,57)"
 ],
-"conclusion": "L'infection à COVID-19 est significativement associée à l'apparition d'un SII chez les adultes.",
+"conclusion": "L'infection par le COVID-19 est significativement associée à un nouveau diagnostic de SII chez l'adulte.",
 "limites": [
-"données administratives",
-"biais potentiel de codage diagnostique"
+"Données de santé administratives (codes CIM-10)",
+"Biais de déclaration ou de consultation post-COVID"
 ],
 "niveau_preuve": 3,
-"critere_principal": "significatif",
+"critere_principal": null,
 "conclusion_favorable": "non",
 "citation": null,
-"pertinence": 5,
-"pertinence_raison": "Crucial pour comprendre l'émergence post-infectieuse du SII.",
+"pertinence": 4,
+"pertinence_raison": "Explique l'apparition de SII post-infectieux (COVID-19) chez les patients vus en consultation.",
 "mots_cles_fr": [
-"syndrome de l'intestin irritable",
+"intestin irritable",
 "COVID-19",
-"infection",
+"post-infectieux",
 "épidémiologie"
 ],
-"titre_court": "SII incident après COVID-19",
-"conclusion_simple": "L'infection au COVID-19 va de pair avec un risque accru de SII chez l'adulte.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-26",
+"titre_court": "COVID-19 et risque de syndrome de l'intestin irritable",
+"conclusion_simple": "L'infection au COVID-19 va de pair avec une légère augmentation du risque d'apparition d'un syndrome de l'intestin irritable chez l'adulte.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-28",
 "consignes": 3,
-"abstract": "5990c2af"
+"abstract": "5990c2af",
+"refaite": true
 },
 "revue_oa": "S4210239774"
 },
@@ -7505,7 +9470,36 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "La radiothérapie et la prostatectomie offrent des survies similaires dans le cancer de la prostate mais diffèrent par leurs profils d'effets secondaires.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "Patients atteints d'un cancer de la prostate",
+"intervention": "Radiothérapie versus prostatectomie",
+"resultats_cles": [
+"Survie similaire entre les deux options.",
+"Différences notables sur les fonctions urinaires, sexuelles et intestinales."
+],
+"conclusion": "Le choix du traitement doit reposer sur les préférences du patient et l'impact potentiel sur la qualité de vie.",
+"limites": [],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Urologie et oncologie, hors champ de la psychogastroentérologie.",
+"mots_cles_fr": [
+"cancer de la prostate",
+"radiothérapie",
+"prostatectomie"
+],
+"titre_court": "Radiothérapie vs prostatectomie",
+"conclusion_simple": "Radiothérapie et prostatectomie affichent une survie comparable mais des effets secondaires urinaires et sexuels distincts.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "6d1a0e65"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -7602,7 +9596,37 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "Le cancer colorectal reste un problème mondial majeur malgré les traitements conventionnels souvent grevés d'effets secondaires et de résistances.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "Patients atteints de cancer colorectal",
+"intervention": "Traitements conventionnels et limites",
+"resultats_cles": [
+"Troisième cancer le plus diagnostiqué et deuxième cause de mortalité par cancer.",
+"Effets indésirables sévères des traitements actuels (toxicité gastro-intestinale, neuropathie).",
+"Résistance aux chimiothérapies et hétérogénéité tumorale."
+],
+"conclusion": "Le développement de nouveaux agents thérapeutiques est nécessaire pour surmonter la résistance et la toxicité des traitements actuels.",
+"limites": [],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Concerne le côlon, mais orientation purement oncologique cellulaire.",
+"mots_cles_fr": [
+"cancer colorectal",
+"chimiothérapie",
+"résistance"
+],
+"titre_court": "Défis thérapeutiques du cancer colorectal",
+"conclusion_simple": "La résistance aux traitements et la toxicité du cancer colorectal nécessitent de nouvelles stratégies thérapeutiques.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "fb04e1e0"
+},
 "revue_oa": "S4306481687",
 "libre_verifie": "2026-12-26"
 },
@@ -7932,40 +9956,37 @@
 ],
 "ajoute_le": "2026-12-26",
 "fiche": {
-"verdict": "Ce protocole détaille la validation de la version ukrainienne du MAIA-2 pour mesurer l'intéroception.",
+"verdict": "Description du protocole de validation psychométrique de la version ukrainienne du questionnaire d'intéroception MAIA-2 chez les adultes.",
 "type_etude": "protocole",
 "design": [
-"en ligne"
+"longitudinale"
 ],
-"population": "Adultes ukrainophones",
-"intervention": null,
-"resultats_cles": [
-"Étude préenregistrée de validation psychométrique.",
-"Évaluation de la structure factorielle à huit dimensions.",
-"Analyse de la reproductibilité et des liens avec anxiété et dépression."
-],
-"conclusion": "Protocole d'une étude validant le MAIA-2 ukrainien.",
+"population": "Adultes ukrainophones (échantillon en ligne)",
+"intervention": "Passation du questionnaire MAIA-2 à 21-28 jours d'intervalle",
+"resultats_cles": [],
+"conclusion": "Protocole enregistré pour évaluer la structure factorielle et la fidélité de l'échelle MAIA-2 en ukrainien.",
 "limites": [
-"Données non encore analysées dans ce dépôt"
+"Étude non encore réalisée ou publiée"
 ],
 "niveau_preuve": 1,
 "critere_principal": null,
-"conclusion_favorable": "non",
+"conclusion_favorable": "indéterminé",
 "citation": null,
-"pertinence": 4,
-"pertinence_raison": "Intéroception, validation d'échelle et liens avec l'anxiété.",
+"pertinence": 3,
+"pertinence_raison": "L'intéroception (MAIA-2) est centrale en psychogastroentérologie, mais il s'agit d'un simple protocole.",
 "mots_cles_fr": [
-"Intéroception",
+"intéroception",
 "MAIA-2",
-"Validation",
-"Ukraine"
+"psychométrie",
+"validation"
 ],
-"titre_court": "Protocole de validation du MAIA-2 en ukrainien",
-"conclusion_simple": "Il s'agit d'un protocole de validation d'échelle, sans résultat clinique à ce stade.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-26",
+"titre_court": "Validation de l'échelle d'intéroception MAIA-2",
+"conclusion_simple": "Protocole visant à valider les propriétés psychométriques de l'échelle d'intéroception MAIA-2 en langue ukrainienne.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-28",
 "consignes": 3,
-"abstract": "72a53991"
+"abstract": "72a53991",
+"refaite": true
 },
 "revue_oa": "S7407050956"
 },
@@ -8324,7 +10345,45 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "Une méta-analyse d'essais randomisés montre que l'implication parentale structurée réduit l'automutilation non suicidaire chez l'adolescent en fin de traitement.",
+"type_etude": "méta-analyse",
+"design": [
+"essais contrôlés randomisés",
+"modèle à effets aléatoires",
+"GRADE"
+],
+"population": "688 adolescents (majoritairement en Chine)",
+"intervention": "Psychothérapie incluant les parents vs psychothérapie seule ou traitement habituel",
+"resultats_cles": [
+"Réduction de la fréquence des automutilations (g = -0.66)",
+"Diminution de la dysrégulation émotionnelle (g = -0.66)",
+"Diminution des symptômes dépressifs (g = -0.83)"
+],
+"conclusion": "L'implication parentale structurée peut réduire l'automutilation et la détresse, mais la certitude des preuves est faible.",
+"limites": [
+"faible effectif",
+"essais à haut risque de biais"
+],
+"niveau_preuve": 5,
+"critere_principal": "significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet voisin (régulation émotionnelle, adolescents), mais hors intestin.",
+"mots_cles_fr": [
+"automutilation",
+"adolescents",
+"famille",
+"méta-analyse"
+],
+"titre_court": "Implication parentale dans l'automutilation ados",
+"conclusion_simple": "L'implication des parents en thérapie réduit l'automutilation des adolescents, mais les données restent fragiles.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "b5e9e62e"
+},
 "revue_oa": "S7407053765"
 },
 {
@@ -8746,7 +10805,42 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "Une revue narrative suggère que les profils métacognitifs diffèrent entre les pensées intrusives sexuelles et les troubles du comportement sexuel compulsif.",
+"type_etude": "revue narrative",
+"design": [
+"recherche ciblée"
+],
+"population": null,
+"intervention": "Évaluation des dimensions métacognitives comparant le TOC à obsessions sexuelles et le trouble du comportement sexuel compulsif (CSBD)",
+"resultats_cles": [
+"TOC associé aux croyances d'incontrôlabilité et de danger",
+"Métacognitions liées au désir associées au comportement sexuel dysrégulé non diagnostiqué"
+],
+"conclusion": "Les profils métacognitifs préliminaires peuvent aider à la formulation clinique mais nécessitent des comparaisons directes.",
+"limites": [
+"données préliminaires",
+"hétérogénéité des instruments"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet connexe sur le TOC, mais centré sur les obsessions sexuelles.",
+"mots_cles_fr": [
+"TOC",
+"métacognition",
+"comportement sexuel",
+"évaluation"
+],
+"titre_court": "Métacognition dans le TOC sexuel et le CSBD",
+"conclusion_simple": "La distinction métacognitive entre TOC et troubles du comportement sexuel reste exploratoire.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "3af95e2d"
+},
 "revue_oa": "S4210235746"
 },
 {
@@ -8845,7 +10939,45 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-26",
-"fiche": null,
+"fiche": {
+"verdict": "Une étude par variable instrumentale montre qu'une variation des températures extrêmes en Corée du Sud est associée à une hausse des patients traités pour troubles cardiovasculaires et mentaux.",
+"type_etude": "cohorte",
+"design": [
+"données nationales",
+"variable instrumentale",
+"deux étapes moindres carrés"
+],
+"population": "Patients du système national d'assurance maladie coréen (2010-2024)",
+"intervention": "Exposition aux températures extrêmes estivales et hivernales",
+"resultats_cles": [
+"Hausse des troubles du sommeil avec la température",
+"Hausse de la dépression et des TOC lors de températures extrêmes",
+"Augmentation des pathologies cardiovasculaires associées"
+],
+"conclusion": "Les températures extrêmes augmentent le nombre de patients traités pour des troubles cardiovasculaires et mentaux.",
+"limites": [
+"données écologiques/administratives",
+"pas de suivi individuel fin"
+],
+"niveau_preuve": 3,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Lien lointain avec le stress thermique et les troubles fonctionnels.",
+"mots_cles_fr": [
+"température",
+"santé mentale",
+"dépression",
+"épidémiologie"
+],
+"titre_court": "Températures extrêmes et santé mentale en Corée",
+"conclusion_simple": "Les températures extrêmes s'accompagnent d'une hausse des recours pour troubles anxieux, dépressifs et somatiques.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-28",
+"consignes": 3,
+"abstract": "997286a0"
+},
 "revue_oa": "S2736416831"
 },
 {
@@ -10553,13 +12685,15 @@
 "url": "https://pubmed.ncbi.nlm.nih.gov/43240781/",
 "url_libre": "",
 "types": [
-"Review"
+"Review",
+"review"
 ],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -10596,7 +12730,7 @@
 "modele": "gemini-4-hydrogen",
 "date": "2026-12-25"
 },
-"revue_oa": "",
+"revue_oa": "S142279999",
 "libre_verifie": "2026-12-25"
 },
 {
@@ -11203,41 +13337,42 @@
 ],
 "ajoute_le": "2026-12-25",
 "fiche": {
-"verdict": "La dépression du post-partum est associée à une dysbiose du microbiote intestinal et à des altérations métaboliques sériques.",
+"verdict": "La dépression du postpartum est associée à une dysbiose intestinale et des altérations des métabolites sériques chez les femmes enceintes.",
 "type_etude": "cohorte",
 "design": [
 "prospective"
 ],
-"population": "6465 participantes en Chine",
-"intervention": "évaluation de la dépression à 42 jours, séquençage 16S et LC-MS",
+"population": "6 465 femmes enceintes (Chine)",
+"intervention": "Évaluation de la dépression du postpartum (EPDS) et analyse du microbiote/métabolites",
 "resultats_cles": [
-"Incidence de la DPP de 15,67 %",
-"Enrichissement en Lachnoclostridium et Ruminococcus dans le groupe DPP",
-"Voie de biosynthèse des acides biliaires primaires altérée"
+"Incidence de la dépression postpartum : 15,67 %",
+"Enrichissement en Lachnoclostridium, Ruminococcus et Oxalobacter en cas de dépression (p < 0,05)",
+"Altération de la voie de biosynthèse des acides biliaires primaires (p < 0,05)"
 ],
-"conclusion": "La DPP est liée à des modifications du microbiote et des métabolites via l'axe intestin-cerveau.",
+"conclusion": "La dépression du postpartum est associée à des altérations du microbiote et des métabolites sériques via l'axe intestin-cerveau.",
 "limites": [
-"Étude observationnelle",
-"Données corrélationnelles"
+"Preprint non relu par des pairs",
+"Absence de lien de causalité démontrable"
 ],
 "niveau_preuve": 3,
 "critere_principal": null,
 "conclusion_favorable": "non",
 "citation": null,
-"pertinence": 4,
-"pertinence_raison": "Lien microbiote, métabolites et axe intestin-cerveau dans la dépression.",
+"pertinence": 2,
+"pertinence_raison": "Axe intestin-cerveau et périnatalité, mais éloigné de la prise en charge clinique directe.",
 "mots_cles_fr": [
-"microbiote intestinal",
-"dépression du post-partum",
-"acides biliaires",
-"axe intestin-cerveau"
+"axe intestin-cerveau",
+"dépression postpartum",
+"microbiote",
+"métabolites"
 ],
-"titre_court": "Microbiote et dépression du post-partum",
-"conclusion_simple": "La DPP est associée à des profils microbiens et métaboliques spécifiques, soulignant l'importance de l'axe intestin-cerveau.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-26",
+"titre_court": "Microbiote et dépression du postpartum",
+"conclusion_simple": "Une altération du microbiote intestinal et des acides biliaires va de pair avec la dépression du postpartum, suggérant un lien intestin-cerveau.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-28",
 "consignes": 3,
-"abstract": "854c3776"
+"abstract": "854c3776",
+"refaite": true
 },
 "revue_oa": "S4306525896"
 },

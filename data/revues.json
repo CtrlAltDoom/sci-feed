@@ -17334,5 +17334,93 @@
 "domaine": "Oncology",
 "articles_par_an": 17,
 "maj": "2026-12-27"
+},
+"S159252376": {
+"nom": "Occupational and Environmental Medicine",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 1.79,
+"h_index": 230,
+"editeur": "BMJ",
+"domaine": "Santé publique",
+"articles_par_an": 624,
+"maj": "2026-12-28"
+},
+"S167723465": {
+"nom": "Psychophysiology",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 4.01,
+"h_index": 287,
+"editeur": "Wiley",
+"domaine": "Neurosciences cognitives",
+"articles_par_an": 265,
+"maj": "2026-12-28"
+},
+"S45333638": {
+"nom": "Journal of Interpersonal Violence",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 3.57,
+"h_index": 212,
+"editeur": "SAGE Publishing",
+"domaine": "Health",
+"articles_par_an": 480,
+"maj": "2026-12-28"
+},
+"S201014839": {
+"nom": "Journal of Nephrology",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 2.6,
+"h_index": 99,
+"editeur": "Oxford University Press",
+"domaine": "Nephrology",
+"articles_par_an": 376,
+"maj": "2026-12-28"
+},
+"S4404662037": {
+"nom": "The Bioscan.",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.48,
+"h_index": 9,
+"editeur": "National Environmentalists Association",
+"domaine": "Médecines complémentaires",
+"articles_par_an": 340,
+"maj": "2026-12-28"
+},
+"S4210167764": {
+"nom": "Delta University Scientific Journal",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.59,
+"h_index": 10,
+"editeur": "",
+"domaine": "Oral Surgery",
+"articles_par_an": 191,
+"maj": "2026-12-28"
+},
+"S4210240205": {
+"nom": "INDONESIAN JOURNAL OF HEALTH SCIENCES RESEARCH AND DEVELOPMENT (IJHSRD)",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.95,
+"h_index": 8,
+"editeur": "STIKes Mandala Waluya Kendari",
+"domaine": "Pédiatrie",
+"articles_par_an": 47,
+"maj": "2026-12-28"
+},
+"S5407054937": {
+"nom": "Problems of ageing and longevity (Ukraine)",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.25,
+"h_index": 1,
+"editeur": "D. F. Chebotarev State Institute of Gerontology of the National Academy of Medical Sciences of Ukraine",
+"domaine": "Aging",
+"articles_par_an": 35,
+"maj": "2026-12-28"
 }
 }
