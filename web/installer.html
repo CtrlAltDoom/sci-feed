@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installer ma veille · SciFeed</title>
+<link rel="icon" href="favicon-64.png">
+<link rel="stylesheet" href="style.css">
+<style>
+  .inst { max-width: 720px; margin: 0 auto; padding: 18px 16px 60px; line-height: 1.5; }
+  .inst h1 { font-size: 1.45rem; margin: 6px 0 4px; }
+  .inst .chapeau { color: var(--doux); margin: 0 0 18px; }
+  .inst .bloc { background: var(--carte); border: 1px solid var(--ligne); border-radius: 14px; padding: 14px 16px; margin: 12px 0; }
+  .inst ol.etapes { list-style: none; padding: 0; margin: 0; counter-reset: e; }
+  .inst ol.etapes > li { counter-increment: e; position: relative; padding: 14px 16px 14px 56px; margin: 10px 0;
+    background: var(--carte); border: 1px solid var(--ligne); border-radius: 14px; }
+  .inst ol.etapes > li::before { content: counter(e); position: absolute; left: 14px; top: 13px; width: 28px; height: 28px;
+    border-radius: 50%; display: grid; place-items: center; font-weight: 700; background: #2f6f5e; color: #fff; }
+  .inst ol.etapes > li.fait::before { content: "✓"; background: #2f7d4f; }
+  .inst h2 { font-size: 1.02rem; margin: 0 0 4px; }
+  .inst p { margin: 4px 0; font-size: .92rem; }
+  .inst .bouton { display: inline-block; margin: 6px 8px 2px 0; padding: 8px 14px; border-radius: 10px; background: #2f6f5e;
+    color: #fff; text-decoration: none; font-weight: 600; font-size: .9rem; border: 0; cursor: pointer; }
+  .inst .bouton.second { background: transparent; color: inherit; border: 1px solid var(--ligne); }
+  .inst code { font-size: .85em; padding: 1px 5px; border-radius: 5px; background: rgba(127,127,127,.15); user-select: all; }
+  .inst input[type=text] { font: inherit; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--ligne);
+    background: transparent; color: inherit; width: min(320px, 100%); }
+  .inst .petit { font-size: .82rem; color: var(--doux); }
+  .inst .etat { font-size: .85rem; font-weight: 600; }
+  .inst .etat.ok { color: #2f7d4f; } .inst .etat.non { color: #b4532a; }
+  .inst details { margin-top: 6px; } .inst summary { cursor: pointer; font-size: .9rem; }
+  .inst [data-besoin-compte][aria-disabled=true] { opacity: .45; pointer-events: none; }
+  @media (prefers-color-scheme: dark) { .inst .etat.ok { color: #93d4ad; } .inst .etat.non { color: #f0a57f; } }
+</style>
+</head>
+<body>
+<main class="inst">
+  <h1>Installer ma propre veille</h1>
+  <p class="chapeau">Gratuit, sans serveur, sans publicité. Votre veille tourne seule chaque nuit sur <b>votre</b> compte GitHub, avec <b>vos</b> thèmes de recherche. Vos favoris et vos lectures restent dans un coffre privé que vous seul pouvez lire. Comptez 15 minutes, depuis un ordinateur.</p>
+
+  <div class="bloc">
+    <h2>Le plus simple : avec une IA qui installe pour vous</h2>
+    <p>Si vous avez <b>Claude Code</b> (ou un assistant équivalent capable de lancer des commandes), ouvrez-le dans un dossier vide et écrivez :</p>
+    <p><code id="phrase-ia">Installe-moi SciFeed en suivant https://github.com/CtrlAltDoom/scifeed/blob/main/INSTALLER.md</code></p>
+    <p class="petit">Il fait toutes les étapes ci-dessous et vous demande seulement de vous connecter à GitHub et de coller votre clé IA. Vos clés restent sur votre ordinateur et dans les secrets de votre compte, jamais dans un fichier.</p>
+  </div>
+
+  <p><b>Sinon, pas à pas :</b> chaque bouton ouvre la bonne page, déjà remplie.</p>
+
+  <ol class="etapes">
+    <li id="e-compte">
+      <h2>Votre compte GitHub</h2>
+      <p>Pas encore de compte ? <a href="https://github.com/signup" target="_blank" rel="noopener">En créer un (gratuit) ↗</a></p>
+      <p><label for="compte">Votre nom de compte GitHub :</label><br>
+        <input type="text" id="compte" placeholder="ex. marie-dupont" autocomplete="off" spellcheck="false"></p>
+      <p class="petit">Il sert seulement à préparer les liens des étapes suivantes. Rien n'est envoyé nulle part.</p>
+    </li>
+
+    <li id="e-veille">
+      <h2>Créer ma veille</h2>
+      <p>Une copie du modèle SciFeed sur votre compte. Gardez le nom <code>sci-feed</code> et <b>Public</b> : c'est la condition pour que le site soit gratuit. Le site ne montre que des articles scientifiques ; vos favoris et vos lectures n'y sont jamais.</p>
+      <a class="bouton" href="https://github.com/new?template_name=scifeed&amp;template_owner=CtrlAltDoom&amp;name=sci-feed&amp;visibility=public&amp;description=Ma%20veille%20scientifique%20(SciFeed)" target="_blank" rel="noopener">Créer ma veille ↗</a>
+      <p class="etat" id="v-veille"></p>
+    </li>
+
+    <li id="e-site">
+      <h2>Activer le site</h2>
+      <p>Dans la page qui s'ouvre, à « Source », choisissez <b>GitHub Actions</b>. C'est tout.</p>
+      <a class="bouton" data-besoin-compte data-lien="https://github.com/{c}/sci-feed/settings/pages" target="_blank" rel="noopener">Réglages du site ↗</a>
+    </li>
+
+    <li id="e-ia">
+      <h2>Une clé IA gratuite (fiches de lecture)</h2>
+      <p>Chez Google AI Studio : « Create API key », puis copiez la clé.</p>
+      <a class="bouton" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Obtenir ma clé Google ↗</a>
+      <p>Puis collez-la dans un secret de votre veille, nommé <code>GEMINI_API_KEY</code> :</p>
+      <a class="bouton second" data-besoin-compte data-lien="https://github.com/{c}/sci-feed/settings/secrets/actions/new" target="_blank" rel="noopener">Ajouter le secret ↗</a>
+      <details><summary>Autres fournisseurs (facultatif, en renfort)</summary>
+        <p>OpenRouter (<a href="https://openrouter.ai/keys" target="_blank" rel="noopener">clé ↗</a>, secret <code>LLM_API_KEY</code>) et Mistral (<a href="https://console.mistral.ai/api-keys" target="_blank" rel="noopener">clé ↗</a>, secret <code>MISTRAL_API_KEY</code>). La veille passe de l'un à l'autre quand un quota gratuit est atteint.</p>
+      </details>
+    </li>
+
+    <li id="e-coffre">
+      <h2>Votre coffre privé</h2>
+      <p>Un petit dépôt <b>privé</b> qui garde vos thèmes, favoris et lectures. Vérifiez que <b>Private</b> est coché.</p>
+      <a class="bouton" href="https://github.com/new?name=sci-feed-donnees&amp;visibility=private&amp;description=SciFeed%20%3A%20coffre%20priv%C3%A9%20de%20l%27appli%20(ne%20pas%20rendre%20public)" target="_blank" rel="noopener">Créer mon coffre ↗</a>
+      <p>Puis la clé du coffre : tout est prérempli (droit « Contents » seulement, sans date d'expiration). Il reste un choix : dans « Repository access », prenez <b>Only select repositories</b>, puis <code>sci-feed-donnees</code>. Copiez la clé obtenue (<code>github_pat_…</code>).</p>
+      <a class="bouton" href="https://github.com/settings/personal-access-tokens/new?name=SciFeed%20coffre&amp;description=Synchronisation%20de%20l%27appli%20SciFeed%20(coffre%20priv%C3%A9%20seulement)&amp;expires_in=none&amp;contents=write" target="_blank" rel="noopener">Créer la clé du coffre ↗</a>
+      <p>Collez-la dans un secret de votre veille, nommé <code>DONNEES_TOKEN</code>, pour que la collecte de la nuit connaisse vos thèmes et ne touche jamais à vos favoris :</p>
+      <a class="bouton second" data-besoin-compte data-lien="https://github.com/{c}/sci-feed/settings/secrets/actions/new" target="_blank" rel="noopener">Ajouter le secret ↗</a>
+      <p class="petit">Gardez la clé à portée de main (gestionnaire de mots de passe) : vous la collerez aussi dans l'appli, une fois par appareil. Elle n'ouvre que le coffre, rien d'autre de votre compte.</p>
+    </li>
+
+    <li id="e-demarrer">
+      <h2>Démarrer ma veille</h2>
+      <p>Cliquez sur « Run workflow », écrivez <code>OUI</code>, puis « Run workflow ». Votre veille repart à vide, à votre nom, et la première collecte se lance (5 à 15 minutes).</p>
+      <a class="bouton" data-besoin-compte data-lien="https://github.com/{c}/sci-feed/actions/workflows/demarrer.yml" target="_blank" rel="noopener">Démarrer ma veille ↗</a>
+      <p class="petit">Pour recevoir les nouveautés de SciFeed : dans <a data-besoin-compte data-lien="https://github.com/{c}/sci-feed/settings/actions" target="_blank" rel="noopener">Settings › Actions ↗</a>, tout en bas, cochez « Allow GitHub Actions to create and approve pull requests », puis « Save ». Chaque lundi, s'il y a du nouveau, une proposition de mise à jour apparaît dans l'onglet « Pull requests » de votre veille : un clic sur « Merge » l'applique, sans jamais toucher à vos thèmes ni à vos articles.</p>
+    </li>
+
+    <li id="e-ouvrir">
+      <h2>Ouvrir mon site et choisir mes thèmes</h2>
+      <p>L'écran d'accueil vous demande vos thèmes de recherche et vos mots-clés de tri. Connectez-y le coffre avec la clé de l'étape 5. Sur le téléphone : « Installer l'application » ou « Ajouter à l'écran d'accueil ».</p>
+      <a class="bouton" data-besoin-compte data-lien="https://{c}.github.io/sci-feed/" target="_blank" rel="noopener">Ouvrir mon site ↗</a>
+      <button class="bouton second" id="verifier" type="button" data-besoin-compte>Vérifier mon installation</button>
+      <p class="etat" id="v-site"></p>
+    </li>
+  </ol>
+
+  <div class="bloc">
+    <h2>Facultatif</h2>
+    <p><b>Notifications du matin</b> : installez l'appli gratuite <a href="https://ntfy.sh" target="_blank" rel="noopener">ntfy ↗</a>, inventez un nom de canal difficile à deviner, abonnez-vous à ce canal dans ntfy, et mettez ce nom dans le secret <code>NTFY_TOPIC</code>.</p>
+    <p><b>E-mail de contact</b> (demandé poliment par PubMed, OpenAlex et Unpaywall) : secret <code>CONTACT_EMAIL</code>. Il ne devient jamais public.</p>
+  </div>
+  <p class="petit">SciFeed est un logiciel libre. Tout ce qui précède est gratuit ; aucune donnée ne passe par un autre serveur que GitHub et les bases scientifiques interrogées.</p>
+</main>
+<script>
+(function () {
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+  const champ = $("compte");
+  try { champ.value = localStorage.getItem("veille-installer-compte") || ""; } catch (e) { }
+  const nom = () => champ.value.trim().replace(/^@/, "").replace(/^https:\/\/github\.com\//, "").split("/")[0];
+  function maj() {
+    const c = nom(), valide = /^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$/.test(c);
+    try { localStorage.setItem("veille-installer-compte", c); } catch (e) { }
+    document.querySelectorAll("[data-besoin-compte]").forEach((el) => {
+      el.setAttribute("aria-disabled", String(!valide));
+      if (el.dataset.lien) el.href = valide ? el.dataset.lien.replace(/\{c\}/g, valide ? (el.dataset.lien.includes(".github.io") ? c.toLowerCase() : c) : "") : "#";
+      if (!el.dataset.lien) el.disabled = !valide;
+      if (!el.title && !valide) el.title = "Indiquez d'abord votre nom de compte (étape 1)";
+    });
+    $("e-compte").classList.toggle("fait", valide);
+  }
+  champ.addEventListener("input", maj);
+  maj();
+  const marque = (id, ok, texte) => { const el = $(id); el.textContent = (ok ? "✓ " : "✗ ") + texte; el.className = "etat " + (ok ? "ok" : "non"); };
+  $("verifier").addEventListener("click", async () => {
+    const c = nom();
+    // le dépôt de la veille (public) : lisible sans clé
+    try {
+      const r = await fetch(`https://api.github.com/repos/${c}/sci-feed`, { cache: "no-store" });
+      if (r.ok) { $("e-veille").classList.add("fait"); marque("v-veille", true, "Votre veille existe sur GitHub."); }
+      else marque("v-veille", false, r.status === 404 ? "Pas encore de dépôt « sci-feed » public sur ce compte." : "GitHub n'a pas répondu, réessayez.");
+    } catch (e) { marque("v-veille", false, "Vérification impossible (hors connexion ?)."); }
+    // le site publié
+    try {
+      const r = await fetch(`https://${c.toLowerCase()}.github.io/sci-feed/data.json`, { cache: "no-store" });
+      if (r.ok) { ["e-site", "e-demarrer", "e-ouvrir"].forEach((k) => $(k).classList.add("fait")); marque("v-site", true, "Votre site est en ligne."); }
+      else marque("v-site", false, "Site pas encore en ligne : étapes 3 et 6, puis patientez 15 minutes.");
+    } catch (e) { marque("v-site", false, "Site pas encore en ligne : étapes 3 et 6, puis patientez 15 minutes."); }
+  });
+})();
+</script>
+</body>
+</html>

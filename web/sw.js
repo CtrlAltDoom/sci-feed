@@ -1,8 +1,17 @@
 /* Service worker : l'appli s'ouvre même hors connexion.
+<<<<<<< ours
    Le réseau d'abord (toujours la dernière version), mais pas plus de 1,5 s : ensuite, on sert ce qu'on
    a déjà et le téléchargement continue derrière. Un réseau présent mais muet (métro, wifi d'hôtel)
    ne laisse donc plus l'écran vide. Le cache sert aussi si le site répond par une erreur. */
 const CACHE = "veille-v26", DELAI = 1500;
+=======
+   Tout passe par le réseau d'abord (toujours la dernière version : page, style et données
+   cohérents entre eux) ; le cache ne sert que si le réseau ne répond pas. */
+const VERSION = "veille-v24";
+// un cache par site (plusieurs SciFeed peuvent partager un domaine : compte.github.io/sci-feed/, /scifeed/…)
+const DOSSIER = new URL(self.registration.scope).pathname;
+const CACHE = VERSION + ":" + DOSSIER;
+>>>>>>> theirs
 const COQUILLE = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "logo.png", "icone-192.png", "favicon-64.png"];
 
 self.addEventListener("install", (e) => {
@@ -10,6 +19,7 @@ self.addEventListener("install", (e) => {
 });
 
 self.addEventListener("activate", (e) => {
+<<<<<<< ours
   e.waitUntil((async () => {
     // les articles déjà téléchargés passent dans le nouveau cache : sans cela, perdre le réseau juste après
     // une mise à jour de l'appli laissait l'écran vide
@@ -25,6 +35,10 @@ self.addEventListener("activate", (e) => {
     }
     await self.clients.claim();
   })());
+=======
+  e.waitUntil(caches.keys().then((cles) => Promise.all(cles.filter((k) => k !== CACHE && (k.endsWith(":" + DOSSIER) || !k.includes(":"))).map((k) => caches.delete(k))))
+    .then(() => self.clients.claim()));
+>>>>>>> theirs
 });
 
 self.addEventListener("fetch", (e) => {

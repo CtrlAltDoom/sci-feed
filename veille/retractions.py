@@ -17,7 +17,7 @@ PAR_REQUETE = 50                       # OpenAlex accepte jusqu'à 100 DOI par f
 
 def favoris() -> set[str] | None:
     from . import notifications        # import local : notifications dépend de pipeline
-    if not notifications.gist_configure():
+    if not notifications.etat_configure():
         return None
     etat = notifications.etat_appli()
     if etat is None:

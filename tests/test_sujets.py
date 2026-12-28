@@ -10,6 +10,7 @@ from unittest import mock
 import test_hors_ligne as th     # faux réseau partagé (PubMed, OpenAlex, Europe PMC…)
 from veille import audio, core, notifications, pipeline, site, sujets
 from veille.sources import clinicaltrials, europepmc, openalex, pubmed
+EXEMPLE = Path(__file__).resolve().parent / "config_exemple.yaml"   # thèmes d'exemple (le config.yaml du moteur est vide)
 
 
 def etat(**s):
@@ -57,7 +58,7 @@ class TestCollecteAvecSujets(unittest.TestCase):
                         mock.patch("time.sleep", lambda s: None)]
         for p in self.patches:
             p.start()
-        self.cfg = core.charger_config()
+        self.cfg = core.charger_config(EXEMPLE)
         self.cfg["sources"]["rss"]["actif"] = False
 
     def tearDown(self):
