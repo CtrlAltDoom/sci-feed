@@ -17422,5 +17422,93 @@
 "domaine": "Aging",
 "articles_par_an": 35,
 "maj": "2026-12-28"
+},
+"S45053660": {
+"nom": "Nutrition in Clinical Practice",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 3.54,
+"h_index": 127,
+"editeur": "Wiley",
+"domaine": "Nutrition",
+"articles_par_an": 184,
+"maj": "2026-12-29"
+},
+"S2737998228": {
+"nom": "Advanced Biomedical Research",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 1.65,
+"h_index": 58,
+"editeur": "Medknow",
+"domaine": "Douleur",
+"articles_par_an": 266,
+"maj": "2026-12-29"
+},
+"S4210204847": {
+"nom": "JSES International",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 1.75,
+"h_index": 37,
+"editeur": "Elsevier BV",
+"domaine": "Chirurgie",
+"articles_par_an": 408,
+"maj": "2026-12-29"
+},
+"S4394736551": {
+"nom": "JOURNAL SAINS STUDENT RESEARCH",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 1.14,
+"h_index": 17,
+"editeur": "CV Kampus Akademik Publising",
+"domaine": "Law",
+"articles_par_an": 651,
+"maj": "2026-12-29"
+},
+"S4210219462": {
+"nom": "JSES Reviews, Reports, and Techniques",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 1.96,
+"h_index": 23,
+"editeur": "Elsevier BV",
+"domaine": "Chirurgie",
+"articles_par_an": 298,
+"maj": "2026-12-29"
+},
+"S4387280973": {
+"nom": "Jurnal Kesehatan Siliwangi",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.64,
+"h_index": 13,
+"editeur": "Poltekkes Kemenkes Bandung",
+"domaine": "Gynécologie",
+"articles_par_an": 157,
+"maj": "2026-12-29"
+},
+"S4210189296": {
+"nom": "Frontiers in Molecular Medicine",
+"type": "journal",
+"doaj": true,
+"citations_2ans": 4.85,
+"h_index": 19,
+"editeur": "Frontiers Media",
+"domaine": "Genetics",
+"articles_par_an": 29,
+"maj": "2026-12-29"
+},
+"S4210187221": {
+"nom": "Jaw Functional Orthopedics and Craniofacial Growth",
+"type": "journal",
+"doaj": false,
+"citations_2ans": 0.55,
+"h_index": 5,
+"editeur": "JVE International",
+"domaine": "Orthodontics",
+"articles_par_an": 17,
+"maj": "2026-12-29"
 }
 }

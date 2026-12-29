@@ -3197,7 +3197,7 @@
 "date": "2026-11-29"
 },
 "revue_oa": "S113871862",
-"libre_verifie": "2026-11-29"
+"libre_verifie": "2026-12-29"
 },
 {
 "id": "doi:10.1080/08039488.2026.2768795",
@@ -3265,7 +3265,7 @@
 "date": "2026-11-29"
 },
 "revue_oa": "S63111534",
-"libre_verifie": "2026-11-29"
+"libre_verifie": "2026-12-29"
 },
 {
 "id": "doi:10.1016/j.ydbio.2026.109402",
@@ -3398,7 +3398,7 @@
 "date": "2026-11-29"
 },
 "revue_oa": "S60711021",
-"libre_verifie": "2026-11-29"
+"libre_verifie": "2026-12-29"
 },
 {
 "id": "doi:10.1016/j.jff.2026.107609",
@@ -3506,7 +3506,7 @@
 "ajoute_le": "2026-11-29",
 "fiche": null,
 "revue_oa": "S199738284",
-"libre_verifie": "2026-11-29"
+"libre_verifie": "2026-12-29"
 },
 {
 "id": "doi:10.6084/m9.figshare.35142256",
@@ -3946,7 +3946,7 @@
 "date": "2026-11-29"
 },
 "revue_oa": "",
-"libre_verifie": "2026-11-29"
+"libre_verifie": "2026-12-29"
 },
 {
 "id": "doi:10.70773/revistatopicos/795673096",
@@ -4646,7 +4646,7 @@
 "date": "2026-11-29"
 },
 "revue_oa": "S134644764",
-"libre_verifie": "2026-11-29"
+"libre_verifie": "2026-12-29"
 },
 {
 "id": "doi:10.3389/fnins.2026.1990534",
@@ -6123,17 +6123,20 @@
 "revue": "Cureus",
 "date": "2026-11-26",
 "doi": "10.7759/cureus.120314",
-"pmid": "",
-"pmcid": "",
+"pmid": "43248902",
+"pmcid": "PMC13914567",
 "nct": "",
 "url": "https://doi.org/10.7759/cureus.120314",
 "url_libre": "https://www.cureus.com/articles/529144-a-benign-adrenal-ganglioneuroma-masquerading-as-malignancy-a-diagnostic-pitfall.pdf",
-"types": [],
+"types": [
+"Case Reports"
+],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "psy_digestif"
@@ -6733,7 +6736,7 @@
 "date": "2026-11-29"
 },
 "revue_oa": "S42433034",
-"libre_verifie": "2026-11-29"
+"libre_verifie": "2026-12-29"
 },
 {
 "id": "doi:10.1016/j.neo.2026.101408",
@@ -7001,7 +7004,7 @@
 "date": "2026-11-29"
 },
 "revue_oa": "S84074229",
-"libre_verifie": "2026-11-29"
+"libre_verifie": "2026-12-29"
 },
 {
 "id": "doi:10.1111/nmo.70513",
@@ -13971,19 +13974,21 @@
 "revue": "Cureus",
 "date": "2026-11-25",
 "doi": "10.7759/cureus.120223",
-"pmid": "",
-"pmcid": "",
+"pmid": "43248335",
+"pmcid": "PMC13913470",
 "nct": "",
 "url": "https://doi.org/10.7759/cureus.120223",
 "url_libre": "https://doi.org/10.7759/cureus.120223",
 "types": [
+"Review",
 "review"
 ],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "psy_digestif"
@@ -57280,37 +57285,40 @@
 ],
 "ajoute_le": "2026-11-20",
 "fiche": {
-"verdict": "Protocole d'essai clinique randomisé évaluant un probiotique comme traitement d'appoint de la dépression majeure.",
+"verdict": "Protocole d'essai randomisé évaluant l'efficacité d'un probiotique (L. fermentum WIS32) en adjuvant d'un antidépresseur dans le trouble dépressif caractérisé.",
 "type_etude": "protocole",
 "design": [
 "essai randomisé",
 "double aveugle",
 "contre placebo"
 ],
-"population": "86 à 108 patients souffrant de trouble dépressif majeur (DSM-5)",
-"intervention": "Limosilactobacillus fermentum WIS32 ou placebo en complément d'un antidépresseur pendant 8 semaines",
-"resultats_cles": [
-"Critère principal : variation du score HAMD-17 entre baseline et 8 semaines.",
-"Exploration des marqueurs biologiques via l'axe intestin-cerveau."
-],
-"conclusion": "Ce protocole vise à évaluer l'efficacité et la sécurité d'une souche probiotique dans la dépression majeure.",
+"population": "108 patients prévus avec trouble dépressif caractérisé (DSM-5)",
+"intervention": "Limosilactobacillus fermentum WIS32 vs placebo pendant 8 semaines, en complément d'un antidépresseur stable",
+"resultats_cles": [],
+"conclusion": "Cet essai évalue si une souche probiotique issue du lait maternel peut améliorer la réponse thérapeutique dans la dépression majeure.",
 "limites": [
-"Étude en cours, pas de résultats cliniques disponibles"
+"Étude monocentrique",
+"Résultats non encore disponibles (recrutement en cours)"
 ],
 "niveau_preuve": 1,
-"qualite_methodo": "élevée",
-"pertinence": 4,
-"pertinence_raison": "Très pertinent pour l'axe intestin-cerveau, bien que centré sur la dépression et non l'intestin irritable.",
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Axe microbiote-intestin-cerveau dans la dépression, complémentaire de la prise en charge digestive.",
 "mots_cles_fr": [
-"probiotique",
-"axe intestin-cerveau",
+"probiotiques",
 "dépression",
+"axe intestin-cerveau",
 "protocole"
 ],
-"titre_court": "Probiotique et dépression majeure : protocole",
-"conclusion_simple": "Futur essai randomisé évaluant l'impact d'un probiotique sur la dépression via l'axe intestin-cerveau.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Probiotique adjuvant dans la dépression : protocole",
+"conclusion_simple": "Un essai clinique est en cours pour tester l'apport d'un probiotique en complément du traitement antidépresseur.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-29",
+"consignes": 3,
+"abstract": "998be1da",
+"refaite": true
 },
 "revue_oa": "S109512841"
 },
@@ -144630,38 +144638,42 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "Une revue qualitative montre que les TCA chez les autistes lient sensibilités sensorielles et différences intéroceptives, plaidant pour une approche adaptée.",
+"verdict": "Chez les adultes autistes, les troubles de l'alimentation sont indissociables du fonctionnement autistique, avec des particularités sensorielles et intéroceptives centrales (chevauchement ARFID).",
 "type_etude": "revue systématique",
 "design": [
 "synthèse thématique",
-"grille CASP"
+"évaluation CASP"
 ],
-"population": "Adultes autistes présentant un trouble des conduites alimentaires (13 études incluses)",
+"population": "13 études qualitatives chez des adultes autistes avec trouble alimentaire",
 "intervention": null,
 "resultats_cles": [
-"TCA indissociables du fonctionnement autistique et des particularités intéroceptives.",
-"Restriction alimentaire liée au sensoriel indépendamment de l'image corporelle (proche ARFID).",
-"Réussite du rétablissement via l'intégration de l'identité autistique et des besoins spécifiques."
+"Intégration centrale des sensibilités sensorielles et de l'intéroception dans la genèse et le maintien des troubles",
+"Restrictions alimentaires d'origine sensorielle souvent indépendantes de l'image corporelle (chevauchement ARFID)",
+"Rétablissement favorisé par la prise en compte de l'identité autistique plutôt que des normes neurotypiques"
 ],
-"conclusion": "Les TCA chez l'adulte autiste nécessitent un changement de paradigme clinique reconnaissant les particularités sensorielles et intéroceptives.",
+"conclusion": "Les troubles alimentaires chez l'adulte autiste nécessitent une approche centrée sur le profil phénoménologique, sensoriel et intéroceptif individuel.",
 "limites": [
-"Hétérogénéité des études qualitatives incluses",
-"Biais potentiels de recrutement"
+"Hétérogénéité des diagnostics de troubles alimentaires dans les études primaires"
 ],
-"niveau_preuve": 3,
-"qualite_methodo": "non évaluable",
-"pertinence": 5,
-"pertinence_raison": "Essentiel pour l'approche clinique des TCA, de l'ARFID et de l'intéroception en lien avec l'autisme.",
+"niveau_preuve": 5,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 4,
+"pertinence_raison": "Lien direct entre intéroception, réactivité sensorielle, ARFID et prise en charge individualisée.",
 "mots_cles_fr": [
 "autisme",
-"troubles des conduites alimentaires",
 "intéroception",
-"ARFID"
+"ARFID",
+"troubles alimentaires"
 ],
-"titre_court": "TCA et autisme chez l'adulte : revue qualitative",
-"conclusion_simple": "En pratique, l'évaluation des TCA chez l'adulte autiste doit intégrer les profils sensoriels et intéroceptifs, au-delà de la seule image corporelle.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Troubles alimentaires et autisme chez l'adulte",
+"conclusion_simple": "Les particularités intéroceptives et sensorielles autistiques doivent guider la prise en charge des troubles alimentaires, notamment de type ARFID.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-29",
+"consignes": 3,
+"abstract": "4abbad9b",
+"refaite": true
 },
 "revue_oa": "S92766711"
 },
@@ -147527,38 +147539,42 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "Une étude participative identifie les priorités ergonomiques d'une interface numérique pour la gestion des troubles intestinaux.",
+"verdict": "Une étude participative définit les priorités d'affichage et d'information d'une interface numérique couplée à un capteur d'incontinence fécale implantable.",
 "type_etude": "qualitative",
 "design": [
-"design participatif",
-"sessions de co-design et d'éva"
+"recherche participative",
+"analyse thématique"
 ],
-"population": "18 adultes (IBS, IBD et autres troubles intestinaux)",
-"intervention": "Interface numérique couplée à un capteur implantable pour l'auto-gestion intestinale",
+"population": "26 adultes (MII, SII et autres troubles intestinaux)",
+"intervention": "Ateliers de conception et d'évaluation d'une interface numérique liée à un capteur intestinal implantable",
 "resultats_cles": [
-"5 thèmes clés incluant la gestion de la discrétion, de la clarté et de la stigmatisation.",
-"Éviter l'exacerbation de l'anxiété liée au suivi des données.",
-"92% d'acceptabilité pour l'implantation du capteur."
+"Cinq thèmes identifiés (discrétion vs stigmatisation, bénéfice vs charge, engagement sans anxieté, transfert de données, communication médicale)",
+"92% d'opinions favorables concernant l'implantation du capteur sensoriel"
 ],
-"conclusion": "L'étude identifie les priorités pour concevoir des outils numériques adaptés aux patients souffrant de troubles intestinaux.",
+"conclusion": "L'étude identifie les attentes des patients pour optimiser l'interface numérique associée aux capteurs implantables en santé intestinale.",
 "limites": [
-"Échantillon principalement féminin et caucasien",
-"Effectif restreint"
+"Échantillon restreint à dominante féminine et caucasienne",
+"Absence de groupe contrôle"
 ],
 "niveau_preuve": 2,
-"qualite_methodo": "correcte",
-"pertinence": 4,
-"pertinence_raison": "Intéressant pour le développement d'outils numériques d'auto-gestion en psycho-gastroentérologie.",
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Dispositifs connectés en gastroentérologie, impact potentiel sur l'anxiété du patient.",
 "mots_cles_fr": [
-"e-santé",
-"syndrome de l'intestin irritable",
-"auto-gestion",
-"qualitatif"
+"incontinence fécale",
+"santé numérique",
+"SII",
+"expérience patient"
 ],
-"titre_court": "Interface numérique pour la gestion intestinale",
-"conclusion_simple": "Les outils numériques en gastroentérologie doivent équilibrer clarté et réduction de l'anxiété liée aux symptômes.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Interface numérique et capteur pour autogestion intestinale",
+"conclusion_simple": "Les patients sont ouverts aux capteurs intestinaux implantables si l'interface associée limite la charge mentale et l'anxiété.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-29",
+"consignes": 3,
+"abstract": "a337ecc1",
+"refaite": true
 },
 "revue_oa": "S4210188408"
 },
@@ -150489,37 +150505,42 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "Une étude transversale montre que la sensibilité intéroceptive influence la glycémie à jeun en début de grossesse via la qualité de l'alimentation.",
+"verdict": "Une faible sensibilité intéroceptive est associée à l'hyperglycémie à jeun chez la femme enceinte au 1er trimestre, via des choix alimentaires moins variés.",
 "type_etude": "transversale",
 "design": [
-"analyse de médiation",
-"questionnaires validés"
+"médiation statistique"
 ],
 "population": "215 femmes en début de grossesse",
-"intervention": "Évaluation de la sensibilité intéroceptive (IS) et de la glycémie à jeun",
+"intervention": "Mesure de la sensibilité intéroceptive (IS), journal alimentaire de 3 jours (DBI-P) et glycémie à jeun",
 "resultats_cles": [
-"Association significative entre une faible sensibilité intéroceptive et l'hyperglycémie à jeun (OR = 0,491).",
-"Effet médiateur de la qualité et de la diversité de l'alimentation."
+"Sensibilité intéroceptive associée négativement à l'hyperglycémie à jeun (OR = 0,491, IC95% [0,287-0,839], p = 0,009)",
+"Score d'écoute corporelle, d'auto-régulation et de confiance plus bas dans le groupe hyperglycémie",
+"La qualité et la diversité de l'alimentation médient l'association entre intéroception et glycémie"
 ],
-"conclusion": "L'intéroception est liée au métabolisme glycémique en début de grossesse, médiée par les choix alimentaires.",
+"conclusion": "La sensibilité intéroceptive est liée au contrôle glycémique de début de grossesse par l'intermédiaire de la qualité des choix alimentaires.",
 "limites": [
-"Design transversal ne prouvant pas la causalité",
-"Auto-rapporté pour les données alimentaires"
+"Étude transversale ne permettant pas d'établir de lien de causalité",
+"Auto-questionnaires et carnets alimentaires sujets aux biais de mémoire"
 ],
 "niveau_preuve": 2,
-"qualite_methodo": "correcte",
-"pertinence": 4,
-"pertinence_raison": "Souligne le rôle clinique concret de l'intéroception dans la régulation alimentaire et métabolique.",
+"critere_principal": "significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Illustration de l'impact des capacités intéroceptives sur les comportements alimentaires et le terrain métabolique.",
 "mots_cles_fr": [
 "intéroception",
-"alimentation",
-"glycémie",
-"grossesse"
+"comportement alimentaire",
+"grossesse",
+"glycémie"
 ],
 "titre_court": "Intéroception et glycémie en début de grossesse",
-"conclusion_simple": "Améliorer la conscience corporelle (intéroception) pourrait optimiser les choix alimentaires et la régulation glycémique.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"conclusion_simple": "Une moindre perception des signaux corporels va de pair avec une alimentation moins variée et une glycémie plus élevée en début de grossesse.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-29",
+"consignes": 3,
+"abstract": "b6332512",
+"refaite": true
 },
 "revue_oa": "S151209016"
 },
@@ -151159,38 +151180,43 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "Une neuro-imagerie montre des anomalies cérébrales spécifiques au sexe et au stade de la dépression majeure.",
+"verdict": "Dans la dépression, les altérations cérébrales débutent dans les régions sensorimotrices et intéroceptives, avec une épicentre distinct selon le sexe.",
 "type_etude": "transversale",
 "design": [
-"imagerie multimodale (T1 et fM",
-"comparaison de genre et de sta"
+"imagerie multimodalité",
+"comparaison cas-témoins"
 ],
-"population": "1 170 participants (811 patients avec trouble dépressif majeur et 359 contrôles sains)",
-"intervention": "Imagerie cérébrale structurelle et fonctionnelle en regard des caractéristiques cliniques",
+"population": "1170 participants (811 patients dépressifs et 359 témoins)",
+"intervention": "IRM anatomique (T1) et fonctionnelle de repos (IRMf)",
 "resultats_cles": [
-"Atrophie précoce touchant d'abord les aires sensorimotrices et intéroceptives.",
-"Épicentres pathologiques distincts : gyrus post-central droit chez l'homme, gyrus temporal inférieur gauche chez la femme.",
-"Corrélations cliniques spécifiques (ex. insomnie chez l'homme vs humeur dépressive chez la femme)."
+"Premières anomalies de substance grise localisées dans les zones sensorimotrices et intéroceptives pour les deux sexes",
+"Épicentre masculin précoce dans le gyrus postcentral droit, associé aux symptômes somatiques (insomnie, perte de poids)",
+"Épicentre féminin précoce dans le gyrus temporal inférieur gauche, associé à l'humeur dépressive et l'anxiété psychique"
 ],
-"conclusion": "La dépression présente des mécanismes neuropathologiques sexuo-spécifiques centrés sur des régions sensorimotrices et intéroceptives.",
+"conclusion": "La dépression présente des trajectoires neuropathologiques distinctes selon le sexe, débutant par des réseaux intéroceptifs et sensorimoteurs.",
 "limites": [
-"Design transversal pour l'évaluation des stades",
-"Nécessité de réplication longitudinale"
+"Design transversal pour modéliser une évolution temporelle",
+"Groupes d'âge ou de sévérité potentiellement hétérogènes"
 ],
 "niveau_preuve": 2,
-"qualite_methodo": "non évaluable",
-"pertinence": 4,
-"pertinence_raison": "Implique les aires intéroceptives et sensorimotrices dans la physiopathologie de la dépression selon le sexe.",
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Bases neurobiologiques reliant intéroception, différences de sexe et manifestations anxio-dépressives somatiques.",
 "mots_cles_fr": [
 "dépression",
-"neuro-imagerie",
-"différences sexuelles",
-"intéroception"
+"intéroception",
+"imagerie cérébrale",
+"dimorphisme sexuel"
 ],
-"titre_court": "Différences sexuelles cérébrales dans la dépression",
-"conclusion_simple": "Les substrats neuroanatomiques de la dépression diffèrent entre hommes et femmes, touchant précocement les réseaux intéroceptifs.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Atteintes intéroceptives cérébrales selon le sexe dans la dépression",
+"conclusion_simple": "Les premières atteintes cérébrales dans la dépression touchent les réseaux intéroceptifs, avec des signatures d'imagerie différentes chez l'homme et la femme.",
+"modele": "gemini-3.6-flash",
+"date": "2026-12-29",
+"consignes": 3,
+"abstract": "81bfd893",
+"refaite": true
 },
 "revue_oa": "S184776610"
 },
