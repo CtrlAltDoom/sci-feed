@@ -89,7 +89,43 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "La mortalité infantile chez les Teptyars païens était significativement plus faible que chez la population orthodoxe, avec des causes infectieuses prédominantes.",
+"type_etude": "transversale",
+"design": [
+"analyse historique",
+"données d'archives"
+],
+"population": "Populations païennes (Mari, Udmurt) 1841-1860",
+"intervention": null,
+"resultats_cles": [
+"Taux mortalité 157.48 ‰ et 154.10 ‰",
+"Causes : variole, infections, diarrhées"
+],
+"conclusion": "The author’s conclusions shed light on the specific characteristics of infant mortality among the Mari and Udmurt populations of the Perm Governorate during the pre-reform period.",
+"limites": [
+"données historiques anciennes",
+"biais d'enregistrement"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet : démographie historique.",
+"mots_cles_fr": [
+"mortalité infantile",
+"démographie historique",
+"Russie",
+"XIXe siècle"
+],
+"titre_court": "Mortalité infantile historique en Russie",
+"conclusion_simple": "Étude historique sur la mortalité infantile dans des populations spécifiques au XIXe siècle, sans lien avec la pratique clinique.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "5a942d9d"
+},
 "revue_oa": "S4306540544"
 },
 {
@@ -284,7 +320,41 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Une revue théorique propose que la dysbiose intestinale liée au syndrome des ovaires polykystiques (SOPK) soit un lien causal précoce vers la maladie d'Alzheimer.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "Femmes jeunes atteintes de SOPK / modèles précliniques.",
+"intervention": "Hypothèse physiopathologique (dysbiose, résistance à l'insuline, voie de la kinurénine).",
+"resultats_cles": [
+"Partage de mécanismes communs (résistance à l'insuline, dysrégulation de la LH, voie de la kinurénine).",
+"Proposition d'un axe physiopathologique reliant dysbiose précoce, inflammation et neurodégénérescence.",
+"Suggestion d'études longitudinales et de transplantation de microbiote."
+],
+"conclusion": "La dysbiose liée au SOPK pourrait agir en amont de la neurodégénérescence, offrant une nouvelle fenêtre thérapeutique préventive.",
+"limites": [
+"Hypothèse théorique non encore testée directement comme lien causal",
+"Revue narrative"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors champ direct de la psychogastroentérologie fonctionnelle.",
+"mots_cles_fr": [
+"SOPK",
+"Alzheimer",
+"dysbiose",
+"axe intestin-cerveau"
+],
+"titre_court": "SOPK et Alzheimer : rôle de la dysbiose précoce ?",
+"conclusion_simple": "Hypothèse liant la dysbiose du SOPK jeune à un risque ultérieur de démence via l'axe intestin-cerveau.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "018b3ec6"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-30"
 },
@@ -321,7 +391,41 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Polyphénols n'améliorent pas de façon constante les fonctions cognitives chez l'homme.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Polyphénols inhibent amyloid, tau, modulent cholinergique et voies anti-inflammatoires",
+"Effets sur microbiote intestinal, mais preuves cliniques limitées et faible efficacité cognitive",
+"Stratégies de délivrance (nanotechnologie) visent à améliorer biodisponibilité et ciblage cérébral"
+],
+"conclusion": "Further studies under clinically relevant conditions are needed to clarify polyphenols' therapeutic potential in AD.",
+"limites": [
+"études in vitro et animales",
+"faible biodisponibilité"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "hors sujet de la pratique en psychogastroentérologie",
+"mots_cles_fr": [
+"polyphénols",
+"Alzheimer",
+"mécanismes",
+"bioavailability"
+],
+"titre_court": "Polyphénols dans la maladie d'Alzheimer",
+"conclusion_simple": "Les polyphénols montrent des effets biologiques prometteurs mais leur efficacité clinique reste incertaine, nécessitant davantage d'études humaines.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "19937ac4"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-30"
 },
@@ -358,7 +462,41 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "La supplémentation maternelle en amandes améliore cognition et réduit l'anxiété chez les descendants de rats.",
+"type_etude": "expérimentale",
+"design": [],
+"population": null,
+"intervention": "almond diet vs normal diet",
+"resultats_cles": [
+"Meilleure performance cognitive chez les descendants de mères supplémentées en amandes",
+"Comportement anxieux réduit, barrière intestinale renforcée (ZO-1 ↑, ratio Firmicutes/Bacteroidetes ↑)",
+"Niveaux d'IL-1β diminués, BDNF augmentés, effets neuromodulateurs via l'axe intestino-cerveau"
+],
+"conclusion": "La consommation maternelle d'amandes améliore le ratio Firmicutes/Bacteroidetes, renforce la barrière intestinale et modifie l'axe intestino-cerveau chez les descendants.",
+"limites": [
+"modèle animal",
+"absence de suivi à long terme"
+],
+"niveau_preuve": 3,
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "Maternal almond consumption increased the Firmicutes to Bacteroidetes ratio in the gut and enhanced intestinal barrier integrity, leading to neuromodulatory effects in adolescent male and female offspring through the gut-brain axis.",
+"pertinence": 3,
+"pertinence_raison": "lien avec gut-brain axis et nutrition, pertinent pour troubles fonctionnels",
+"mots_cles_fr": [
+"amandes",
+"gut-brain",
+"cognition",
+"anxiété"
+],
+"titre_court": "Effets de l'amande sur le cerveau adolescent",
+"conclusion_simple": "L'apport maternel en amandes améliore la cognition et diminue l'anxiété chez les descendants, soulignant l'importance du microbiote intestinal.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "44870184"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-30"
 },
@@ -397,7 +535,44 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Pas de différence démontrée entre le stenting du canal pancréatique et les soins standards sur la douleur dans le cancer inopérable.",
+"type_etude": "essai randomisé",
+"design": [
+"pilote",
+"prospectif",
+"ouvert"
+],
+"population": "20 patients ayant un cancer pancréatique inopérable avec douleur et dilatation canalaire",
+"intervention": "Stenting du canal pancréatique + soins standards versus soins standards seuls",
+"resultats_cles": [
+"Différence de 1,00 point sur l'échelle NRS pour la douleur moyenne (IC -0,98 à 2,98).",
+"Pas de bénéfice clair sur la douleur, l'usage d'antalgiques ou la survie."
+],
+"conclusion": "Le stenting était réalisable mais sans bénéfice clinique net sur la douleur.",
+"limites": [
+"petit effectif (n=20)",
+"stade avancé de la maladie"
+],
+"niveau_preuve": 4,
+"critere_principal": "non significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Gestion de la douleur en oncologie digestive, mais méthodologie pilote très limitée.",
+"mots_cles_fr": [
+"cancer du pancréas",
+"stent",
+"douleur",
+"soins palliatifs"
+],
+"titre_court": "Stent pancréatique palliatif et cancer",
+"conclusion_simple": "Le stenting du canal pancréatique ne soulage pas clairement la douleur dans le cancer inopérable.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "d3754e1c"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-30"
 },
@@ -439,7 +614,43 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Les dépistages positifs de santé mentale post-partum sont fréquents chez les patientes atteintes de MICI.",
+"type_etude": "cohorte",
+"design": [
+"rétrospectif",
+"multicentrique"
+],
+"population": "278 patientes atteintes de MICI ayant eu un accouchement (2016-2023)",
+"intervention": "Évaluation rétrospective des scores de santé mentale post-partum",
+"resultats_cles": [
+"19,4 % des patientes ont eu un dépistage positif.",
+"Trouble de l'humeur antérieur (aOR 3,68) et hémorragie du post-partum (aOR 3,98) associés au dépistage positif."
+],
+"conclusion": "Un dépistage ciblé peut améliorer la santé mentale post-partum dans cette cohorte MICI.",
+"limites": [
+"caractère rétrospectif",
+"données manquantes (186/278 analysées)"
+],
+"niveau_preuve": 3,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 4,
+"pertinence_raison": "Anxiété/dépression post-partum chez les patientes MICI, sujet très proche de la psychogastro.",
+"mots_cles_fr": [
+"MICI",
+"post-partum",
+"dépression",
+"anxiété"
+],
+"titre_court": "Santé mentale post-partum et MICI",
+"conclusion_simple": "Les troubles de l'humeur post-partum sont fréquents dans les MICI, liés aux antécédents et complications.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "2df71e1f"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-30"
 },
@@ -722,7 +933,43 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Programme de 8 semaines de mindfulness virtuel feasible chez les survivants d'AVC, avec améliorations exploratoires en compassion de soi.",
+"type_etude": "méthodes mixtes",
+"design": [
+"pilote"
+],
+"population": "8 survivants d'AVC",
+"intervention": "programme mindfulness virtuel",
+"resultats_cles": [
+"Programme feasible: 8/8 enrolled, 100% rétention, forte participation et satisfaction",
+"Effets exploratoires : grande amélioration de la compassion de soi (d=0.80) et stress (d=0.75)",
+"Interviews révèlent acceptabilité, connexion groupe, mais limites à l'acceptation et à la commonness"
+],
+"conclusion": "Programme de 8 semaines de mindfulness virtuel feasible et acceptable, comblant des améliorations exploratoires en compassion de soi et stress.",
+"limites": [
+"échantillon small",
+"absence de groupe contrôle"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "An 8-week synchronous virtual mindfulness program for stroke survivors was feasible, acceptable, and associated with promising exploratory improvements, particularly in self-compassion and perceived stress.",
+"pertinence": 3,
+"pertinence_raison": "pertinent pour les approches psychologiques et la gestion du stress",
+"mots_cles_fr": [
+"mindfulness",
+"AVC",
+"feasibilité",
+"auto-compassion"
+],
+"titre_court": "Programme mindfulness virtuel pour survivants d'AVC",
+"conclusion_simple": "Programme de 8 semaines de mindfulness virtuel est réalisable chez les survivants d'AVC, avec des effets prometteurs sur la compassion de soi et le stress.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "6e8f7cec"
+},
 "revue_oa": "S4210191665",
 "libre_verifie": "2026-12-30"
 },
@@ -760,7 +1007,44 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "L'âge élevé et une psychothérapie antérieure sont associés à une meilleure rétention ; l'usage d'emails anonymes est associé à une rétention moindre.",
+"type_etude": "cohorte",
+"design": [
+"analyse secondaire",
+"essai randomisé"
+],
+"population": "1013 participants (essai IBI pour dépression)",
+"intervention": "intervention sur internet (IBI) pour la dépression",
+"resultats_cles": [
+"Âge élevé (OR=1.21) et psychothérapie antérieure (OR=1.38) associés à la rétention",
+"Emails anonymes associés à une rétention moindre (OR=0.75)",
+"L'adhérence à l'intervention corrélée à la réponse au traitement (r=0.31)"
+],
+"conclusion": "Distinguishing adherence types and considering study-specific factors may help reduce dropout.",
+"limites": [
+"Analyse exploratoire",
+"Données secondaires"
+],
+"niveau_preuve": 3,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Méthodologie de suivi en e-santé, peu spécifique à la psychogastroentérologie.",
+"mots_cles_fr": [
+"adhérence",
+"e-santé",
+"dépression",
+"rétention"
+],
+"titre_court": "Prédicteurs d'adhérence en e-santé",
+"conclusion_simple": "L'anonymat et le profil du patient influencent la rétention dans les interventions numériques, un point à considérer pour les outils digitaux.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "4a5b7b14"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-30"
 },
@@ -794,7 +1078,42 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Une pluie torrentielle entraîne une hausse transitoire des nanoparticules et mobilise les éléments traces dans les sols miniers.",
+"type_etude": "transversale",
+"design": [
+"mesures de terrain",
+"suivi temporel"
+],
+"population": "Eaux souterraines et poreuses d'un ancien site minier",
+"intervention": "Événement de forte pluie (observation)",
+"resultats_cles": [
+"Augmentation par dix des nanoparticules après fortes pluies.",
+"Mobilisation du carbone organique, de l'uranium et du cuivre."
+],
+"conclusion": "Les fractions nanoparticulaires jouent un rôle clé dans la mobilisation des éléments traces en climat changeant.",
+"limites": [
+"Site unique, données observationnelles."
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet (écotoxicologie minière).",
+"mots_cles_fr": [
+"nanoparticules",
+"eaux souterraines",
+"éléments traces",
+"environnement"
+],
+"titre_court": "Mobilisation de nanoparticules post-minières par la pluie",
+"conclusion_simple": "De fortes pluies augmentent la concentration en nanoparticules et polluants dans les sols miniers.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "b1672b2c"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-30"
 },
@@ -832,7 +1151,43 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "La thérapie familiale (FBT-ARFID) maintient une amélioration pondérale supérieure à la thérapie motivationnelle (PMT) à 6 mois chez l'enfant.",
+"type_etude": "essai randomisé",
+"design": [
+"suivi 6 mois",
+"évaluateurs masqués"
+],
+"population": "98 enfants (6-12 ans) avec ARFID de faible poids",
+"intervention": "FBT-ARFID vs thérapie psychoéducative motivationnelle (PMT)",
+"resultats_cles": [
+"FBT-ARFID supérieure à PMT pour le poids (%EBW) à 6 mois",
+"Réduction des symptômes ARFID maintenue dans les deux groupes",
+"16% des participants ont cherché un traitement additionnel"
+],
+"conclusion": "FBT-ARFID maintained superior improvement in %EBW compared to PMT.",
+"limites": [
+"Besoin d'études à plus long terme"
+],
+"niveau_preuve": 4,
+"critere_principal": "significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 5,
+"pertinence_raison": "ARFID est un sujet central pour le clinicien en psychogastroentérologie.",
+"mots_cles_fr": [
+"ARFID",
+"enfant",
+"thérapie familiale",
+"poids"
+],
+"titre_court": "Maintien des effets du traitement ARFID",
+"conclusion_simple": "La thérapie familiale semble plus efficace que la thérapie motivationnelle pour maintenir la prise de poids chez l'enfant avec ARFID.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "19339e67"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-30"
 },
@@ -868,7 +1223,43 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Des symptômes obsessionnels-compulsifs élevés sont associés à une moindre richesse qualitative des souvenirs autobiographiques.",
+"type_etude": "transversale",
+"design": [
+"comparaison de groupes",
+"questionnaires",
+"tâches de mémoire"
+],
+"population": "Échantillon communautaire (N=48 et N=65)",
+"intervention": "Groupes à haut vs bas symptômes OC",
+"resultats_cles": [
+"Pas de différence sur les listes de mots ou quantité de détails.",
+"Moindre qualité épisodique avec des clips audio immersifs."
+],
+"conclusion": "Les différences de mémoire liées aux TOC touchent la qualité qualitative plutôt que la performance objective.",
+"limites": [
+"Échantillon non clinique, tailles réduites."
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 4,
+"pertinence_raison": "Au cœur des sujets (TOC, mémoire, aspects qualitatifs).",
+"mots_cles_fr": [
+"TOC",
+"mémoire autobiographique",
+"symptômes obsessionnels-compulsifs",
+"qualité épisodique"
+],
+"titre_court": "Mémoire et symptômes obsessionnels-compulsifs élevés",
+"conclusion_simple": "Un niveau élevé de TOC altère la qualité subjective des souvenirs plutôt que la quantité d'informations rappelées.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "458052f1"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-30"
 },
@@ -909,7 +1300,44 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Chez la souris exposée à l'éthanol, un mélange probiotique est associé à une meilleure mémoire de reconnaissance et à des modifications hippocampiques.",
+"type_etude": "expérimentale",
+"design": [
+"modèle animal",
+"souris"
+],
+"population": "25 souris mâles C57BL/6 soumises à un régime enrichi puis à de l'éthanol.",
+"intervention": "Mélange probiotique (Lacticaseibacillus rhamnosus L156.4 et Lactococcus lactis NCDO 2118) versus véhicule.",
+"resultats_cles": [
+"Indices de discrimination supérieurs chez les souris traitées par probiotiques.",
+"Corrélation négative entre index de discrimination et consommation d'éthanol.",
+"Upregulation de gènes liés à la plasticité synaptique (Bdnf, Gria1) et à l'immunité (Il4, Il10)."
+],
+"conclusion": "Les probiotiques améliorent la mémoire de reconnaissance et modulent le profil transcriptionnel hippocampique lié à la plasticité et l'immunité chez des souris sous éthanol.",
+"limites": [
+"Modèle animal (souris)",
+"Données de consommation d'éthanol issues d'analyses antérieures"
+],
+"niveau_preuve": 1,
+"critere_principal": "significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Lien axe intestin-cerveau et plasticité, éloigné de la clinique directe.",
+"mots_cles_fr": [
+"probiotiques",
+"axe intestin-cerveau",
+"mémoire",
+"alcool"
+],
+"titre_court": "Probiotiques et mémoire chez la souris (alcool)",
+"conclusion_simple": "Chez la souris, les probiotiques s'associent à une meilleure mémoire et à des gènes hippocampiques modulés.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "283f368e"
+},
 "revue_oa": ""
 },
 {
@@ -1008,7 +1436,37 @@
 "hypnose"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Cet article propose un cadre conceptuel pour personnaliser l'hypnose en fonction des croyances spirituelles et religieuses.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "Cadre conceptuel pour l'hypnose spirituelle et entretien de personnalisation",
+"resultats_cles": [
+"Proposition d'un cadre en six dimensions",
+"Introduction de l'entretien de personnalisation spirituelle"
+],
+"conclusion": "Le cadre proposé offre une base pour concevoir des interventions hypnotiques adaptées aux croyances.",
+"limites": [],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Utile pour adapter l'hypnose aux croyances des patients.",
+"mots_cles_fr": [
+"hypnose",
+"spiritualité",
+"croyances",
+"cadre conceptuel"
+],
+"titre_court": "Cadre conceptuel pour l'hypnose spirituelle",
+"conclusion_simple": "Un cadre conceptuel aide à intégrer les croyances spirituelles dans la pratique de l'hypnose.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "260d6742"
+},
 "revue_oa": ""
 },
 {
@@ -1526,7 +1984,43 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Les enfants opérés d'IM montrent un fardeau symptomatique variable, avec un risque accru d'obstruction à long terme.",
+"type_etude": "cohorte",
+"design": [
+"cohorte"
+],
+"population": "38 répondants enfants opérés d'IM",
+"intervention": null,
+"resultats_cles": [
+"Les enfants IM - ont un fardeau symptomatique plus élevé que les témoins sains (d = -0.58 à -0.69).",
+"Les enfants IM + ont un meilleur score de 'trouble à avaler' mais un pire 'gaz et ballonnement' que les IM -.",
+"ASBO survenue chez 23,5% des IM + contre 9,5% des IM -."
+],
+"conclusion": "Le fardeau symptomatique post-IM varie selon la présentation, avec un risque accru d'obstruction à long terme.",
+"limites": [
+"taux de réponse faible (biais de sélection)",
+"absence de groupe contrôle"
+],
+"niveau_preuve": 3,
+"critere_principal": "significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 5,
+"pertinence_raison": "directement lié aux troubles digestifs fonctionnels",
+"mots_cles_fr": [
+"malrotation",
+"volvulus",
+"GI",
+"enquête"
+],
+"titre_court": "Résultats à long terme des enfants opérés d'IM",
+"conclusion_simple": "Les enfants opérés d'IM ont un fardeau symptomatique variable et un risque accru d'obstruction, nécessitant une vigilance continue.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "946c8fe6"
+},
 "revue_oa": "S42576627"
 },
 {
@@ -1640,7 +2134,43 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Essai RCT 3 bras en cours évaluera l'efficacité d'une thérapie AR autogérée pour réduire symptômes OCD contamination à 6 mois",
+"type_etude": "protocole",
+"design": [
+"multicentrique",
+"randomisé",
+"3 bras"
+],
+"population": "189 adultes C-OCS, recrutés population générale NL/DE/SWE",
+"intervention": "ZeroOCD vs CBT visio vs contrôle liste attente",
+"resultats_cles": [
+"essai en cours",
+"136 randomisés à date",
+"follow-up 6 mois 2027"
+],
+"conclusion": "Essai fournira preuve sur si intervention AR autogérée limitée peut réduire C-OCS et améliorer accès aux soins",
+"limites": [
+"essai en cours, résultats non disponibles à 6 mois"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "intérêt pour approche TOC en pratique",
+"mots_cles_fr": [
+"trouble obsessionnel-compulsif",
+"thérapie cognitivo-comportementale",
+"réalité augmentée"
+],
+"titre_court": "THérapie AR OCD contamination : protocole essai",
+"conclusion_simple": "Essai évaluera si thérapie AR autogérée peut réduire symptômes OCD contamination avec suivi à long terme.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "5d2e8dd2"
+},
 "revue_oa": "S2739058702"
 },
 {
@@ -1753,7 +2283,42 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Les professionnels et patients perçoivent favorablement le développement d'applications pour le dépistage précoce de la dermatite de contact.",
+"type_etude": "qualitative",
+"design": [
+"entretiens semi-dirigés",
+"analyse thématique"
+],
+"population": "7 professionnels de santé et 6 travailleurs avec dermatite de contact",
+"intervention": "Entretiens sur un outil numérique futur",
+"resultats_cles": [
+"Préférence pour des applications avec questionnaires ou photos.",
+"Freins : temps et ergonomie ; leviers : simplicité et sensibilisation."
+],
+"conclusion": "Ces résultats guident la conception d'un outil numérique de dépistage et de collaboration.",
+"limites": [
+"Petit effectif qualitatif, biais de sélection."
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet (dermatologie professionnelle).",
+"mots_cles_fr": [
+"dermatite de contact",
+"outil numérique",
+"collaboration interdisciplinaire",
+"étude qualitative"
+],
+"titre_court": "Outil numérique pour la dermatite de contact professionnelle",
+"conclusion_simple": "Les utilisateurs potentiels souhaitent une application simple pour dépister la dermatite de contact.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "aa65600d"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-30"
 },
@@ -1787,7 +2352,39 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "La détresse psychologique est fréquente dans les cancers cutanés, et les thérapies comportementales améliorent la qualité de vie.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "Patients atteints de cancer de la peau",
+"intervention": "Interventions psychosociales et thérapies comportementales",
+"resultats_cles": [
+"30 % des mélanomes présentent une détresse psychologique significative",
+"Les thérapies comportementales sont en première ligne pour l'anxiété et la dépression"
+],
+"conclusion": "L'intégration des soins psychosociais en oncologie cutanée améliore la qualité de vie et la peur de la récidive.",
+"limites": [
+"Bénéfice de survie non prouvé"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet oncologique éloigné de la gastroentérologie.",
+"mots_cles_fr": [
+"psycho-oncologie",
+"cancer de la peau",
+"anxiété",
+"qualité de vie"
+],
+"titre_court": "Psycho-oncologie cutanée",
+"conclusion_simple": "Les interventions psychosociales améliorent la qualité de vie en oncologie cutanée.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "056faef2"
+},
 "revue_oa": "S195740279",
 "libre_verifie": "2026-12-30"
 },
@@ -3275,7 +3872,40 @@
 "sii"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Revêtements IBS fluorure de haute qualité évalués pour seuils LIDT DUV, méthode diagnostique in situ",
+"type_etude": "expérimentale",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"revêtements IBS fluorure de haute qualité",
+"seuils LIDT DUV élevés",
+"caractéristiques spectrales complètes"
+],
+"conclusion": "Méthode diagnostique in situ améliore reproductivité revêtements IBS fluorure pour lasers DUV",
+"limites": [
+"étude sur matériaux optiques",
+"pas de contexte clinique"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "hors sujet pour psychogastroentérologie",
+"mots_cles_fr": [
+"revêtements optiques",
+"fluorure",
+"laser DUV"
+],
+"titre_court": "Revêtements IBS fluorure laser DUV",
+"conclusion_simple": "Cette étude développe des procédés IBS fluorure pour lasers DUV, sans lien avec la pratique médicale.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "8736719c"
+},
 "revue_oa": "S7407086628",
 "libre_verifie": "2026-12-30"
 },
@@ -3695,7 +4325,40 @@
 "sii"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Approche in situ courant+cible OES définit bornes modes BT-IBS, films amorphes stabilité accrue",
+"type_etude": "expérimentale",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"approche in situ courant+cible OES",
+"bornes modes métallique/transition/empoisonné",
+"films amorphes stabilité accrue transition"
+],
+"conclusion": "Approche diagnostique in situ améliore reproductivité dépôt films diélectriques pour lasers haute énergie",
+"limites": [
+"étude sur matériaux diélectriques",
+"pas de contexte clinique"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "hors sujet pour psychogastroentérologie",
+"mots_cles_fr": [
+"revêtements diélectriques",
+"sputtering IBS",
+"émission optique"
+],
+"titre_court": "Conditions optimales revêtements diélectriques",
+"conclusion_simple": "Cette étude propose une approche diagnostique in situ pour optimiser conditions fabrication revêtements diélectriques, sans implication clinique.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "a125b3b9"
+},
 "revue_oa": "S7407086628",
 "libre_verifie": "2026-12-30"
 },
@@ -3913,7 +4576,40 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Revue synthétise neuroinflammation AD, liens Aβ/tau, biomarqueurs et défis thérapeutiques",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"neuroinflammation feature majeure AD",
+"gènes risque microglial",
+"biomarqueurs TREM2 YKL-40 GFAP TSPO PET"
+],
+"conclusion": "Revue synthétise mécanismes neuroinflammatoires AD, liens Aβ/tau, biomarqueurs et défis thérapeutiques",
+"limites": [
+"essais NSAID négatifs",
+"synthèse non exhaustive des mécanismes"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "intérêt pour axe gut-brain en psychogastro",
+"mots_cles_fr": [
+"neuroinflammation",
+"maladie d'Alzheimer",
+"gut-brain axis"
+],
+"titre_court": "Rôle neuroinflammation Alzheimer",
+"conclusion_simple": "Cette revue synthétise mécanismes neuroinflammatoires Alzheimer, biomarqueurs et défis thérapeutiques, soulignant l'importance du timing et du choix cible.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "903e28d0"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -4025,7 +4721,40 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Ischémie GI liée à l'exercice continuum symptômes bénins à sévères, stratégies atténuent mais preuves limitées",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"débit splanchnique -80% exercice intense",
+"prévalence GI 20-90% selon sport",
+"régime FODMAP atténue symptômes GI"
+],
+"conclusion": "Ischémie GI liée à l'exercice continuum de symptômes bénins à sévères, stratégies nutritionnelles et d'entraînement atténuent mais preuves cliniques limitées",
+"limites": [
+"synthèse narrative pas de méta-analyse",
+"limites diagnostics et essais contrôlés conditions réelles"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "pertinent pour approche GI fonctionnelle",
+"mots_cles_fr": [
+"ischémie GI endurance",
+"splanchnic hypoperfusion",
+"régime FODMAP"
+],
+"titre_court": "Ischémie GI endurance",
+"conclusion_simple": "L'ischémie GI liée à l'exercice va de symptômes bénins à des formes sévères, des stratégies nutritionnelles et d'entraînement atténuent les symptômes, mais les preuves cliniques robustes restent limit",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "789ffdca"
+},
 "revue_oa": "S33826441"
 },
 {
@@ -4065,7 +4794,42 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "L'endoscopie par capsule de l'intestin grêle à distance est jugée faisable par les gastro-entérologues, avec une préférence pour le parcours hybride.",
+"type_etude": "transversale",
+"design": [
+"enquête en ligne"
+],
+"population": "80 gastro-entérologues",
+"intervention": null,
+"resultats_cles": [
+"Parcours hybride préféré (médiane 8/10)",
+"Principales barrières : logistique (61.3%), anxiété patient (51.3%)",
+"Âge avancé et fracture numérique cités par 82.5% des répondants"
+],
+"conclusion": "Les gastro-entérologues considèrent l'endoscopie par capsule à distance faisable chez des patients sélectionnés, le modèle hybride étant le plus accepté.",
+"limites": [
+"petit effectif",
+"biais de déclaration"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Concerne l'organisation des soins en gastro-entérologie et l'anxiété des patients.",
+"mots_cles_fr": [
+"capsule endoscopique",
+"télémédecine",
+"gastro-entérologie"
+],
+"titre_court": "Perceptions de la capsule grêle à distance",
+"conclusion_simple": "Le parcours hybride pour la capsule endoscopique à distance est privilégié par les médecins, mais l'anxiété et l'âge freinent le tout-à-distance.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "aa42f1bd"
+},
 "revue_oa": "S2739144113"
 },
 {
@@ -4094,7 +4858,38 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "L'anastomose iléo-anale avec réservoir en J est devenue la procédure de référence pour la polypose adénomateuse ou la rectocolite hémorragique.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Évolution d'un modèle canin à une chirurgie mini-invasive",
+"Amélioration des résultats patients et de la qualité de vie"
+],
+"conclusion": "L'intervention a évolué pour devenir la procédure de choix grâce aux progrès chirurgicaux et à une meilleure sélection des patients.",
+"limites": [
+"revue narrative"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet chirurgical spécialisé, éloigné de la psychogastroentérologie quotidienne.",
+"mots_cles_fr": [
+"anastomose iléo-anale",
+"rectocolite hémorragique",
+"chirurgie"
+],
+"titre_court": "Historique de l'anastomose iléo-anale",
+"conclusion_simple": "L'anastomose iléo-anale avec réservoir est aujourd'hui bien codifiée pour la RCH et la polypose.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "c30398a1"
+},
 "revue_oa": "S28640989",
 "libre_verifie": "2026-12-30"
 },
@@ -4124,7 +4919,38 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Ce rapport de cas décrit la prise en charge complexe d'une tumeur desmoïde intra-abdominale géante et réfractaire.",
+"type_etude": "étude de cas",
+"design": [],
+"population": "Patiente de 30 ans",
+"intervention": "Traitements systémiques multiples et gestion de la douleur",
+"resultats_cles": [
+"Échec des multiples lignes de traitement systémique",
+"Douleur réfractaire nécessitant des opioïdes"
+],
+"conclusion": "La prise en charge nécessite une approche multidisciplinaire axée sur le contrôle des symptômes.",
+"limites": [
+"Étude de cas unique"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors champ de la psychogastroentérologie fonctionnelle.",
+"mots_cles_fr": [
+"tumeur desmoïde",
+"douleur chronique",
+"approche multidisciplinaire"
+],
+"titre_court": "Tumeur desmoïde intra-abdominale géante",
+"conclusion_simple": "Les tumeurs desmoïdes intra-abdominales requièrent une gestion multidisciplinaire complexe.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "580ba869"
+},
 "revue_oa": "S4404677285"
 },
 {
@@ -4153,7 +4979,37 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Cet article analyse l'anatomie et la physiologie coliques pour expliquer l'hétérogénéité physiopathologique de la constipation.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "Patients souffrant de constipation chronique",
+"intervention": "Revue des mécanismes moteurs et sensoriels coliques",
+"resultats_cles": [
+"Diversité des phénotypes de constipation",
+"Rôle des fonctions motrices et sensorielles du côlon"
+],
+"conclusion": "La compréhension de la physiologie colique est essentielle pour l'évaluation et la prise en charge de la constipation.",
+"limites": [],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 4,
+"pertinence_raison": "Bases physiologiques indispensables pour la prise en charge des troubles fonctionnels intestinaux.",
+"mots_cles_fr": [
+"constipation chronique",
+"côlon",
+"physiologie",
+"motilité"
+],
+"titre_court": "Anatomie et physiologie du côlon et constipation",
+"conclusion_simple": "Connaître la physiologie colique aide à comprendre les phénotypes de constipation.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "080222e4"
+},
 "revue_oa": "S5407051747"
 },
 {
@@ -4182,7 +5038,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Cette revue détaille les interventions diététiques et comportementales dans la constipation chronique.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "Adultes souffrant de constipation chronique",
+"intervention": "Interventions diététiques et modifications du mode de vie",
+"resultats_cles": [
+"Apport en fibres recommandé de 25-35 g/jour",
+"Efficacité supérieure du psyllium sur les symptômes globaux (RR: 1.82)",
+"Impact négatif des troubles du sommeil (OR: 1.47-1.94)"
+],
+"conclusion": "L'approche de la constipation doit être multifactorielle, individualisée et basée sur la physiopathologie.",
+"limites": [
+"Hétérogénéité méthodologique",
+"Prédominance d'études observationnelles"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 4,
+"pertinence_raison": "Directement utile pour les conseils hygiéno-diététiques en syndrome de l'intestin irritable et constipation.",
+"mots_cles_fr": [
+"constipation chronique",
+"fibres",
+"régime",
+"mode de vie"
+],
+"titre_court": "Recommandations diététiques pour la constipation",
+"conclusion_simple": "Une approche multifactorielle incluant fibres et mode de vie est recommandée pour la constipation.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "927c25df"
+},
 "revue_oa": "S5407051747"
 },
 {
@@ -4216,7 +5106,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "La stéatose hépatique métabolique (MASLD) va de pair avec un risque cardiovasculaire accru, aggravé par la fibrose hépatique.",
+"type_etude": "revue narrative",
+"design": [
+"revue de littérature"
+],
+"population": "Patients atteints de stéatose hépatique métabolique (MASLD)",
+"intervention": null,
+"resultats_cles": [
+"La MASLD augmente le risque d'infarctus, d'AVC et d'insuffisance cardiaque.",
+"Le gradient de risque est amplifié par la fibrose."
+],
+"conclusion": "Une prise en charge multidisciplinaire cardio-hépato-métabolique est indispensable.",
+"limites": [
+"hétérogénéité des études incluses"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Lien lointain avec la gastroentérologie fonctionnelle, axe métabolique et hépatique.",
+"mots_cles_fr": [
+"MASLD",
+"risque cardiovasculaire",
+"foie",
+"inflammation"
+],
+"titre_court": "Risque cardiovasculaire dans la MASLD",
+"conclusion_simple": "La MASLD est associée à un risque cardiovasculaire élevé nécessitant un suivi multidisciplinaire.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "c144174c"
+},
 "revue_oa": "S5407051747"
 },
 {
@@ -4245,7 +5169,40 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Revue des systèmes d'administration médicamenteuse innovants pour le RGO visant à améliorer la biodisponibilité et l'observance.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Limites des traitements actuels : suppression acide, récurrence, observance",
+"Potentiel des systèmes mucoadhésifs et nanoparticules"
+],
+"conclusion": "While these innovative technologies show great therapeutic promise, more in-depth preclinical studies and well-designed clinical trials are needed.",
+"limites": [
+"Revue théorique",
+"Nécessite des essais cliniques"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "While these innovative technologies show great therapeutic promise, more in-depth preclinical studies and well-designed clinical trials are needed to determine their safety, efficacy and cost-effectiveness, thereby helping to improve patient outcomes and to further advance GERD management.",
+"pertinence": 2,
+"pertinence_raison": "Contexte pharmacologique utile pour le RGO, mais hors champ psychologique.",
+"mots_cles_fr": [
+"RGO",
+"pharmacologie",
+"observance",
+"traitement"
+],
+"titre_court": "Innovations thérapeutiques dans le RGO",
+"conclusion_simple": "Des technologies d'administration médicamenteuse en développement pourraient améliorer la gestion du RGO, sans impact direct sur la pratique psy.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "baf8dc27"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -4276,7 +5233,42 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Une stratégie chirurgicale améliorée pour les hernies étranglées est associée à moins de complications et de douleurs.",
+"type_etude": "essai non randomisé",
+"design": [
+"comparaison de groupes",
+"étude monocentrique"
+],
+"population": "194 patients avec hernies abdominales étranglées et occlusion intestinale",
+"intervention": "Algorithme chirurgical amélioré versus groupe de comparaison",
+"resultats_cles": [
+"Augmentation des opérations mini-invasives de 24,73 %.",
+"Réduction des complications postopératoires de 34,02 % (Clavien-Dindo)."
+],
+"conclusion": "L'optimisation des tactiques chirurgicales améliore la sécurité et la récupération.",
+"limites": [
+"groupe de comparaison historique ou non randomisé"
+],
+"niveau_preuve": 3,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors champ de la psychogastroentérologie (chirurgie d'urgence).",
+"mots_cles_fr": [
+"hernie étranglée",
+"chirurgie",
+"occlusion intestinale",
+"complications"
+],
+"titre_court": "Chirurgie des hernies étranglées compliquées",
+"conclusion_simple": "Une tactique chirurgicale améliorée réduit les complications des hernies étranglées.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "cb1d066d"
+},
 "revue_oa": "S4210231631"
 },
 {
@@ -4310,7 +5302,43 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "La radiothérapie hypofractionnée est non-inférieure aux schémas conventionnels pour le cancer de la prostate localisé.",
+"type_etude": "méta-analyse",
+"design": [
+"revue systématique",
+"méta-analyse",
+"modèle à effets aléatoires"
+],
+"population": "Hommes atteints d'un cancer de la prostate localisé (n > 12 000)",
+"intervention": "Radiothérapie hypofractionnée ou SBRT versus fractionnement conventionnel",
+"resultats_cles": [
+"Survie sans progression biochimique à 5 ans comparable (84-95 %).",
+"Toxicité tardive similaire dans l'ensemble."
+],
+"conclusion": "L'hypofractionnement est non-inférieur en efficacité oncologique avec une durée de traitement réduite.",
+"limites": [
+"hétérogénéité des protocoles de radiothérapie"
+],
+"niveau_preuve": 5,
+"critere_principal": "significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet (oncologie radiothérapie).",
+"mots_cles_fr": [
+"cancer de la prostate",
+"radiothérapie",
+"hypofractionnement",
+"oncologie"
+],
+"titre_court": "Radiothérapie hypofractionnée de la prostate",
+"conclusion_simple": "L'hypofractionnement est aussi efficace que le traitement conventionnel avec un cours plus court.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "2e7536ca"
+},
 "revue_oa": "S4210231631"
 },
 {
@@ -4339,7 +5367,40 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Cardiac interoceptive accuracy is not consistently altered in autism across lifespan, with inconsistent child/adolescent findings reflecting metacognitive mismatch.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Cardiac interoceptive accuracy not consistently altered in autism across lifespan",
+"ADHD associated with reduced interoceptive accuracy, evidence moderate-quality and limited",
+"Pediatric OT evidence low-level; no RCT, recommend territory-first practice and environmental modifications"
+],
+"conclusion": "Authors advocate territory-first practice, documenting biological, cognitive and affective states before interpreting interoceptive scores, and label interventions as promising rather than evidence-based.",
+"limites": [
+"evidence limited to small uncontrolled or pilot studies",
+"absence of adequately powered randomized controlled trial"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "label interventions as promising or operational rather than evidence-based unless higher-level evidence is cited.",
+"pertinence": 3,
+"pertinence_raison": "relevant for interoception and OT in neurodivergent children",
+"mots_cles_fr": [
+"interoception",
+"autisme",
+"TCC"
+],
+"titre_court": "Interoception en thérapie pédiatrique",
+"conclusion_simple": "Documentez états biologiques, cognitifs et affectifs avant d’interpréter scores et privilégiez modifications environnementales et participation.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "28866d68"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -4562,7 +5623,40 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Autistic women experience heightened coercion and corrective pressure, limited self‑defense capacity, and systemic barriers post‑separation.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "protective interventions",
+"resultats_cles": [
+"Autistic women face heightened coercion, corrective pressure, and limited self‑defense capacity due to intersecting asexuality and autism",
+"Sustained camouflaging, misread communication, and lack of refusal training impede boundary enforcement",
+"Paper proposes a compounding‑vulnerability pathway framework and trauma‑informed policy recommendations"
+],
+"conclusion": "Authors propose a compounding‑vulnerability pathway framework with stage‑matched protective interventions and trauma‑informed policy recommendations for families, communities, educators, clinicians, and policymakers.",
+"limites": [
+"relies on limited lived reflections rather than systematic data",
+"mixes research with community sources, reducing methodological rigor"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "introduces a compounding-vulnerability pathway framework paired with stage-matched protective interventions and delivers actionable, trauma-informed policy recommendations",
+"pertinence": 3,
+"pertinence_raison": "relevant for understanding coercion and policy in autistic women",
+"mots_cles_fr": [
+"asexualité",
+"autisme",
+"violence"
+],
+"titre_court": "Asexualité et autisme : vulnérabilité et protection des femmes",
+"conclusion_simple": "Autistic women face heightened coercion and limited self‑defense, requiring trauma‑informed policies and protective interventions.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "c2194e71"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -4593,7 +5687,42 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Altered self‑related prior precision may explain rubber hand and agency deficits in autism.",
+"type_etude": "autre",
+"design": [
+"autre"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Altered self‑related prior precision may explain rubber hand and agency deficits in autism",
+"Repetitive behaviors may reflect attempts to create predictable environments",
+"Study calls for empirical tests and neurocomputational reinterpretation of interventions"
+],
+"conclusion": "Authors propose that atypical precision weighting of self‑related priors underlies altered sense of self in ASD and suggest empirical tests and neurocomputational re‑evaluation of interventions.",
+"limites": [
+"absence of empirical validation of altered prior hypothesis",
+"unverified oxytocin‑mediated interoceptive attenuation"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "atypical context-dependent precision weighting of self-related priors, which we term an altered prior for a sense of self",
+"pertinence": 3,
+"pertinence_raison": "relevant for understanding self‑perception in autism",
+"mots_cles_fr": [
+"autisme",
+"prédiction",
+"théorie"
+],
+"titre_court": "Altération du sentiment de soi dans l'autisme",
+"conclusion_simple": "L'altération du sentiment de soi en autisme pourrait stemmer de la précision pondérée des priors, ouvrant la voie à des tests empiriques et à une réévaluation neurocomputationale des interventions.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "518b175f"
+},
 "revue_oa": "S4210209682"
 },
 {
@@ -4633,7 +5762,45 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Formal nutrition education is associated with higher intuitive eating scores, and binge eating and BMI are significant predictors, though causality cannot be inferred.",
+"type_etude": "transversale",
+"design": [
+"transversale"
+],
+"population": "200 undergraduate students (100 female, 100 male)",
+"intervention": "nutrition education vs no education",
+"resultats_cles": [
+"Nutrition education associated with higher RHSC and BFCC scores (p<0.01, d≈0.45)",
+"Lifetime binge eating and BMI significantly predict intuitive eating (p<0.01)",
+"Model explains 12.2% of variance; male sex non‑significant"
+],
+"conclusion": "Formal nutrition education is associated with higher intuitive eating scores, and binge eating and BMI are significant predictors, though causality cannot be inferred.",
+"limites": [
+"cross-sectional design limits causal inference",
+"sample limited to Turkish university students"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "Students with nutrition education scored significantly higher on the Reliance on Hunger and Satiety Cues (3.77 ± 0.66 vs. 3.44 ± 0.76; p = 0.001, d = 0.46) and Body-Food Choice Congruence (3.67 ± 0.81 vs. 3.30 ± 0.95; p = 0.003, d = 0.42).",
+"pertinence": 4,
+"pertinence_raison": "relevant for nutrition counseling and intuitive eating in functional GI disorders",
+"mots_cles_fr": [
+"nutrition",
+"intuitive",
+"étudiants"
+],
+"titre_court": "Éducation nutritionnelle et alimentation intuitive",
+"conclusion_simple": "L'éducation nutritionnelle augmente les scores d'alimentation intuitive, et la boulimie ainsi que l'indice de masse corporelle sont des prédicteurs significatifs, mais la causalité reste incertaine.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-30",
+"consignes": 3,
+"a_verifier": [
+"0.45"
+],
+"abstract": "bc9e8271"
+},
 "revue_oa": "S2738534743"
 },
 {
@@ -4728,7 +5895,42 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Adverse childhood experiences are associated with specific difficulties in feeling identification and bodily distance, not with global alexithymia, suggesting targeted interventions.",
+"type_etude": "transversale",
+"design": [
+"transversale"
+],
+"population": "208 adult Chilean participants",
+"intervention": null,
+"resultats_cles": [
+"ACE count positively linked to difficulty identifying feelings and reduced comfortable distance",
+"No significant association with overall alexithymia or bodily awareness scores",
+"Recommend integrating feeling identification and distance regulation in interventions for adults with early adversity"
+],
+"conclusion": "Adverse childhood experiences are associated with specific difficulties in feeling identification and bodily distance, not with global alexithymia, suggesting targeted interventions.",
+"limites": [
+"cross-sectional design limits causal inference",
+"sample limited to Chilean adults"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "Le nombre d'ACEs s'est associé positivement à la difficulté pour identifier les sentiments (β = 0,174, p = 0,014) et négativement à la capacité à trouver une distance cómoda avec l'expérience (β = -0,198, p = 0,005).",
+"pertinence": 3,
+"pertinence_raison": "relevant for linking early adversity to emotional regulation in GI patients",
+"mots_cles_fr": [
+"expériences adverses",
+"conscience corporelle",
+"alexithymie"
+],
+"titre_court": "Expériences adverses en enfance et conscience corporelle",
+"conclusion_simple": "Les ACEs sont liées à des difficultés spécifiques d'identification des sentiments et de distance corporelle, sans lien avec l'alexithymie globale, suggérant des interventions ciblées.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "9dfa4a97"
+},
 "revue_oa": "S4306481413"
 },
 {
@@ -4962,7 +6164,42 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Les outils numériques et l'intelligence artificielle modifient les comportements de santé mais souffrent d'une faible adhésion et d'abandons fréquents.",
+"type_etude": "revue systématique",
+"design": [
+"revue narrative d'essais rando"
+],
+"population": "utilisateurs d'outils numériques de santé",
+"intervention": "outils numériques et IA vs comparateurs variés",
+"resultats_cles": [
+"Applications et trackers augmentent les pas (environ +1800 pas/jour)",
+"Taux d'abandon global poolé d'environ 43%",
+"Données randomisées limitées pour le coaching par grands modèles de langage"
+],
+"conclusion": "Les outils numériques offrent un soutien évolutif, mais l'engagement reste faible et des essais de meilleure qualité sont nécessaires.",
+"limites": [
+"hétérogénéité des études",
+"faible qualité de nombreux essais"
+],
+"niveau_preuve": 5,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Utile pour la e-santé mais peu spécifique à la psychogastroentérologie.",
+"mots_cles_fr": [
+"intelligence artificielle",
+"santé mobile",
+"changement de comportement"
+],
+"titre_court": "IA et outils numériques en médecine",
+"conclusion_simple": "Les outils numériques et applications modifient l'activité mais affichent un taux d'abandon élevé.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "6dbb9ee3"
+},
 "revue_oa": "S84585612"
 },
 {
@@ -4991,7 +6228,45 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Une étude pharmacovigilance vise à quantifier les signaux de disproportionnalité des symptômes obsessionnels-compulsifs induits par les médicaments du système nerveux central.",
+"type_etude": "autre",
+"design": [
+"observationnelle",
+"rétrospective",
+"pharmacovigilance"
+],
+"population": "notons de la base FAERS (États-Unis), médicaments du système nerveux central.",
+"intervention": "Analyse des déclarations d'effets indésirables d'OCD/OCS (FAERS) et régression par rapport à l'occupation des récepteurs.",
+"resultats_cles": [
+"Protocole de pharmacovigilance et pharmacodynamique publié (READUS-PV 2024).",
+"Évaluation des ROR et IC par classes médicamenteuses (N03, N04B, N05A, N06B).",
+"Analyses de sensibilité prévues pour exclure les troubles du contrôle des impulsions."
+],
+"conclusion": "L'étude fournira un catalogue interclasses des métriques de disproportionnalité des TOC induits par les médicaments et des profils d'occupation des récepteurs.",
+"limites": [
+"Données de pharmacovigilance spontanée (biais de notification)",
+"Caractère explorateur et génératif d'hypothèses"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Utile pour repérer des TOC iatrogènes médicamenteux en pratique clinique.",
+"mots_cles_fr": [
+"pharmacovigilance",
+"TOC iatrogène",
+"récepteurs",
+"système nerveux central"
+],
+"titre_court": "TOC induits par les médicaments du SNC (FAERS)",
+"conclusion_simple": "Étude en protocole évaluant les liens entre récepteurs et TOC iatrogènes via la pharmacovigilance.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "1731ac6a"
+},
 "revue_oa": "S7407050956"
 },
 {
@@ -5208,7 +6483,41 @@
 "sii"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "La charge fiscale effective des microentreprises en Amérique latine varie selon les pays, et la simplicité normative ne suffit pas sans protection sociale.",
+"type_etude": "transversale",
+"design": [
+"analyse documentaire et compar"
+],
+"population": "micro, petites et moyennes entreprises de six pays",
+"intervention": null,
+"resultats_cles": [
+"Charge fiscale effective entre 1.1% et 6.0% des ventes annuelles",
+"Importance de la sécurité sociale et de l'accompagnement digital"
+],
+"conclusion": "La simplicité normative ne garantit pas la formalité sans un accompagnement global incluant la sécurité sociale.",
+"limites": [
+"cas hypothétiques",
+"données macroéconomiques variables"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet (économie et fiscalité).",
+"mots_cles_fr": [
+"fiscalité",
+"PME",
+"Amérique latine"
+],
+"titre_court": "Régimes fiscaux des PME en LatAm",
+"conclusion_simple": "La simplicité fiscale ne suffit pas à maintenir la formalité des microentreprises sans filet social.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "dce3f43b"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -5563,7 +6872,44 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "L'âge, l'habitat urbain, les symptômes d'anxiété et certains types d'alimentation sont associés au statut de cas de MICI chez de jeunes adultes.",
+"type_etude": "transversale",
+"design": [
+"analyse secondaire de cas-témo",
+"questionnaire en ligne"
+],
+"population": "148 participants (60 MICI, 88 témoins)",
+"intervention": "comparaison cas-témoins d'expositions",
+"resultats_cles": [
+"Anxiété associée à un odds ratio de 3.312 (IC 95% 1.370-8.007, p = 0.008) pour les MICI",
+"Pain et riz associés à la RCH",
+"Consommation de pain complet inversement associée aux MICI (OR 0.771, p = 0.002)"
+],
+"conclusion": "L'âge, la résidence urbaine, l'anxiété et l'alimentation sont associés au statut de cas de MICI dans cet échantillon exploratoire.",
+"limites": [
+"petit effectif",
+"biais de mémorisation"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 5,
+"pertinence_raison": "Au cœur de la psychogastroentérologie : lien entre anxiété et MICI chez le jeune adulte.",
+"mots_cles_fr": [
+"MICI",
+"anxiété",
+"alimentation",
+"facteurs associés"
+],
+"titre_court": "Facteurs associés aux MICI chez le jeune adulte",
+"conclusion_simple": "L'anxiété et certains facteurs environnementaux vont de pair avec le risque de MICI chez le jeune adulte.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "01626c56"
+},
 "revue_oa": "S2737969411"
 },
 {
@@ -5884,7 +7230,47 @@
 "sii"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "L'électroacupuncture au point ST36 est associée à une amélioration de l'hypersensibilité viscérale chez le rat FD via la régulation du glutamate spinal.",
+"type_etude": "expérimentale",
+"design": [
+"modèle animal",
+"randomisé"
+],
+"population": "75 rats mâles SD (10 jours)",
+"intervention": "Électroacupuncture vs médicament vs agoniste NMDAR",
+"resultats_cles": [
+"EA réduit l'hypersensibilité viscérale (P<0.05)",
+"EA réduit l'expression de protéines synaptiques (P<0.05)",
+"L'agoniste NMDAR annule les effets de l'EA"
+],
+"conclusion": "EA at ST36 may improve visceral hypersensitivity symptoms in FD rats by regulating spinal glutamate transport and pre- and post-synaptic-related proteins, thereby inhibiting synaptic long-term potentiation.",
+"limites": [
+"modèle animal",
+"pas d'extrapolation directe à l'humain"
+],
+"niveau_preuve": 1,
+"critere_principal": "significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Mécanisme neurobiologique de la douleur viscérale, sujet voisin.",
+"mots_cles_fr": [
+"dyspepsie fonctionnelle",
+"électroacupuncture",
+"glutamate",
+"hypersensibilité viscérale"
+],
+"titre_court": "Électroacupuncture et dyspepsie chez le rat",
+"conclusion_simple": "Chez le rat, l'électroacupuncture semble moduler la douleur viscérale via des mécanismes synaptiques spinaux.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"a_verifier": [
+"75"
+],
+"abstract": "26aae46c"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-30"
 },
@@ -5997,7 +7383,44 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Une sonde fluorescente permet de visualiser les fluctuations de sérotonine colique chez la souris atteinte de colite (modèle animal).",
+"type_etude": "expérimentale",
+"design": [
+"modèle animal",
+"in vivo"
+],
+"population": "souris (modèle de colite induite par DSS)",
+"intervention": "sonde fluorescente Cs-OH",
+"resultats_cles": [
+"Sonde sélective pour la sérotonine (limite 0.25 μM)",
+"Visualisation en temps réel de la sérotonine colique",
+"Outil pour étudier l'axe intestin-cerveau"
+],
+"conclusion": "This work provides a powerful molecular tool for delving into the serotonin-mediated mechanisms of IBD.",
+"limites": [
+"Modèle animal",
+"Préclinique"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Intérêt pour les mécanismes de l'axe intestin-cerveau, bien que préclinique.",
+"mots_cles_fr": [
+"sérotonine",
+"MICI",
+"axe intestin-cerveau",
+"imagerie"
+],
+"titre_court": "Sonde de sérotonine chez la souris",
+"conclusion_simple": "Développement d'un outil d'imagerie pour étudier la sérotonine intestinale, utile pour la recherche fondamentale sur l'axe intestin-cerveau.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "8b68054d"
+},
 "revue_oa": "S96873385",
 "libre_verifie": "2026-12-30"
 },
@@ -6037,7 +7460,43 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Chez le rat, la décoction de Fuzi Lizhong atténue les lésions de la barrière intestinale induites par l'infarctus cérébral via l'axe intestin-cerveau.",
+"type_etude": "expérimentale",
+"design": [
+"in vivo",
+"in vitro",
+"modèle animal"
+],
+"population": "Rats et cellules IEC-6",
+"intervention": "Décoction de Fuzi Lizhong (FLD) vs modèle pMCAO / LPS",
+"resultats_cles": [
+"FLD atténue les dommages de la barrière intestinale et les cytokines inflammatoires.",
+"Effet médié par la voie cAMP/PKA via VIP."
+],
+"conclusion": "FLD améliore la lésion intestinale post-infarctus cérébral via l'axe intestin-cerveau.",
+"limites": [
+"Étude préclinique animale et cellulaire."
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Sujet proche (axe intestin-cerveau, barrière intestinale), mais données animales.",
+"mots_cles_fr": [
+"axe intestin-cerveau",
+"barrière intestinale",
+"infarctus cérébral",
+"pharmacologie réseau"
+],
+"titre_court": "Décoction de Fuzi Lizhong et barrière intestinale chez le rat",
+"conclusion_simple": "Chez l'animal, une décoction phyto protège la barrière intestinale après un infarctus cérébral via l'axe intestin-cerveau.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "1a041975"
+},
 "revue_oa": "S73101346",
 "libre_verifie": "2026-12-30"
 },
@@ -6074,7 +7533,43 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Chez la souris 5xFAD, le (6S,9S)-roseoside atténue la pathologie de type Alzheimer via le microbiote et les récepteurs nicotiniques.",
+"type_etude": "expérimentale",
+"design": [
+"in vivo",
+"in vitro",
+"modèle animal"
+],
+"population": "Souris 5xFAD, cellules, zèbre",
+"intervention": "(6S,9S)-roseoside (SG) vs contrôles",
+"resultats_cles": [
+"Réduction des plaques Aβ et des marqueurs inflammatoires.",
+"Implication du microbiote (acétate, L. reuteri) et de la signalisation nAChR."
+],
+"conclusion": "SG atténue les anomalies de type Alzheimer via l'axe microbiote-intestin-cerveau.",
+"limites": [
+"Validation endogène et humaine nécessaire."
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Lien lointain avec la pratique clinique en psychogastroentérologie.",
+"mots_cles_fr": [
+"axe microbiote-intestin-cerveau",
+"Alzheimer",
+"phytothérapie",
+"acétate"
+],
+"titre_court": "Roseoside et pathologie type Alzheimer chez la souris",
+"conclusion_simple": "Un composé végétal module le microbiote et réduit les marqueurs de type Alzheimer chez la souris.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "22a1a102"
+},
 "revue_oa": "S180051340",
 "libre_verifie": "2026-12-30"
 },
@@ -6182,7 +7677,41 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Pas de preuve concluante d'efficacité ou de sécurité de l'alprazolam pour l'insomnie chronique.",
+"type_etude": "revue systématique",
+"design": [],
+"population": "3152 participants adultes insomnia",
+"intervention": "alprazolam vs placebo",
+"resultats_cles": [
+"Pas de preuve concluante d'efficacité ou de sécurité",
+"Avantage modeste versus placebo, non significatif versus comparateur actif",
+"Événements indésirables (somnolence) rapportés, arrêts rares"
+],
+"conclusion": "Le bénéfice clinique de l'alprazolam pour l'insomnie chronique reste incertain.",
+"limites": [
+"suivi court",
+"rapport d'événements indésirables incomplet"
+],
+"niveau_preuve": 5,
+"critere_principal": "non significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "lien faible avec pratique clinique en psychogastroentérologie",
+"mots_cles_fr": [
+"insomnie",
+"benzodiazepine",
+"revue systématique",
+"efficacité"
+],
+"titre_court": "Alprazolam pour l'insomnie adulte",
+"conclusion_simple": "L'alprazolam n'est pas confirmé comme traitement efficace et sûr pour l'insomnie chronique; la CBT-I reste la première option.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "d31d2081"
+},
 "revue_oa": "S183718435",
 "libre_verifie": "2026-12-30"
 },
@@ -6221,7 +7750,44 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Chez la souris lupique, les glucosides totaux de pivoine sont associés à une réduction des comportements anxiodépressifs et à un remodelage microbiotique.",
+"type_etude": "expérimentale",
+"design": [
+"modèle animal",
+"souris"
+],
+"population": "Souris femelles MRL/lpr (modèle de lupus).",
+"intervention": "Administration de glucosides totaux de pivoine (TGP).",
+"resultats_cles": [
+"Amélioration des comportements anxiodépressifs après traitement par TGP.",
+"Réduction de la neuroinflammation (baisse IBA1, cytokines pro-inflammatoires) et restauration du BDNF.",
+"Modification du microbiote intestinal (Bifidobacterium, Lactobacillus) et des métabolites associés."
+],
+"conclusion": "Les TGP offrent un effet thérapeutique potentiel sur les comportements anxiodépressifs liés au lupus, associé au remodelage du microbiote et du métabolisme intestinal.",
+"limites": [
+"Modèle animal (souris MRL/lpr)",
+"Transposabilité clinique incertaine"
+],
+"niveau_preuve": 1,
+"critere_principal": "significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet voisin sur l'axe microbiote-inflammation-anxiété/dépression.",
+"mots_cles_fr": [
+"glucosides de pivoine",
+"anxiété",
+"dépression",
+"microbiote"
+],
+"titre_court": "Pivoine, anxiété et microbiote chez la souris",
+"conclusion_simple": "Chez la souris lupique, la pivoine atténue l'anxiété et la dépression en modulant le microbiote et l'inflammation.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "bf5e8ca2"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-30"
 },
@@ -6287,7 +7853,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Revue théorique proposant le dysfonctionnement mitochondrial astrocytaire comme mécanisme central du trouble bipolaire et cible des traitements.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Mitochondries astrocytaires comme hub pathophysiologique",
+"Rôle du stress précoce et de la dysbiose intestinale",
+"Mécanismes d'action potentiels de la kétamine et psychédéliques"
+],
+"conclusion": "This integrates diverse aspects of BD pathophysiology and has numerous novel future research and treatment implications.",
+"limites": [
+"Modèle théorique",
+"Non clinique"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Sujet psychiatrique éloigné de la pratique en psychogastroentérologie.",
+"mots_cles_fr": [
+"trouble bipolaire",
+"mitochondrie",
+"astrocyte",
+"stress"
+],
+"titre_court": "Mitochondries et trouble bipolaire",
+"conclusion_simple": "Hypothèse théorique sur le rôle des astrocytes dans le trouble bipolaire, sans application clinique immédiate en psychogastro.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "ebd935e2"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-30"
 },
@@ -6325,7 +7925,43 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Une dose de radiation élevée au grand fessier est associée à un risque accru d'incontinence fécale chez les patients traités pour un cancer anal.",
+"type_etude": "cohorte",
+"design": [
+"rétrospectif",
+"analyse multivariée"
+],
+"population": "114 patients (cancer anal)",
+"intervention": "Radiothérapie (dose reçue)",
+"resultats_cles": [
+"OR 1.41 (IC 1.08-1.83) pour 10% d'augmentation de V20 Gy au grand fessier",
+"39% des patients présentent une incontinence fécale"
+],
+"conclusion": "The radiation dose to gluteus maximus was significantly associated with fecal incontinence in anal cancer patients.",
+"limites": [
+"rétrospectif",
+"données déclaratives"
+],
+"niveau_preuve": 3,
+"critere_principal": "significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet voisin : incontinence fécale.",
+"mots_cles_fr": [
+"incontinence fécale",
+"radiothérapie",
+"cancer anal",
+"grand fessier"
+],
+"titre_court": "Radiothérapie pelvienne et incontinence fécale",
+"conclusion_simple": "La dose de radiation reçue par le grand fessier est corrélée à un risque d'incontinence fécale après traitement d'un cancer anal.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "5d0e9db0"
+},
 "revue_oa": "S112974357",
 "libre_verifie": "2026-12-30"
 },
@@ -6362,7 +7998,43 @@
 "sii"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Le syndrome de l'intestin irritable avec constipation est associé à des altérations neuro-immunes muqueuses, potentiellement modulées par le linaclotide.",
+"type_etude": "transversale",
+"design": [
+"étude pilote",
+"imagerie 3D"
+],
+"population": "20 femmes (7 IBS-LIN-, 6 IBS-LIN+, 7 témoins)",
+"intervention": "Comparaison groupes (IBS vs témoins, avec/sans linaclotide)",
+"resultats_cles": [
+"Densité fibres nerveuses hpChAT plus faible chez IBS-LIN+ vs témoins (p=0.036)",
+"Linaclotide modère le lien entre sévérité et proximité mastocytes-nerfs (p=0.026)"
+],
+"conclusion": "IBS-C is associated with mucosal cholinergic, glial, and neuroimmune alterations. Linaclotide may modulate mucosal mast cell-sensory nerve signaling.",
+"limites": [
+"très petit effectif",
+"étude pilote"
+],
+"niveau_preuve": 2,
+"critere_principal": "significatif",
+"conclusion_favorable": "oui",
+"citation": "Linaclotide may modulate mucosal mast cell-sensory nerve signaling.",
+"pertinence": 4,
+"pertinence_raison": "Au cœur du sujet : SII-C, neuro-immunologie.",
+"mots_cles_fr": [
+"SII-C",
+"linaclotide",
+"neuro-immunologie",
+"muqueuse colique"
+],
+"titre_court": "Neuro-immunologie muqueuse et SII-C",
+"conclusion_simple": "Des altérations neuro-immunes muqueuses sont observées dans le SII-C, avec une modulation possible par le linaclotide.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "e59d21a0"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-30"
 },
@@ -6395,7 +8067,44 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "L'augmentation par aripiprazole, risipéridone ou mémantine dans le TOC résistant montre une baisse des scores sans différence significative entre les groupes.",
+"type_etude": "cohorte",
+"design": [
+"rétrospective",
+"comparative"
+],
+"population": "66 patients hospitalisés avec un TOC résistant (aripiprazole n=23, rispéridone n=24, mémantine n=19).",
+"intervention": "Augmentation par aripiprazole, rispéridone ou mémantine associée à des interventions psychologiques.",
+"resultats_cles": [
+"Baisse significative de >20% des scores Y-BOCS dans chaque groupe.",
+"Aucune différence significative entre les trois stratégies d'augmentation.",
+"Aucun patient n'a atteint une réduction de ≥35% du Y-BOCS."
+],
+"conclusion": "Des améliorations précoces des symptômes du TOC sont observées avec les trois augmentations, sans supériorité d'une stratégie.",
+"limites": [
+"Étude rétrospective",
+"Effectif restreint (n=66)"
+],
+"niveau_preuve": 3,
+"critere_principal": "non significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Intéressant pour la prise en charge des TOC résistants en psychiatrie.",
+"mots_cles_fr": [
+"TOC résistant",
+"augmentation",
+"aripiprazole",
+"rispéridone"
+],
+"titre_court": "Augmentation médicamenteuse dans le TOC résistant",
+"conclusion_simple": "Trois options d'augmentation réduisent modérément les TOC résistants sans qu'une se démarque.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "16b4963e"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-30"
 },
@@ -6429,7 +8138,39 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-30",
-"fiche": null,
+"fiche": {
+"verdict": "Cette revue synthétise le rôle de l'activité neuronale dans la progression tumorale via des interactions locales et systémiques (axe cerveau-corps).",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Identification de trois piliers : microenvironnement innervé, thérapie écologique, crosstalk cerveau-corps"
+],
+"conclusion": "These findings provide a rationale for investigating circuit-specific interventions.",
+"limites": [
+"revue narrative",
+"pas de méta-analyse"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet : oncologie fondamentale.",
+"mots_cles_fr": [
+"neurosciences",
+"cancer",
+"microenvironnement",
+"crosstalk"
+],
+"titre_court": "Neurosciences et cancer : revue",
+"conclusion_simple": "L'activité neuronale influence la progression tumorale, ouvrant des pistes pour des thérapies ciblant les circuits nerveux.",
+"modele": "gemini-3.1-flash-lite",
+"date": "2026-12-30",
+"consignes": 3,
+"abstract": "f4ec4bad"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-30"
 },
