@@ -3508,7 +3508,43 @@
 "sii"
 ],
 "ajoute_le": "2026-11-29",
-"fiche": null,
+"fiche": {
+"verdict": "Une analyse bibliométrique de 2010 à 2025 montre une croissance des publications sur la médecine traditionnelle chinoise dans la constipation fonctionnelle.",
+"type_etude": "autre",
+"design": [
+"analyse bibliométrique",
+"recherche documentaire"
+],
+"population": "publications scientifiques mondiales",
+"intervention": "analyse par la base Web of Science, PubMed, Scopus et le logiciel CiteSpace",
+"resultats_cles": [
+"croissance constante des publications annuelles",
+"la Chine est le pays le plus productif",
+"émergence des mots-clés sur le microbiote et le stress oxydatif"
+],
+"conclusion": "L'étude cartographie la structure des connaissances et informe sur les tendances de recherche concernant la constipation fonctionnelle.",
+"limites": [
+"limité aux bases de données interrogées",
+"analyse quantitative de publications"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Cartographie bibliométrique de la recherche sur la constipation fonctionnelle.",
+"mots_cles_fr": [
+"bibliométrie",
+"constipation fonctionnelle",
+"médecine chinoise"
+],
+"titre_court": "Tendances de recherche sur la constipation fonctionnelle",
+"conclusion_simple": "Analyse bibliométrique montrant l'essor des recherches sur le microbiote dans la constipation.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "fc543b55"
+},
 "revue_oa": "S199738284",
 "libre_verifie": "2026-12-29"
 },

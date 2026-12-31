@@ -217,7 +217,43 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Cette étude décrit un programme d'art thérapie pour adolescents avec difficultés émotionnelles, et rapporte des indicateurs d'intelligence émotionnelle et de symptômes d'anxiété et dépressifs.",
+"type_etude": "méthodes mixtes",
+"design": [
+"groupe art thérapie",
+"questionnaires",
+"méthodes qualitatives"
+],
+"population": null,
+"intervention": "Programme Emotions in Colors and Sounds : techniques Ebru, musique classique, réflexion de groupe",
+"resultats_cles": [
+"Indicateurs d'intelligence émotionnelle intrapersonnelle les plus marqués",
+"Scores de dépression (BDI), d'anxiété réactive et personnelle en baisse",
+"Connaissance émotionnelle plus développée : vocabulaire émotionnel plus différencié et reconnaissance des émotions mixtes et complexes"
+],
+"conclusion": "Le programme a montré des effets statistiques sur le développement de l'intelligence émotionnelle et les symptômes d'anxiété et dépressifs chez les adolescents.",
+"limites": [
+"pas de groupe contrôle"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 4,
+"pertinence_raison": "Adolescents avec anxiété, dépression, alexithymie et régulation émotionnelle ; outil non TCC.",
+"mots_cles_fr": [
+"art thérapie",
+"alexithymie",
+"régulation émotionnelle"
+],
+"titre_court": "Programme art thérapie adolescents : émotion",
+"conclusion_simple": "Un programme d'art thérapie a montré des indicateurs d'intelligence émotionnelle et de symptômes d'anxiété et dépressifs, mais sans groupe contrôle.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "599d7027"
+},
 "revue_oa": "S2764517525"
 },
 {
@@ -320,7 +356,40 @@
 "sii"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Cette revue présente un cadre proposé sur les sensations gastro-intestinales et la détresse panique, sans clarifier les relations de causalité.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Rôle des troubles gastro-intestinaux dans la neurobiologie du trouble panique inconnu",
+"Sensations gastro-œsophagiennes, reflux, hypersensibilité fonctionnelle et dyspepsie décrites",
+"Quatre explications du lien gastro-panique reformulées comme prédictions expérimentales"
+],
+"conclusion": "Le acid-panic nexus est un cadre pour tester si les sensations gastro-intestinales sont liées à la détresse panique et fournissent des cibles uniques.",
+"limites": [
+"rôle des troubles gastro-intestinaux non connu",
+"relations de causalité non clarifiées"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 4,
+"pertinence_raison": "Au cœur des sujets : trouble panique, symptômes gastro-intestinaux, interoception, automatisme.",
+"mots_cles_fr": [
+"acid-panic nexus",
+"interoception",
+"détresse panique"
+],
+"titre_court": "Cerveau-gut : sensations et panique",
+"conclusion_simple": "Un cadre propose des liens entre sensations gastro-intestinales et détresse panique, mais des études contrôlées sont nécessaires.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "0260537f"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-31"
 },
@@ -619,7 +688,44 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Chez la souris stressée, le traitement par Chaihu-Shugan-San modifie les comportements de type dépressif, le microbiote, le métabolisme et l'expression hippocampique.",
+"type_etude": "expérimentale",
+"design": [
+"modèle animal",
+"souris soumises à un stress ch"
+],
+"population": "souris",
+"intervention": "Chaihu-Shugan-San ou fluoxétine pendant 7 jours",
+"resultats_cles": [
+"réduction de l'immobilité et restauration de la préférence pour le sucre",
+"modification de l'expression de gènes hippocampiques et des cytokines sériques",
+"modulation du microbiote (Akkermansia, Lactobacillus, Desulfovibrio)"
+],
+"conclusion": "Le traitement produit des réponses comportementales, microbiennes, métaboliques et hippocampiques coordonnées.",
+"limites": [
+"modèle animal",
+"corrélations sans causalité démontrée"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Étude fondamentale sur l'axe intestin-cerveau et la dépression chez la souris.",
+"mots_cles_fr": [
+"axe intestin-cerveau",
+"dépression",
+"microbiote",
+"souris"
+],
+"titre_court": "Effets de Chaihu-Shugan-San chez la souris stressée",
+"conclusion_simple": "Étude animale montrant des effets neuro-immuno-microbiens d'une formule traditionnelle, à confirmer.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "02f91530"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-31"
 },
@@ -657,7 +763,44 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Le stress parental et la charge des aidants sont importants en chirurgie pédiatrique, mais la littérature est hétérogène et fragmentée.",
+"type_etude": "revue systématique",
+"design": [
+"revue de la portée",
+"PRISMA-ScR"
+],
+"population": "76 études, parents et aidants d'enfants en chirurgie pédiatrique",
+"intervention": null,
+"resultats_cles": [
+"Anxiété et incertitude au diagnostic",
+"Fardeau pratique et stress traumatique au suivi",
+"Hétérogénéité des mesures avec plus de 30 instruments"
+],
+"conclusion": "Le stress parental est substantiel mais nécessite des études prospectives rigoureuses et une harmonisation des mesures.",
+"limites": [
+"Études majoritairement quantitatives et monocentriques",
+"Échantillons centrés sur les mères"
+],
+"niveau_preuve": 5,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Utile pour comprendre le fardeau des parents de patients pédiatriques souffrant de troubles digestifs.",
+"mots_cles_fr": [
+"stress parental",
+"chirurgie pédiatrique",
+"aidants",
+"revue"
+],
+"titre_court": "Stress parental en chirurgie pédiatrique",
+"conclusion_simple": "Le stress des aidants est élevé en chirurgie pédiatrique, mais les données manquent d'homogénéité.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "7812ee57"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-31"
 },
@@ -763,7 +906,44 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Ce protocole d'essai évalue l'optimisation d'un traitement numérique ultra-bref pour l'anxiété et la dépression en liste d'attente.",
+"type_etude": "protocole",
+"design": [
+"essai factoriel",
+"randomisé",
+"2x2x2"
+],
+"population": "312 participants en attente de psychothérapie en face-à-face",
+"intervention": "Traitement numérique ultra-bref (composants croisés)",
+"resultats_cles": [
+"Recrutement en cours",
+"108 participants randomisés à ce jour",
+"Résultats attendus fin 2027"
+],
+"conclusion": "L'essai estimera les effets de différents composants numériques sur les symptômes anxieux et dépressifs.",
+"limites": [
+"Aucune donnée analysée à ce stade"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 4,
+"pertinence_raison": "Concerne les interventions numériques brèves pour l'anxiété et la dépression en attente de soins.",
+"mots_cles_fr": [
+"e-santé",
+"anxiété",
+"dépression",
+"protocole"
+],
+"titre_court": "Protocole d'essai pour thérapie numérique brève",
+"conclusion_simple": "Ce protocole étudiera l'efficacité de modules numériques brefs pour l'anxiété et la dépression.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "4f5ce725"
+},
 "revue_oa": "S2739058702",
 "libre_verifie": "2026-12-31"
 },
@@ -868,7 +1048,42 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "La prescription de leucovorine chez les enfants autistes reste rare avant son approbation et s'associe à des comorbidités accrues.",
+"type_etude": "cohorte",
+"design": [
+"rétrospective"
+],
+"population": "283 858 enfants autistes (base MarketScan)",
+"intervention": "Analyse des données de réclamations d'assurance (2015-2023)",
+"resultats_cles": [
+"0,5 % des enfants ont reçu de la leucovorine (1 425 patients).",
+"Épilepsie 3,3 fois plus fréquente chez les utilisateurs de leucovorine."
+],
+"conclusion": "La leucovorine était peu prescrite avant 2025 chez les enfants autistes, avec des profils cliniques spécifiques.",
+"limites": [
+"Données de facturation administrative",
+"Absence de suivi clinique direct"
+],
+"niveau_preuve": 3,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet connexe sur l'autisme et les comorbidités",
+"mots_cles_fr": [
+"autisme",
+"leucovorine",
+"carence en folate",
+"prescription"
+],
+"titre_court": "Leucovorine chez les enfants autistes",
+"conclusion_simple": "Avant 2025, la leucovorine était rarement prescrite chez les enfants autistes, surtout en cas de comorbidités.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "ea013285"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-31"
 },
@@ -1017,7 +1232,43 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Une sensibilisation ciblée par les pairs guidée par l'IA est associée à une meilleure participation et à de meilleurs progrès cliniques.",
+"type_etude": "cohorte",
+"design": [
+"rétrospective",
+"multicentrique"
+],
+"population": "3 108 patients initiant une thérapie par exposition pour TOC",
+"intervention": "Modèle de prédiction d'inobservance et programme de sensibilisation par les pairs",
+"resultats_cles": [
+"Patients contactés : 16,7 séances en moyenne vs 7,7 non contactés.",
+"Amélioration des symptômes de TOC doublée chez les patients contactés."
+],
+"conclusion": "Le suivi ciblés par les pairs améliore l'assiduité et l'efficacité de la thérapie en ligne pour le TOC.",
+"limites": [
+"Design observationnel rétrospectif",
+"Biais d'appariement potentiels"
+],
+"niveau_preuve": 3,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 4,
+"pertinence_raison": "Concerne directement l'adhésion aux TCC et les TOC",
+"mots_cles_fr": [
+"TOC",
+"inobservance",
+"pairs",
+"thérapie en ligne"
+],
+"titre_court": "Adhésion à la thérapie par exposition pour TOC",
+"conclusion_simple": "Une relance ciblée par des pairs améliore la participation et l'efficacité de la thérapie des TOC en ligne.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "072ad286"
+},
 "revue_oa": ""
 },
 {
@@ -1130,7 +1381,43 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Chez la souris, quatre flavonoïdes alimentaires atténuent la colite et modulent l'axe intestin-cerveau pour réduire les troubles cognitifs.",
+"type_etude": "expérimentale",
+"design": [
+"étude sur modèle animal",
+"souris"
+],
+"population": "Modèle murin de colite",
+"intervention": "Administration de quatre flavonoïdes (quercétine, kaempférol, lutéoline, apigénine)",
+"resultats_cles": [
+"Amélioration de la sévérité de la colite",
+"Restauration des performances cognitives par le kaempférol et la quercétine",
+"Renforcement de la barrière intestinale et modification du microbiote"
+],
+"conclusion": "Les flavonoïdes ciblent le microbiote, la barrière intestinale et la neuroinflammation pour prévenir les déficits cognitifs liés à la colite.",
+"limites": [
+"Modèle animal"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "En lien direct avec l'axe intestin-cerveau et les troubles digestifs inflammatoires.",
+"mots_cles_fr": [
+"axe intestin-cerveau",
+"flavonoïdes",
+"colite",
+"microbiote"
+],
+"titre_court": "Flavonoïdes, microbiote et cognition chez la souris",
+"conclusion_simple": "Chez la souris, certains flavonoïdes protègent contre les troubles cognitifs liés à la colite.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "a10f5433"
+},
 "revue_oa": "S4210241007"
 },
 {
@@ -1161,7 +1448,40 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Cette étude conceptualise la modélisation et la catégorisation interoceptives, et suggère que les risques de santé découlent de processus maladaptifs.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Modélisation et catégorisation interoceptives sont des processus distincts",
+"Les risques de santé découlent plus de modélisation/catégorisation maladaptives que d'excès d'interoception",
+"L'adversité précoce peut conférer une vulnérabilité aux défis de santé ultérieurs"
+],
+"conclusion": "La distinction entre modélisation et catégorisation interoceptives avance la compréhension, avec des implications pour la théorie, la mesure et l'intervention.",
+"limites": [
+"construct interoception multidimensionnel et complexe",
+"défis conceptuels et de mesure"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 4,
+"pertinence_raison": "Au cœur des sujets : interoception, modélisation/catégorisation, adversité précoce, implications cliniques.",
+"mots_cles_fr": [
+"interoception",
+"modélisation",
+"catégorisation"
+],
+"titre_court": "Interoception : modélisation et catégorisation",
+"conclusion_simple": "La distinction entre modélisation et catégorisation interoceptives aide à comprendre les risques de santé, mais des études cliniques sont nécessaires.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "2034cfa4"
+},
 "revue_oa": "S163345920"
 },
 {
@@ -1334,7 +1654,36 @@
 "hypnose"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Cet ouvrage historique et théorique explore l'histoire du magnétisme animal de Mesmer et ses liens avec l'hypnose non verbale.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Examen historique du magnétisme animal et de la crise mesmérienne",
+"Parallèle entre les théories de Mesmer et l'anatomie planétaire de Robert Fludd"
+],
+"conclusion": "Le mesmérisme représente une forme d'hypnose non verbale ancienne ancrée dans l'histoire des pratiques thérapeutiques.",
+"limites": [],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Intéressant pour l'histoire de l'hypnose, mais loin de la pratique clinique gastro.",
+"mots_cles_fr": [
+"hypnose non verbale",
+"mesmérisme",
+"histoire de l'hypnose"
+],
+"titre_court": "Histoire du magnétisme animal de Mesmer",
+"conclusion_simple": "Un aperçu historique sur les origines non verbales de l'hypnose, sans application clinique directe en gastroentérologie.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "faea7619"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -1370,7 +1719,42 @@
 "sii"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Cette étude de cohorte montre qu'une exposition au sémaglutide en vie réelle et un HbA1c initial élevé sont associés au risque de rétinopathie.",
+"type_etude": "cohorte",
+"design": [
+"rétrospective",
+"émulation d'essai cible"
+],
+"population": "467 patients diabétiques de type 2 avec hyperglycémie réfractaire",
+"intervention": "Exposition au sémaglutide",
+"resultats_cles": [
+"Modèle SurvDNN performant (C-index = 0,892)",
+"HbA1c initial > 9,0 % associé à un risque accru de rétinopathie diabétique menaçant la vision"
+],
+"conclusion": "L'intégration des schémas d'exposition au sémaglutide améliore la prédiction du risque de rétinopathie.",
+"limites": [
+"effectif restreint",
+"données observationnelles"
+],
+"niveau_preuve": 3,
+"critere_principal": "significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet, concerne la diabétologie et la rétinopathie.",
+"mots_cles_fr": [
+"sémaglutide",
+"diabète",
+"rétinopathie"
+],
+"titre_court": "Sémaglutide et risque de rétinopathie",
+"conclusion_simple": "Un taux d'HbA1c élevé sous sémaglutide est associé à un risque accru de complications rétiniennes.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "f551e5ad"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-31"
 },
@@ -1466,7 +1850,36 @@
 "sii"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Ce guide pratique explique les modalités d'inscription au CNPJ pour les personnes physiques exerçant une activité économique au Brésil.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Présentation du CNPJ technique pour personnes physiques",
+"Instructions pratiques et calendrier d'application fiscale"
+],
+"conclusion": "Le guide fournit des informations essentielles pour la conformité fiscale des contribuables concernés.",
+"limites": [],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet total, droit fiscal brésilien.",
+"mots_cles_fr": [
+"fiscalité",
+"Brésil",
+"réglementation"
+],
+"titre_court": "Guide fiscal du CNPJ au Brésil",
+"conclusion_simple": "Document sans rapport avec la psychologie ou la gastroentérologie.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "b8428784"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -2072,7 +2485,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Ce protocole de revue systématique vise à synthétiser les données mondiales sur l'incidence et la réparation des fistules obstétricales.",
+"type_etude": "protocole",
+"design": [
+"revue systématique",
+"méta-analyse"
+],
+"population": "Études observationnelles et interventionnelles sur les fistules obstétricales",
+"intervention": "Synthèse de la littérature et analyses de sous-groupes régionaux",
+"resultats_cles": [
+"Recherche bibliographique exhaustive en cours",
+"Évaluation de l'incidence et des taux de récurrence"
+],
+"conclusion": "Cette revue synthétisera les données sur les fistules obstétricales et leurs issues chirurgicales.",
+"limites": [
+"Hétérogénéité méthodologique des études incluses"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors champ clinique de la psychogastroentérologie.",
+"mots_cles_fr": [
+"fistule obstétricale",
+"méta-analyse",
+"protocole"
+],
+"titre_court": "Protocole : revue sur la fistule obstétricale",
+"conclusion_simple": "Ce protocole de revue évaluera les données mondiales sur les fistules obstétricales.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "1e1cd173"
+},
 "revue_oa": "S7407050956"
 },
 {
@@ -2137,7 +2584,44 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Les patients symptomatiques différaient par la sensibilité interoceptive et l'alexithymie, mais pas par la charge des PVC ou les caractéristiques ECG.",
+"type_etude": "transversale",
+"design": [
+"cross-seculaire",
+"contrôles appariés",
+"régression ajustée"
+],
+"population": "patients âgés 18–50 ans avec des PVCs idiopathiques fréquents, sans autres arythmies ni maladie cardiaque structurelle ; symptomatiques n=30, asymptomatiques n=25, contrôles n=36",
+"intervention": null,
+"resultats_cles": [
+"Précision de tapping (phase) plus élevée chez les patients symptomatiques que chez les contrôles, dans les analyses principales et de sensibilité.",
+"BPQ-SF et échelle d'alexithymie plus élevées chez les patients symptomatiques que dans les autres groupes ; BPQ-SF associée à la présence de symptômes.",
+"Pas de différence significative de la charge des PVC ou des caractéristiques ECG entre symptomatiques et asymptomatiques ; charge des PVC plus élevée chez les asymptomatiques (p=0.05)."
+],
+"conclusion": "La présence de symptômes était associée à des différences de sensibilité interoceptive et d'alexithymie, mais pas à la charge des PVC ou aux caractéristiques ECG.",
+"limites": [
+"étude transversale",
+"petit effectif"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Sujet voisin : interoception cardiaque, symptômes PVC, alexithymie, mais hors pratique principale.",
+"mots_cles_fr": [
+"interoception cardiaque",
+"symptômes PVC",
+"alexithymie"
+],
+"titre_court": "Symptômes PVC et interoception : alexithymie",
+"conclusion_simple": "Les patients symptomatiques différaient par la sensibilité interoceptive et l'alexithymie, mais pas par la charge des PVC.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "48c545b8"
+},
 "revue_oa": "S2736780684"
 },
 {
@@ -2501,7 +2985,41 @@
 "hypnose"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Ce manuel de formation présente les bases théoriques et pratiques de l'hypnose classique et moderne pour les professionnels de santé.",
+"type_etude": "autre",
+"design": [
+"compendium thématique",
+"support pédagogique"
+],
+"population": "Médecins, psychologues et psychothérapeutes",
+"intervention": "Formation de base à l'hypnose",
+"resultats_cles": [
+"Couverture des fondements théoriques et neurophysiologiques de l'hypnose",
+"Description des techniques d'induction et de la communication hypnotique"
+],
+"conclusion": "Ce manuel structure la formation supervisée aux techniques hypnotiques de base.",
+"limites": [
+"absence d'évaluation empirique de l'outil"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Utile pour structurer l'enseignement de l'hypnose, bien que généraliste.",
+"mots_cles_fr": [
+"hypnose",
+"formation",
+"technique hypnotique"
+],
+"titre_court": "Manuel de base d'hypnose clinique",
+"conclusion_simple": "Un support pédagogique solide pour l'apprentissage des techniques d'induction hypnotique.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "2642eca7"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -2530,7 +3048,40 @@
 "hypnose"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Ce manuel pédagogique propose un cursus structuré pour la formation des professionnels aux approches classiques et modernes de l'hypnose.",
+"type_etude": "autre",
+"design": [
+"compendium thématique"
+],
+"population": "Professionnels de santé (médecins, psychologues)",
+"intervention": "Formation de base en hypnose",
+"resultats_cles": [
+"Intégration des fondements théoriques, éthiques et pratiques de l'hypnose",
+"Outils linguistiques et gestion des erreurs courantes en induction"
+],
+"conclusion": "L'ouvrage sert de ressource éducative pour les formations supervisées en hypnose.",
+"limites": [
+"données purement didactiques sans validation expérimentale"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Proche de l'article précédent, utile pour la formation en hypnose.",
+"mots_cles_fr": [
+"hypnose",
+"pédagogie",
+"formation professionnelle"
+],
+"titre_court": "Guide de formation à l'hypnose",
+"conclusion_simple": "Ouvrage didactique utile pour l'apprentissage des bases de la communication hypnotique.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "6f36abf9"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -2559,7 +3110,38 @@
 "hypnose"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Cette étude est un protocole de revue exploratoire cartographiant l'hétérogénéité des interventions par hypnose pour l'accouchement.",
+"type_etude": "protocole",
+"design": [
+"revue exploratoire"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Cartographie de l'hétérogénéité des interventions",
+"Recherche dans PubMed et Scopus"
+],
+"conclusion": "L'étude fournira une carte de l'hétérogénéité des interventions et des recommandations pour de futurs essais.",
+"limites": [],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors champ clinique direct (obstétrique).",
+"mots_cles_fr": [
+"hypnose",
+"accouchement",
+"revue"
+],
+"titre_court": "Protocole revue hypnose accouchement",
+"conclusion_simple": "Protocole de revue exploratoire sur l'hétérogénéité de l'hypnose en obstétrique.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "3250f049"
+},
 "revue_oa": "S7407050956"
 },
 {
@@ -2590,7 +3172,38 @@
 "hypnose"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Ce document présente le programme d'un cours de base en hypnose pour professionnels de santé.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Programme de 160 heures sur 8 week-ends",
+"Fondements, induction et applications cliniques"
+],
+"conclusion": "Le cours est conçu comme une ressource éducative structurée pour la formation de base.",
+"limites": [
+"Pas de données empiriques"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet connexe (formation en hypnose).",
+"mots_cles_fr": [
+"formation",
+"hypnose",
+"programme"
+],
+"titre_court": "Programme de cours d'hypnose",
+"conclusion_simple": "Programme détaillé d'une formation de base en hypnose clinique.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "f6610675"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -2619,7 +3232,38 @@
 "hypnose"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Ce manuel présente un cours pratique d'hypnoanalgésie destiné aux professionnels formés.",
+"type_etude": "autre",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Système de formation SPIRAL 80:20",
+"Applications cliniques multiples"
+],
+"conclusion": "L'hypnoanalgésie nécessite une formation rigoureuse et le maintien du diagnostic médical.",
+"limites": [
+"Pas d'évaluation empirique"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Utile pour la gestion de la douleur en hypnothérapie.",
+"mots_cles_fr": [
+"hypnoanalgésie",
+"douleur",
+"formation"
+],
+"titre_court": "Manuel d'hypnoanalgésie pratique",
+"conclusion_simple": "Présentation d'une méthode de formation à l'hypnoanalgésie clinique.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "fc82ae07"
+},
 "revue_oa": "S4306400562"
 },
 {
@@ -2649,7 +3293,44 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Une revue narrative suggère que les interventions musicales universitaires réduisent stress et anxiété, malgré des limites méthodologiques.",
+"type_etude": "revue narrative",
+"design": [
+"synthèse narrative",
+"recherche ciblée PubMed"
+],
+"population": "étudiants universitaires (7 rapports empiriques, n non totalisé)",
+"intervention": "interventions basées sur la musique vs silence ou comparateurs variés",
+"resultats_cles": [
+"programmes multi-séances efficaces sur stress et anxiété",
+"essai d'écoute musicale brève non supérieur au silence",
+"rôle indépendant de la musique non établi dans les approches multicomposants"
+],
+"conclusion": "les programmes musicaux constituent un soutien complémentaire potentiel pour la santé mentale étudiante",
+"limites": [
+"couverture de recherche limitée",
+"absence de criblage indépendant"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "Several multi-session programmes showed promising results for stress and anxiety",
+"pertinence": 2,
+"pertinence_raison": "Sujet voisin, utile pour les interventions psychologiques de groupe et la gestion du stress.",
+"mots_cles_fr": [
+"musique",
+"stress",
+"anxiété",
+"étudiants"
+],
+"titre_court": "Interventions musicales et santé mentale étudiante",
+"conclusion_simple": "La musique offre un soutien complémentaire potentiel contre le stress étudiant, mais les preuves restent fragiles.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "49afaf90"
+},
 "revue_oa": "S4210198394"
 },
 {
@@ -2749,7 +3430,41 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Cette revue méthodologique rétrospective compare les arrêts de traitement par ISRS versus placebo dans les essais sur le TOC.",
+"type_etude": "revue narrative",
+"design": [
+"rétrospective"
+],
+"population": "Adultes avec trouble obsessivo-compulsif (données d'essais)",
+"intervention": "Comparaison arrêts pour effets indésirables vs inefficacité (ISRS vs placebo)",
+"resultats_cles": [
+"Protocole rétrospectif sans enregistrement prospectif préalable."
+],
+"conclusion": "L'étude présente la méthodologie d'une revue des arrêts de traitement par ISRS dans le TOC.",
+"limites": [
+"Absence de résultats cliniques dans ce protocole",
+"Non enregistré prospectivement"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Concerne les traitements médicamenteux du TOC",
+"mots_cles_fr": [
+"TOC",
+"ISRS",
+"arrêt de traitement",
+"effets secondaires"
+],
+"titre_court": "Arrêts des ISRS dans le TOC",
+"conclusion_simple": "Protocole méthodologique évaluant les motifs d'arrêt des ISRS dans le trouble obsessivo-compulsif.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "8c7d6424"
+},
 "revue_oa": "S7407050956"
 },
 {
@@ -2784,7 +3499,44 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Les modèles de langage affichent des taux élevés de réponses excessives et d'anxiété induite pour les utilisateurs souffrant de TOC.",
+"type_etude": "transversale",
+"design": [
+"évaluation comparative de 7 LL",
+"jeu de données annoté par des "
+],
+"population": "205 requêtes liées à l'anxiété de santé déclenchées par les TOC",
+"intervention": "7 grands modèles de langage (US et chinois) évalués sur des requêtes cliniques",
+"resultats_cles": [
+"taux de bascule de réponse de 7 à 26 %",
+"taux de contournement/hésitation de 49 à 67 %",
+"ton alarmiste persistant malgré un risque faible"
+],
+"conclusion": "les réponses excessives des LLM peuvent aggraver la détresse des utilisateurs anxieux",
+"limites": [
+"absence d'évaluation en situation réelle",
+"biais inhérents aux jeux de données synthétiques"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Intéressant pour comprendre l'impact des outils numériques sur l'anxiété de santé et les TOC.",
+"mots_cles_fr": [
+"intelligence artificielle",
+"TOC",
+"anxiété de santé",
+"prudence"
+],
+"titre_court": "Prudence excessive des LLM face aux TOC",
+"conclusion_simple": "Les IA médicales affichent souvent un excès de prudence anxiogène pour les patients souffrant de TOC.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "1c2a0c15"
+},
 "revue_oa": "S4306400194"
 },
 {
@@ -2814,7 +3566,40 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "L'article discute de l'utilisation potentielle de capteurs portables et de l'intelligence artificielle pour surveiller les TOC chez les étudiants en ingénierie, sans fournir de données empiriques.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "étudiants en ingénierie",
+"intervention": "capteurs portables et intelligence artificielle pour surveiller les symptômes de TOC",
+"resultats_cles": [
+"aucun résultat empirique présenté",
+"discussion sur la vulnérabilité des étudiants aux TOC"
+],
+"conclusion": "Les technologies portables et l'IA pourraient aider à évaluer les symptômes de TOC chez les étudiants.",
+"limites": [
+"absence de données empiriques",
+"étude théorique"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet, orientation technologique et population étudiante spécifique.",
+"mots_cles_fr": [
+"TOC",
+"étudiants",
+"technologie portable",
+"intelligence artificielle"
+],
+"titre_court": "Capteurs et TOC chez les étudiants",
+"conclusion_simple": "Article théorique sans données cliniques, non applicable directement en pratique.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "4b5bfaac"
+},
 "revue_oa": "S4210180746",
 "libre_verifie": "2026-12-31"
 },
@@ -2854,7 +3639,45 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Chez le lapin, une plateforme piézoélectrique activée par ultrasons module la régénération ostéochondrale selon l'amplitude électrique.",
+"type_etude": "expérimentale",
+"design": [
+"modèle animal",
+"profilage transcriptomique",
+"stimulation ultrasonore transc"
+],
+"population": "cellules souches de moelle osseuse et modèles animaux de défauts ostéochondraux",
+"intervention": "implant bilayer piézoélectrique stimulé par ultrasons transcutanés",
+"resultats_cles": [
+"haute amplitude favorisant la maturation chondrogénique",
+"basse amplitude favorisant l'engagement ostéogénique",
+"intégration ostéochondrale améliorée in vivo sans toxicité systémique"
+],
+"conclusion": "cette approche par dose électrique programmable permet une régénération ostéochondrale ciblée",
+"limites": [
+"validation spécifique du crâne encore nécessaire",
+"suivi court"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet, domaine de la bio-ingénierie orthopédique.",
+"mots_cles_fr": [
+"régénération ostéochondrale",
+"ultrasons",
+"piézoélectricité",
+"ingénierie tissulaire"
+],
+"titre_court": "Ultrasons et régénération ostéochondrale (souris/lapin)",
+"conclusion_simple": "Une stimulation électrique par ultrasons guide in vivo la régénération osseuse et cartilagineuse.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "2c33c1bb"
+},
 "revue_oa": "S4210231351"
 },
 {
@@ -2893,7 +3716,45 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "La connectivité fonctionnelle thêta basale est associée à la variabilité de la réponse à la sismothérapie ou TMS dans les TOC.",
+"type_etude": "cohorte",
+"design": [
+"analyse rétrospective",
+"données EEG de repos",
+"modèle de machine learning SVM"
+],
+"population": "91 patients souffrant de TOC traités par TMS pendant 15 jours",
+"intervention": "stimulation magnét transcrânienne répétitive (TMS)",
+"resultats_cles": [
+"anxiété et dépression basales plus faibles chez les bons répondants",
+"connectivité thêta frontopariétale-attentionnelle diminuée chez les répondeurs",
+"AUC de 0.66 pour la classification par SVM"
+],
+"conclusion": "la connectivité thêta en source-espace prédit partiellement la réponse thérapeutique à la TMS dans les TOC",
+"limites": [
+"design rétrospectif",
+"faible pouvoir prédictif de l'AUC"
+],
+"niveau_preuve": 3,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "En lien direct avec la prise en charge des TOC résistants et les biomarqueurs de neuromodulation.",
+"mots_cles_fr": [
+"TOC",
+"TMS",
+"EEG",
+"connectivité fonctionnelle"
+],
+"titre_court": "EEG et prédiction de la réponse à la TMS dans les TOC",
+"conclusion_simple": "La connectivité EEG pré-traitement aide à anticiper l'efficacité de la TMS dans les TOC.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "10f7d116"
+},
 "revue_oa": "S84074229",
 "libre_verifie": "2026-12-31"
 },
@@ -3102,7 +3963,42 @@
 "sii"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "L'aloès riche en fibres atténue la constipation induite par la loperamide chez la souris et module le microbiote intestinal.",
+"type_etude": "expérimentale",
+"design": [
+"modèle animal"
+],
+"population": "Souris",
+"intervention": "Aloe vera riche en fibres vs constipation induite par lopéramide",
+"resultats_cles": [
+"Augmentation de l'excrétion fécale et de l'eau dans les selles.",
+"Modification de la diversité du microbiote et hausse des AGFA."
+],
+"conclusion": "L'aloès riche en fibres améliore la constipation chez la souris via des effets sur le microbiote et les métabolites.",
+"limites": [
+"Modèle animal (souris)",
+"Extrapolation clinique incertaine"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Lien fibres, microbiote et transit (syndrome de l'intestin irritable)",
+"mots_cles_fr": [
+"constipation",
+"fibres",
+"aloès",
+"microbiote"
+],
+"titre_court": "Aloès et constipation chez la souris",
+"conclusion_simple": "Chez la souris, l'aloès riche en fibres améliore la constipation en modifiant le microbiote intestinal.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "65170889"
+},
 "revue_oa": "S110785341"
 },
 {
@@ -3197,7 +4093,38 @@
 "psychogastro"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Cette étude est un protocole de revue exploratoire sur les liens entre pesticides et troubles neuroimmunoendocriniens.",
+"type_etude": "protocole",
+"design": [
+"revue exploratoire"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Cartographie des mécanismes neuroimmunométaboliques",
+"Intégration de l'axe intestin-cerveau"
+],
+"conclusion": "L'objectif est d'identifier les lacunes pour guider la recherche future.",
+"limites": [],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet biologique voisin (axe intestin-cerveau).",
+"mots_cles_fr": [
+"pesticides",
+"axe intestin-cerveau",
+"revue"
+],
+"titre_court": "Protocole revue pesticides et microbiote",
+"conclusion_simple": "Protocole de revue sur l'impact des toxiques environnementaux et l'axe intestin-cerveau.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "efa6d389"
+},
 "revue_oa": "S7407050956"
 },
 {
@@ -3428,7 +4355,44 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "La maladie d'Hirayama peut se manifester par des tremblements et une incoordination chez le jeune musicien.",
+"type_etude": "étude de cas",
+"design": [
+"rapport de cas clinique",
+"imagerie par résonance magnéti"
+],
+"population": "un jeune homme de 20 ans guitariste",
+"intervention": "gestion conservatrice (évitement de la flexion cervicale et minerve)",
+"resultats_cles": [
+"tremblement progressif de la main gauche jouant de la guitare",
+"atrophie des muscles de la main et asymétrie de force",
+"IRM cervicale en flexion confirmant la myélopathie"
+],
+"conclusion": "cette pathologie rare doit être évoquée devant des troubles moteurs distaux unilatéraux chez le jeune",
+"limites": [
+"étude de cas unique",
+"absence de généralisabilité"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors sujet clinique (neurologie pure / chirurgie orthopédique).",
+"mots_cles_fr": [
+"maladie d'Hirayama",
+"tremblement",
+"myélopathie cervicale",
+"cas clinique"
+],
+"titre_court": "Maladie d'Hirayama révélée par la guitare",
+"conclusion_simple": "Un tremblement distal chez le jeune adulte peut révéler une maladie d'Hirayama, visible en IRM de flexion.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "90534e06"
+},
 "revue_oa": "S2764418376"
 },
 {
@@ -3531,7 +4495,41 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Cette étude de cas analyse les comportements de répétition automatique au cours d'un délire hyperactif chez une patiente immunodéprimée.",
+"type_etude": "étude de cas",
+"design": [
+"rapport de cas clinique"
+],
+"population": "Une patiente atteinte d'un déficit immunitaire lié au VIH avec délire hyperactif",
+"intervention": "Évaluation clinique et analyse psychopathologique",
+"resultats_cles": [
+"Présence de comportements de type comptage et écriture répétitive",
+"Simulation de symptômes obsessionnels compulsifs par altération des circuits fronto-sous-corticaux"
+],
+"conclusion": "Les phénomènes de répétition automatique dans le délire peuvent simuler des symptômes obsessionnels et proviennent de dysfonctions attentionnelles.",
+"limites": [
+"Étude de cas unique"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet éloigné, pertinent pour le diagnostic différentiel avec les TOC.",
+"mots_cles_fr": [
+"délire",
+"TOC",
+"compulsion",
+"étude de cas"
+],
+"titre_court": "Délire ou TOC : rapport de cas",
+"conclusion_simple": "Ce cas clinique illustre la confusion possible entre automatismes de délire et symptômes obsessionnels.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "94d139c2"
+},
 "revue_oa": "S2764927246"
 },
 {
@@ -3563,7 +4561,41 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Ce rapport de cas rapporte une diminution des symptômes de hyperphagie boulimique sous méthylphénidate chez une adolescente.",
+"type_etude": "étude de cas",
+"design": [
+"rapport de cas"
+],
+"population": "Une adolescente de 17 ans",
+"intervention": "Méthylphénidate à courte durée d'action",
+"resultats_cles": [
+"Réduction des scores BES après un mois",
+"Diminution de l'IMC sans effets indésirables"
+],
+"conclusion": "Les psychostimulants sont une option thérapeutique potentiellement efficace dans les troubles des conduites alimentaires.",
+"limites": [
+"Étude de cas unique",
+"Absence de groupe contrôle"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "We would emphasize the necessity to conduct further studies on the treatment of BED in children and adolescents, and we consider psychostimulants to be a potentially effective and well-tolerated therapeutic option.",
+"pertinence": 2,
+"pertinence_raison": "Concerne les troubles des conduites alimentaires (ARFID, TCA).",
+"mots_cles_fr": [
+"TCA",
+"hyperphagie",
+"TDAH"
+],
+"titre_court": "Méthylphénidate dans l'hyperphagie (cas)",
+"conclusion_simple": "Cas clinique préliminaire suggérant un effet du méthylphénidate sur l'hyperphagie boulimique.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "bcfcb333"
+},
 "revue_oa": "S2764927246"
 },
 {
@@ -3594,7 +4626,40 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Un cas clinique suggère qu'une pharmacothérapie psychiatrique conventionnelle peut induire un émoussement cognitif chez un étudiant neurodivergent.",
+"type_etude": "étude de cas",
+"design": [],
+"population": "1 étudiant en pharmacie neurodivergent",
+"intervention": "psychotropes conventionnels (ISRS, antipsychotiques, anxiolytiques, régulateurs d'humeur)",
+"resultats_cles": [
+"Arrêt du traitement suite à un émoussement cognitif et une dissociation.",
+"Altération des fonctions exécutives."
+],
+"conclusion": "Le cas souligne la nécessité d'une psychopharmacologie nuancée intégrant le profil neurodivergent.",
+"limites": [
+"étude de cas unique",
+"absence de généralisabilité"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Illustration de l'impact des psychotropes sur la cognition chez les profils neurodivergents.",
+"mots_cles_fr": [
+"neurodivergence",
+"psychopharmacologie",
+"fonctions exécutives",
+"effets secondaires"
+],
+"titre_court": "Effets cognitifs des psychotropes chez un étudiant neurodivergent",
+"conclusion_simple": "Un cas unique montre que les psychotropes peuvent altérer la cognition chez un profil neurodivergent.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "e633a060"
+},
 "revue_oa": "S2764927246"
 },
 {
@@ -3709,7 +4774,43 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "La kétamine et l'eskéthamine présentent des effets antidépresseurs rapides dans la dépression résistante, avec une tolérance généralement favorable.",
+"type_etude": "revue narrative",
+"design": [
+"recherche bibliographique"
+],
+"population": "patients souffrant de troubles psychiatriques (notamment dépression résistante)",
+"intervention": "kétamine racémique intraveineuse ou eskéthamine intranasale",
+"resultats_cles": [
+"Effets antidépresseurs rapides dans la dépression résistante.",
+"Amélioration significative des scores MADRS avec l'eskéthamine intranasale (TRANSFORM-2).",
+"Effets secondaires fréquents mais transitoires : dissociation, sédation, vertiges."
+],
+"conclusion": "La kétamine et l'eskéthamine démontrent des effets antidépresseurs rapides avec un potentiel dans diverses indications.",
+"limites": [
+"données préliminaires pour certaines indications",
+"efficacité en vie réelle parfois inférieure aux essais"
+],
+"niveau_preuve": 1,
+"critere_principal": "significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet voisin sur la prise en charge des formes résistantes.",
+"mots_cles_fr": [
+"kétamine",
+"eskéthamine",
+"dépression résistante",
+"troubles psychiatriques"
+],
+"titre_court": "Kétamine et eskéthamine en psychiatrie",
+"conclusion_simple": "La kétamine et l'eskéthamine offrent des effets antidépresseurs rapides dans la dépression résistante.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "175cd6ad"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-31"
 },
@@ -3814,7 +4915,44 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "La réhabilitation infirmière périopératoire est associée à une réduction des complications et de la durée de séjour après chirurgie biliaire.",
+"type_etude": "méta-analyse",
+"design": [
+"modèles à effets aléatoires",
+"études randomisées et observat"
+],
+"population": "1871 patients (8 études) opérés pour cholécystolithiasie et calculs de la voie biliaire principale",
+"intervention": "réhabilitation infirmière basée sur la préhabilitation et les principes ERAS vs soins habituels",
+"resultats_cles": [
+"Réduction significative des complications postopératoires globales (RR = 0,48, p < 0,001).",
+"Raccourcissement de la durée de séjour (MD = -2,33 jours, p < 0,001).",
+"Récupération gastro-intestinale plus rapide et coûts hospitaliers réduits."
+],
+"conclusion": "La réhabilitation infirmière structurée est associée à une récupération postopératoire favorable et des coûts réduits.",
+"limites": [
+"hétérogénéité méthodologique",
+"combinaison d'études randomisées et observationnelles"
+],
+"niveau_preuve": 5,
+"critere_principal": "significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Hors champ de la psychogastroentérologie clinique (chirurgie digestive et soins infirmiers).",
+"mots_cles_fr": [
+"chirurgie biliaire",
+"réhabilitation améliorée",
+"ERAS",
+"complications postopératoires"
+],
+"titre_court": "Réhabilitation infirmière en chirurgie biliaire",
+"conclusion_simple": "La réhabilitation structurée après chirurgie biliaire va de pair avec moins de complications et un séjour plus court.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "e7f52b96"
+},
 "revue_oa": "S199738284",
 "libre_verifie": "2026-12-31"
 },
@@ -3846,7 +4984,40 @@
 "alexithymie"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Cette revue narrative synthétise les avancées récentes sur les troubles des conduites alimentaires, sans fournir de preuves probantes sur les mécanismes.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Avancées sur mécanismes, caractérisation clinique, prévention et traitement des troubles des conduites alimentaires",
+"Preuves limitées sur causalité, prédiction individuelle et appariement thérapeutique",
+"Recherche longitudinale, multimodale et centrée sur la personne nécessaire"
+],
+"conclusion": "L'intégration des avancées récentes dans une perspective biopsychosociale dynamique peut soutenir une compréhension plus complète de l'hétérogénéité et des trajectoires des troubles des conduites alimentaires.",
+"limites": [
+"trouvées fragmentées",
+"preuves limitées"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Sujet voisin : troubles des conduites alimentaires, voies gut-cerveau, interoception, mais hors domaine principal.",
+"mots_cles_fr": [
+"troubles des conduites alimentaires",
+"biopsychosocial",
+"interoception"
+],
+"titre_court": "Troubles des conduites alimentaires : avancées récentes",
+"conclusion_simple": "Une revue narrative résume les avancées sur les troubles des conduites alimentaires, mais les preuves sur les mécanismes restent limitées.",
+"modele": "recursive/flint-v1.1:free",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "d6560451"
+},
 "revue_oa": "S4210208099"
 },
 {
@@ -3957,7 +5128,43 @@
 "sii"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Des microbilles d'alginate chargées d'huiles montrent une distribution gastro-intestinale dépendante de la région chez le rat.",
+"type_etude": "expérimentale",
+"design": [
+"modèle animal",
+"in vivo"
+],
+"population": "rats",
+"intervention": "microbilles d'alginate chargées d'huiles (noir et menthe)",
+"resultats_cles": [
+"présence majoritaire dans l'estomac à 1h (76 à 88%)",
+"progression dans le duodénum, jéjunum, iléon et côlon à 3h et 6h"
+],
+"conclusion": "Ces microbilles mucoadhésives offrent un potentiel pour la libération ciblée de médicaments dans le tractus gastro-intestinal.",
+"limites": [
+"modèle animal",
+"extrapolation humaine à démontrer"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "It may increase intestinal drug delivery which will give therapeutic advantages to treat irritable bowel syndrome (IBS) and colon cancer.",
+"pertinence": 2,
+"pertinence_raison": "Étude animale préclinique sur la vectorisation médicamenteuse pour le SII.",
+"mots_cles_fr": [
+"microbilles",
+"intestin",
+"rat",
+"vecteur de médicament"
+],
+"titre_court": "Distribution gastro-intestinale de microbilles chez le rat",
+"conclusion_simple": "Étude animale préliminaire sur la vectorisation intestinale, sans application clinique directe.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "db9101dc"
+},
 "revue_oa": "S199738284",
 "libre_verifie": "2026-12-31"
 },
@@ -3992,7 +5199,43 @@
 "arfid_toc"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "La mémantine montre un intérêt potentiel comme adjuvant dans certains troubles psychiatriques, malgré des résultats mitigés.",
+"type_etude": "revue narrative",
+"design": [
+"revue critique"
+],
+"population": "patients souffrant de divers troubles psychiatriques (schizophrénie, TOC, trichotillomanie)",
+"intervention": "mémantine en traitement adjuvant vs comparateurs ou placebo",
+"resultats_cles": [
+"Données les plus solides pour les symptômes négatifs et cognitifs dans la schizophrénie.",
+"Pas de soutien pour un usage de routine dans les TOC non sélectionnés malgré une vaste littérature.",
+"Signal positif isolé dans la trichotillomanie et l'excoriation cutanée."
+],
+"conclusion": "La mémantine représente un adjuvant mécanistiquement rationnel et hors AMM pour des populations et symptômes ciblés.",
+"limites": [
+"absence d'instrument formel de risque de biais",
+"données limitées ou mitigées selon les indications"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Intérêt pour l'évaluation des traitements adjuvants dans les TOC et la rigidité compulsive.",
+"mots_cles_fr": [
+"mémantine",
+"récepteurs NMDA",
+"TOC",
+"psychiatrie"
+],
+"titre_court": "La mémantine en psychiatrie",
+"conclusion_simple": "La mémantine reste un traitement adjuvant exploratoire dans certains troubles psychiatriques ciblés.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "6dc596e7"
+},
 "revue_oa": "S4210208099"
 },
 {
@@ -4102,7 +5345,43 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Les interventions non pharmacologiques réduisent le stress perçu et l'anxiété chez les professionnels de santé en zone rurale.",
+"type_etude": "revue narrative",
+"design": [
+"recherche structurée PubMed et"
+],
+"population": "professionnels de santé exerçant en zone rurale",
+"intervention": "interventions non pharmacologiques (méditation, mindfulness, yoga, relaxation musculaire, respiration)",
+"resultats_cles": [
+"Réduction du stress perçu, de l'anxiété et de la dépression.",
+"Effets physiologiques incluant la baisse de la fréquence cardiaque, de la pression artérielle et du cortisol.",
+"Soulagement rapide (en cinq minutes) grâce aux exercices de respiration."
+],
+"conclusion": "Les interventions non pharmacologiques offrent des stratégies sûres et accessibles pour gérer le stress professionnel.",
+"limites": [
+"hétérogénéité méthodologique",
+"absence de grands essais contrôlés randomisés à long terme"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet connexe sur la gestion du stress par des approches psychocorporelles.",
+"mots_cles_fr": [
+"stress professionnel",
+"méditation",
+"pleine conscience",
+"techniques psychocorporelles"
+],
+"titre_court": "Réduction du stress chez les soignants ruraux",
+"conclusion_simple": "La méditation et la relaxation réduisent le stress et l'anxiété des soignants, malgré des données hétérogènes.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "a56409fb"
+},
 "revue_oa": "S81453128",
 "libre_verifie": "2026-12-31"
 },
@@ -4218,7 +5497,43 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "L'atrophie gastrique du corps est plus fréquente que prévu chez les patients souffrant de polyneuropathies non spécifiées, sans impact sur la vitamine B12 active.",
+"type_etude": "transversale",
+"design": [
+"multicentrique"
+],
+"population": "51 patients avec polyneuropathie non spécifiée",
+"intervention": "GastroPanel, test B12 active et questionnaires",
+"resultats_cles": [
+"Atrophie gastrique du corps présente chez 17,65 % des patients.",
+"Pas de différence de B12 active selon la pathologie gastrique.",
+"Anxiété plus fréquente en cas d'atrophie gastrique du corps (OR=3,57)."
+],
+"conclusion": "L'atrophie gastrique du corps est fréquente dans les polyneuropathies non spécifiées et justifie un dépistage systématique.",
+"limites": [
+"Petit effectif",
+"Absence de groupe contrôle sain"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Lien entre gastrite, anxiété et troubles digestifs",
+"mots_cles_fr": [
+"gastrite atrophique",
+"polyneuropathie",
+"anxiété",
+"vitamine B12"
+],
+"titre_court": "Gastrite et polyneuropathies",
+"conclusion_simple": "L'atrophie gastrique est fréquente dans les polyneuropathies et s'associe à plus d'anxiété, malgré une B12 souvent normale sous suppléments.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2026-12-31",
+"consignes": 3,
+"abstract": "38d18d12"
+},
 "revue_oa": "",
 "libre_verifie": "2026-12-31"
 },
