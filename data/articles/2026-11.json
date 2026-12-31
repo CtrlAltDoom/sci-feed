@@ -3476,7 +3476,7 @@
 {
 "id": "doi:10.3791/75092",
 "titre": "Trends of Traditional Chinese Medicine Therapy on Functional Constipation From 2010 to 2025: A Bibliometric Analysis",
-"resume": "",
+"resume": "Although Traditional Chinese Medicine (TCM) has demonstrated effectiveness in treating Functional Constipation (FC), a comprehensive bibliometric analysis of this field remains lacking. The present study explores the evolving trends and key research themes of TCM for FC treatment from 2010 to 2025. The Web of Science Core Collection, PubMed, and Scopus databases were searched for publications on TCM interventions for FC. CiteSpace software was used to analyze publication trends, contributing authors, institutions, countries, co-cited references, cited journals, keywords, and citation bursts related to TCM therapies for FC. Between January 1, 2010, and September 15, 2025, there has been consistent growth in the number of annual scientific publications on TCM interventions in FC. Regarding the core contributing entities, China emerges as the most productive country, and Nanjing University of Chinese Medicine (tied with the China Academy of Chinese Medical Sciences) is the most prolific institution in this domain; furthermore, Wang Y emerges as the most productive author, while Zhang X exhibits the highest betweenness centrality in the author collaboration network. In the reference co-citation analysis, the most frequently co-cited reference included Bharucha AE (2020, GASTROENTEROLOGY). Keywords reflecting current incipient trends included \"slow transit constipation\", \"gut microbiota\", \"oxidative stress\", and \"medicinal plant\". This study provides a comprehensive view of research on TCM for FC, mapping the field’s knowledge structure to inform both future research and clinical practice.",
 "auteurs": [
 "Gao Chenli",
 "Yujie Guo",
@@ -3489,17 +3489,20 @@
 "revue": "Journal of Visualized Experiments",
 "date": "2026-11-27",
 "doi": "10.3791/75092",
-"pmid": "",
+"pmid": "43257163",
 "pmcid": "",
 "nct": "",
 "url": "https://doi.org/10.3791/75092",
 "url_libre": "",
-"types": [],
+"types": [
+"Video-Audio Media"
+],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "sii"
