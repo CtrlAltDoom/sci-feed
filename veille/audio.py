@@ -390,7 +390,7 @@ def script_ia(cfg: dict, articles: list[dict], jour: dt.date, client=None) -> tu
         client = client or ChaineLLM(ia)
         if not getattr(client, "cle", "x") and "localhost" not in getattr(client, "url", ""):
             return None, "aucune clé d'IA disponible"
-        systeme = CONSIGNES_SCRIPT.format(profil=(ia.get("profil_lecteur") or "professionnel de santé.").strip(),
+        systeme = CONSIGNES_SCRIPT.format(profil=(ia.get("profil_lecteur") or "lecteur scientifique (clinicien ou chercheur).").strip(),
                                           date=date_parlee(jour))
         texte = "\n\n".join(_fiche_pour_script(i, a) for i, a in enumerate(articles, 1))
         contenu, modele = client.completer(systeme, texte)

@@ -509,9 +509,8 @@ ia:
   # Ordre de passage : articles des N derniers jours d'abord, puis par intérêt (section `interet`).
   priorite_jours_recents: 3
   temperature: 0.1
+  # Ce dépôt est PUBLIC : des centres d'intérêt, jamais de métier, de lieu ni d'employeur.
   profil_lecteur: >
-    Lecteur intéressé par la psychogastroentérologie
-    (syndrome de l'intestin irritable, troubles digestifs fonctionnels).
-    Approches TCC, hypnose digestive (y compris en groupe), autocompassion. Intérêt pour
-    l'hypervigilance, la catastrophisation, l'évitement, l'alexithymie, l'intéroception,
-    l'anxiété et la dépression, l'ARFID et les TOC.
+    Lecteur clinicien. Intérêt pour les troubles fonctionnels digestifs (dont le syndrome de l'intestin irritable),
+    les approches TCC, l'hypnose digestive (y compris en groupe), l'autocompassion, l'hypervigilance, la
+    catastrophisation, l'évitement, l'alexithymie, l'intéroception, l'anxiété et la dépression, l'ARFID et les TOC.

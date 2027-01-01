@@ -1,6 +1,6 @@
 # ============================================================
 #  Veille scientifique — fichier de configuration principal
-#  EXEMPLE pour les tests (veille SII & psychologie). Le vrai réglage est ../config.yaml.
+#  EXEMPLE fictif pour les tests. Le vrai réglage est ../config.yaml.
 # ============================================================
 
 titre: "SciFeed"
@@ -35,29 +35,6 @@ themes:
          "disorders of gut-brain interaction", "disorder of gut-brain interaction", "DGBI",
          "functional abdominal pain", "functional bloating", "functional constipation",
          "centrally mediated abdominal pain"]
-
-  - id: psychogastro
-    nom: "Axe intestin-cerveau & psychogastroentérologie"
-    court: "Axe intestin-cerveau"
-    famille: mecanisme
-    groupes:
-      - ["gut-brain axis", "brain-gut axis", "microbiota-gut-brain", "psychogastroenterology",
-         "visceral hypersensitivity", "visceral sensitivity", "visceral anxiety",
-         "gut-directed hypnotherapy", "gut-directed hypnosis", "brain-gut behavior therapy",
-         "brain-gut behavioral therapy"]
-
-  - id: psy_digestif
-    nom: "Psychologie & maladies digestives"
-    court: "Psy & digestif"
-    famille: sujet
-    groupes:
-      - ["anxiety", "depression", "depressive", "psychological distress", "catastrophizing",
-         "catastrophising", "hypervigilance", "avoidance", "cognitive behavioral therapy",
-         "cognitive behavioural therapy", "hypnotherapy", "hypnosis", "psychotherapy",
-         "mindfulness", "acceptance and commitment therapy", "self-compassion", "quality of life"]
-      - ["gastrointestinal", "digestive", "bowel", "gut", "abdominal pain", "dyspepsia",
-         "inflammatory bowel disease", "Crohn", "ulcerative colitis", "celiac", "coeliac",
-         "gastroparesis", "fecal incontinence", "faecal incontinence"]
 
   - id: alexithymie
     nom: "Alexithymie & intéroception"
@@ -234,8 +211,6 @@ interet:
     sii: 2
     hypnose: 2
     alexithymie: 2
-    psychogastro: 2
-    psy_digestif: 1
   etiquette: 1             # points par étiquette (hors « Étude animale »)
   etiquettes_max: 3        # plafond (évite qu'un texte bavard qui coche tout passe devant)
   animal: -3               # études animales

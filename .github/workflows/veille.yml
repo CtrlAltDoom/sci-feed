@@ -6,6 +6,11 @@ on:
     # 1 h 23 → 11 h 23 en hiver, 2 h 23 → 12 h 23 en été. GitHub part parfois avec des heures de
     # retard, voire saute des créneaux. Le premier qui tourne fait la collecte (comptée pour le jour
     # de Paris) ; les suivants voient qu'elle est faite et s'arrêtent en quelques secondes.
+    # Mesuré en décembre 2026 : chaque créneau part 4 à 10 h en retard, tous les jours. Ceux de la veille au
+    # soir (19 h 47 et 21 h 47 à Paris en hiver) tournent donc en pleine nuit : articles frais, et notifications
+    # confiées à ntfy à temps pour 7 h. Partis à l'heure, ils ne font rien (collecte du jour déjà faite).
+    - cron: "47 18 * * *"
+    - cron: "47 20 * * *"
     - cron: "23 0-10 * * *"
     # L'après-midi (14 h 17 à Paris en hiver, 15 h 17 en été ; GitHub le lance souvent des heures plus tard,
     # d'où ce créneau tôt) : rattrapage des fiches IA, sans collecte,

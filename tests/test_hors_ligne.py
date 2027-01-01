@@ -225,9 +225,10 @@ class TestVeille(unittest.TestCase):
         self.assertNotIn(",", openalex.requete([["a, b", "c"]]))
 
     def test_mots_cles(self):
-        th = [t for t in self.cfg["themes"] if t["id"] == "psy_digestif"]
+        groupes = [["anxiety", "depression"], ["bowel", "gut"]]      # (A ou B) ET (C ou D)
+        th = [dict(self.cfg["themes"][0], id="deux_groupes", groupes=groupes, _groupes=groupes)]
         self.assertEqual(core.themes_correspondants(
-            {"titre": "Anxiety in inflammatory bowel disease", "resume": ""}, th), ["psy_digestif"])
+            {"titre": "Anxiety in inflammatory bowel disease", "resume": ""}, th), ["deux_groupes"])
         self.assertEqual(core.themes_correspondants({"titre": "Anxiety in teachers", "resume": ""}, th), [])
         self.assertFalse(core.contient("this", "IBS".lower()))
         self.assertTrue(core.contient("gut brain axis", "gut-brain axis"))

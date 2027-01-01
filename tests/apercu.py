@@ -25,7 +25,7 @@ articles = [
      F(verdict="L'alexithymie est associée à une moins bonne précision intéroceptive et à plus de symptômes.", type_etude="transversale",
        population="230 adultes dyspepsie fonctionnelle vs 90 témoins", resultats_cles=["TAS-20 plus élevé (d = 0,6)", "Lien partiel via l'anxiété"],
        niveau_preuve=2, pertinence=4)),
- art(3, "[Exemple fictif] Self-compassion and visceral anxiety in IBS", ["sii", "psy_digestif"], J(1),
+ art(3, "[Exemple fictif] Self-compassion and visceral anxiety in IBS", ["sii"], J(1),
      F(verdict="L'autocompassion modère le lien entre anxiété viscérale et sévérité du SII.", type_etude="transversale",
        population="412 adultes SII (en ligne)", resultats_cles=["Effet de modération significatif (β = −0,18)"],
        niveau_preuve=2, pertinence=4), preprint=True),
