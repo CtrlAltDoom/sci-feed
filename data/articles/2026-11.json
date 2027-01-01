@@ -98392,6 +98392,7 @@
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -151905,12 +151906,14 @@
 "url": "https://pubmed.ncbi.nlm.nih.gov/43022193/",
 "url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13755845/",
 "types": [
-"Review"
+"Review",
+"review"
 ],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"openalex",
 "pubmed"
 ],
 "themes": [

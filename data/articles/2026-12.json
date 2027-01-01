@@ -347,6 +347,7 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
 "pubmed"
 ],
 "themes": [
@@ -416,6 +417,7 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
 "pubmed"
 ],
 "themes": [
@@ -451,6 +453,7 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
 "pubmed"
 ],
 "themes": [
@@ -531,6 +534,7 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
 "pubmed"
 ],
 "themes": [
@@ -591,10 +595,10 @@
 "date": "2026-12-30",
 "doi": "10.2196/109606",
 "pmid": "43258051",
-"pmcid": "",
+"pmcid": "PMC13926602",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43258051/",
-"url_libre": "",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13926602/",
 "types": [
 "Comparative Study",
 "Randomized Controlled Trial"
@@ -603,6 +607,8 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -648,7 +654,7 @@
 "consignes": 3,
 "abstract": "122bb495"
 },
-"revue_oa": "",
+"revue_oa": "S17147534",
 "libre_verifie": "2026-12-31"
 },
 {
@@ -682,6 +688,7 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
 "pubmed"
 ],
 "themes": [
@@ -757,6 +764,7 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
 "pubmed"
 ],
 "themes": [
@@ -819,12 +827,14 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43258312/",
-"url_libre": "",
+"url_libre": "https://doi.org/10.1016/j.concog.2026.104179",
 "types": [],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -868,7 +878,7 @@
 "consignes": 3,
 "abstract": "ba3765a1"
 },
-"revue_oa": "",
+"revue_oa": "S75102731",
 "libre_verifie": "2026-12-31"
 },
 {
@@ -888,7 +898,7 @@
 "date": "2026-12-30",
 "doi": "10.2196/102297",
 "pmid": "43257481",
-"pmcid": "",
+"pmcid": "PMC13926149",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43257481/",
 "url_libre": "https://doi.org/10.2196/102297",
@@ -900,6 +910,7 @@
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -965,13 +976,15 @@
 "url": "https://pubmed.ncbi.nlm.nih.gov/43256915/",
 "url_libre": "",
 "types": [
-"Review"
+"Review",
+"review"
 ],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -1015,7 +1028,7 @@
 "consignes": 3,
 "abstract": "9b3e1417"
 },
-"revue_oa": "",
+"revue_oa": "S179943861",
 "libre_verifie": "2026-12-31"
 },
 {
@@ -1035,13 +1048,14 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43255280/",
-"url_libre": "",
+"url_libre": "https://doi.org/10.1177/13623613261518360",
 "types": [],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -1084,7 +1098,7 @@
 "consignes": 3,
 "abstract": "ea013285"
 },
-"revue_oa": "",
+"revue_oa": "S1824407",
 "libre_verifie": "2026-12-31"
 },
 {
@@ -1182,13 +1196,15 @@
 "url": "https://doi.org/10.64898/2026.12.27.26371562",
 "url_libre": "https://doi.org/10.64898/2026.12.27.26371562",
 "types": [
-"Preprint"
+"Preprint",
+"preprint"
 ],
 "preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "rss"
 ],
 "themes": [
@@ -1196,7 +1212,7 @@
 ],
 "ajoute_le": "2026-12-31",
 "fiche": null,
-"revue_oa": ""
+"revue_oa": "S3005729997"
 },
 {
 "id": "doi:10.64898/2026.12.29.26371629",
@@ -1219,13 +1235,15 @@
 "url": "https://doi.org/10.64898/2026.12.29.26371629",
 "url_libre": "https://doi.org/10.64898/2026.12.29.26371629",
 "types": [
-"Preprint"
+"Preprint",
+"preprint"
 ],
 "preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "rss"
 ],
 "themes": [
@@ -1269,7 +1287,7 @@
 "consignes": 3,
 "abstract": "072ad286"
 },
-"revue_oa": ""
+"revue_oa": "S3005729997"
 },
 {
 "id": "doi:10.1038/s41538-026-01169-9",
@@ -1703,16 +1721,17 @@
 "date": "2026-12-29",
 "doi": "10.1111/jdi.70518",
 "pmid": "43255077",
-"pmcid": "",
+"pmcid": "PMC13921236",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43255077/",
-"url_libre": "",
+"url_libre": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13921236/",
 "types": [],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -1755,7 +1774,7 @@
 "consignes": 3,
 "abstract": "f551e5ad"
 },
-"revue_oa": "",
+"revue_oa": "S107365432",
 "libre_verifie": "2026-12-31"
 },
 {
@@ -3480,7 +3499,7 @@
 ],
 "revue": "arXiv",
 "date": "2026-12-29",
-"doi": "",
+"doi": "10.48550/arxiv.2612.45700",
 "pmid": "",
 "pmcid": "",
 "nct": "",
@@ -3710,6 +3729,8 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -3776,13 +3797,15 @@
 "url": "https://doi.org/10.64898/2026.12.22.776207",
 "url_libre": "https://doi.org/10.64898/2026.12.22.776207",
 "types": [
-"Preprint"
+"Preprint",
+"preprint"
 ],
 "preprint": true,
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"europepmc"
+"europepmc",
+"openalex"
 ],
 "themes": [
 "alexithymie"
@@ -3822,7 +3845,7 @@
 "consignes": 3,
 "abstract": "c23af9b7"
 },
-"revue_oa": ""
+"revue_oa": "S4306402567"
 },
 {
 "id": "doi:10.31435/ijitss.4(52).2026.7284",
@@ -3895,7 +3918,7 @@
 {
 "id": "doi:10.5005/jp-journals-10018-1516",
 "titre": "Association of Vonoprazan Use with Symptom Frequency, Severity, and Tolerability in Adults with Functional Dyspepsia: VPNFIRST Study",
-"resume": "",
+"resume": "Background and objective: Functional dyspepsia (FD) is a common gastrointestinal disorder causing chronic upper abdominal discomfort and reduced quality of life. Methodology: This 6 months prospective observational study enrolled 500 adults with newly diagnosed or uncontrolled FD, diagnosed using Rome IV criteria, of whom 303 completed follow-up. Patients received 1 month Vonoprazan (VPN) therapy according to routine clinical practice. Symptom frequency and severity were assessed using the dyspepsia symptom severity index (DSSI) (0-10: Mild; 11-20: Moderate; 21-30: Severe; 31-42: Very severe), and changes from baseline were analyzed using the Wilcoxon signed-rank test. Mild adverse events were infrequent, including abdominal pain (0.33%), palpitation (0.33%), headache (0.66%), loose motion (1.32%), and nausea/vomiting (0.99%), with no serious events or treatment discontinuations. Endoscopy, Helicobacter pylori testing, and structured adverse-event monitoring were not routinely performed. Results: Out of 303 patients, VPN therapy over 1 month was associated with improvements in dyspepsia symptoms, as reflected by decreased DSSI scores. Symptom prevalence changed from baseline as follows: Epigastric pain 58 (19.1%) to 73 (24.1%), bloating 32 (10.6%) to 72 (23.8%), nausea 56 (18.5%) to 104 (34.3%), early satiety 76 (25.1%) to 111 (36.6%), heartburn 54 (17.8%) to 74 (24.4%), and regurgitation 31 (10.2%) to 65 (21.5%) (all p < 0.001). Overall, symptom severity shifted toward milder categories, with fewer moderate or severe reports at the end of treatment. Mild adverse events were infrequent, including abdominal pain (0.33%), palpitation (0.33%), headache (0.66%), loose motion (1.32%), and nausea/vomiting (0.99%), with no serious events or treatment discontinuations. Conclusion: Vonoprazan therapy over 1 month led to significant improvements in both symptom frequency and severity among adults with FD, indicating its potential as an effective treatment in everyday clinical settings.",
 "auteurs": [
 "Fakhar UZ Khan",
 "Mansoor Ali",
@@ -3923,10 +3946,49 @@
 "openalex"
 ],
 "themes": [
+"psy_digestif",
 "sii"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Vonoprazan un mois associé à changement prévalence symptômes dyspepsie fonctionnelle (p<0.001).",
+"type_etude": "cohorte",
+"design": [
+"prospective",
+"observational",
+"sans groupe contrôle"
+],
+"population": "500 adultes FD (Rome IV), 303 suivis",
+"intervention": "Vonoprazan un mois selon pratique clinique habituelle",
+"resultats_cles": [
+"Diminution significative des scores DSSI",
+"Changement prévalence symptômes (p<0.001)",
+"Événements indésirables mineurs rares (<1%)"
+],
+"conclusion": "La vonoprazan associée à réduction fréquence et sévérité symptômes dyspepsie fonctionnelle sur un mois.",
+"limites": [
+"Absence d'endoscopie et test H. pylori routiniers",
+"Design observationnel sans groupe contrôle"
+],
+"niveau_preuve": 3,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Intérêt pour le traitement pharmacologique de la dyspepsie fonctionnelle",
+"mots_cles_fr": [
+"vonoprazan",
+"dyspepsie fonctionnelle",
+"symptômes",
+"traitement"
+],
+"titre_court": "Vonoprazan en dyspepsie fonctionnelle",
+"conclusion_simple": "La vonoprazan sur un mois associée à réduction fréquence et sévérité symptômes dyspepsie fonctionnelle, sans événements graves.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "7ae5c41b"
+},
 "revue_oa": "S2764590434"
 },
 {
@@ -4901,9 +4963,9 @@
 "url": "https://pubmed.ncbi.nlm.nih.gov/43257298/",
 "url_libre": "",
 "types": [
+"Meta-Analysis",
 "Systematic Review",
-"Video-Audio Media",
-"Meta-Analysis"
+"Video-Audio Media"
 ],
 "preprint": false,
 "retracte": false,
@@ -5491,6 +5553,7 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -5534,7 +5597,7 @@
 "consignes": 3,
 "abstract": "38d18d12"
 },
-"revue_oa": "",
+"revue_oa": "S949205458",
 "libre_verifie": "2026-12-31"
 },
 {
@@ -5919,7 +5982,8 @@
 "url": "https://pubmed.ncbi.nlm.nih.gov/43253138/",
 "url_libre": "https://doi.org/10.1002/ptr.70518",
 "types": [
-"Review"
+"Review",
+"review"
 ],
 "preprint": false,
 "retracte": false,
@@ -6160,41 +6224,43 @@
 ],
 "ajoute_le": "2026-12-30",
 "fiche": {
-"verdict": "Les dépistages positifs de santé mentale post-partum sont fréquents chez les patientes atteintes de MICI.",
+"verdict": "Dans cette cohorte de patientes avec MICI, 19,4 % ont un dépistage positif de trouble mental en post-partum, associé aux antécédents thymiques et à l'hémorragie.",
 "type_etude": "cohorte",
 "design": [
-"rétrospectif",
+"rétrospective",
 "multicentrique"
 ],
-"population": "278 patientes atteintes de MICI ayant eu un accouchement (2016-2023)",
-"intervention": "Évaluation rétrospective des scores de santé mentale post-partum",
+"population": "278 patientes avec MICI ayant accouché (186 dépistées)",
+"intervention": null,
 "resultats_cles": [
-"19,4 % des patientes ont eu un dépistage positif.",
-"Trouble de l'humeur antérieur (aOR 3,68) et hémorragie du post-partum (aOR 3,98) associés au dépistage positif."
+"36/186 (19,4 %) dépistages positifs (EPDS > 9 ou anxiété/dépression documentée)",
+"Antécédent de trouble de l'humeur associé au dépistage positif (aOR 3,68, IC 95 % 1,43-9,42, p=0,007)",
+"Hémorragie du post-partum associée au dépistage positif (aOR 3,98, IC 95 % 1,13-14,06, p=0,032)"
 ],
-"conclusion": "Un dépistage ciblé peut améliorer la santé mentale post-partum dans cette cohorte MICI.",
+"conclusion": "Les dépistages positifs en post-partum sont fréquents dans les MICI, justifiant un dépistage et un traitement ciblés.",
 "limites": [
-"caractère rétrospectif",
-"données manquantes (186/278 analysées)"
+"33,1 % de patientes sans dépistage disponible",
+"Design rétrospectif"
 ],
 "niveau_preuve": 3,
 "critere_principal": null,
 "conclusion_favorable": "non",
 "citation": null,
-"pertinence": 4,
-"pertinence_raison": "Anxiété/dépression post-partum chez les patientes MICI, sujet très proche de la psychogastro.",
+"pertinence": 2,
+"pertinence_raison": "Concerne les MICI et le post-partum, hors champ principal des troubles fonctionnels.",
 "mots_cles_fr": [
 "MICI",
 "post-partum",
 "dépression",
 "anxiété"
 ],
-"titre_court": "Santé mentale post-partum et MICI",
-"conclusion_simple": "Les troubles de l'humeur post-partum sont fréquents dans les MICI, liés aux antécédents et complications.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-30",
+"titre_court": "Santé mentale post-partum dans les MICI",
+"conclusion_simple": "Près d'une femme sur cinq avec MICI présente des signes de dépression ou d'anxiété en post-partum, surtout en cas d'antécédent thymique.",
+"modele": "gemini-4-hydrogen",
+"date": "2027-01-01",
 "consignes": 3,
-"abstract": "2df71e1f"
+"abstract": "2df71e1f",
+"refaite": true
 },
 "revue_oa": "S69483707",
 "libre_verifie": "2026-12-30"
@@ -6547,13 +6613,14 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43253518/",
-"url_libre": "",
+"url_libre": "https://www.tandfonline.com/doi/pdf/10.1080/10503307.2026.2766568?needAccess=true",
 "types": [],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -6598,7 +6665,7 @@
 "consignes": 3,
 "abstract": "4a5b7b14"
 },
-"revue_oa": "",
+"revue_oa": "S204777700",
 "libre_verifie": "2026-12-30"
 },
 {
@@ -6783,41 +6850,42 @@
 ],
 "ajoute_le": "2026-12-30",
 "fiche": {
-"verdict": "Des symptômes obsessionnels-compulsifs élevés sont associés à une moindre richesse qualitative des souvenirs autobiographiques.",
+"verdict": "Les symptômes obsessionnels-compulsifs élevés en population générale sont associés à une moindre qualité subjective des souvenirs, sans déficit quantitatif.",
 "type_etude": "transversale",
 "design": [
-"comparaison de groupes",
-"questionnaires",
-"tâches de mémoire"
+"deux études"
 ],
-"population": "Échantillon communautaire (N=48 et N=65)",
-"intervention": "Groupes à haut vs bas symptômes OC",
+"population": "Échantillons non cliniques avec symptômes OC élevés vs faibles (Étude 1 : n = 48 ; Étude 2 : n = 65)",
+"intervention": null,
 "resultats_cles": [
-"Pas de différence sur les listes de mots ou quantité de détails.",
-"Moindre qualité épisodique avec des clips audio immersifs."
+"Étude 1 : aucune différence sur la reconnaissance de mots ou la quantité de détails autobiographiques",
+"Étude 2 (tâche naturaliste) : symptômes OC élevés associés à une moindre qualité subjective des souvenirs",
+"Quantité de détails comparable entre les groupes"
 ],
-"conclusion": "Les différences de mémoire liées aux TOC touchent la qualité qualitative plutôt que la performance objective.",
+"conclusion": "Les différences mnésiques liées aux symptômes OC concernent davantage l'expérience qualitative du souvenir que la performance objective.",
 "limites": [
-"Échantillon non clinique, tailles réduites."
+"Échantillon non clinique (sans diagnostic de TOC)",
+"Petits effectifs (n = 48 et n = 65)"
 ],
 "niveau_preuve": 2,
 "critere_principal": null,
 "conclusion_favorable": "non",
 "citation": null,
-"pertinence": 4,
-"pertinence_raison": "Au cœur des sujets (TOC, mémoire, aspects qualitatifs).",
+"pertinence": 3,
+"pertinence_raison": "Éclaire le fonctionnement mnésique subjectif dans les symptômes de type TOC.",
 "mots_cles_fr": [
 "TOC",
 "mémoire autobiographique",
-"symptômes obsessionnels-compulsifs",
-"qualité épisodique"
+"métacognition",
+"population non clinique"
 ],
-"titre_court": "Mémoire et symptômes obsessionnels-compulsifs élevés",
-"conclusion_simple": "Un niveau élevé de TOC altère la qualité subjective des souvenirs plutôt que la quantité d'informations rappelées.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-30",
+"titre_court": "Mémoire et symptômes obsessionnels-compulsifs",
+"conclusion_simple": "Les personnes avec des symptômes obsessionnels-compulsifs rapportent des souvenirs subjectivement moins riches, malgré une performance objective normale.",
+"modele": "gemini-4-hydrogen",
+"date": "2027-01-01",
 "consignes": 3,
-"abstract": "458052f1"
+"abstract": "458052f1",
+"refaite": true
 },
 "revue_oa": "S47258695",
 "libre_verifie": "2026-12-30"
@@ -11239,17 +11307,21 @@
 "revue": "Journal of korean Academy of Child and Adolescent Psychiatry",
 "date": "2026-12-28",
 "doi": "10.5765/jkacap.260037",
-"pmid": "",
-"pmcid": "",
+"pmid": "43259797",
+"pmcid": "PMC13919724",
 "nct": "",
 "url": "https://doi.org/10.5765/jkacap.260037",
 "url_libre": "https://www.jkacap.org/journal/download_pdf.php?doi=10.5765/jkacap.260037",
-"types": [],
+"types": [
+"Review"
+],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"europepmc",
+"openalex",
+"pubmed"
 ],
 "themes": [
 "alexithymie"
@@ -11722,7 +11794,8 @@
 "url": "https://doi.org/10.1177/15598276261520259",
 "url_libre": "https://doi.org/10.1177/15598276261520259",
 "types": [
-"Review"
+"Review",
+"review"
 ],
 "preprint": false,
 "retracte": false,
@@ -11873,42 +11946,42 @@
 ],
 "ajoute_le": "2026-12-30",
 "fiche": {
-"verdict": "Le syndrome de l'intestin irritable est fréquent chez les patients consultant pour des douleurs abdominales chroniques selon les critères de Rome IV.",
+"verdict": "Dans cet hôpital tertiaire, 52 % des 75 patients consultant pour douleurs abdominales chroniques répondent aux critères Rome IV du SII.",
 "type_etude": "transversale",
 "design": [
-"descriptive",
-"consécutive"
+"monocentrique"
 ],
-"population": "75 patients consultant pour des douleurs abdominales chroniques en milieu hospitalier (34,8 ans, 56 % d'hommes)",
+"population": "75 patients avec douleurs abdominales chroniques (âge moyen 34,8 ans, 56 % hommes)",
 "intervention": null,
 "resultats_cles": [
-"52,0 % des patients remplissent les critères de Rome IV pour le SII",
-"Prédominance féminine dans le groupe SII (56,4 %)",
-"Sous-types de SII : constipation (38,5 %), diarrhée (33,3 %), mixte (28,2 %)"
+"39/75 patients (52,0 %) diagnostiqués SII (Rome IV)",
+"Prédominance féminine parmi les SII (56,4 % vs 43,6 %)",
+"Sous-types : SII-C 38,5 %, SII-D 33,3 %, SII-M 28,2 %"
 ],
-"conclusion": "Le SII est très fréquent en cas de douleur abdominale chronique, touchant davantage les femmes, ce qui souligne l'intérêt des critères de Rome IV.",
+"conclusion": "Le SII est fréquent chez les patients consultant pour douleurs abdominales chroniques et nécessite une évaluation systématique par critères Rome IV.",
 "limites": [
-"petit effectif",
-"étude monocentrique"
+"Petit effectif (n = 75)",
+"Étude monocentrique en hôpital tertiaire (biais de sélection)"
 ],
 "niveau_preuve": 2,
 "critere_principal": null,
-"conclusion_favorable": "oui",
-"citation": "These findings demonstrate a considerable burden of IBS among patients presenting with chronic abdominal pain.",
-"pertinence": 4,
-"pertinence_raison": "Prévalence du SII et critères de Rome IV en gastroentérologie.",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Données épidémiologiques descriptives sur le SII, sans dimension psychologique.",
 "mots_cles_fr": [
-"syndrome de l'intestin irritable",
+"SII",
 "douleur abdominale chronique",
-"critères de Rome IV",
+"Rome IV",
 "prévalence"
 ],
-"titre_court": "Prévalence du SII dans la douleur abdominale chronique",
-"conclusion_simple": "Le syndrome de l'intestin irritable concerne plus d'un patient sur deux présentant des douleurs abdominales chroniques.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-30",
+"titre_court": "Fréquence du SII dans les douleurs abdominales chroniques",
+"conclusion_simple": "Environ un patient sur deux consultant en hôpital tertiaire pour douleur abdominale chronique présente un SII selon Rome IV.",
+"modele": "gemini-4-hydrogen",
+"date": "2027-01-01",
 "consignes": 3,
-"abstract": "8a921c9b"
+"abstract": "8a921c9b",
+"refaite": true
 },
 "revue_oa": "S5407053568"
 },
@@ -12445,42 +12518,42 @@
 ],
 "ajoute_le": "2026-12-30",
 "fiche": {
-"verdict": "L'âge, l'habitat urbain, les symptômes d'anxiété et certains types d'alimentation sont associés au statut de cas de MICI chez de jeunes adultes.",
-"type_etude": "transversale",
+"verdict": "Chez de jeunes adultes espagnols, l'âge, la résidence urbaine, l'anxiété et certains aliments sont associés au statut MICI.",
+"type_etude": "cas-témoins",
 "design": [
-"analyse secondaire de cas-témo",
-"questionnaire en ligne"
+"analyse secondaire"
 ],
-"population": "148 participants (60 MICI, 88 témoins)",
-"intervention": "comparaison cas-témoins d'expositions",
+"population": "148 adultes espagnols (18-40 ans) : 60 MICI (38 Crohn, 22 RCH) et 88 témoins",
+"intervention": null,
 "resultats_cles": [
-"Anxiété associée à un odds ratio de 3.312 (IC 95% 1.370-8.007, p = 0.008) pour les MICI",
-"Pain et riz associés à la RCH",
-"Consommation de pain complet inversement associée aux MICI (OR 0.771, p = 0.002)"
+"Anxiété associée aux MICI (OR = 3,312 ; IC 95 % 1,370-8,007 ; p = 0,008)",
+"Pain complet inversement associé aux MICI après correction de Bonferroni (OR = 0,771 ; p = 0,002)",
+"Âge et résidence urbaine associés à un risque accru de MICI"
 ],
-"conclusion": "L'âge, la résidence urbaine, l'anxiété et l'alimentation sont associés au statut de cas de MICI dans cet échantillon exploratoire.",
+"conclusion": "Ces résultats exploratoires montrent une association entre l'anxiété, certains facteurs sociodémographiques/alimentaires et les MICI.",
 "limites": [
-"petit effectif",
-"biais de mémorisation"
+"Biais de rappel (auto-questionnaire rétrospectif sur 12 mois)",
+"Petit effectif et analyse secondaire exploratoire"
 ],
 "niveau_preuve": 2,
 "critere_principal": null,
 "conclusion_favorable": "non",
 "citation": null,
-"pertinence": 5,
-"pertinence_raison": "Au cœur de la psychogastroentérologie : lien entre anxiété et MICI chez le jeune adulte.",
+"pertinence": 2,
+"pertinence_raison": "Lien entre anxiété et MICI, mais population et design éloignés de la pratique clinique.",
 "mots_cles_fr": [
 "MICI",
 "anxiété",
-"alimentation",
-"facteurs associés"
+"facteurs associés",
+"alimentation"
 ],
-"titre_court": "Facteurs associés aux MICI chez le jeune adulte",
-"conclusion_simple": "L'anxiété et certains facteurs environnementaux vont de pair avec le risque de MICI chez le jeune adulte.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-30",
+"titre_court": "Facteurs associés aux MICI chez l'adulte jeune",
+"conclusion_simple": "Dans cette étude exploratoire, l'anxiété et certains facteurs alimentaires sont associés aux MICI chez les jeunes adultes, sans lien causal démontré.",
+"modele": "gemini-4-hydrogen",
+"date": "2027-01-01",
 "consignes": 3,
-"abstract": "01626c56"
+"abstract": "01626c56",
+"refaite": true
 },
 "revue_oa": "S2737969411"
 },
@@ -12583,30 +12656,29 @@
 ],
 "ajoute_le": "2026-12-30",
 "fiche": {
-"verdict": "Les croyances métacognitives dysfonctionnelles sont associées à l'insatisfaction corporelle, tandis que l'autocompassion est liée au bien-être psychologique.",
+"verdict": "L'autocompassion est associée à une meilleure image corporelle et les croyances métacognitives dysfonctionnelles à l'insatisfaction corporelle.",
 "type_etude": "revue systématique",
 "design": [
-"synthèse narrative",
-"SWiM guideline"
+"synthèse narrative"
 ],
-"population": "22 études inclues (sur 1 738 identifiées)",
+"population": "22 études incluses (sur 1 738 identifiées)",
 "intervention": null,
 "resultats_cles": [
-"Croyances métacognitives et pensées répétitives liées à l'apparence associées à l'insatisfaction corporelle",
-"Autocompassion positivement associée au bien-être et négativement à l'anxiété liée à l'apparence",
-"Effets des interventions basées sur l'autocompassion non significativement différents des comparateurs actifs"
+"Croyances métacognitives dysfonctionnelles associées à l'insatisfaction corporelle",
+"Autocompassion associée positivement à la satisfaction corporelle et négativement à la honte corporelle",
+"Interventions d'autocompassion non supérieures aux comparateurs actifs dans plusieurs études"
 ],
-"conclusion": "L'évaluation de l'image corporelle gagne à intégrer l'approche métacognitive des pensées et l'attitude d'autocompassion.",
+"conclusion": "L'évaluation de l'image corporelle gagnerait à intégrer l'approche métacognitive et l'attitude envers soi, aucune étude n'ayant encore examiné les deux ensemble.",
 "limites": [
-"hétérogénéité des designs et des mesures",
-"limites méthodologiques des études incluses (représentativité, aveugle, attrition)"
+"Représentativité des échantillons et données manquantes",
+"Défauts de randomisation, d'aveugle et forte attrition dans les études expérimentales"
 ],
-"niveau_preuve": 5,
+"niveau_preuve": 3,
 "critere_principal": null,
 "conclusion_favorable": "non",
 "citation": null,
-"pertinence": 4,
-"pertinence_raison": "Met en lien autocompassion, cognition et image corporelle.",
+"pertinence": 3,
+"pertinence_raison": "Explore l'autocompassion et les processus métacognitifs, approches centrales du lecteur.",
 "mots_cles_fr": [
 "autocompassion",
 "métacognition",
@@ -12614,11 +12686,12 @@
 "revue systématique"
 ],
 "titre_court": "Métacognition, autocompassion et image corporelle",
-"conclusion_simple": "L'autocompassion est liée à un meilleur bien-être corporel, mais ses interventions nécessitent plus de recul.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-30",
+"conclusion_simple": "L'autocompassion va de pair avec une meilleure image corporelle, mais son efficacité spécifique face à d'autres thérapies reste à confirmer.",
+"modele": "gemini-4-hydrogen",
+"date": "2027-01-01",
 "consignes": 3,
-"abstract": "e2d96ba4"
+"abstract": "e2d96ba4",
+"refaite": true
 },
 "revue_oa": "S7407057944"
 },
@@ -13778,6 +13851,7 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
 "openalex",
 "pubmed"
 ],
@@ -13854,6 +13928,7 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
 "openalex",
 "pubmed"
 ],
@@ -17320,7 +17395,8 @@
 "consignes": 3,
 "abstract": "e3fe40bd"
 },
-"revue_oa": "S2737998228"
+"revue_oa": "S2737998228",
+"integral_vu": "2027-01-01"
 },
 {
 "id": "doi:10.1016/j.xrrt.2026.100925",
@@ -19579,6 +19655,7 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
 "openalex",
 "pubmed"
 ],
@@ -37659,17 +37736,20 @@
 "revue": "The Primary Care Companion For CNS Disorders",
 "date": "2026-12-22",
 "doi": "10.4088/pcc.26cr04312",
-"pmid": "",
+"pmid": "43262633",
 "pmcid": "",
 "nct": "",
 "url": "https://doi.org/10.4088/pcc.26cr04312",
 "url_libre": "",
-"types": [],
+"types": [
+"IM"
+],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "arfid_toc"
@@ -39598,6 +39678,7 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
 "openalex",
 "pubmed"
 ],
@@ -54495,6 +54576,7 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
 "openalex",
 "pubmed",
 "rss"
@@ -54530,6 +54612,7 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
 "openalex",
 "pubmed",
 "rss"
@@ -55171,13 +55254,15 @@
 "url": "https://pubmed.ncbi.nlm.nih.gov/43210109/",
 "url_libre": "https://pubs.rsc.org/fo/article-pdf/doi/10.1039/D6FO05203G/15293218/d6fo05203g.pdf",
 "types": [
-"Review"
+"Review",
+"review"
 ],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -55460,6 +55545,7 @@
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -55501,7 +55587,7 @@
 "modele": "gemini-3.5-flash-lite",
 "date": "2026-12-19"
 },
-"revue_oa": "",
+"revue_oa": "S2483688756",
 "libre_verifie": "2026-12-19"
 },
 {
@@ -62860,19 +62946,26 @@
 "revue": "Frontiers in Neurology",
 "date": "2026-12-16",
 "doi": "10.3389/fneur.2026.1973207",
-"pmid": "",
-"pmcid": "",
+"pmid": "43260081",
+"pmcid": "PMC13920014",
 "nct": "",
 "url": "https://doi.org/10.3389/fneur.2026.1973207",
 "url_libre": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1973207/pdf",
 "types": [
-"review"
+"Comparative Study",
+"Network Meta-Analysis",
+"Review",
+"Systematic Review",
+"review",
+"systematic-review"
 ],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"europepmc",
+"openalex",
+"pubmed"
 ],
 "themes": [
 "psy_digestif",
@@ -63280,8 +63373,8 @@
 "revue": "Frontiers in Pharmacology",
 "date": "2026-12-16",
 "doi": "10.3389/fphar.2026.1976124",
-"pmid": "",
-"pmcid": "",
+"pmid": "43260405",
+"pmcid": "PMC13920414",
 "nct": "",
 "url": "https://doi.org/10.3389/fphar.2026.1976124",
 "url_libre": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1976124/pdf",
@@ -63290,7 +63383,8 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "psy_digestif"
@@ -63416,17 +63510,20 @@
 "revue": "Frontiers in Nutrition",
 "date": "2026-12-16",
 "doi": "10.3389/fnut.2026.2014070",
-"pmid": "",
-"pmcid": "",
+"pmid": "43259877",
+"pmcid": "PMC13919750",
 "nct": "",
 "url": "https://doi.org/10.3389/fnut.2026.2014070",
 "url_libre": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.2014070/pdf",
-"types": [],
+"types": [
+"Clinical Trial"
+],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "psy_digestif"
@@ -63933,8 +64030,8 @@
 "revue": "Frontiers in Psychology",
 "date": "2026-12-16",
 "doi": "10.3389/fpsyg.2026.1939414",
-"pmid": "",
-"pmcid": "",
+"pmid": "43259976",
+"pmcid": "PMC13919862",
 "nct": "",
 "url": "https://doi.org/10.3389/fpsyg.2026.1939414",
 "url_libre": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1939414/pdf",
@@ -63943,7 +64040,9 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"europepmc",
+"openalex",
+"pubmed"
 ],
 "themes": [
 "alexithymie"
@@ -64461,8 +64560,8 @@
 "revue": "Frontiers in Sleep",
 "date": "2026-12-16",
 "doi": "10.3389/frsle.2026.2002112",
-"pmid": "",
-"pmcid": "",
+"pmid": "43259874",
+"pmcid": "PMC13919830",
 "nct": "",
 "url": "https://doi.org/10.3389/frsle.2026.2002112",
 "url_libre": "https://www.frontiersin.org/journals/sleep/articles/10.3389/frsle.2026.2002112/pdf",
@@ -64471,7 +64570,8 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "alexithymie"
@@ -64596,8 +64696,8 @@
 "revue": "Frontiers in Psychology",
 "date": "2026-12-16",
 "doi": "10.3389/fpsyg.2026.1966816",
-"pmid": "",
-"pmcid": "",
+"pmid": "43259965",
+"pmcid": "PMC13919840",
 "nct": "",
 "url": "https://doi.org/10.3389/fpsyg.2026.1966816",
 "url_libre": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1966816/pdf",
@@ -64606,7 +64706,8 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "psychotherapies"
@@ -79387,6 +79488,7 @@
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -79425,7 +79527,7 @@
 "modele": "gemini-4-hydrogen",
 "date": "2026-12-15"
 },
-"revue_oa": "",
+"revue_oa": "S2483688756",
 "libre_verifie": "2026-12-15"
 },
 {
@@ -79592,6 +79694,7 @@
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -91920,18 +92023,20 @@
 "date": "2027-01-13",
 "doi": "10.1042/cs20250047",
 "pmid": "43170232",
-"pmcid": "",
+"pmcid": "PMC13882720",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43170232/",
 "url_libre": "https://portlandpress.com/clinsci/article-pdf/141/1/31/994733/cs-2025-0047c.pdf",
 "types": [
 "Review",
-"review"
+"review",
+"review-article"
 ],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
 "openalex",
 "pubmed"
 ],
@@ -91996,6 +92101,8 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -105462,8 +105569,8 @@
 "revue": "medRxiv — Psychiatrie & psychologie clinique",
 "date": "2026-12-10",
 "doi": "10.64898/2026.12.09.26369683",
-"pmid": "",
-"pmcid": "",
+"pmid": "43259723",
+"pmcid": "PMC13919320",
 "nct": "",
 "url": "https://www.medrxiv.org/content/10.64898/2026.12.09.26369683v1?rss=1",
 "url_libre": "https://doi.org/10.64898/2026.12.09.26369683",
@@ -105477,6 +105584,7 @@
 "sources": [
 "europepmc",
 "openalex",
+"pubmed",
 "rss"
 ],
 "themes": [
@@ -106934,6 +107042,7 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
 "openalex",
 "pubmed"
 ],
@@ -125752,7 +125861,9 @@
 "nct": "",
 "url": "https://doi.org/10.1007/s10151-026-03474-7",
 "url_libre": "https://doi.org/10.1007/s10151-026-03474-7",
-"types": [],
+"types": [
+"review"
+],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
@@ -125879,7 +125990,9 @@
 "nct": "",
 "url": "https://doi.org/10.1007/s10151-026-03471-w",
 "url_libre": "https://doi.org/10.1007/s10151-026-03471-w",
-"types": [],
+"types": [
+"review"
+],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
@@ -151474,7 +151587,7 @@
 "date": "2026-12-04"
 },
 "revue_oa": "S2483688756",
-"libre_verifie": "2026-12-02"
+"libre_verifie": "2027-01-01"
 },
 {
 "id": "doi:10.1177/1942602x261505822",
@@ -151538,7 +151651,7 @@
 "date": "2026-12-04"
 },
 "revue_oa": "S83254143",
-"libre_verifie": "2026-12-02"
+"libre_verifie": "2027-01-01"
 },
 {
 "id": "doi:10.1515/sjpain-2026-0033",
@@ -151626,7 +151739,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43121076/",
-"url_libre": "",
+"url_libre": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/19B14E16044B00C550DD7F4C1ECA478E/S2056472426121474a.pdf/div-class-title-systematic-review-and-meta-analysis-on-the-effectiveness-of-cognitive-behavioural-therapy-in-the-treatment-of-body-dysmorphic-disorder-in-children-and-adolescents-div.pdf",
 "types": [
 "Review"
 ],
@@ -151676,7 +151789,7 @@
 "date": "2026-12-04"
 },
 "revue_oa": "",
-"libre_verifie": "2026-12-02"
+"libre_verifie": "2027-01-01"
 },
 {
 "id": "doi:10.1017/s1355617726102410",
@@ -151753,7 +151866,7 @@
 "date": "2026-12-04"
 },
 "revue_oa": "S9803440",
-"libre_verifie": "2026-12-02"
+"libre_verifie": "2027-01-01"
 },
 {
 "id": "nct:NCT07968727",
@@ -152274,7 +152387,7 @@
 "ajoute_le": "2026-12-02",
 "fiche": null,
 "revue_oa": "S131037608",
-"libre_verifie": "2026-12-02"
+"libre_verifie": "2027-01-01"
 },
 {
 "id": "doi:10.1093/ecco-jcc/jjag156",
@@ -152590,7 +152703,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43117038/",
-"url_libre": "",
+"url_libre": "https://ruj.uj.edu.pl/handle/item/588080",
 "types": [],
 "preprint": false,
 "retracte": false,
@@ -152639,7 +152752,7 @@
 "date": "2026-12-02"
 },
 "revue_oa": "S153227239",
-"libre_verifie": "2026-12-02"
+"libre_verifie": "2027-01-01"
 },
 {
 "id": "doi:10.1093/rheumatology/keag664",
@@ -153060,7 +153173,7 @@
 "date": "2026-12-02"
 },
 "revue_oa": "S112414500",
-"libre_verifie": "2026-12-02"
+"libre_verifie": "2027-01-01"
 },
 {
 "id": "doi:10.21203/rs.3.rs-11752774/v1",
@@ -153692,7 +153805,7 @@
 "ajoute_le": "2026-12-02",
 "fiche": null,
 "revue_oa": "",
-"libre_verifie": "2026-12-02"
+"libre_verifie": "2027-01-01"
 },
 {
 "id": "doi:10.17816/cp15900",
@@ -154123,7 +154236,7 @@
 "date": "2026-12-06"
 },
 "revue_oa": "S183233548",
-"libre_verifie": "2026-12-02"
+"libre_verifie": "2027-01-01"
 },
 {
 "id": "doi:10.17605/osf.io/qbxtn",
@@ -154347,7 +154460,7 @@
 "pmcid": "",
 "nct": "",
 "url": "https://doi.org/10.1016/j.msard.2026.108103",
-"url_libre": "",
+"url_libre": "https://pure-oai.bham.ac.uk/ws/files/333885902/Submission_to_MSRAD_adjusted.pdf",
 "types": [],
 "preprint": false,
 "retracte": false,
@@ -154396,7 +154509,7 @@
 "date": "2026-12-06"
 },
 "revue_oa": "S2764622253",
-"libre_verifie": "2026-12-02"
+"libre_verifie": "2027-01-01"
 },
 {
 "id": "doi:10.3390/microorganisms14122800",
@@ -155139,7 +155252,7 @@
 "ajoute_le": "2026-12-02",
 "fiche": null,
 "revue_oa": "S988907336",
-"libre_verifie": "2026-12-02"
+"libre_verifie": "2027-01-01"
 },
 {
 "id": "doi:10.29038/2227-1376-2026-48-hry",
@@ -155230,7 +155343,7 @@
 "ajoute_le": "2026-12-02",
 "fiche": null,
 "revue_oa": "S187602988",
-"libre_verifie": "2026-12-02"
+"libre_verifie": "2027-01-01"
 },
 {
 "id": "doi:10.2174/0118743501510167261116074725",
@@ -156150,7 +156263,7 @@
 "date": "2026-12-02"
 },
 "revue_oa": "S61881601",
-"libre_verifie": "2026-12-02"
+"libre_verifie": "2027-01-01"
 },
 {
 "id": "doi:10.64898/2026.11.20.26368589",
@@ -157182,7 +157295,7 @@
 "date": "2026-12-04"
 },
 "revue_oa": "S102860386",
-"libre_verifie": "2026-12-02"
+"libre_verifie": "2027-01-01"
 },
 {
 "id": "doi:10.1016/j.ctro.2026.101354",
@@ -157382,7 +157495,7 @@
 "date": "2026-12-02"
 },
 "revue_oa": "S133626053",
-"libre_verifie": "2026-12-02"
+"libre_verifie": "2027-01-01"
 },
 {
 "id": "doi:10.1016/j.jagp.2026.11.002",
@@ -158276,7 +158389,7 @@
 "date": "2026-12-02"
 },
 "revue_oa": "S35825460",
-"libre_verifie": "2026-12-02"
+"libre_verifie": "2027-01-01"
 },
 {
 "id": "doi:10.1002/neu.70080",
@@ -158301,6 +158414,7 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
+"europepmc",
 "openalex",
 "pubmed"
 ],
@@ -164057,8 +164171,8 @@
 "revue": "Cureus",
 "date": "2026-11-30",
 "doi": "10.7759/cureus.120510",
-"pmid": "",
-"pmcid": "",
+"pmid": "43261548",
+"pmcid": "PMC13926744",
 "nct": "",
 "url": "https://doi.org/10.7759/cureus.120510",
 "url_libre": "https://doi.org/10.7759/cureus.120510",
@@ -164067,7 +164181,8 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "psy_digestif"
