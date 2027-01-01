@@ -70454,39 +70454,43 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "L'hypnose et la relaxation musculaire progressive réduisent l'anxiété sociale mais activent des mécanismes neuronaux partiellement distincts.",
+"verdict": "L'hypnose et la relaxation musculaire réduisent l'anxiété sociale mais modulent différemment les réseaux fronto-temporaux et la connectivité cérébrale.",
 "type_etude": "essai randomisé",
 "design": [
-"randomisé",
-"contrôlé",
-"en groupes parallèles"
+"ouvert",
+"avec groupe témoin sain"
 ],
-"population": "45 participants avec anxiété sociale élevée et 23 contrôles sains",
-"intervention": "6 séances d'hypnose (n=24) vs relaxation musculaire progressive (n=21)",
+"population": "45 participants anxieux sociaux (24 hypnose, 21 relaxation) et 23 témoins sains",
+"intervention": "6 séances d'hypnose vs 6 séances de relaxation musculaire progressive (PMR)",
 "resultats_cles": [
-"Réduction des scores LSAS dans les deux groupes après intervention.",
-"L'hypnose diminue sélectivement l'activation du gyrus frontal supérieur gauche pour les stimuli négatifs.",
-"Modulations différentes de la connectivité cortico-limbique selon l'intervention."
+"Baisse des scores LSAS dans les deux groupes",
+"Hypnose : baisse d'activation frontale supérieure gauche aux stimuli négatifs et augmentation connectivité lSFG-PCC",
+"PMR : pas d'effet fronto-temporal sélectif et baisse connectivité lSFG-PCC"
 ],
-"conclusion": "L'hypnose et la relaxation soulagent les symptômes via une modulation limbique, mais l'hypnose cible plus fortement les réseaux attentionnels et fronto-temporaux.",
+"conclusion": "Les deux approches modulent le système limbique, mais l'hypnose cible plus spécifiquement les réseaux cognitifs-attentionnels fronto-temporaux.",
 "limites": [
-"Pas de groupe contrôle sans traitement actif",
-"Effectif restreint"
+"Petit effectif par bras",
+"Pas d'évaluation en aveugle"
 ],
 "niveau_preuve": 4,
-"qualite_methodo": "non évaluable",
-"pertinence": 4,
-"pertinence_raison": "Mécanismes neuro-fonctionnels comparés de l'hypnose, pertinent pour l'hypnothérapie.",
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Mécanismes cérébraux comparés de l'hypnose et de la relaxation chez l'anxieux.",
 "mots_cles_fr": [
-"Hypnose",
-"Anxiété sociale",
-"Imagerie cérébrale",
-"Mécanismes neuro-biologiques"
+"hypnose",
+"relaxation musculaire",
+"anxiété sociale",
+"IRMf"
 ],
-"titre_court": "Mécanismes neuronaux de l'hypnose vs relaxation",
-"conclusion_simple": "L'hypnose engage des réseaux attentionnels et frontaux spécifiques par rapport à la simple relaxation, objectivant son impact cérébral.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Mécanismes cérébraux : hypnose vs relaxation",
+"conclusion_simple": "L'hypnose et la relaxation réduisent l'anxiété mais sollicitent des réseaux cérébraux distincts, l'hypnose ciblant davantage l'attention.",
+"modele": "gemini-3.8-flash",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "17ab0507",
+"refaite": true
 },
 "revue_oa": "S142279999",
 "libre_verifie": "2026-12-20"
@@ -72647,38 +72651,43 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "L'adjonction de probiotiques au lévothyroxine améliore les symptômes intestinaux, module le microbiote et réduit l'hypersensibilité viscérale.",
+"verdict": "L'adjonction de probiotiques à la lévothyroxine va de pair avec une diminution des troubles du transit et de l'hypersensibilité viscérale.",
 "type_etude": "essai non randomisé",
 "design": [
 "ouvert",
-"comparatif non randomisé"
+"groupes parallèles"
 ],
 "population": "81 patients hypothyroïdiens avec constipation (n=53) ou diarrhée (n=28)",
-"intervention": "Bifidobacterium longum 35624 ou S. boulardii + lévothyroxine vs lévothyroxine seule pendant 30 jours",
+"intervention": "Lévothyroxine + probiotiques (B. longum ou S. boulardii) vs lévothyroxine seule pendant 30 jours",
 "resultats_cles": [
-"Amélioration de la TSH et des hormones thyroïdiennes dans les deux groupes sous probiotiques.",
-"Réduction de l'indice de sensibilité viscérale (VSI) et du cortisol.",
-"Normalisation du transit et diminution des ballonnements."
+"Constipation + B. longum : VSI baisse de 59,9 à 54,1 ; selles passent de 2,2 à 3,9/semaine (p < 0,05)",
+"Diarrhée + S. boulardii : VSI baisse de 62,9 à 55,0 ; disparition des ballonnements chez 92,9 % (p < 0,05)",
+"Modulations du TSH, du VIP et du microbiote fécal dans les groupes probiotiques"
 ],
-"conclusion": "L'ajout de probiotiques améliore les paramètres thyroïdiens, les symptômes intestinaux et réduit l'hypersensibilité viscérale.",
+"conclusion": "Les probiotiques associés à la lévothyroxine améliorent les paramètres thyroïdiens, les symptômes digestifs et réduisent l'hypersensibilité viscérale.",
 "limites": [
-"Pas de double aveugle",
-"Durée courte (30 jours)"
+"Absence de randomisation explicite et d'aveugle",
+"Durée d'intervention courte (30 jours)"
 ],
 "niveau_preuve": 3,
-"qualite_methodo": "non évaluable",
-"pertinence": 4,
-"pertinence_raison": "Hypersensibilité viscérale et troubles intestinaux, cible directe en psychogastroentérologie.",
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Intéressant pour l'évaluation de l'anxiété viscérale (VSI) et du transit.",
 "mots_cles_fr": [
-"Probiotiques",
-"Hypothyroïdie",
-"Hypersensibilité viscérale",
-"Microbiote"
+"hypothyroïdie",
+"probiotiques",
+"hypersensibilité viscérale",
+"transit"
 ],
-"titre_court": "Probiotiques et dysfonction intestinale hypothyroïdienne",
-"conclusion_simple": "Les probiotiques ciblent efficacement l'hypersensibilité viscérale et les symptômes digestifs associés aux dysfonctionnements thyroïdiens.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Probiotiques et sensibilité viscérale",
+"conclusion_simple": "Des probiotiques spécifiques pourraient atténuer l'inconfort intestinal et l'anxiété viscérale liée aux troubles fonctionnels thyroïdiens.",
+"modele": "gemini-3.8-flash",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "4726cc40",
+"refaite": true
 },
 "revue_oa": "S4210227975"
 },
@@ -75193,37 +75202,43 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "L'IBS-D montre des altérations neuro-fonctionnelles et structurelles corrélées aux symptômes anxio-dépressifs et de sommeil.",
+"verdict": "Le SII-D est associé à des anomalies structurelles et fonctionnelles fronto-insulaires et du réseau par défaut, corrélées à l'anxiété et la dépression.",
 "type_etude": "transversale",
 "design": [
-"IRM fonctionnelle et de diffus",
-"comparaison contrôlée"
+"cas-témoins",
+"imagerie multimodale"
 ],
-"population": "53 patients IBS-D et 55 contrôles sains",
+"population": "53 patients avec SII-D et 55 témoins sains",
 "intervention": null,
 "resultats_cles": [
-"fALFF accru dans le cunéus, diminué dans l'insula droite",
-"Corrélations entre anomalies neuro-imagerie et anxiété, dépression, sommeil"
+"Baisse de fALFF dans l'insula droite et le précunéus/cortex cingulaire postérieur chez les patients",
+"Connectivité insulo-préfrontale réduite et insulo-hippocampique augmentée",
+"fALFF du précunéus/PCC corrélé à l'anxiété (r=0,422) ; zReHo thalamus/insula à la dépression (r=0,489)"
 ],
-"conclusion": "L'IBS-D implique des altérations multi-réseaux associées aux dimensions affectives.",
+"conclusion": "Le SII-D implique des altérations multi-réseaux (DMN, thalamo-insula, sensorimoteur) corrélées de façon exploratoire aux symptômes affectifs.",
 "limites": [
-"corrélations exploratoires",
-"coupe transversale"
+"Étude transversale sans lien causal",
+"Analyses de corrélation purement exploratoires"
 ],
 "niveau_preuve": 2,
-"qualite_methodo": "correcte",
-"pertinence": 5,
-"pertinence_raison": "Corrélation directe axe intestin-cerveau, anxiété et SII.",
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 4,
+"pertinence_raison": "Au cœur du lien axe cerveau-intestin, insula, anxiété et SII-D.",
 "mots_cles_fr": [
-"IBS-D",
-"IRM",
-"anxiété",
-"insula"
+"syndrome intestin irritable",
+"IRMf",
+"axe cerveau-intestin",
+"anxiété"
 ],
-"titre_court": "Imagerie cérébrale et affects dans le SII",
-"conclusion_simple": "Le SII avec diarrhée présente des altérations cérébrales liées aux symptômes anxieux et aux troubles du sommeil.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Altérations cérébrales et affects dans le SII-D",
+"conclusion_simple": "Le SII-D s'accompagne d'altérations des réseaux de l'intéroception et des émotions, directement associées aux niveaux d'anxiété et de dépression.",
+"modele": "gemini-3.8-flash",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "8b15190d",
+"refaite": true
 },
 "revue_oa": "S115201632"
 },
@@ -84773,31 +84788,41 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "Propose un cadre théorique sur l'attribution et l'évaluation interocéptives de haut niveau, ciblant les interventions psychothérapeutiques.",
+"verdict": "Les auteurs proposent un modèle théorique ciblant l'attribution et l'évaluation cognitive des sensations intéroceptives pour enrichir les psychothérapies.",
 "type_etude": "revue narrative",
-"design": [],
+"design": [
+"modèle conceptuel"
+],
 "population": null,
 "intervention": null,
 "resultats_cles": [
-"Définition de l'attribution et de l'évaluation interocéptives.",
-"Rôle central de l'interprétation consciente des signaux corporels dans la santé mentale."
+"Distinction de deux processus cognitifs supérieurs : attribution et évaluation des signaux intéroceptifs",
+"Mise en avant de ces cibles accessibles à la cognition dans la santé mentale",
+"Proposition d'intégration de ces processus dans les thérapies basées sur l'intéroception"
 ],
-"conclusion": "Les processus d'attribution et d'évaluation interocéptives de haut niveau sont des cibles thérapeutiques pertinentes en psychothérapie.",
-"limites": [],
+"conclusion": "L'interprétation consciente des sensations corporelles est une cible psychothérapeutique essentielle pour améliorer les prises en charge.",
+"limites": [
+"Revue conceptuelle sans données empiriques directes"
+],
 "niveau_preuve": 1,
-"qualite_methodo": "non évaluable",
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
 "pertinence": 4,
-"pertinence_raison": "Éclairage conceptuel utile sur l'intéroception et la cognition en lien avec les TCC.",
+"pertinence_raison": "Cadre théorique très pertinent pour la TCC et l'intéroception en gastroentérologie.",
 "mots_cles_fr": [
-"Intéroception",
-"Évaluation",
-"Cognition",
-"Psychothérapie"
+"intéroception",
+"évaluation cognitive",
+"psychothérapie",
+"sensations corporelles"
 ],
-"titre_court": "Cadre de l'attribution et l'évaluation interocéptive",
-"conclusion_simple": "Ce modèle théorique aide à cibler l'interprétation des sensations corporelles en thérapie.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Cadre conceptuel de l'évaluation intéroceptive",
+"conclusion_simple": "Cibler la façon dont les patients interprètent cognitivement leurs signaux corporels fournit un levier direct pour les thérapies intéroceptives.",
+"modele": "gemini-3.8-flash",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "2bbaab2e",
+"refaite": true
 },
 "revue_oa": "S91660768"
 },
@@ -86379,37 +86404,43 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "Une séance de respiration lente (6 resp/min) réduit l'arousal et la fréquence cardiaque chez les individus alexithymiques.",
-"type_etude": "essai non randomisé",
+"verdict": "Une respiration lente induit une baisse de l'activation émotionnelle et de la fréquence cardiaque chez des personnes alexithymiques après induction de stress.",
+"type_etude": "expérimentale",
 "design": [
-"randomisé en conditions",
-"comparatif"
+"randomisé",
+"contrôlé"
 ],
-"population": "56 participants (27 alexithymiques, 29 non-alexithymiques, issus d'un screening de n=210)",
-"intervention": "Induction d'humeur négative suivie d'une respiration lente (6/min) vs rapide (12/min)",
+"population": "56 adultes (27 alexithymiques et 29 non-alexithymiques)",
+"intervention": "Une séance de respiration lente (6/min) vs plus rapide (12/min) après induction d'humeur négative",
 "resultats_cles": [
-"Baisse de l'arousal émotionnel rapporté après respiration lente chez les alexithymiques.",
-"baisse significative de la fréquence cardiaque (HR) chez les alexithymiques après respiration lente."
+"Interaction marginalement significative alexithymie × respiration pour le niveau d'éveil émotionnel",
+"Baisse de l'éveil subjectif chez les alexithymiques avec la respiration à 6/min",
+"Baisse significative de la fréquence cardiaque chez les alexithymiques en respiration lente"
 ],
-"conclusion": "La respiration lente favorise la récupération émotionnelle et physiologique chez les sujets alexithymiques.",
+"conclusion": "Les exercices de respiration lente facilitent la régulation émotionnelle et physiologique chez les individus présentant des traits alexithymiques.",
 "limites": [
-"Petite taille d'échantillon",
-"Effets préliminaires nécessitant confirmation"
+"Très petit échantillon",
+"Séance unique en laboratoire"
 ],
-"niveau_preuve": 3,
-"qualite_methodo": "non évaluable",
-"pertinence": 5,
-"pertinence_raison": "Très utile pour l'utilisation de la cohérence cardiaque/hypnose chez les patients alexithymiques (SII).",
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Utile pour la régulation somatique des émotions chez les patients alexithymiques.",
 "mots_cles_fr": [
-"Alexithymie",
-"Respiration",
-"Arousal",
-"Fréquence cardiaque"
+"alexithymie",
+"respiration lente",
+"régulation émotionnelle",
+"fréquence cardiaque"
 ],
 "titre_court": "Respiration lente et alexithymie",
-"conclusion_simple": "La respiration lente aide à réguler le corps et les émotions des sujets alexithymiques.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"conclusion_simple": "La respiration lente à six cycles par minute pourrait aider les patients alexithymiques à réguler leur éveil physiologique et émotionnel.",
+"modele": "gemini-3.8-flash",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "589b2ff5",
+"refaite": true
 },
 "revue_oa": "S2764871139"
 },
@@ -90145,36 +90176,40 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "Les psychobiotiques (Lactobacillus, Bifidobacterium) modulent l'axe intestin-cerveau et offrent un soutien potentiel dans l'anxiété et la dépression.",
+"verdict": "Cette revue narrative décrit le rôle potentiel des psychobiotiques ciblant l'axe intestin-cerveau comme traitement d'appoint dans l'anxiété et la dépression.",
 "type_etude": "revue narrative",
-"design": [
-"revue de la littérature de 201"
-],
-"population": "Patients souffrant de troubles dépressifs et anxieux (données de la littérature).",
-"intervention": "Supplémentation en psychobiotiques, thérapie synbiotique ou régime méditerranéen vs comparateurs divers.",
+"design": [],
+"population": null,
+"intervention": "Psychobiotiques (notamment Lactobacillus et Bifidobacterium) et interventions diététiques vs soins habituels/placebo",
 "resultats_cles": [
-"Améliorations modestes mais cliniquement pertinentes de l'humeur et du stress.",
-"Mécanismes impliquant cytokines inflammatoires, nerf vague et métabolisme du tryptophane."
+"Améliorations modestes de l'humeur, des fonctions cognitives, du stress et du sommeil rapportées dans la littérature",
+"Modulation possible de l'inflammation, de l'activation microgliale, du nerf vague et des métabolites bactériens",
+"Nécessité de grands essais standardisés pour préciser l'efficacité des souches spécifiques"
 ],
-"conclusion": "L'axe intestin-cerveau est une cible prometteuse en psychiatrie, mais des études cliniques standardisées à grande échelle sont nécessaires.",
+"conclusion": "L'axe intestin-cerveau est une cible psychiatrique prometteuse où les psychobiotiques pourraient servir de thérapie d'appoint, sous réserve d'essais standardisés complémentaires.",
 "limites": [
-"Caractère narratif",
-"Hétérogénéité des souches probiotiques et des durées."
+"Revue narrative sans méta-analyse",
+"Hétérogénéité des souches et durées"
 ],
 "niveau_preuve": 1,
-"qualite_methodo": "non évaluable",
-"pertinence": 5,
-"pertinence_raison": "Directement lié à la psychogastroentérologie et à l'axe intestin-cerveau.",
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Contexte utile sur l'axe intestin-cerveau et psychobiotiques, sans impact direct sur la psychothérapie.",
 "mots_cles_fr": [
 "axe intestin-cerveau",
 "psychobiotiques",
-"anxiété",
-"dépression"
+"dépression",
+"anxiété"
 ],
 "titre_court": "Axe intestin-cerveau et psychobiotiques",
-"conclusion_simple": "Les psychobiotiques sont des coadjurants prometteurs pour l'anxiété et l'humeur, mais nécessitent des preuves cliniques robustes.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"conclusion_simple": "Les psychobiotiques constituent une piste complémentaire intéressante pour l'anxiété, mais les données restent trop préliminaires en pratique.",
+"modele": "gemini-3.8-flash",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "d6f531fa",
+"refaite": true
 },
 "revue_oa": "S4210206754"
 },
@@ -90351,36 +90386,40 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "Le RGO est multifactoriel, impliquant des facteurs biomécaniques et une altération bidirectionnelle de l'axe intestin-cerveau via l'hypersensibilité viscérale.",
+"verdict": "Cette revue narrative synthétise la pathogenèse multifactorielle du RGO, soulignant l'implication de l'axe cerveau-intestin et de l'hypersensibilité viscérale dans ses phénotypes.",
 "type_etude": "revue narrative",
-"design": [
-"synthèse de la littérature 201",
-"directives cliniques"
-],
-"population": "Patients souffrant de reflux gastro-œsophagien (RGO).",
-"intervention": "Non applicable (revue physiopathologique).",
+"design": [],
+"population": null,
+"intervention": null,
 "resultats_cles": [
-"Association bidirectionnelle entre RGO et troubles psychologiques via l'axe intestin-cerveau.",
-"Classification phénotypique incluant l'hypersensibilité de reflux et les brûlures d'estomac fonctionnelles."
+"Mécanismes impliquant barrière anti-reflux, motricité, clairance œsophagienne et facteurs de mode de vie",
+"Association bidirectionnelle entre RGO et troubles psychologiques via l'hypersensibilité viscérale",
+"Phénotypage distinct : œsophagite érosive, non érosive, hypersensibilité au reflux et pyrosis fonctionnel"
 ],
-"conclusion": "La compréhension des mécanismes psychosociaux et neurorégulateurs permet une approche personnalisée du RGO au-delà de la simple suppression acide.",
+"conclusion": "Le RGO est une pathologie hétérogène nécessitant une personnalisation de la prise en charge intégrant composantes fonctionnelles et psychosociales.",
 "limites": [
-"Revue narrative sans méta-analyse quantitative."
+"Revue narrative de littérature",
+"Absence de données quantitatives originales"
 ],
 "niveau_preuve": 1,
-"qualite_methodo": "non évaluable",
-"pertinence": 5,
-"pertinence_raison": "Fondamental pour comprendre les liens psyché-symptômes en gastroentérologie fonctionnelle.",
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Rappels pertinents sur le pyrosis fonctionnel, l'hypersensibilité viscérale et l'axe cerveau-intestin.",
 "mots_cles_fr": [
 "RGO",
-"axe intestin-cerveau",
+"axe cerveau-intestin",
 "hypersensibilité viscérale",
-"psychosomatique"
+"pyrosis fonctionnel"
 ],
-"titre_court": "Physiopathologie et RGO",
-"conclusion_simple": "Le RGO intègre des dimensions neuro-émotionnelles majeures, justifiant une prise en charge biopsychosociale personnalisée.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Pathogenèse moderne du RGO et facteurs psy",
+"conclusion_simple": "Le pyrosis fonctionnel et l'hypersensibilité viscérale dans le RGO confirment l'intérêt des approches psychogastroentérologiques.",
+"modele": "gemini-3.8-flash",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "3e378eb9",
+"refaite": true
 },
 "revue_oa": "S4210241202"
 },
@@ -90618,37 +90657,42 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "L'analyse en réseau montre que la 'difficulté à identifier ses émotions' est le nœud central reliant l'alexithymie aux stratégies de régulation émotionnelle chez les étudiants avec NSSI.",
+"verdict": "Chez des étudiants avec automutilations non suicidaires, la difficulté à identifier les sentiments constitue le pont central reliant l'alexithymie aux stratégies de régulation émotionnelle.",
 "type_etude": "transversale",
 "design": [
-"analyse en réseau (network ana",
-"questionnaires validés"
+"analyse en réseau"
 ],
-"population": "1 072 étudiants en soins infirmiers présentant des conduites d'automutilation non suicidaire (NSSI).",
-"intervention": "Évaluation transversale par échelles (TAS-20, CERQ, etc.).",
+"population": "n = 1072 étudiants en soins infirmiers présentant des automutilations non suicidaires",
+"intervention": null,
 "resultats_cles": [
-"'Difficulté à identifier ses émotions' : nœud central le plus fort et pont principal.",
-"Différences de genre significatives dans la structure du réseau (centralité sur la planification chez les hommes, sur l'identification chez les femmes)."
+"Difficulté à identifier les sentiments : nœud le plus central reliant alexithymie et régulation cognitive",
+"Différences de structure selon le genre démontrées par le test de comparaison de réseaux",
+"Force de centralité maximale sur la planification chez les hommes, sur l'identification des sentiments chez les femmes"
 ],
-"conclusion": "Des différences de genre existent dans les associations entre alexithymie et régulation émotionnelle, informant de futures interventions ciblées.",
+"conclusion": "L'alexithymie et la régulation cognitive sont associées via des profils de réseau différant selon le genre chez ces étudiants.",
 "limites": [
-"Design transversal (pas de causalité)",
-"Échantillon spécifique (étudiants en soins infirmiers)."
+"Design transversal interdisant toute inférence causale",
+"Échantillon spécifique d'étudiants en soins infirmiers"
 ],
 "niveau_preuve": 2,
-"qualite_methodo": "non évaluable",
-"pertinence": 4,
-"pertinence_raison": "Crucial pour aborder l'alexithymie et la régulation émotionnelle en clinique.",
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Données théoriques sur l'alexithymie, mais population éloignée des troubles digestifs.",
 "mots_cles_fr": [
 "alexithymie",
 "régulation émotionnelle",
-"NSSI",
+"automutilations",
 "analyse en réseau"
 ],
-"titre_court": "Alexithymie et régulation émotionnelle (NSSI)",
-"conclusion_simple": "La difficulté à identifier ses émotions est centrale dans l'automutilation, avec des profils genrés distincts à cibler en thérapie.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Alexithymie et régulation cognitive des émotions",
+"conclusion_simple": "La difficulté à identifier ses émotions est un pont clé dans la dysrégulation émotionnelle, avec des nuances selon le genre.",
+"modele": "gemini-3.8-flash",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "14b13c65",
+"refaite": true
 },
 "revue_oa": "S92766711"
 },
@@ -94958,37 +95002,40 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "La maladie cœliaque se caractérise par des symptômes somatiques et anxieux plutôt que par des préoccupations d'image corporelle.",
-"type_etude": "transversale",
-"design": [
-"cas-témoins"
-],
-"population": "96 adultes atteints de maladie cœliaque et 96 témoins sains",
-"intervention": "Évaluation par questionnaires (PASTAS, GHQ-28)",
+"verdict": "L'anxiété liée à l'apparence physique ne diffère pas entre adultes avec maladie cœliaque et témoins, la détresse cœliaque étant surtout somatique et anxieuse.",
+"type_etude": "cas-témoins",
+"design": [],
+"population": "n = 192 adultes (96 maladie cœliaque, 96 témoins sains)",
+"intervention": "Évaluation par questionnaires (PASTAS et GHQ-28)",
 "resultats_cles": [
-"Pas de différence significative d'anxiété liée à l'apparence entre patients et contrôles (6,9 vs 8,1).",
-"Symptômes somatiques (8,0 vs 6,7, p=0,031) et anxiété-insomnie (7,0 vs 5,8, p=0,009) plus élevés dans la maladie cœliaque.",
-"Symptômes dépressifs paradoxalement plus élevés chez les témoins."
+"Scores d'anxiété de l'apparence physique similaires (PASTAS : 6,9 ± 6,7 vs 8,1 ± 10,1)",
+"Symptômes somatiques (p = 0,031) et anxiété-insomnie (p = 0,009) plus élevés dans la maladie cœliaque",
+"Corrélations entre image corporelle et détresse mentale présentes chez les témoins mais absentes chez les cœliaques"
 ],
-"conclusion": "L'anxiété liée à l'apparence ne différencie pas la maladie cœliaque des contrôles ; la détresse se manifeste via des symptômes somatiques.",
+"conclusion": "La détresse psychologique dans la maladie cœliaque s'exprime par des symptômes somatiques et anxieux plutôt que par des inquiétudes corporelles.",
 "limites": [
-"Auto-questionnaires",
-"Étude transversale"
+"Effectif modeste",
+"Mesures auto-rapportées"
 ],
 "niveau_preuve": 2,
-"qualite_methodo": "correcte",
-"pertinence": 4,
-"pertinence_raison": "Pathologie digestive chronique (maladie cœliaque) et expression somatique/anxieuse pertinente pour la psychogastro.",
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Utile pour différencier évitement/anxiété somatique de l'image corporelle en gastroentérologie.",
 "mots_cles_fr": [
 "maladie cœliaque",
-"symptômes somatiques",
 "anxiété",
+"somatisation",
 "image corporelle"
 ],
-"titre_court": "Somatisation et anxiété dans la maladie cœliaque",
-"conclusion_simple": "Dans la maladie cœliaque, la détresse psychologique s'exprime par le soma et l'anxiété plutôt que par l'image corporelle.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Anxiété d'apparence et maladie cœliaque",
+"conclusion_simple": "Chez les patients cœliaques, la détresse psychologique est dominée par les plaintes somatiques et l'anxiété, non par l'image corporelle.",
+"modele": "gemini-3.8-flash",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "7fab2d44",
+"refaite": true
 },
 "revue_oa": "S160879026"
 },
@@ -95167,36 +95214,40 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "L'altération de la conscience de l'hypoglycémie implique des régions cérébrales de l'intéroception et de l'attention, nécessitant une approche cognitive globale.",
+"verdict": "Cette revue narrative indique que la perte de conscience de l'hypoglycémie implique des altérations neurobiologiques des réseaux de la saillance, de l'attention et de l'intéroception.",
 "type_etude": "revue narrative",
-"design": [
-"revue de neuro imagerie"
-],
-"population": "Patients diabétiques de type 1",
-"intervention": "null",
+"design": [],
+"population": null,
+"intervention": null,
 "resultats_cles": [
-"Implication des régions cérébrales de la saillance, de l'attention et de l'intéroception.",
-"L'évitement simple de l'hypoglycémie ne suffit pas toujours à restaurer la conscience.",
-"Nécessité d'une approche holistique ciblant les barrières cognitives."
+"La perte de conscience des hypoglycémies concerne jusqu'à un tiers des patients diabétiques de type 1",
+"Les données de neuro-imagerie mettent en évidence des dysfonctions des réseaux d'intéroception et d'attention",
+"La seule restauration glycémique technologique peut être insuffisante, justifiant une approche ciblant les freins cognitifs"
 ],
-"conclusion": "La prise en compte des déficits d'intéroception et des barrières cognitives est requise pour traiter l'altération de la conscience de l'hypoglycémie.",
+"conclusion": "La perte de conscience des hypoglycémies dépasse la simple habituation physiologique et engage l'intéroception, suggérant l'intérêt d'approches cognitives holistiques.",
 "limites": [
-"Données issues de revues et neuro imagerie"
+"Revue narrative",
+"Aucune cohorte propre évaluée"
 ],
 "niveau_preuve": 1,
-"qualite_methodo": "non évaluable",
-"pertinence": 4,
-"pertinence_raison": "Notion clé d'intéroception et de barrières cognitives directement utile en pratique clinique.",
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Concept d'intéroception intéressant, mais appliqué au diabète hors champ digestif.",
 "mots_cles_fr": [
 "intéroception",
-"conscience de l'hypoglycémie",
-"neuro imagerie",
-"barrières cognitives"
+"hypoglycémie",
+"diabète type 1",
+"neuro-imagerie"
 ],
-"titre_court": "Intéroception et conscience de l'hypoglycémie",
-"conclusion_simple": "L'altération de la conscience hypoglycémique implique l'intéroception cérébrale, nécessitant une prise en charge cognitive globale.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Intéroception et hypoglycémie non ressentie",
+"conclusion_simple": "Le défaut de perception des signaux corporels internes implique l'intéroception centrale et justifie des approches cognitives ciblées.",
+"modele": "gemini-3.8-flash",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "1e7639a4",
+"refaite": true
 },
 "revue_oa": "S72944096"
 },
@@ -95294,38 +95345,41 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "Les états physiologiques internes (cycle cardiaque, performance d'intéroception) modulent les évaluations affectives et esthétiques de postures corporelles.",
+"verdict": "La phase cardiaque ne modifie pas directement l'évaluation des postures corporelles, mais interagit avec l'éveil perçu et la précision intéroceptive.",
 "type_etude": "expérimentale",
 "design": [
-"pré-enregistrée",
-"tâche de comptage des battemen"
+"prorégistrée",
+"mesures répétées"
 ],
-"population": "Participants sans entraînement en danse",
-"intervention": "Évaluation de postures corporelles présentées pendant la systole ou la diastole cardiaque",
+"population": "Adultes sans formation en danse (n non précisé)",
+"intervention": "Présentation de postures de danse pendant la systole ou la diastole cardiaque",
 "resultats_cles": [
-"Intensité émotionnelle associée à l'arousal corporel (sauf postures inversées en systole).",
-"Lien entre likability (plaisir) et valence modulé par la performance à la tâche de perception des battements cardiaques (HBCT).",
-"Effets cardiaques conditionnels selon l'orientation du corps et les différences individuelles."
+"Pas d'augmentation directe de l'intensité émotionnelle ou de l'appréciation pendant la systole",
+"Relation intensité-éveil modulée par l'orientation et la précision intéroceptive (HBCT)",
+"Lien appréciation-valence plus fort si la précision intéroceptive est élevée"
 ],
-"conclusion": "Les facteurs liés au rythme cardiaque et à l'intéroception façonnent l'évaluation affective et esthétique des postures corporelles.",
+"conclusion": "Les signaux physiologiques cardiaques et la précision intéroceptive modulent indirectement l'évaluation affective et esthétique du corps d'autrui.",
 "limites": [
-"Échantillon sans formation spécifique",
-"Effets systole/diastole non uniformes"
+"Taille de l'échantillon non précisée dans l'abstract"
 ],
 "niveau_preuve": 2,
-"qualite_methodo": "correcte",
-"pertinence": 4,
-"pertinence_raison": "Étude fine des liens entre intéroception cardiaque et cognition/affect, utile pour l'approche corporelle.",
+"critere_principal": "non significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Recherche fondamentale sur l'intéroception et la perception corporelle, éloignée de la clinique TCC/SII.",
 "mots_cles_fr": [
 "intéroception",
 "cycle cardiaque",
-"posture corporelle",
-"évaluation affective"
+"perception corporelle"
 ],
-"titre_court": "Impact de l'intéroception cardiaque sur les affects",
-"conclusion_simple": "Les états cardiaques internes et l'intéroception influencent la perception et l'évaluation émotionnelle des postures corporelles.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Intéroception et évaluation des postures corporelles",
+"conclusion_simple": "La perception des états cardiaques internes semble influencer indirectement la lecture des émotions corporelles chez les individus sains.",
+"modele": "gemini-3.8-flash",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "25f5ccef",
+"refaite": true
 },
 "revue_oa": "S88198767"
 },
@@ -96950,34 +97004,38 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "Cet article propose l'Interoception Ladder Framework pour guider l'ergothérapie pédiatrique basée sur l'intéroception, nécessitant des validations empiriques.",
+"verdict": "Cet article propose un cadre conceptuel clinique (l'Échelle d'Intéroception) pour guider les ergothérapeutes auprès d'enfants ayant des difficultés d'autorégulation.",
 "type_etude": "revue narrative",
-"design": [],
-"population": null,
-"intervention": "Interoception Ladder Framework (outil conceptuel de raisonnement clinique)",
-"resultats_cles": [
-"Proposition d'un cadre en trois paliers : conscience corporelle, régulation de l'arrosage, et conscience intéroceptive explicite",
-"Orientation de la participation occupationnelle comme critère de résultat principal"
+"design": [
+"cadre conceptuel"
 ],
-"conclusion": "Une évaluation empirique est requise pour établir la validité, la faisabilité et l'utilité clinique du cadre proposé.",
+"population": null,
+"intervention": "Modèle d'intervention en 3 étapes (conscience corporelle, régulation de l'éveil, conscience intéroceptive)",
+"resultats_cles": [],
+"conclusion": "L'ergothérapie guidée par l'intéroception doit viser la participation occupationnelle globale et nécessite une validation empirique future.",
 "limites": [
-"Absence de données empiriques directes",
-"Cadre théorique nécessitant des tests"
+"Absence de données empiriques propres",
+"Cadre théorique non testé"
 ],
 "niveau_preuve": 1,
-"qualite_methodo": "non évaluable",
-"pertinence": 4,
-"pertinence_raison": "Très utile pour conceptualiser l'intéroception et la régulation émotionnelle en pratique clinique.",
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Modèle théorique pédiatrique en ergothérapie, éloigné de la psychogastroentérologie adulte.",
 "mots_cles_fr": [
 "intéroception",
-"régulation",
+"ergothérapie",
 "pédiatrie",
-"cadre clinique"
+"autorégulation"
 ],
-"titre_court": "Guide pratique de l'intéroception",
-"conclusion_simple": "Le cadre proposé structure l'intervention sur l'intéroception mais doit encore faire l'objet d'évaluations empiriques.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Cadre clinique de l'intéroception en ergothérapie",
+"conclusion_simple": "Un cadre théorique intéressant pour travailler l'intéroception et la régulation corporelle, mais encore non validé chez l'adulte.",
+"modele": "gemini-3.8-flash",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "6e817f38",
+"refaite": true
 },
 "revue_oa": "S2736895435"
 },
@@ -102696,36 +102754,42 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "Cet essai contrôlé randomisé montre que la MBCT réduit l'anxiété et améliore la mémoire de travail et l'attention soutenue dans le TAG.",
+"verdict": "Chez des adultes avec anxiété généralisée, la MBCT améliore davantage l'attention soutenue, la mémoire de travail et l'anxiété qu'une psychoéducation.",
 "type_etude": "essai randomisé",
 "design": [
-"évaluateur aveugle",
-"comparateur psycho-éducation"
+"évaluateur en aveugle",
+"groupe contrôle actif"
 ],
-"population": "140 adultes avec trouble anxiété généralisée (TAG)",
-"intervention": "8 semaines de MBCT en groupe vs psycho-éducation",
+"population": "n = 140 adultes avec trouble panique ou anxiété généralisée sous traitement stable",
+"intervention": "8 semaines de MBCT de groupe vs psychoéducation structurée",
 "resultats_cles": [
-"Réduction supérieure de l'anxiété (clinicient et auto-évaluée) avec la MBCT.",
-"Amélioration de l'attention soutenue et de la mémoire de travail (p < 0.05)."
+"Réductions plus fortes de l'anxiété clinique et auto-rapportée sous MBCT",
+"Améliorations supérieures de l'attention soutenue et mémoire de travail sous MBCT",
+"Aucune différence entre groupes sur le contrôle inhibiteur"
 ],
-"conclusion": "La MBCT réduit l'anxiété et améliore la fonction cognitive dans le TAG.",
+"conclusion": "La MBCT réduit l'anxiété et améliore l'attention soutenue et la mémoire de travail dans le TAG, sans impact sur le contrôle inhibiteur.",
 "limites": [
-"Absence de groupe contrôle actif non mindfulness (contrôle par psycho-éducation)"
+"Suivi à long terme non documenté dans l'abstract"
 ],
 "niveau_preuve": 4,
-"qualite_methodo": "non évaluable",
-"pertinence": 4,
-"pertinence_raison": "TCC, pleine conscience et travail sur l'anxiété et la cognition.",
+"critere_principal": "significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Utile pour la prise en charge de l'anxiété comorbide fréquente en psychogastroentérologie.",
 "mots_cles_fr": [
 "MBCT",
 "anxiété généralisée",
-"mémoire de travail",
-"attention"
+"cognition",
+"pleine conscience"
 ],
-"titre_court": "MBCT et anxiété généralisée : effets cognitifs",
-"conclusion_simple": "La MBCT réduit l'anxiété et améliore attention et mémoire de travail dans le TAG.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "MBCT et fonctions cognitives dans l'anxiété",
+"conclusion_simple": "La thérapie cognitive basée sur la pleine conscience renforce certaines fonctions cognitives et réduit l'anxiété chez l'adulte anxieux.",
+"modele": "gemini-3.8-flash",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "8b55f278",
+"refaite": true
 },
 "revue_oa": "S113871862",
 "libre_verifie": "2026-12-20"
@@ -104116,37 +104180,39 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "Ce protocole d'essai randomisé évalue l'efficacité de tapis deacupression plantaire pour la constipation fonctionnelle chez les personnes âgées.",
+"verdict": "Ce protocole détaille un futur essai randomisé évaluant l'efficacité de tapis d'acupression plantaire à domicile sur la constipation fonctionnelle des seniors.",
 "type_etude": "protocole",
 "design": [
-"randomisé en 1:1",
-"multicentrique",
-"contrôlé"
+"randomisé",
+"contrôlé contre surface plane",
+"en ouvert"
 ],
-"population": "192 adultes de 60 ans et plus avec constipation fonctionnelle",
-"intervention": "Tapis d'acupression plantaire 30 min/jour pendant 8 semaines vs tapis plat de contrôle",
-"resultats_cles": [
-"Critère principal : variation de la fréquence hebdomadaire des selles spontanées complètes (CSBM) à la semaine 8.",
-"Critères secondaires : consistance, efforts de poussée, qualité de vie."
-],
-"conclusion": "Ce protocole décrit une méthode rigoureuse pour évaluer les tapis d'acupression plantaire dans la constipation fonctionnelle.",
+"population": "192 adultes de 60 ans ou plus avec constipation fonctionnelle",
+"intervention": "Tapis d'acupression plantaire 30 min/jour pendant 8 semaines vs tapis plat non texturé",
+"resultats_cles": [],
+"conclusion": "Le protocole vise à déterminer si ces tapis constituent une alternative non pharmacologique autonome et efficace contre la constipation.",
 "limites": [
-"Étude en cours (protocole uniquement)"
+"Données non encore collectées"
 ],
 "niveau_preuve": 1,
-"qualite_methodo": "non évaluable",
-"pertinence": 4,
-"pertinence_raison": "Traite directement de la constipation fonctionnelle (SII-C / TDF).",
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Trouble fonctionnel digestif ciblé, mais intervention physique sans composante psychologique.",
 "mots_cles_fr": [
 "constipation fonctionnelle",
 "acupression",
-"personnes âgées",
+"sujet âgé",
 "protocole"
 ],
-"titre_court": "Tapis d'acupression pour la constipation",
-"conclusion_simple": "Protocole d'essai évaluant des tapis d'acupression plantaire pour la constipation fonctionnelle.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Tapis d'acupression et constipation des seniors",
+"conclusion_simple": "Étude à venir pour tester si l'acupression plantaire autonome peut soulager la constipation fonctionnelle chez la personne âgée.",
+"modele": "gemini-3.8-flash",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "7e1cf1b6",
+"refaite": true
 },
 "revue_oa": "S2597052008"
 },
@@ -104272,32 +104338,38 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "Cette revue détaille le rôle neuromodulateur du microbiote intestinal via l'axe intestin-cerveau et son implication dans les troubles neuropsychiatriques.",
+"verdict": "Cette revue narrative décrit les mécanismes de communication bidirectionnelle de l'axe microbiote-intestin-cerveau et ses implications dans les troubles neuropsychiatriques.",
 "type_etude": "revue narrative",
 "design": [],
 "population": null,
-"intervention": "Revue des mécanismes de l'axe intestin-cerveau et des thérapies ciblant le microbiote (probiotiques, prébiotiques, régime, FMT).",
+"intervention": "Axe microbiote-intestin-cerveau (médiateurs : neurotransmetteurs, métabolites, nerf vague, immunité)",
 "resultats_cles": [
-"Le microbiote synthétise des neurotransmetteurs (sérotonine, GABA, dopamine) régulant l'humeur et le comportement.",
-"Il interagit avec l'axe HPA et le nerf vague pour moduler le stress et l'immunité.",
-"La dysbiose est impliquée dans la dépression, l'anxiété, et d'autres pathologies."
+"Dysbiose impliquée dans la dépression, l'anxiété, les troubles du spectre autistique, Parkinson et Alzheimer",
+"Rôles clés des acides gras à chaîne courte, sérotonine, GABA et dopamine d'origine bactérienne"
 ],
-"conclusion": "Le microbiote intestinal joue un rôle clé dans la physiopathologie des maladies du SNC, ouvrant la voie à de nouvelles thérapies.",
-"limites": [],
+"conclusion": "Mieux comprendre l'axe intestin-cerveau permet d'envisager de nouvelles thérapies ciblant le microbiote contre les maladies neuropsychiatriques.",
+"limites": [
+"Absence de méthodologie systématique de revue"
+],
 "niveau_preuve": 1,
-"qualite_methodo": "non évaluable",
-"pertinence": 4,
-"pertinence_raison": "Bases physiologiques essentielles pour la psychogastroentérologie et lien intestin-cerveau.",
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Rappels théoriques très généraux sur l'axe intestin-cerveau, peu d'apport clinique direct.",
 "mots_cles_fr": [
-"microbiote intestinal",
 "axe intestin-cerveau",
-"neuromodulation",
+"microbiote",
+"neuropsychiatrie",
 "dysbiose"
 ],
-"titre_court": "Microbiote et axe intestin-cerveau",
-"conclusion_simple": "Le microbiote module l'axe intestin-cerveau et le stress, offrant des perspectives thérapeutiques en santé mentale et digestive.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Microbiote et axe intestin-cerveau en psychiatrie",
+"conclusion_simple": "Synthèse générale des liens biologiques intestin-cerveau, sans application clinique concrète immédiate pour le clinicien.",
+"modele": "gemini-3.8-flash",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "e6a94dba",
+"refaite": true
 },
 "revue_oa": "S5406990544"
 },
@@ -109435,36 +109507,40 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "Revue narrative positionnant l'hypnose comme adjuvant analgésique et anxiolytique en chirurgie, distincte des exagérations physiologiques.",
+"verdict": "L'hypnose périopératoire module la douleur et diminue anxiété et analgésiques, sans preuves sur la cicatrisation ou la motilité digestive.",
 "type_etude": "revue narrative",
-"design": [
-"analyse critique de la littéra"
-],
-"population": "Patients bénéficiant d'interventions chirurgicales",
-"intervention": "Hypnose périopératoire (seule ou combinée) vs soins habituels ou anesthésie seule",
+"design": [],
+"population": null,
+"intervention": "Hypnose clinique en contexte chirurgical vs soins courants",
 "resultats_cles": [
-"Réduction constante de l'anxiété, de la douleur et de la consommation de médicaments.",
-"Absence de preuve solide concernant l'accélération de la cicatrisation ou la récupération digestive.",
-"Résultats hétérogènes pour l'hypnose administrée via réalité virtuelle."
+"Réduction démontrée : anxiété, douleur, prise médicamenteuse, nausées et vomissements postopératoires.",
+"Aucun effet prouvé : biomarqueurs de stress, cicatrisation, récupération gastro-intestinale, durée d'hospitalisation.",
+"Résultats hétérogènes avec l'hypnose par réalité virtuelle."
 ],
-"conclusion": "L'hypnose est un adjuvant utile en anesthésie pour réduire anxiété et douleur, mais ses effets physiologiques généraux restent non prouvés.",
+"conclusion": "L'hypnose est un adjuvant individualisé utile en anesthésie multimodale, mais certaines allégations physiologiques restent non démontrées.",
 "limites": [
-"Caractère narratif de la revue, hétérogénéité des études incluses."
+"Hétérogénéité des études",
+"Absence d'évaluation systématique formalisée"
 ],
 "niveau_preuve": 1,
-"qualite_methodo": "non évaluable",
-"pertinence": 4,
-"pertinence_raison": "Très pertinent pour l'usage clinique de l'hypnose sur l'anxiété, la douleur et la nuance des effets.",
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Utile pour situer les limites scientifiques de l'hypnose périopératoire et digestive.",
 "mots_cles_fr": [
 "hypnose",
 "chirurgie",
-"anxiolyse",
-"douleur"
+"douleur",
+"anxiété"
 ],
-"titre_court": "L'hypnose en chirurgie",
-"conclusion_simple": "L'hypnose réduit efficacement l'anxiété et la douleur périopératoires, mais ses effets physiologiques directs restent limités.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Hypnose en chirurgie : revue narrative",
+"conclusion_simple": "L'hypnose soulage anxiété et douleur périopératoires, mais n'a pas d'effet prouvé sur la récupération du transit intestinal.",
+"modele": "gemini-3.8-flash",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "b21362d3",
+"refaite": true
 },
 "revue_oa": "S4387286009"
 },
@@ -109619,38 +109695,43 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "L'alexithymie augmente le risque de chronicisation de la migraine chez les femmes sans dépression, un effet modulé par l'humeur.",
+"verdict": "L'alexithymie est associée au risque de migraine chronique chez les femmes, uniquement en l'absence de dépression cliniquement significative.",
 "type_etude": "transversale",
 "design": [
-"observationnelle",
 "multicentrique",
-"régression logistique multivar"
+"observationnelle"
 ],
-"population": "507 femmes souffrant de migraine (366 cas complets analysés)",
-"intervention": "Évaluation psychométrique (TAS-20, BDI-II, STAI, SAS-I) et recueil des caractéristiques de la céphalée",
+"population": "507 femmes avec migraine",
+"intervention": "Évaluation alexithymie (TAS-20), dépression (BDI-II), anxiété et apathie",
 "resultats_cles": [
-"40,83 % de patientes alexithymiques (TAS-20) et 40,63 % avec dépression (BDI-II).",
-"En l'absence de dépression (BDI 0-4), chaque point de TAS-20 augmente la probabilité de migraine chronique de 1,74 %.",
-"L'association disparaît chez les patientes présentant une dépression cliniquement relevée (BDI > 10)."
+"Alexithymie chez 40,83 % (207/507) et dépression chez 40,63 % (206/507).",
+"Effet marginal du TAS-20 : +1,74 point de risque de migraine chronique si BDI-II 0-4 ; +0,70 si BDI-II 5-9.",
+"Association TAS-20 et chronicisation non significative si BDI-II >10."
 ],
-"conclusion": "L'alexithymie est un facteur de risque de chronicisation de la migraine chez les femmes non déprimées, l'effet s'atténuant avec la sévérité dépressive.",
+"conclusion": "L'alexithymie augmente le risque de migraine chronique chez les femmes sans dépression, avec un rôle modérateur de la dépression.",
 "limites": [
-"Design observationnel transversal (pas de causalité formelle), données manquantes sur certains dossiers."
+"Données manquantes (n=366 analysés en cas complets)",
+"Design transversal limitant la causalité"
 ],
 "niveau_preuve": 2,
-"qualite_methodo": "non évaluable",
-"pertinence": 5,
-"pertinence_raison": "Lien direct entre alexithymie, régulation émotionnelle et somatisation chronique (migraine).",
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Éclaire l'interaction alexithymie-dépression dans la chronicisation de la douleur.",
 "mots_cles_fr": [
 "alexithymie",
-"migraine chronique",
+"migraine",
 "dépression",
-"régulation émotionnelle"
+"douleur chronique"
 ],
-"titre_court": "Alexithymie et chronicisation de la migraine",
-"conclusion_simple": "Chez les femmes sans dépression, l'alexithymie majore le risque de chronicisation de la migraine.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Alexithymie et migraine chronique féminine",
+"conclusion_simple": "L'alexithymie est corrélée à la douleur chronique surtout en l'absence de dépression, suggérant des phénotypes distincts à évaluer.",
+"modele": "gemini-3.8-flash",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "ab10b129",
+"refaite": true
 },
 "revue_oa": "S56118395"
 },
@@ -116123,38 +116204,41 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "L'endométriose est associée à des croyances intéroceptives altérées (hyper-remarquage, méfiance, inquiétude, évitement), corrélées à l'intensité de la douleur pelvienne.",
+"verdict": "L'endométriose est associée à une vigilance accrue aux signaux corporels, mais avec une moindre confiance et une inquiétude plus grande envers ceux-ci.",
 "type_etude": "transversale",
 "design": [
-"comparatif",
-"questionnaires"
+"cas-témoins"
 ],
-"population": "247 participantes avec endométriose et 98 participantes témoins",
-"intervention": "Évaluation des croyances intéroceptives et des symptômes de douleur (dysménorrhée, dyspareunie, dyschésie, douleur pelvienne chronique)",
+"population": "345 femmes (247 avec endométriose, 98 témoins)",
+"intervention": "Auto-questionnaires sur les croyances intéroceptives et la douleur",
 "resultats_cles": [
-"Plus de signaux internes remarqués mais moindre confiance et plus d'inquiétude chez les patientes",
-"Tendance accrue à la distraction face aux sensations internes",
-"La douleur accrue prédit une plus grande conscience des signaux internes"
+"Endométriose liée à plus de signaux perçus, moins de confiance, plus d'inquiétude et plus de distraction.",
+"L'intensité de la douleur prédit une plus forte conscience des sensations internes chez les patientes."
 ],
-"conclusion": "Les patientes souffrant d'endométriose présentent des altérations de leurs croyances intéroceptives influencées par l'expérience douloureuse.",
+"conclusion": "Les croyances intéroceptives sont altérées dans l'endométriose et influencées par la douleur, constituant une possible cible transdiagnostique.",
 "limites": [
-"Étude transversale",
-"Auto-rapporté"
+"Mesures auto-rapportées",
+"Design transversal sans inférence causale"
 ],
 "niveau_preuve": 2,
-"qualite_methodo": "correcte",
-"pertinence": 5,
-"pertinence_raison": "Intéroception, hypervigilance et douleur chronique en lien direct avec la psychogastroentérologie.",
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 4,
+"pertinence_raison": "Lien direct avec intéroception, hypervigilance et prise en charge des douleurs pelviennes chroniques.",
 "mots_cles_fr": [
-"Intéroception",
-"Endométriose",
-"Douleur chronique",
-"Hypervigilance"
+"intéroception",
+"endométriose",
+"hypervigilance",
+"douleur pelvienne"
 ],
-"titre_court": "Croyances intéroceptives dans l'endométriose",
-"conclusion_simple": "L'endométriose s'accompagne d'une altération du rapport aux signaux corporels internes, ouvrant la voie à des thérapies ciblant l'intéroception.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Croyances intéroceptives et endométriose",
+"conclusion_simple": "Les patientes douloureuses pelviennes surveillent davantage leurs sensations internes tout en s'en méfiant : cible clé en TCC et hypnose.",
+"modele": "gemini-3.8-flash",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "d2553350",
+"refaite": true
 },
 "revue_oa": "S143744428"
 },
@@ -116753,37 +116837,40 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "L'œsophagite à éosinophiles génère un fardeau caché incluant hypervigilance, anxiété, comportements alimentaires adaptatifs et troubles des conduites alimentaires (ARFID).",
+"verdict": "Dans l'œsophagite à éosinophiles, l'anxiété viscérale, l'hypervigilance et l'ARFID constituent un fardeau psychologique majeur négligé par les critères usuels.",
 "type_etude": "revue narrative",
-"design": [
-"synthèse de la littérature",
-"approche multidimensionnelle"
-],
-"population": "Patients atteints d'œsophagite à éosinophiles (EoE)",
-"intervention": "Revue des domaines non capturés par les critères conventionnels : comportements alimentaires adaptatifs, comorbidités psy, qualité de vie",
+"design": [],
+"population": null,
+"intervention": "Évaluation intégrée : EHAS, PEA-Q, qualité de vie vs marqueurs usuels",
 "resultats_cles": [
-"L'hypervigilance œsophagienne et l'anxiété altèrent la qualité de vie et la perception des symptômes",
-"Présence fréquente de fardeau psychologique (anxiété, dépression, évitement, ARFID)",
-"Nécessité d'une évaluation multidimensionnelle intégrant les aspects psychologiques et comportementaux"
+"Discordance fréquente entre rémission histologique/endoscopique et persistance des symptômes.",
+"Hypervigilance œsophagienne et anxiété spécifique (EHAS) impactent la perception des symptômes et la qualité de vie.",
+"Comorbidités psychologiques fréquentes : ARFID, évitements alimentaires d'adaptation (PEA-Q), anxiété et dépression."
 ],
-"conclusion": "Une évaluation multidimensionnelle intégrant facteurs psychologiques et comportements alimentaires est essentielle dans l'œsophagite à éosinophiles.",
+"conclusion": "Une prise en charge par étapes intégrant les facteurs psychologiques et les comportements alimentaires adaptatifs est essentielle dans l'EoE persistante.",
 "limites": [
-"Revue narrative sans méta-analyse quantitative explicite"
+"Absence de synthèse quantitative",
+"Revue narrative"
 ],
 "niveau_preuve": 1,
-"qualite_methodo": "non évaluable",
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
 "pertinence": 5,
-"pertinence_raison": "Concerne directement l'hypervigilance, l'anxiété spécifique, l'évitement et l'ARFID en pathologie digestive haute.",
+"pertinence_raison": "Traite directement d'axe cerveau-intestin, hypervigilance œsophagienne et ARFID en gastroentérologie.",
 "mots_cles_fr": [
-"Œsophagite à éosinophiles",
-"Hypervigilance",
+"œsophagite à éosinophiles",
 "ARFID",
-"Qualité de vie"
+"hypervigilance",
+"axe cerveau-intestin"
 ],
-"titre_court": "Fardeau psychologique de l'œsophagite à éosinophiles",
-"conclusion_simple": "L'évaluation de l'œsophagite à éosinophiles doit impérativement intégrer l'hypervigilance, l'anxiété et les troubles alimentaires adaptatifs.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Fardeau psychologique et ARFID dans l'EoE",
+"conclusion_simple": "Même en rémission biologique, l'hypervigilance et les restrictions alimentaires (ARFID) persistent et justifient une approche psychologique.",
+"modele": "gemini-3.8-flash",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "3226edc0",
+"refaite": true
 },
 "revue_oa": "S84837402",
 "libre_verifie": "2026-12-21"
@@ -119701,7 +119788,7 @@
 "revue": "Journal of the Pakistan Medical Association",
 "date": "2026-11-01",
 "doi": "10.47391/jpma.31369",
-"pmid": "",
+"pmid": "43263872",
 "pmcid": "",
 "nct": "",
 "url": "https://doi.org/10.47391/jpma.31369",
@@ -119711,7 +119798,8 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "sii"
@@ -122426,38 +122514,42 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "La réduction du lactose améliore la douleur dans le SII et les douleurs abdominales récurrentes, mais la preuve reste limitée.",
+"verdict": "Les preuves en faveur de la réduction du lactose dans le SII et les douleurs abdominales pédiatriques restent très limitées et méthodologiquement faibles.",
 "type_etude": "revue systématique",
 "design": [
-"PROSPERO",
-"revue systématique"
+"synthèse narrative sans méta-a"
 ],
-"population": "Adultes avec SII et enfants avec douleurs abdominales récurrentes (RAP)",
-"intervention": "Réduction du lactose pendant au moins 4 semaines comparée à l'absence de groupe témoin adéquat dans plusieurs études",
+"population": "9 études (3 adultes SII, 6 enfants douleurs récurrentes)",
+"intervention": "Régime pauvre en lactose pendant au moins 4 semaines vs comparateur ou avant-après",
 "resultats_cles": [
-"Amélioration de la douleur rapportée dans 2/3 des études sur le SII et 5/6 sur le RAP.",
-"Risque de biais élevé pour toutes les études.",
-"Aucune étude n'a évalué la qualité de vie."
+"Amélioration de la douleur rapportée dans 2/3 des études adultes et 5/6 études pédiatriques, presque toutes avec test respiratoire positif.",
+"Risque de biais élevé dans 100 % des études retenues.",
+"Absence de groupe contrôle dans 4 études sur 9 ; aucun questionnaire validé pour le suivi des symptômes ; zéro donnée sur la qualité de vie."
 ],
-"conclusion": "Evidence in support of dietary lactose reduction in patients with IBS and RAP is limited due to high risk of bias.",
+"conclusion": "Les données actuelles soutenant la réduction du lactose sont fragiles en raison d'un fort risque de biais et de l'absence de contrôles adéquats.",
 "limites": [
 "Risque de biais élevé",
-"Absence de groupe comparateur valide dans certaines études"
+"Critères diagnostiques anciens (Manning, Rome II)"
 ],
 "niveau_preuve": 3,
-"qualite_methodo": "faible",
-"pertinence": 4,
-"pertinence_raison": "Intolérance au lactose et SII, pièges des régimes restrictifs.",
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Utile pour nuancer l'efficacité des évictions alimentaires chez les patients SII.",
 "mots_cles_fr": [
-"Lactose",
-"Syndrome de l'intestin irritable",
-"Douleur abdominale",
-"Régime"
+"syndrome de l'intestin irritable",
+"lactose",
+"douleur abdominale",
+"éviction alimentaire"
 ],
-"titre_court": "Réduction du lactose dans le SII : revue systématique",
-"conclusion_simple": "La restriction en lactose soulage certains patients avec SII ou douleurs abdominales, mais les preuves méthodologiques restent fragiles.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Régime sans lactose dans le SII : revue",
+"conclusion_simple": "L'intérêt clinique de restreindre le lactose dans le SII repose sur des données anciennes et de faible qualité méthodologique.",
+"modele": "gemini-3.8-flash",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "20410db7",
+"refaite": true
 },
 "revue_oa": "S110785341"
 },

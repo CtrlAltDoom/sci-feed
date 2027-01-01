@@ -454,6 +454,7 @@
 "essai_registre": false,
 "sources": [
 "europepmc",
+"openalex",
 "pubmed"
 ],
 "themes": [
@@ -502,7 +503,7 @@
 ],
 "abstract": "ee1cf04b"
 },
-"revue_oa": "",
+"revue_oa": "S173943867",
 "libre_verifie": "2026-12-31"
 },
 {
@@ -11496,7 +11497,9 @@
 "url": "https://doi.org/10.5765/jkacap.260037",
 "url_libre": "https://www.jkacap.org/journal/download_pdf.php?doi=10.5765/jkacap.260037",
 "types": [
-"Review"
+"Review",
+"review",
+"review-article"
 ],
 "preprint": false,
 "retracte": false,
@@ -36765,8 +36768,8 @@
 "revue": "EClinicalMedicine",
 "date": "2026-12-22",
 "doi": "10.1016/j.eclinm.2026.104424",
-"pmid": "",
-"pmcid": "",
+"pmid": "43265143",
+"pmcid": "PMC13931803",
 "nct": "",
 "url": "https://doi.org/10.1016/j.eclinm.2026.104424",
 "url_libre": "https://doi.org/10.1016/j.eclinm.2026.104424",
@@ -36775,7 +36778,8 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "psy_digestif"
@@ -57783,8 +57787,8 @@
 "revue": "Frontiers in Microbiology",
 "date": "2026-12-17",
 "doi": "10.3389/fmicb.2026.2023907",
-"pmid": "",
-"pmcid": "",
+"pmid": "43264898",
+"pmcid": "PMC13931332",
 "nct": "",
 "url": "https://doi.org/10.3389/fmicb.2026.2023907",
 "url_libre": "https://doi.org/10.3389/fmicb.2026.2023907",
@@ -57793,7 +57797,9 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"europepmc",
+"openalex",
+"pubmed"
 ],
 "themes": [
 "psychogastro"
@@ -57974,17 +57980,20 @@
 "revue": "Frontiers in Aging Neuroscience",
 "date": "2026-12-17",
 "doi": "10.3389/fnagi.2026.1991156",
-"pmid": "",
-"pmcid": "",
+"pmid": "43264584",
+"pmcid": "PMC13930762",
 "nct": "",
 "url": "https://doi.org/10.3389/fnagi.2026.1991156",
 "url_libre": "https://doi.org/10.3389/fnagi.2026.1991156",
-"types": [],
+"types": [
+"Review"
+],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "psychogastro"
@@ -58036,17 +58045,20 @@
 "revue": "Frontiers in Immunology",
 "date": "2026-12-17",
 "doi": "10.3389/fimmu.2026.2017886",
-"pmid": "",
-"pmcid": "",
+"pmid": "43264716",
+"pmcid": "PMC13931049",
 "nct": "",
 "url": "https://doi.org/10.3389/fimmu.2026.2017886",
 "url_libre": "https://doi.org/10.3389/fimmu.2026.2017886",
-"types": [],
+"types": [
+"Review"
+],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "psychogastro"
@@ -58371,19 +58383,21 @@
 "revue": "Frontiers in Oncology",
 "date": "2026-12-17",
 "doi": "10.3389/fonc.2026.1999788",
-"pmid": "",
-"pmcid": "",
+"pmid": "43264062",
+"pmcid": "PMC13927034",
 "nct": "",
 "url": "https://doi.org/10.3389/fonc.2026.1999788",
 "url_libre": "https://www.frontiersin.org/journals/oncology/articles/10.3389/fonc.2026.1999788/pdf",
 "types": [
+"Systematic Review",
 "review"
 ],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "psy_digestif"
@@ -58568,17 +58582,20 @@
 "revue": "Frontiers in Medicine",
 "date": "2026-12-17",
 "doi": "10.3389/fmed.2026.1886449",
-"pmid": "",
-"pmcid": "",
+"pmid": "43264172",
+"pmcid": "PMC13928108",
 "nct": "",
 "url": "https://doi.org/10.3389/fmed.2026.1886449",
 "url_libre": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1886449/pdf",
-"types": [],
+"types": [
+"Case Reports"
+],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "psy_digestif"
@@ -59195,8 +59212,8 @@
 "revue": "Frontiers in Psychiatry",
 "date": "2026-12-17",
 "doi": "10.3389/fpsyt.2026.1972930",
-"pmid": "",
-"pmcid": "",
+"pmid": "43264378",
+"pmcid": "PMC13928474",
 "nct": "",
 "url": "https://doi.org/10.3389/fpsyt.2026.1972930",
 "url_libre": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1972930/pdf",
@@ -59205,7 +59222,8 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "psychotherapies"
@@ -59400,8 +59418,8 @@
 "revue": "Frontiers in Psychology",
 "date": "2026-12-17",
 "doi": "10.3389/fpsyg.2026.2019519",
-"pmid": "",
-"pmcid": "",
+"pmid": "43264262",
+"pmcid": "PMC13928327",
 "nct": "",
 "url": "https://doi.org/10.3389/fpsyg.2026.2019519",
 "url_libre": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2019519/pdf",
@@ -59410,7 +59428,8 @@
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "psychotherapies"
@@ -59469,17 +59488,20 @@
 "revue": "Frontiers in Psychology",
 "date": "2026-12-17",
 "doi": "10.3389/fpsyg.2026.1995769",
-"pmid": "",
-"pmcid": "",
+"pmid": "43264302",
+"pmcid": "PMC13928283",
 "nct": "",
 "url": "https://doi.org/10.3389/fpsyg.2026.1995769",
 "url_libre": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1995769/pdf",
-"types": [],
+"types": [
+"Systematic Review"
+],
 "preprint": false,
 "retracte": false,
 "essai_registre": false,
 "sources": [
-"openalex"
+"openalex",
+"pubmed"
 ],
 "themes": [
 "psychotherapies"

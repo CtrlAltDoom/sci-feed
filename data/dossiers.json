@@ -1,0 +1,1485 @@
+{
+ "avis": {
+  "hypnose-sii": {
+   "doi:10.1002/jpn3.70739": {
+    "abstract": "14b9a854",
+    "essais": 1,
+    "date": "2027-01-01",
+    "modele": "liquid/lfm-3-1.7b:free"
+   }
+  }
+ },
+ "citations": {
+  "hypnose-sii": {
+   "verifie": "2027-01-01",
+   "demandees": [
+    "pmid:16464325",
+    "doi:10.1038/ajg.2013.19",
+    "doi:10.4997/jrcpe.2013.104",
+    "doi:10.1177/2055102914564583",
+    "doi:10.1111/apt.13706",
+    "doi:10.1016/s2468-1253(18)30310-8",
+    "doi:10.1053/j.gastro.2021.02.058",
+    "doi:10.1016/j.cgh.2023.06.015",
+    "doi:10.14309/ajg.0000000000002921",
+    "doi:10.1136/gutjnl-2026-338385",
+    "doi:10.1053/j.gastro.2007.08.072",
+    "doi:10.1001/jamapediatrics.2017.0091",
+    "doi:10.3399/bjgp.2025.0459",
+    "doi:10.1016/j.ctim.2021.102672",
+    "doi:10.1080/16506073.2023.2225745",
+    "doi:10.1111/nmo.70037",
+    "doi:10.1016/s2468-1253(25)00238-9",
+    "doi:10.1016/s2352-4642(25)00058-6",
+    "doi:10.1136/gutjnl-2021-324598",
+    "doi:10.1002/jpn3.70070",
+    "doi:10.1136/gut.52.11.1623",
+    "doi:10.1111/apt.13145"
+   ],
+   "oeuvres": {
+    "doi:10.1136/gutjnl-2021-324598": "W3159143441",
+    "doi:10.1002/jpn3.70070": "W4410899637",
+    "doi:10.1053/j.gastro.2007.08.072": "W2004905694",
+    "doi:10.1136/gut.52.11.1623": "W2097308152",
+    "doi:10.1111/apt.13706": "W2473491485",
+    "doi:10.1038/ajg.2013.19": "W2093637875",
+    "doi:10.1016/s2468-1253(18)30310-8": "W2901140679",
+    "doi:10.1016/s2468-1253(25)00238-9": "W4415043057",
+    "doi:10.1016/s2352-4642(25)00058-6": "W4409454058",
+    "doi:10.1111/nmo.70037": "W4409178736",
+    "doi:10.1111/apt.13145": "W2022163857",
+    "doi:10.1001/jamapediatrics.2017.0091": "W2602930986",
+    "doi:10.1136/gutjnl-2026-338385": "W7171106034",
+    "doi:10.3399/bjgp.2025.0459": "W7143325314",
+    "doi:10.1016/j.cgh.2023.06.015": "W4382394557",
+    "doi:10.1080/16506073.2023.2225745": "W4381469964",
+    "doi:10.14309/ajg.0000000000002921": "W4400120707",
+    "doi:10.1016/j.ctim.2021.102672": "W3122541483",
+    "doi:10.4997/jrcpe.2013.104": "W2138828734",
+    "doi:10.1053/j.gastro.2021.02.058": "W3135581790",
+    "doi:10.1177/2055102914564583": "W2127926686",
+    "pmid:16464325": "W1939585142"
+   },
+   "citations": [
+    {
+     "id": "W7252487424",
+     "doi": "10.64911/j3kdpb31",
+     "titre": "Frequency Of Celiac Diseases In Patient With Irritable Bowel Syndrome",
+     "revue": "Journal of Pak International Medical College",
+     "date": "2026-12-31",
+     "url": "https://doi.org/10.64911/j3kdpb31",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01"
+    },
+    {
+     "id": "W7255057796",
+     "doi": "10.23900/artefactum.v25i17.258",
+     "titre": "SÍNDROME DO INTESTINO IRRITÁVEL: DESAFIOS DIAGNÓSTICOS E REPERCUSSÕES NA QUALIDADE DE VIDA DOS PACIENTES",
+     "revue": "Artefactum",
+     "date": "2026-12-29",
+     "url": "https://doi.org/10.23900/artefactum.v25i17.258",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01"
+    },
+    {
+     "id": "W4412938536",
+     "doi": "10.24875/cgm.m25000006",
+     "titre": "Conceptos actuales en la fisiopatología del síndrome de intestino irritable: de la motilidad intestinal al eje intestino-cerebro",
+     "revue": "Clínicas de gastroenterología de México",
+     "date": "2026-12-28",
+     "url": "https://doi.org/10.24875/cgm.m25000006",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01"
+    },
+    {
+     "id": "W4412948192",
+     "doi": "10.24875/cgm.m25000008",
+     "titre": "Síndrome de intestino irritable y sobrecrecimiento bacteriano de intestino delgado",
+     "revue": "Clínicas de gastroenterología de México",
+     "date": "2026-12-28",
+     "url": "https://doi.org/10.24875/cgm.m25000008",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01"
+    },
+    {
+     "id": "W4412948437",
+     "doi": "10.24875/cgm.m25000010",
+     "titre": "Neuromodulación no farmacológica en el síndrome de intestino irritable",
+     "revue": "Clínicas de gastroenterología de México",
+     "date": "2026-12-28",
+     "url": "https://doi.org/10.24875/cgm.m25000010",
+     "cite": [
+      "doi:10.1016/j.ctim.2021.102672",
+      "doi:10.1136/gutjnl-2021-324598",
+      "doi:10.1016/j.cgh.2023.06.015"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01"
+    },
+    {
+     "id": "W7254860697",
+     "doi": "10.52163/yhc.v67i12.7571",
+     "titre": "ĐẶC ĐIỂM MỨC ĐỘ TRIỆU CHỨNG THEO IBS-SSS VÀ SỰ THAY ĐỔI SAU 4 TUẦN ĐIỀU TRỊ Ở BỆNH NHÂN HỘI CHỨNG RUỘT KÍCH THÍCH",
+     "revue": "Tạp chí Y học Cộng đồng",
+     "date": "2026-12-28",
+     "url": "https://doi.org/10.52163/yhc.v67i12.7571",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01"
+    },
+    {
+     "id": "W7254779371",
+     "doi": "10.1136/bmjopen-2026-123246",
+     "titre": "Cost-effectiveness of internet-delivered exposure therapy versus healthy lifestyle promotion for patients with persistent physical symptoms: secondary analysis of the SOMEX1 randomised controlled trial",
+     "revue": "BMJ Open",
+     "date": "2026-12-26",
+     "url": "https://doi.org/10.1136/bmjopen-2026-123246",
+     "cite": [
+      "doi:10.1080/16506073.2023.2225745"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01"
+    },
+    {
+     "id": "W7254785089",
+     "doi": "10.1111/nmo.70536",
+     "titre": "Patient Involvement in Neurogastroenterology and Motility: From Invited Guests to Equal Partners",
+     "revue": "Neurogastroenterology & Motility",
+     "date": "2026-12-26",
+     "url": "https://doi.org/10.1111/nmo.70536",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01"
+    },
+    {
+     "id": "W7254575032",
+     "doi": "10.5281/zenodo.25619090",
+     "titre": "HIPNOSE CLÍNICA, CONTEXTO EMOCIONAL E SOMATIZAÇÃO: EVIDÊNCIAS, MECANISMOS E LIMITES",
+     "revue": "Zenodo (CERN European Organization for Nuclear Research)",
+     "date": "2026-12-25",
+     "url": "https://doi.org/10.5281/zenodo.25619090",
+     "cite": [
+      "doi:10.1016/s2468-1253(18)30310-8"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01"
+    },
+    {
+     "id": "W7254181597",
+     "doi": "10.5005/dpj-11077-0029",
+     "titre": "Functional Recovery Following Low-dose Cyproheptadine in an Adolescent with Functional Abdominal Pain: A Case Report",
+     "revue": "Delhi Psychiatry Journal",
+     "date": "2026-12-24",
+     "url": "https://doi.org/10.5005/dpj-11077-0029",
+     "cite": [
+      "doi:10.1002/jpn3.70070"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01"
+    },
+    {
+     "id": "W7254162666",
+     "doi": "10.1016/j.eclinm.2026.104433",
+     "titre": "Managing inflammatory bowel disease with irritable bowel syndrome-like symptoms: a systematic review and meta-analysis",
+     "revue": "EClinicalMedicine",
+     "date": "2026-12-23",
+     "url": "https://doi.org/10.1016/j.eclinm.2026.104433",
+     "cite": [
+      "doi:10.1016/s2468-1253(25)00238-9"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01"
+    },
+    {
+     "id": "W7254168309",
+     "doi": "10.5281/zenodo.25569288",
+     "titre": "TA'SIRLANGAN IÇAK SINDROMI BILAN OĞRIGAN BEMORLARGA PSIXOLOGIK YORDAM KÖRSATIŞDA KOMPLEKS YONDAŞUV",
+     "revue": "Zenodo (CERN European Organization for Nuclear Research)",
+     "date": "2026-12-23",
+     "url": "https://doi.org/10.5281/zenodo.25569288",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01"
+    },
+    {
+     "id": "W7254174039",
+     "doi": "10.3389/fgstr.2026.2021339",
+     "titre": "Irritable bowel syndrome pharmacotherapy: a real-world treatment pathway",
+     "revue": "Frontiers in Gastroenterology",
+     "date": "2026-12-23",
+     "url": "https://doi.org/10.3389/fgstr.2026.2021339",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01"
+    },
+    {
+     "id": "W7254234977",
+     "doi": "10.24061/2413-0737.30.4.120.2026.8",
+     "titre": "GUT MICROBIOTA IN IRRITABLE BOWEL SYNDROME: CHARACTERISTICS AND CLINICAL SIGNIFICANCE",
+     "revue": "Bukovinian Medical Herald",
+     "date": "2026-12-23",
+     "url": "https://doi.org/10.24061/2413-0737.30.4.120.2026.8",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01"
+    },
+    {
+     "id": "W7253976094",
+     "doi": "10.3390/healthcare0004715558",
+     "titre": "Living with a Chronic Gut–Brain Disorder: Perceived Stress, Eating Styles, and Food-Related Quality of Life in Irritable Bowel Syndrome",
+     "revue": "Healthcare",
+     "date": "2026-12-22",
+     "url": "https://doi.org/10.3390/healthcare0004715558",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01"
+    },
+    {
+     "id": "W7254008855",
+     "doi": "10.59784/glosains.v7i6.1104",
+     "titre": "Irritable Bowel Syndrome Symptoms and Associated Factors among Medical Students in Medan: A Cross-Sectional Study",
+     "revue": "Glosains: Jurnal Sains Global Indonesia",
+     "date": "2026-12-22",
+     "url": "https://doi.org/10.59784/glosains.v7i6.1104",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01"
+    },
+    {
+     "id": "W7254913481",
+     "doi": "10.55248/gengpi.07.1226.43026",
+     "titre": "UTILITY OF HOMOEOPATHIC MEDICINES IN THE MANAGEMENT OF IRRITABLE BOWEL SYNDROME (IBS)",
+     "revue": "International Journal of Research Publication and Reviews",
+     "date": "2026-12-22",
+     "url": "https://doi.org/10.55248/gengpi.07.1226.43026",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01"
+    },
+    {
+     "id": "W7253862477",
+     "doi": "10.1002/jpn3.70739",
+     "titre": "Cost‐effectiveness of hypnotherapy for paediatric abdominal pain in primary care: A randomised controlled trial",
+     "revue": "Journal of Pediatric Gastroenterology and Nutrition",
+     "date": "2026-12-21",
+     "url": "https://doi.org/10.1002/jpn3.70739",
+     "cite": [
+      "doi:10.1001/jamapediatrics.2017.0091",
+      "doi:10.1002/jpn3.70070",
+      "doi:10.3399/bjgp.2025.0459"
+     ],
+     "sujet": true,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7253870589",
+     "doi": "10.1136/flgastro-2026-103829",
+     "titre": "Implementation and economic evaluation of a dietitian-led disorders of the gut-brain interaction clinic: a cost consequence analysis",
+     "revue": "Frontline Gastroenterology",
+     "date": "2026-12-21",
+     "url": "https://doi.org/10.1136/flgastro-2026-103829",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7253880499",
+     "doi": "10.64898/2026.12.18.26370887",
+     "titre": "Somatic Symptom Burden in Irritable Bowel Syndrome: The Roles of Emotional Processing, Illness Anxiety, and Perceived Stress",
+     "revue": "medRxiv",
+     "date": "2026-12-21",
+     "url": "https://doi.org/10.64898/2026.12.18.26370887",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7253914861",
+     "doi": "10.3390/nu18244319",
+     "titre": "Gastrointestinal Symptoms in PKU: An Under-Recognised Clinical Burden",
+     "revue": "Nutrients",
+     "date": "2026-12-21",
+     "url": "https://doi.org/10.3390/nu18244319",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7254077974",
+     "doi": "10.30978/mg-2026-4-5",
+     "titre": "Prevalence and structure of markers of disorders of gut–brain interaction among military personnel attending internal medicine outpatient clinics",
+     "revue": "Modern Gastroenterology",
+     "date": "2026-12-21",
+     "url": "https://doi.org/10.30978/mg-2026-4-5",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7253928465",
+     "doi": "",
+     "titre": "An Evaluation of the Scientific Quality of YouTube Videos that Purport to Educate People about Nutrition and Irritable Bowel Syndrome",
+     "revue": "Arrow - TU Dublin (Technological University Dublin)",
+     "date": "2026-12-20",
+     "url": "https://openalex.org/W7253928465",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7252830747",
+     "doi": "10.1186/s43162-026-00755-3",
+     "titre": "Complementary and alternative medicine across medical specialties: a structured narrative review and evidence map",
+     "revue": "The Egyptian Journal of Internal Medicine",
+     "date": "2026-12-18",
+     "url": "https://doi.org/10.1186/s43162-026-00755-3",
+     "cite": [
+      "doi:10.1080/16506073.2023.2225745"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7252945753",
+     "doi": "10.24061/1727-4338.xxv.4.98.2026.26",
+     "titre": "CHARACTERISTICS OF THE GUT MICROBIOTA IN PATIENTS WITH IRRITABLE BOWEL SYNDROME",
+     "revue": "Clinical & experimental pathology",
+     "date": "2026-12-18",
+     "url": "https://doi.org/10.24061/1727-4338.xxv.4.98.2026.26",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7252707643",
+     "doi": "10.7759/cureus.121350",
+     "titre": "Recurrent Abdominal Pain in Children: A Practical Review of Assessment, Investigation and Management in the General Paediatric Clinic",
+     "revue": "Cureus",
+     "date": "2026-12-17",
+     "url": "https://doi.org/10.7759/cureus.121350",
+     "cite": [
+      "doi:10.1001/jamapediatrics.2017.0091",
+      "doi:10.1016/s2352-4642(25)00058-6",
+      "doi:10.1002/jpn3.70070",
+      "doi:10.3399/bjgp.2025.0459"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7252837486",
+     "doi": "10.1111/apt.70973",
+     "titre": "Editorial: The Trials and Tribulations of Irritable Bowel Syndrome ‐ Research Published in Alimentary Pharmacology & Therapeutics Over the Past 40 Years",
+     "revue": "Alimentary Pharmacology & Therapeutics",
+     "date": "2026-12-17",
+     "url": "https://doi.org/10.1111/apt.70973",
+     "cite": [
+      "doi:10.1111/apt.13706"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7252554413",
+     "doi": "10.5281/zenodo.25278703",
+     "titre": "Novitsky I. Ya. Evidence-Based Psychotherapy. Methodology of Therapeutic Interaction, Change Assessment, and Artificial Intelligence",
+     "revue": "Zenodo (CERN European Organization for Nuclear Research)",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.5281/zenodo.25278703",
+     "cite": [
+      "doi:10.1016/s2468-1253(18)30310-8"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7252630491",
+     "doi": "10.17116/pain20262404191",
+     "titre": "Clinical and pathophysiological aspects of abdominal pain in irritable bowel syndrome",
+     "revue": "Russian Journal of Pain",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.17116/pain20262404191",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7251546950",
+     "doi": "",
+     "titre": "Zonulin as a Marker of Intestinal Permeability in Functional Gastrointestinal Disorders: Diagnostic Value, Methodological Limitations and Responsiveness to Probiotic Intervention",
+     "revue": "International journal of technology and academic research",
+     "date": "2026-12-13",
+     "url": "https://openalex.org/W7251546950",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250743095",
+     "doi": "10.5281/zenodo.25133634",
+     "titre": "INTESTINAL MICROBIOTA DYSBIOSIS AND THE CLINICAL-PATHOGENETIC FOUNDATIONS OF PROBIOTIC THERAPY IN FUNCTIONAL INTESTINAL DISORDERS (A LITERATURE REVIEW)",
+     "revue": "Zenodo (CERN European Organization for Nuclear Research)",
+     "date": "2026-12-12",
+     "url": "https://doi.org/10.5281/zenodo.25133634",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250330669",
+     "doi": "10.1016/b978-0-443-36609-3.00011-x",
+     "titre": "Abdominal pain: the role of resilience",
+     "revue": "Elsevier eBooks",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1016/b978-0-443-36609-3.00011-x",
+     "cite": [
+      "doi:10.1002/jpn3.70070"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250331787",
+     "doi": "10.1016/b978-0-443-36609-3.00021-2",
+     "titre": "The biopsychosocial model",
+     "revue": "Elsevier eBooks",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1016/b978-0-443-36609-3.00021-2",
+     "cite": [
+      "doi:10.1016/s2352-4642(25)00058-6",
+      "doi:10.1002/jpn3.70070"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250334358",
+     "doi": "10.1016/b978-0-443-36609-3.00027-3",
+     "titre": "Pharmacological treatment of abdominal pain",
+     "revue": "Elsevier eBooks",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1016/b978-0-443-36609-3.00027-3",
+     "cite": [
+      "doi:10.1016/s2352-4642(25)00058-6",
+      "doi:10.1002/jpn3.70070"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250337263",
+     "doi": "10.1097/mcg.0000000000002486",
+     "titre": "Fecal Calprotectin Mediates the Association Between Epithelial Barrier Signaling and Diarrhea Severity in Diarrhea-predominant Irritable Bowel Syndrome",
+     "revue": "Journal of Clinical Gastroenterology",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1097/mcg.0000000000002486",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250340521",
+     "doi": "10.1016/b978-0-443-36609-3.00040-6",
+     "titre": "Design of clinical trials for abdominal pain in children",
+     "revue": "Elsevier eBooks",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1016/b978-0-443-36609-3.00040-6",
+     "cite": [
+      "doi:10.1016/s2352-4642(25)00058-6",
+      "doi:10.1002/jpn3.70070"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250343140",
+     "doi": "10.3390/healthcare14244337",
+     "titre": "Methodological Quality and Reporting Completeness of Pediatric Pain Management Guidelines and Expert Consensus Statements: A Systematic Review Using AGREE II and RIGHT",
+     "revue": "Healthcare",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.3390/healthcare14244337",
+     "cite": [
+      "doi:10.1002/jpn3.70070"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250344260",
+     "doi": "10.1016/b978-0-443-36609-3.00030-3",
+     "titre": "Sleep and abdominal pain",
+     "revue": "Elsevier eBooks",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1016/b978-0-443-36609-3.00030-3",
+     "cite": [
+      "doi:10.1053/j.gastro.2007.08.072",
+      "doi:10.1002/jpn3.70070"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250364045",
+     "doi": "10.1016/b978-0-443-36609-3.00047-9",
+     "titre": "Overlap between irritable bowel syndrome and celiac disease",
+     "revue": "Elsevier eBooks",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1016/b978-0-443-36609-3.00047-9",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250367721",
+     "doi": "10.1016/b978-0-443-36609-3.00043-1",
+     "titre": "Artificial intelligence and abdominal pain",
+     "revue": "Elsevier eBooks",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1016/b978-0-443-36609-3.00043-1",
+     "cite": [
+      "doi:10.1002/jpn3.70070"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250371968",
+     "doi": "10.1016/b978-0-443-36609-3.00033-9",
+     "titre": "Hypnotherapy",
+     "revue": "Elsevier eBooks",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1016/b978-0-443-36609-3.00033-9",
+     "cite": [
+      "doi:10.1053/j.gastro.2007.08.072",
+      "doi:10.1001/jamapediatrics.2017.0091",
+      "doi:10.1002/jpn3.70070",
+      "doi:10.3399/bjgp.2025.0459"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250374826",
+     "doi": "10.1016/b978-0-443-36609-3.00035-2",
+     "titre": "Cognitive behavioral therapy for pediatric abdominal pain disorders: current evidence and emerging directions",
+     "revue": "Elsevier eBooks",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1016/b978-0-443-36609-3.00035-2",
+     "cite": [
+      "doi:10.1016/s2352-4642(25)00058-6",
+      "doi:10.1002/jpn3.70070"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250382180",
+     "doi": "10.1016/b978-0-443-36609-3.00017-0",
+     "titre": "Microbiome in abdominal pain disorders",
+     "revue": "Elsevier eBooks",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1016/b978-0-443-36609-3.00017-0",
+     "cite": [
+      "doi:10.1016/s2352-4642(25)00058-6",
+      "doi:10.1002/jpn3.70070"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250383243",
+     "doi": "10.1016/b978-0-443-36609-3.00031-5",
+     "titre": "Diet and abdominal pain",
+     "revue": "Elsevier eBooks",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1016/b978-0-443-36609-3.00031-5",
+     "cite": [
+      "doi:10.1002/jpn3.70070"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250390256",
+     "doi": "10.1016/b978-0-443-36609-3.00023-6",
+     "titre": "Pathophysiology of visceral hypersensitivity",
+     "revue": "Elsevier eBooks",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1016/b978-0-443-36609-3.00023-6",
+     "cite": [
+      "doi:10.1053/j.gastro.2007.08.072",
+      "doi:10.1038/ajg.2013.19",
+      "doi:10.1001/jamapediatrics.2017.0091"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250394269",
+     "doi": "10.1016/b978-0-443-36609-3.00044-3",
+     "titre": "Online delivered behavioral treatments",
+     "revue": "Elsevier eBooks",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1016/b978-0-443-36609-3.00044-3",
+     "cite": [
+      "doi:10.1001/jamapediatrics.2017.0091",
+      "doi:10.1016/s2468-1253(18)30310-8",
+      "doi:10.1016/j.cgh.2023.06.015",
+      "doi:10.14309/ajg.0000000000002921",
+      "doi:10.1002/jpn3.70070"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250396032",
+     "doi": "10.1016/b978-0-443-36609-3.00024-8",
+     "titre": "Abdominal pain and the autonomic nervous system",
+     "revue": "Elsevier eBooks",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1016/b978-0-443-36609-3.00024-8",
+     "cite": [
+      "doi:10.1002/jpn3.70070"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250396919",
+     "doi": "10.1016/b978-0-443-36609-3.00042-x",
+     "titre": "Interdisciplinary care",
+     "revue": "Elsevier eBooks",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1016/b978-0-443-36609-3.00042-x",
+     "cite": [
+      "doi:10.1111/apt.13706",
+      "doi:10.1002/jpn3.70070"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250398028",
+     "doi": "10.1016/b978-0-443-36609-3.00002-9",
+     "titre": "Irritable bowel syndrome",
+     "revue": "Elsevier eBooks",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1016/b978-0-443-36609-3.00002-9",
+     "cite": [
+      "doi:10.1053/j.gastro.2007.08.072",
+      "doi:10.1002/jpn3.70070"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250401091",
+     "doi": "10.1016/b978-0-443-36609-3.00003-0",
+     "titre": "Stereotypical abdominal pain",
+     "revue": "Elsevier eBooks",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1016/b978-0-443-36609-3.00003-0",
+     "cite": [
+      "doi:10.1053/j.gastro.2007.08.072",
+      "doi:10.1016/s2352-4642(25)00058-6"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250401940",
+     "doi": "10.1016/b978-0-443-36609-3.00020-0",
+     "titre": "Sexual influences on abdominal pain",
+     "revue": "Elsevier eBooks",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1016/b978-0-443-36609-3.00020-0",
+     "cite": [
+      "doi:10.1111/apt.13145"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250403085",
+     "doi": "10.1016/b978-0-443-36609-3.00008-x",
+     "titre": "The role of mast cells and eosinophils in abdominal pain",
+     "revue": "Elsevier eBooks",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1016/b978-0-443-36609-3.00008-x",
+     "cite": [
+      "doi:10.1002/jpn3.70070"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250413145",
+     "doi": "10.1016/b978-0-443-36609-3.00032-7",
+     "titre": "Complementary therapies for pediatric abdominal pain disorders",
+     "revue": "Elsevier eBooks",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1016/b978-0-443-36609-3.00032-7",
+     "cite": [
+      "doi:10.1002/jpn3.70070"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250263996",
+     "doi": "10.3390/healthcare14244294",
+     "titre": "Digital Therapeutics in Mental Health: A Narrative Review Integrating Evidence, Clinical Applications, and Future Perspectives",
+     "revue": "Healthcare",
+     "date": "2026-12-10",
+     "url": "https://doi.org/10.3390/healthcare14244294",
+     "cite": [
+      "doi:10.1016/s2468-1253(25)00238-9"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7250331884",
+     "doi": "10.1080/19490976.2026.2773908",
+     "titre": "Enterochromaffin cells as candidate mediators of the top-down gut–brain axis: a proposed framework for how central stress signals may reshape the gut microbiome",
+     "revue": "Gut Microbes",
+     "date": "2026-12-10",
+     "url": "https://doi.org/10.1080/19490976.2026.2773908",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7248858028",
+     "doi": "10.3390/nu18244134",
+     "titre": "Food Avoidance in Disorders of Gut–Brain Interaction: A Continuum from Dietary Therapy to Malnutrition and ARFID",
+     "revue": "Nutrients",
+     "date": "2026-12-08",
+     "url": "https://doi.org/10.3390/nu18244134",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7246788786",
+     "doi": "10.17392/medglas24850",
+     "titre": "Association between gastrointestinal symptoms and sleep disturbance among adults in Western Saudi Arabia",
+     "revue": "Medicinski Glasnik",
+     "date": "2026-12-07",
+     "url": "https://doi.org/10.17392/medglas24850",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7241628510",
+     "doi": "10.64911/nyh8yh61",
+     "titre": "Association of Oxidative Stress and Cardiac Autonomic Modulation with Symptom Severity in Irritable Bowel Syndrome",
+     "revue": "Journal of Pak International Medical College",
+     "date": "2026-12-05",
+     "url": "https://doi.org/10.64911/nyh8yh61",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7243393399",
+     "doi": "10.29057/icsa.v15i29.17269",
+     "titre": "Efecto de la dieta baja en carbohidratos fermentables en el síndrome de intestino irritable: revisión narrativa",
+     "revue": "Educación y Salud Boletín Científico Instituto de Ciencias de la Salud Universidad Autónoma del Estado de Hidalgo",
+     "date": "2026-12-05",
+     "url": "https://doi.org/10.29057/icsa.v15i29.17269",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7248063589",
+     "doi": "",
+     "titre": "TA’SIRLANGAN ICHAK SINDROMIDA FIZIOTERAPIYA VA JISMONIY FAOLLIKNING O‘RNI: ADABIYOTLAR SHARHI",
+     "revue": "TA’LIM, TARBIYA VA INNOVATSIYALAR JURNALI",
+     "date": "2026-12-05",
+     "url": "https://openalex.org/W7248063589",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7242573276",
+     "doi": "10.1136/bmjgast-2026-002379",
+     "titre": "Protocol for the development of the BSG/BSPGHAN 2026 clinical practice guideline for transition in the setting of developmentally appropriate healthcare for adolescents and young persons with inflammatory bowel disease and other chronic gastrointestinal disorders",
+     "revue": "BMJ Open Gastroenterology",
+     "date": "2026-12-04",
+     "url": "https://doi.org/10.1136/bmjgast-2026-002379",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7242462776",
+     "doi": "10.3389/frph.2026.2012184",
+     "titre": "Differences in circulating plasma AXIN1 between endometriosis, IBS, and controls. A cross-sectional study",
+     "revue": "Frontiers in Reproductive Health",
+     "date": "2026-12-03",
+     "url": "https://doi.org/10.3389/frph.2026.2012184",
+     "cite": [
+      "doi:10.1080/16506073.2023.2225745"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7242482062",
+     "doi": "10.17116/profmed20262911117",
+     "titre": "Results of the Multicenter Cross-Sectional Observational Study the IBS-PRACTICE «Assessment of Knowledge of Clinical Guidelines for Irritable Bowel Syndrome among Primary Care Physicians»",
+     "revue": "Russian Journal of Preventive Medicine",
+     "date": "2026-12-03",
+     "url": "https://doi.org/10.17116/profmed20262911117",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W3210320692",
+     "doi": "10.24875/ngl.m21000020",
+     "titre": "Dolor abdominal funcional en adultos y niños, intestino permeable e hipnoterapia",
+     "revue": "NeuroGastroLATAM Reviews",
+     "date": "2026-12-01",
+     "url": "https://doi.org/10.24875/ngl.m21000020",
+     "cite": [
+      "doi:10.1001/jamapediatrics.2017.0091",
+      "doi:10.1016/s2468-1253(18)30310-8"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7242634388",
+     "doi": "10.1053/j.gastro.2026.11.020",
+     "titre": "Management of Irritable Bowel Syndrome",
+     "revue": "Gastroenterology",
+     "date": "2026-12-01",
+     "url": "https://doi.org/10.1053/j.gastro.2026.11.020",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598",
+      "doi:10.1111/nmo.70037",
+      "doi:10.1016/s2468-1253(25)00238-9"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7252817990",
+     "doi": "10.2147/jpr.s650144",
+     "titre": "From Mucosal Serotonin to Visceral Pain in Irritable Bowel Syndrome: A Functional Exposure Field Framework",
+     "revue": "Journal of Pain Research",
+     "date": "2026-12-01",
+     "url": "https://doi.org/10.2147/jpr.s650144",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7241631998",
+     "doi": "10.3390/nu18234033",
+     "titre": "Advancing Gut Microbiota Profiling: From Genetic Potential to Clinical Actionability",
+     "revue": "Nutrients",
+     "date": "2026-11-30",
+     "url": "https://doi.org/10.3390/nu18234033",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7241590674",
+     "doi": "10.1111/nmo.70521",
+     "titre": "Prevalence of Disorders of Gut‐Brain Interaction Among Consecutive New Patient Referrals to a General Gastroenterology Clinic",
+     "revue": "Neurogastroenterology & Motility",
+     "date": "2026-11-29",
+     "url": "https://doi.org/10.1111/nmo.70521",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7242347497",
+     "doi": "",
+     "titre": "Troubled Guts, Fluid Categories: Seeking Cure for Functional Gastrointestinal Disorders in Urban India",
+     "revue": "Durham e-Theses (Durham University)",
+     "date": "2026-11-28",
+     "url": "https://openalex.org/W7242347497",
+     "cite": [
+      "doi:10.1111/apt.13706"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7252993421",
+     "doi": "10.31004/jn.v11i1.64718",
+     "titre": "Aplikasi Penerapan Manajemen Nyeri Non Farmakologis dalam Tatalaksana Nyeri Pada Anak dalam Setting Home Care: Scoping Review",
+     "revue": "Jurnal Ners",
+     "date": "2026-11-27",
+     "url": "https://doi.org/10.31004/jn.v11i1.64718",
+     "cite": [
+      "doi:10.1001/jamapediatrics.2017.0091"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7253030965",
+     "doi": "10.31004/jn.v11i1.64595",
+     "titre": "Serat Larut dan Tidak Larut Sebagai Intervensi Dietetik Pada Irritable Bowel Syndrome: Tinjauan Sistematis Terhadap Gejala Gastrointestinal Dan Respons Klinis",
+     "revue": "Jurnal Ners",
+     "date": "2026-11-27",
+     "url": "https://doi.org/10.31004/jn.v11i1.64595",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7242794061",
+     "doi": "10.47689/2181-3663-vol5-iss6/s-pp101-109",
+     "titre": "Qalqonsimon bez disfunksiyasi va ichak motorikasi: oshqozon-ichak traktining funksional simptomlarini bashorat qiluvchi klinik va mikrobiotaga bog‘liq omillar",
+     "revue": "Профилактическая медицина и здоровье",
+     "date": "2026-11-25",
+     "url": "https://doi.org/10.47689/2181-3663-vol5-iss6/s-pp101-109",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7240051447",
+     "doi": "10.70286/eoss-23.11.2026",
+     "titre": "Automated assessment of post-stress recovery using pulse signal parameters",
+     "revue": "",
+     "date": "2026-11-23",
+     "url": "https://doi.org/10.70286/eoss-23.11.2026",
+     "cite": [
+      "doi:10.1002/jpn3.70070"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7238750170",
+     "doi": "10.1111/nmo.70515",
+     "titre": "3‐Year Longitudinal Relationship Between Psychological Co‐Morbidity and Irritable Bowel Syndrome Symptom Severity Using Cross‐Lagged Analysis",
+     "revue": "Neurogastroenterology & Motility",
+     "date": "2026-11-22",
+     "url": "https://doi.org/10.1111/nmo.70515",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598",
+      "doi:10.1016/s2468-1253(25)00238-9"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7237354084",
+     "doi": "10.15403/jgld-7806",
+     "titre": "Treatment of Chronic Digestive Diseases from a Psychosomatic Perspective, as Reflected in Guidelines on Inflammatory Bowel Disease (IBD) and Irritable Bowel Syndrome (IBS)",
+     "revue": "Journal of Gastrointestinal and Liver Diseases",
+     "date": "2026-11-21",
+     "url": "https://doi.org/10.15403/jgld-7806",
+     "cite": [
+      "doi:10.1016/s2468-1253(18)30310-8",
+      "doi:10.1016/s2468-1253(25)00238-9"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7237209444",
+     "doi": "10.1007/s11894-026-01075-w",
+     "titre": "Percutaneous Electrical Nerve Field Stimulation: Revitalizing the Management of Neurogastrointestinal Motility Disorders",
+     "revue": "Current Gastroenterology Reports",
+     "date": "2026-11-20",
+     "url": "https://doi.org/10.1007/s11894-026-01075-w",
+     "cite": [
+      "doi:10.1016/s2352-4642(25)00058-6"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7237346649",
+     "doi": "10.36557/2674-8169.2026v8n11p1992-2003",
+     "titre": "PRODUÇÃO DE MATERIAL EDUCATIVO NO MANEJO DA SÍNDROME DO INTESTINO IRRITÁVEL: Orientação na prática clínica",
+     "revue": "Brazilian Journal of Implantology and Health Sciences",
+     "date": "2026-11-20",
+     "url": "https://doi.org/10.36557/2674-8169.2026v8n11p1992-2003",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7235608467",
+     "doi": "10.1007/s11739-026-04592-8",
+     "titre": "Microbiota–gut–brain axis dysregulation in irritable bowel syndrome: mechanisms, clinical evidence, and therapeutic implications. a narrative review",
+     "revue": "Internal and Emergency Medicine",
+     "date": "2026-11-17",
+     "url": "https://doi.org/10.1007/s11739-026-04592-8",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7234796424",
+     "doi": "10.1080/21505594.2026.2749930",
+     "titre": "The human microbiome in non-communicable diseases: Mechanistic insights into dysbiosis, systemic inflammation, and precision therapeutics",
+     "revue": "Virulence",
+     "date": "2026-11-16",
+     "url": "https://doi.org/10.1080/21505594.2026.2749930",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7236627151",
+     "doi": "10.36557/2674-9432.2026v5n9p502-518",
+     "titre": "IMPACTO DA SÍNDROME DO INTESTINO IRRITAVÉL NA QUALIDADE DE VIDA DE MULHERES",
+     "revue": "Periódicos Brasil. Pesquisa Científica",
+     "date": "2026-11-16",
+     "url": "https://doi.org/10.36557/2674-9432.2026v5n9p502-518",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7233760767",
+     "doi": "10.22159/ijcpr.2026v18i6.10013",
+     "titre": "Efficacy and Safety of Ondansetron for Diarrhea-Predominant Irritable Bowel Syndrome: an Updated Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+     "revue": "International Journal of Current Pharmaceutical Research",
+     "date": "2026-11-15",
+     "url": "https://doi.org/10.22159/ijcpr.2026v18i6.10013",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7172423088",
+     "doi": "10.1007/s12602-026-11296-0",
+     "titre": "The Effects of Lactiplantibacillus plantarum 299v on Irritable Bowel Syndrome: A Systematic Review with Meta-analysis",
+     "revue": "Probiotics and Antimicrobial Proteins",
+     "date": "2026-11-14",
+     "url": "https://doi.org/10.1007/s12602-026-11296-0",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598",
+      "doi:10.1002/jpn3.70070"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7236985249",
+     "doi": "",
+     "titre": "Internet-delivered treatment for irritable bowel syndrome : A Hybrid Effectiveness-Implementation Study",
+     "revue": "NVA (Nasjonalt vitenarkiv)",
+     "date": "2026-11-13",
+     "url": "https://openalex.org/W7236985249",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598",
+      "doi:10.1080/16506073.2023.2225745",
+      "doi:10.1016/s2468-1253(25)00238-9"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7225771679",
+     "doi": "10.1136/bmjopen-2026-126664",
+     "titre": "Exclude or expose in irritable bowel syndrome study: what works for whom and how? Protocol for a randomised controlled trial of internet-delivered FODMAP diet versus exposure-based cognitive behavioural therapy",
+     "revue": "BMJ Open",
+     "date": "2026-11-11",
+     "url": "https://doi.org/10.1136/bmjopen-2026-126664",
+     "cite": [
+      "doi:10.1080/16506073.2023.2225745"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7224082740",
+     "doi": "10.35712/aig.127488",
+     "titre": "Role of artificial intelligence in irritable bowel syndrome: A narrative review",
+     "revue": "Artificial Intelligence in Gastroenterology",
+     "date": "2026-11-08",
+     "url": "https://doi.org/10.35712/aig.127488",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7160863318",
+     "doi": "10.1186/s12876-026-05522-w",
+     "titre": "Predictors of response to a multidisciplinary internet-delivered intervention for irritable bowel syndrome: an explorative secondary analysis of a randomized controlled trial",
+     "revue": "BMC Gastroenterology",
+     "date": "2026-11-05",
+     "url": "https://doi.org/10.1186/s12876-026-05522-w",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7225427921",
+     "doi": "10.1177/00045632261508695",
+     "titre": "Pre-analytical stability of 7α-hydroxy-4-cholesten-3-one (7aC4): A systematic evaluation under clinically relevant storage conditions",
+     "revue": "Annals of Clinical Biochemistry: International Journal of Laboratory Medicine",
+     "date": "2026-11-05",
+     "url": "https://doi.org/10.1177/00045632261508695",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7225229097",
+     "doi": "10.3389/fmed.2026.1964767",
+     "titre": "Reliability and readability of five large language models in answering patient-oriented questions about irritable bowel syndrome: a comparative study",
+     "revue": "Frontiers in Medicine",
+     "date": "2026-11-04",
+     "url": "https://doi.org/10.3389/fmed.2026.1964767",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7225177342",
+     "doi": "10.5281/zenodo.23911457",
+     "titre": "THE GUT–BRAIN AXIS: AN AYURVEDIC INTERPRETATION OF GRAHANI, AGNI AND MANOVAHA SROTAS",
+     "revue": "Zenodo (CERN European Organization for Nuclear Research)",
+     "date": "2026-11-03",
+     "url": "https://doi.org/10.5281/zenodo.23911457",
+     "cite": [
+      "doi:10.1016/s2468-1253(18)30310-8"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7225194557",
+     "doi": "10.1016/j.douler.2026.10.004",
+     "titre": "La douleur abdominale chronique chez l’enfant",
+     "revue": "Douleurs Évaluation - Diagnostic - Traitement",
+     "date": "2026-11-03",
+     "url": "https://doi.org/10.1016/j.douler.2026.10.004",
+     "cite": [
+      "doi:10.1002/jpn3.70070"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7225680645",
+     "doi": "10.33978/2307-3586-2026-22-28-84-92",
+     "titre": "The Gut Microbiome: What is Important While Running Diagnostic Tests",
+     "revue": "Effective Pharmacotherapy",
+     "date": "2026-11-03",
+     "url": "https://doi.org/10.33978/2307-3586-2026-22-28-84-92",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7225081214",
+     "doi": "10.1016/j.nupar.2026.103068",
+     "titre": "Comparison of nutritional habits and lifestyle characteristics of individuals according to gastrointestinal symptom status",
+     "revue": "Nutrition Clinique et Métabolisme",
+     "date": "2026-11-02",
+     "url": "https://doi.org/10.1016/j.nupar.2026.103068",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7225091390",
+     "doi": "10.7748/ns.2026.e12782",
+     "titre": "Understanding dietary fibre in healthcare: clinical relevance and practical guidance",
+     "revue": "Nursing Standard",
+     "date": "2026-11-02",
+     "url": "https://doi.org/10.7748/ns.2026.e12782",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7225122107",
+     "doi": "10.64898/2026.10.31.26366938",
+     "titre": "Stool host transcriptome reveals gut epithelial cell states and immune dynamics for gastrointestinal diagnosis and monitoring",
+     "revue": "medRxiv",
+     "date": "2026-11-02",
+     "url": "https://doi.org/10.64898/2026.10.31.26366938",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7241988307",
+     "doi": "10.1080/17474124.2026.2772584",
+     "titre": "Gastrointestinal health in a post-COVID-19 era",
+     "revue": "Expert Review of Gastroenterology & Hepatology",
+     "date": "2026-11-02",
+     "url": "https://doi.org/10.1080/17474124.2026.2772584",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598",
+      "doi:10.1016/s2468-1253(25)00238-9"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7223803802",
+     "doi": "10.5281/zenodo.23858686",
+     "titre": "Qué tan recomendable es la hipnosis en Argentina?",
+     "revue": "Zenodo (CERN European Organization for Nuclear Research)",
+     "date": "2026-11-01",
+     "url": "https://doi.org/10.5281/zenodo.23858686",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7225702123",
+     "doi": "10.2147/tcrm.s652958",
+     "titre": "Clinical Positioning of Selective Serotonin Reuptake Inhibitors as Gut-Brain Neuromodulators in Irritable Bowel Syndrome: A Comprehensive Review of Mechanisms, Effectiveness, Tolerability, and Treatment Challenges",
+     "revue": "Therapeutics and Clinical Risk Management",
+     "date": "2026-11-01",
+     "url": "https://doi.org/10.2147/tcrm.s652958",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7249415115",
+     "doi": "10.4103/jdras.jdras_318_26",
+     "titre": "Mind–gut relationship in Ayurveda: A narrative review of classical perspectives on mental factors in gastrointestinal disorders",
+     "revue": "Journal of Drug Research in Ayurvedic Sciences",
+     "date": "2026-11-01",
+     "url": "https://doi.org/10.4103/jdras.jdras_318_26",
+     "cite": [
+      "doi:10.1016/s2468-1253(25)00238-9"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7225176965",
+     "doi": "10.3390/nu18213619",
+     "titre": "Efficacy of Lactose Reduction in Irritable Bowel Syndrome and Recurrent Abdominal Pain: A Systematic Review",
+     "revue": "Nutrients",
+     "date": "2026-10-31",
+     "url": "https://doi.org/10.3390/nu18213619",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    },
+    {
+     "id": "W7224411108",
+     "doi": "10.1016/s0140-6736(26)01500-x",
+     "titre": "Irritable bowel syndrome and related disorders of gut–brain interaction",
+     "revue": "The Lancet",
+     "date": "2026-10-30",
+     "url": "https://doi.org/10.1016/s0140-6736(26)01500-x",
+     "cite": [
+      "doi:10.1136/gutjnl-2021-324598",
+      "doi:10.1016/s2468-1253(25)00238-9"
+     ],
+     "sujet": false,
+     "vu_le": "2027-01-01",
+     "avant": true
+    }
+   ]
+  }
+ }
+}
