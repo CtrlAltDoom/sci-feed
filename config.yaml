@@ -4,6 +4,7 @@
 # ============================================================
 
 titre: "SciFeed"
+nom_appli: "SciFeed"   # nom sous l'icône et dans les notifications (le moteur partagé s'appelle Veilleuse)
 contact_email: ""   # demandé par PubMed / OpenAlex ; laissé vide ici, fourni par le secret CONTACT_EMAIL
 
 collecte:
