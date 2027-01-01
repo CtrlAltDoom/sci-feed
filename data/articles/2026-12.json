@@ -918,42 +918,42 @@
 ],
 "ajoute_le": "2026-12-31",
 "fiche": {
-"verdict": "Ce protocole d'essai évalue l'optimisation d'un traitement numérique ultra-bref pour l'anxiété et la dépression en liste d'attente.",
+"verdict": "No results available; trial ongoing to estimate effects of digital UBT components on anxiety and depression at 2 weeks.",
 "type_etude": "protocole",
 "design": [
-"essai factoriel",
 "randomisé",
-"2x2x2"
+"factorial"
 ],
-"population": "312 participants en attente de psychothérapie en face-à-face",
-"intervention": "Traitement numérique ultra-bref (composants croisés)",
+"population": "312 participants en attente de psychothérapie",
+"intervention": "digital UBT",
 "resultats_cles": [
-"Recrutement en cours",
-"108 participants randomisés à ce jour",
-"Résultats attendus fin 2027"
+"essai en cours",
+"108 participants randomisés, recrutement en cours",
+"première analyse prévue fin 2027"
 ],
-"conclusion": "L'essai estimera les effets de différents composants numériques sur les symptômes anxieux et dépressifs.",
+"conclusion": "Ce protocole vise à identifier les composantes du traitement digital qui améliorent le plus les symptômes d'anxiété et de dépression chez les patients en attente.",
 "limites": [
-"Aucune donnée analysée à ce stade"
+"aucune donnée analysée",
+"recrutement en cours"
 ],
 "niveau_preuve": 1,
 "critere_principal": null,
 "conclusion_favorable": "non",
 "citation": null,
-"pertinence": 4,
-"pertinence_raison": "Concerne les interventions numériques brèves pour l'anxiété et la dépression en attente de soins.",
+"pertinence": 3,
+"pertinence_raison": "offre des options rapides pour patients en attente",
 "mots_cles_fr": [
-"e-santé",
-"anxiété",
-"dépression",
-"protocole"
+"traitement digital",
+"attente thérapie",
+"factorial"
 ],
-"titre_court": "Protocole d'essai pour thérapie numérique brève",
-"conclusion_simple": "Ce protocole étudiera l'efficacité de modules numériques brefs pour l'anxiété et la dépression.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-31",
+"titre_court": "Protocole digital pour patients en attente",
+"conclusion_simple": "Ce protocole vise à identifier les composantes du traitement digital qui améliorent le plus les symptômes d'anxiété et de dépression chez les patients en attente.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2027-01-01",
 "consignes": 3,
-"abstract": "4f5ce725"
+"abstract": "4f5ce725",
+"refaite": true
 },
 "revue_oa": "S2739058702",
 "libre_verifie": "2026-12-31"
@@ -1211,7 +1211,41 @@
 "psychotherapies"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Protocole d'essai randomisé ouvert évaluant Ayurveda et Yoga ajoutés à TCC et antidépresseurs dans la dépression légère à modérée ; aucun résultat disponible.",
+"type_etude": "protocole",
+"design": [
+"randomisé",
+"ouvert",
+"comparatif"
+],
+"population": "80 participants prévus, 18-60 ans, dépression ICD-10, HAM-D ≥20",
+"intervention": "Ayurveda (Shirodhara, Abhyanga) + Yoga + TCC + antidépresseur vs TCC + antidépresseur",
+"resultats_cles": [],
+"conclusion": "Les auteurs proposent que l'approche intégrative pourrait améliorer symptômes, qualité de vie et observance, à valider dans l'essai.",
+"limites": [
+"Étude non encore réalisée",
+"Absence d'aveugle (open-label)"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Dépression, mais contexte ayurvédique éloigné de la pratique",
+"mots_cles_fr": [
+"dépression",
+"TCC",
+"yoga",
+"protocole"
+],
+"titre_court": "Protocole : Ayurveda et Yoga dans la dépression",
+"conclusion_simple": "Simple protocole sans résultats : rien à retenir pour la pratique actuelle.",
+"modele": "z-ai/glm-5.3:free",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "2e3824c5"
+},
 "revue_oa": "S3005729997"
 },
 {
@@ -1251,41 +1285,41 @@
 ],
 "ajoute_le": "2026-12-31",
 "fiche": {
-"verdict": "Une sensibilisation ciblée par les pairs guidée par l'IA est associée à une meilleure participation et à de meilleurs progrès cliniques.",
+"verdict": "L'outreach pair ciblé est associé à une meilleure présence thérapeutique et à des améliorations cliniques en ERP pour TOC, selon des résultats observationnels.",
 "type_etude": "cohorte",
 "design": [
-"rétrospective",
-"multicentrique"
+"longitudinale"
 ],
-"population": "3 108 patients initiant une thérapie par exposition pour TOC",
-"intervention": "Modèle de prédiction d'inobservance et programme de sensibilisation par les pairs",
+"population": "N=43 333 patients OCD",
+"intervention": "ERP vidéo exposition réponse prévention + outreach pair ML",
 "resultats_cles": [
-"Patients contactés : 16,7 séances en moyenne vs 7,7 non contactés.",
-"Amélioration des symptômes de TOC doublée chez les patients contactés."
+"précision 64.2% pour non-adhérence",
+"engagement outreach associé à plus de sessions (moyenne 16.7)",
+"améliorations >2x en sévérité OCD, QoL, invalidité"
 ],
-"conclusion": "Le suivi ciblés par les pairs améliore l'assiduité et l'efficacité de la thérapie en ligne pour le TOC.",
+"conclusion": "L'outreach ciblé est associé à la présence thérapeutique et aux améliorations cliniques.",
 "limites": [
-"Design observationnel rétrospectif",
-"Biais d'appariement potentiels"
+"design rétrospectif",
+"absence de randomisation"
 ],
 "niveau_preuve": 3,
 "critere_principal": null,
-"conclusion_favorable": "non",
+"conclusion_favorable": "indéterminé",
 "citation": null,
-"pertinence": 4,
-"pertinence_raison": "Concerne directement l'adhésion aux TCC et les TOC",
+"pertinence": 3,
+"pertinence_raison": "Intérêt modéré pour l'adhérence en TOC, pas encore en pratique quotidienne.",
 "mots_cles_fr": [
 "TOC",
-"inobservance",
-"pairs",
-"thérapie en ligne"
+"adhérence",
+"ERP"
 ],
-"titre_court": "Adhésion à la thérapie par exposition pour TOC",
-"conclusion_simple": "Une relance ciblée par des pairs améliore la participation et l'efficacité de la thérapie des TOC en ligne.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-31",
+"titre_court": "Prédiction adhérence et outreach pair ERP vidéo TOC",
+"conclusion_simple": "L'outreach pair ciblé semble associé à une meilleure présence et améliorations cliniques en ERP pour TOC, mais l'étude est rétrospective sans randomisation.",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2027-01-01",
 "consignes": 3,
-"abstract": "072ad286"
+"abstract": "072ad286",
+"refaite": true
 },
 "revue_oa": "S3005729997"
 },
@@ -2403,7 +2437,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Revue narrative proposant que le RGO va de pair avec un déséquilibre autonome sympathique et que la neuromodulation vagale pourrait être utile.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"RGO associé à baisse du tonus vagal et hausse sympathique",
+"Variabilité cardiaque proposée comme outil de dépistage",
+"Neuromodulation parasympathique suggérée comme piste thérapeutique"
+],
+"conclusion": "Les auteurs suggèrent que restaurer l'activité parasympathique réduirait symptômes autonomes et RGO.",
+"limites": [
+"Revue narrative sans méthode détaillée",
+"Hypothèse thérapeutique non validée"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "Axe cerveau-intestin et neuromodulation, proches de l'hypnose digestive",
+"mots_cles_fr": [
+"RGO",
+"axe cerveau-intestin",
+"tonus vagal",
+"neuromodulation"
+],
+"titre_court": "Dysfonction autonome dans le RGO",
+"conclusion_simple": "Hypothèse intéressante sur l'axe neurogastro-cardiaque, mais article d'opinion sans données nouvelles.",
+"modele": "z-ai/glm-5.3:free",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "70463cae"
+},
 "revue_oa": "S4210236092"
 },
 {
@@ -2437,7 +2505,41 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Cas vétérinaire : gestion médicale prolongée d'un paragangliome intestinal métastatique chez un chien, sans pertinence clinique humaine.",
+"type_etude": "étude de cas",
+"design": [
+"vétérinaire"
+],
+"population": "1 chien (Pomeranian, 9 ans)",
+"intervention": "Toceranib puis carboplatin",
+"resultats_cles": [
+"Stabilisation 11 mois sous toceranib",
+"Contrôle 1 an supplémentaire sous carboplatin",
+"Euthanasie à J713, métastases étendues"
+],
+"conclusion": "Survie prolongée possible malgré maladie avancée et absence d'option chirurgicale.",
+"limites": [
+"Cas unique animal"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Oncologie vétérinaire, hors domaine",
+"mots_cles_fr": [
+"paragangliome",
+"chien",
+"oncologie vétérinaire"
+],
+"titre_court": "Paragangliome intestinal chez un chien",
+"conclusion_simple": "Cas vétérinaire sans intérêt pour la pratique clinique humaine.",
+"modele": "z-ai/glm-5.3:free",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "0d1679b7"
+},
 "revue_oa": "S2764785811"
 },
 {
@@ -2475,7 +2577,42 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Tribune soulignant l'importance du suivi nutritionnel et psychologique à long terme après chirurgie bariatrique.",
+"type_etude": "revue narrative",
+"design": [
+"lettre à l'éditeur"
+],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Perte de poids moyenne 25-30% (sleeve) et 30-35% (bypass) à 1 an",
+"~260 000 interventions/an aux États-Unis (2019)",
+"Suivi micronutriments et santé mentale jugé indispensable"
+],
+"conclusion": "Les auteurs plaident pour un suivi diététique et psychologique prolongé après chirurgie métabolique.",
+"limites": [
+"Tribune sans méthode",
+"Données citées sans détail de sources"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Suivi psychologique post-bariatrique, lien lointain",
+"mots_cles_fr": [
+"chirurgie bariatrique",
+"nutrition",
+"santé mentale"
+],
+"titre_court": "Suivi nutritionnel après chirurgie bariatrique",
+"conclusion_simple": "Plaidoyer d'opinion sur le suivi post-bariatrique, sans données nouvelles.",
+"modele": "z-ai/glm-5.3:free",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "129e7ec2"
+},
 "revue_oa": "S4210236092"
 },
 {
@@ -2568,7 +2705,45 @@
 "psy_digestif"
 ],
 "ajoute_le": "2026-12-31",
-"fiche": null,
+"fiche": {
+"verdict": "Étude transversale : la sévérité du RGO est associée à l'âge, la situation matrimoniale, l'activité physique et le tabagisme, indépendamment des habitudes alimentaires.",
+"type_etude": "transversale",
+"design": [
+"questionnaire",
+"entretiens face à face",
+"monocentrique"
+],
+"population": "200 adultes avec RGO diagnostiqué, centre de gastroentérologie, Irak",
+"intervention": null,
+"resultats_cles": [
+"Âge, statut marital, profession, activité physique, tabac associés au RGO sévère (ajusté)",
+"Sexe, IMC, coucher post-repas non associés",
+"Aliments irritants associés en analyse bivariée seulement"
+],
+"conclusion": "Plusieurs facteurs alimentaires et liés au mode de vie sont associés à la sévérité du RGO ; associations, pas causalité.",
+"limites": [
+"Design transversal, pas d'inférence causale",
+"Questionnaire auto-rapporté, monocentrique"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "RGO fonctionnel, mais facteurs diététiques hors cible clinique",
+"mots_cles_fr": [
+"RGO",
+"habitudes alimentaires",
+"mode de vie",
+"transversale"
+],
+"titre_court": "Alimentation et sévérité du RGO en Irak",
+"conclusion_simple": "Associations entre mode de vie et RGO sévère, sans lien causal démontré ; intérêt limité pour la pratique.",
+"modele": "z-ai/glm-5.3:free",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "b05c0fed"
+},
 "revue_oa": "S4390648463"
 },
 {
@@ -10616,35 +10791,41 @@
 ],
 "ajoute_le": "2026-12-30",
 "fiche": {
-"verdict": "Cet article analyse l'anatomie et la physiologie coliques pour expliquer l'hétérogénéité physiopathologique de la constipation.",
+"verdict": "Disruption of colonic motor or sensory components leads to various constipation phenotypes.",
 "type_etude": "revue narrative",
-"design": [],
-"population": "Patients souffrant de constipation chronique",
-"intervention": "Revue des mécanismes moteurs et sensoriels coliques",
-"resultats_cles": [
-"Diversité des phénotypes de constipation",
-"Rôle des fonctions motrices et sensorielles du côlon"
+"design": [
+"revue"
 ],
-"conclusion": "La compréhension de la physiologie colique est essentielle pour l'évaluation et la prise en charge de la constipation.",
-"limites": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"Fonctions motrices et sensorielles coliques complexes",
+"Disruption entraîne des phenotypes de constipation variés",
+"Intégration anatomique et physiologique essentielle pour l'évaluation clinique"
+],
+"conclusion": "Comprendre l'anatomie et la physiologie coliques aide à interpréter la constipation et à orienter le traitement.",
+"limites": [
+"méthodologie hétérogène",
+"absence de données primaires"
+],
 "niveau_preuve": 1,
 "critere_principal": null,
-"conclusion_favorable": "non",
-"citation": null,
-"pertinence": 4,
-"pertinence_raison": "Bases physiologiques indispensables pour la prise en charge des troubles fonctionnels intestinaux.",
+"conclusion_favorable": "oui",
+"citation": "The aim of this article is to integrate current scientific evidence on colonic anatomy and physiology and to highlight its relevance for understanding constipation from a pathophysiological perspective, with direct implications for clinical assessment and management.",
+"pertinence": 3,
+"pertinence_raison": "relevant pour comprendre les troubles fonctionnels du côlon",
 "mots_cles_fr": [
-"constipation chronique",
-"côlon",
-"physiologie",
-"motilité"
+"colonne",
+"constipation",
+"physiologie"
 ],
-"titre_court": "Anatomie et physiologie du côlon et constipation",
-"conclusion_simple": "Connaître la physiologie colique aide à comprendre les phénotypes de constipation.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-30",
+"titre_court": "Anatomie et physiologie du côlon",
+"conclusion_simple": "Comprendre l'anatomie et la physiologie coliques aide à interpréter la constipation et à orienter le traitement.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2027-01-01",
 "consignes": 3,
-"abstract": "080222e4"
+"abstract": "080222e4",
+"refaite": true
 },
 "revue_oa": "S5407051747"
 },
@@ -10675,39 +10856,41 @@
 ],
 "ajoute_le": "2026-12-30",
 "fiche": {
-"verdict": "Cette revue détaille les interventions diététiques et comportementales dans la constipation chronique.",
+"verdict": "Evidence supports a multifactorial, individualized approach to constipation, emphasizing fiber type, diet, and behavior.",
 "type_etude": "revue narrative",
-"design": [],
-"population": "Adultes souffrant de constipation chronique",
-"intervention": "Interventions diététiques et modifications du mode de vie",
-"resultats_cles": [
-"Apport en fibres recommandé de 25-35 g/jour",
-"Efficacité supérieure du psyllium sur les symptômes globaux (RR: 1.82)",
-"Impact négatif des troubles du sommeil (OR: 1.47-1.94)"
+"design": [
+"revue"
 ],
-"conclusion": "L'approche de la constipation doit être multifactorielle, individualisée et basée sur la physiopathologie.",
+"population": null,
+"intervention": "recommandations diététiques et de mode de vie",
+"resultats_cles": [
+"Apport quotidien de 25-35 g de fibres alimentaires recommandé",
+"Psyllium montre le meilleur effet (RR 1.82) sur symptômes globaux",
+"Mode de vie (activité physique, sommeil) influence le risque de constipation"
+],
+"conclusion": "Adopter une approche individualisée combinant fibres, hydratation et activité physique améliore la constipation.",
 "limites": [
-"Hétérogénéité méthodologique",
-"Prédominance d'études observationnelles"
+"méthodologie hétérogène",
+"prédominance d'études observatoires"
 ],
 "niveau_preuve": 1,
 "critere_principal": null,
-"conclusion_favorable": "non",
-"citation": null,
-"pertinence": 4,
-"pertinence_raison": "Directement utile pour les conseils hygiéno-diététiques en syndrome de l'intestin irritable et constipation.",
+"conclusion_favorable": "oui",
+"citation": "Overall, the evidence supports a multifactorial, individualized, and pathophysiology-based approach, prioritizing fiber type, dietary patterns, and behavioral modifications",
+"pertinence": 3,
+"pertinence_raison": "recommandations diététiques utiles pour les patients fonctionnels",
 "mots_cles_fr": [
-"constipation chronique",
+"constipation",
 "fibres",
-"régime",
 "mode de vie"
 ],
-"titre_court": "Recommandations diététiques pour la constipation",
-"conclusion_simple": "Une approche multifactorielle incluant fibres et mode de vie est recommandée pour la constipation.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-12-30",
+"titre_court": "Recommandations alimentaires et de vie contre constipation",
+"conclusion_simple": "Adopter une approche individualisée combinant fibres, hydratation et activité physique améliore la constipation.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2027-01-01",
 "consignes": 3,
-"abstract": "927c25df"
+"abstract": "927c25df",
+"refaite": true
 },
 "revue_oa": "S5407051747"
 },

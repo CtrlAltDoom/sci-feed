@@ -1063,42 +1063,43 @@
 ],
 "ajoute_le": "2027-01-01",
 "fiche": {
-"verdict": "Une mauvaise compréhension des MII est associée à un âge plus avancé et à une prévalence accrue de dépression auto-déclarée.",
-"type_etude": "transversale",
+"verdict": "Inadequate disease understanding is linked to older age and higher depression, with substantial psychological and functional burden and limited psychiatric support.",
+"type_etude": "cohorte",
 "design": [
-"étude prospective",
-"descriptive et analytique"
+"prospective",
+"cohorte",
+"analytique"
 ],
-"population": "200 patients atteints de maladies inflammatoires de l'intestin (MII)",
+"population": "200 IBD patients",
 "intervention": null,
 "resultats_cles": [
-"Seulement 66,5 % des patients ont une compréhension adéquate de leur maladie.",
-"Une mauvaise compréhension est associée à l'âge (p=0,006) et à la dépression (p=0,028).",
-"76,5 % expriment un besoin de soutien psychologique, mais seulement 7,5 % en reçoivent."
+"66.5% des patients ont une bonne compréhension de la maladie",
+"Inadéquate compréhension liée à l'âge avancé et à la dépression",
+"76.5% demandent un soutien psychologique, seulement 7.5% en suivi spécialisé"
 ],
-"conclusion": "There is a significant gap in IBD perception and understanding among patients, which coexists with a considerable psychological and functional burden.",
+"conclusion": "Les patients IBD souffrent d'un manque de compréhension et d'un fort fardeau psychologique, soulignant l besoin d'éducation thérapeutique structurée.",
 "limites": [
-"Questionnaire auto-administré ou administré par le médecin",
-"Biais de déclaration"
+"taille d'échantillon modérée",
+"absence de suivi longitudinal"
 ],
-"niveau_preuve": 2,
+"niveau_preuve": 3,
 "critere_principal": null,
-"conclusion_favorable": "non",
-"citation": null,
-"pertinence": 5,
-"pertinence_raison": "Au cœur de la psychogastroentérologie et du fardeau psychologique des MII.",
+"conclusion_favorable": "oui",
+"citation": "Implementing structured, multidisciplinary therapeutic education programs is essential to optimize patient care and well‑being.",
+"pertinence": 3,
+"pertinence_raison": "évalue la charge psychologique et le besoin en éducation thérapeutique",
 "mots_cles_fr": [
-"MII",
-"maladie de Crohn",
-"rectocolite hémorragique",
+"maladie inflammatoire intestinale",
+"perception",
 "charge psychologique"
 ],
-"titre_court": "Fardeau psychologique et MII au Maroc",
-"conclusion_simple": "Les patients atteints de MII souffrent d'un lourd fardeau psychologique et d'un manque de soutien, malgré une demande importante.",
-"modele": "gemini-3.5-flash-lite",
+"titre_court": "Perception et charge psychologique de l'IBD",
+"conclusion_simple": "Les patients IBD souffrent d'un manque de compréhension et d'un fort fardeau psychologique, soulignant l besoin d'éducation thérapeutique structurée.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
 "date": "2027-01-01",
 "consignes": 3,
-"abstract": "86bc39fe"
+"abstract": "86bc39fe",
+"refaite": true
 },
 "revue_oa": "",
 "libre_verifie": "2027-01-01"
@@ -2505,7 +2506,43 @@
 "psychogastro"
 ],
 "ajoute_le": "2027-01-01",
-"fiche": null,
+"fiche": {
+"verdict": "Aucune association significative n’a été observée entre les choix alimentaires et l’anxiété gut‑focusée chez les étudiants.",
+"type_etude": "transversale",
+"design": [
+"transversale"
+],
+"population": "175 étudiants universitaires",
+"intervention": "FFQ et VSI",
+"resultats_cles": [
+"majorité de choix alimentaires sains",
+"anxiété gut‑focusée légère",
+"aucune association significative entre alimentation et anxiété"
+],
+"conclusion": "Les choix alimentaires seuls n’influencent pas significativement la sévérité de l’anxiété gut‑focusée chez les étudiants universitaires.",
+"limites": [
+"design transversal",
+"possibilité d’autres facteurs"
+],
+"niveau_preuve": 2,
+"critere_principal": "non significatif",
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "lien alimentation‑anxiété gut, pertinent pour troubles digestifs",
+"mots_cles_fr": [
+"alimentation",
+"anxiété",
+"gut",
+"étudiants"
+],
+"titre_court": "Alimentation et anxiété gut chez étudiants",
+"conclusion_simple": "Les choix alimentaires n’influencent pas l’anxiété gut, d’autres facteurs comme le stress sont à considérer.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "55d393d7"
+},
 "revue_oa": "S5407055741"
 },
 {
@@ -3388,7 +3425,42 @@
 "alexithymie"
 ],
 "ajoute_le": "2027-01-01",
-"fiche": null,
+"fiche": {
+"verdict": "Les étudiants de dernière année montrent moins de honte corporelle mais plus de surveillance corporelle et de contrôle, reflétant une expérience corporelle complexe.",
+"type_etude": "transversale",
+"design": [
+"transversale"
+],
+"population": "157 étudiants en kinésithérapie",
+"intervention": null,
+"resultats_cles": [
+"diminution de la honte corporelle et augmentation du contrôle et de la surveillance corporelle",
+"association significative de la dernière année avec les dimensions OBCS et l’attention regulation du MAIA‑2",
+"différence BAS significative avant correction mais non après"
+],
+"conclusion": "Les étudiants de dernière année présentent une expérience corporelle plus contrôlée mais plus surveillée, indiquant une complexité dans la perception du corps.",
+"limites": [
+"étude transversale",
+"échantillon limité à une faculté"
+],
+"niveau_preuve": 2,
+"critere_principal": "non significatif",
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "perception corporelle, peu liée à la gastroentérologie",
+"mots_cles_fr": [
+"perception corporelle",
+"kinésithérapie",
+"conscience interoceptive"
+],
+"titre_court": "Relation corps‑esprit chez étudiants en kinésithérapie",
+"conclusion_simple": "Les étudiants en kinésithérapie développent une conscience corporelle plus fine avec l’expérience, lien avec la santé digestive incertain.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "25bd7cdd"
+},
 "revue_oa": "S4306511831"
 },
 {
@@ -3614,7 +3686,41 @@
 "psychotherapies"
 ],
 "ajoute_le": "2027-01-01",
-"fiche": null,
+"fiche": {
+"verdict": "Le modèle théorique relie mindfulness, respiration et activité cérébrale à la résilience du stress et à la prévention des dépressions chez le personnel militaire.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "mindfulness et yoga",
+"resultats_cles": [
+"réduction des scores de dépression et troubles du sommeil",
+"amélioration de la récupération cardio‑respiratoire et diminution de l’activité cérébrale",
+"taux d’abandon plus élevé dans les programmes pour vétérans"
+],
+"conclusion": "Le modèle proposé relie attention, acceptation et conscience interoceptive à la résilience du stress et à la prévention des états dépressifs chez le personnel militaire.",
+"limites": [
+"modèle théorique non validé",
+"absence de groupe contrôle"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "étude sur résilience militaire, peu directement applicable",
+"mots_cles_fr": [
+"résilience",
+"stress",
+"mindfulness",
+"dépression"
+],
+"titre_court": "Résilience au stress militaire",
+"conclusion_simple": "Des pratiques de pleine conscience et yoga peuvent réduire le stress et la dépression chez le personnel militaire, mais le modèle reste théorique.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "b162d700"
+},
 "revue_oa": "S4210228196"
 },
 {
@@ -3643,7 +3749,41 @@
 "alexithymie"
 ],
 "ajoute_le": "2027-01-01",
-"fiche": null,
+"fiche": {
+"verdict": "Le modèle contextualise la mentalisation comme facteur clé de résilience, avec des phases d’intervention adaptées au contexte militaire.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"mentalisation liée à la résilience via régulation, épistémique et relationnelle",
+"modèle propose dosage contextuel des interventions en fonction de la phase",
+"preuves empiriques limitées, hypothèses originales"
+],
+"conclusion": "Le modèle contextualise la mentalisation comme facteur clé de résilience, avec des phases d’intervention adaptées au contexte militaire.",
+"limites": [
+"absence de données empiriques",
+"modèle théorique non validé"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "the model establishes the principle of context-sensitive dosing of mentalisation-based interventions",
+"pertinence": 3,
+"pertinence_raison": "modèle de résilience militaire, applicable aux patients avec stress et traumatismes",
+"mots_cles_fr": [
+"mentalisation",
+"résilience",
+"militaire",
+"thérapie"
+],
+"titre_court": "Mentalisation et résilience chez militaires",
+"conclusion_simple": "Le modèle propose des interventions contextuelles pour renforcer la résilience militaire, mais reste théorique.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "1e959000"
+},
 "revue_oa": "S4210228196"
 },
 {
@@ -5537,7 +5677,41 @@
 "alexithymie"
 ],
 "ajoute_le": "2027-01-01",
-"fiche": null,
+"fiche": {
+"verdict": "Les adultes autistes présentent une rigidité vagale réduite et une réactivité sympathique contextuelle, avec souvent un décalage ANS‑comportement.",
+"type_etude": "revue narrative",
+"design": [],
+"population": "477 adultes autistes",
+"intervention": null,
+"resultats_cles": [
+"rigidité vagale (HRV) réduite lors de tâches sociales",
+"réactivité sympathique (EDA) variable selon le contexte",
+"dissociation ANS‑comportement dans plus de la moitié des études"
+],
+"conclusion": "Les adultes autistes montrent une rigidité vagale réduite et une réactivité sympathique dépendante du contexte, avec un décalage fréquent entre ANS et comportement.",
+"limites": [
+"revue narrative",
+"variabilité des méthodes de mesure"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 3,
+"pertinence_raison": "lien ANS‑stress‑digestif, pertinent pour troubles fonctionnels",
+"mots_cles_fr": [
+"autonomie végétative",
+"stress",
+"autisme",
+"réactivité"
+],
+"titre_court": "Réactivité autonome du système nerveux chez autistes",
+"conclusion_simple": "Comprendre la réactivité autonome du stress peut aider à gérer le stress chez les adultes autistes, études hétérogènes.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "ebec18fc"
+},
 "revue_oa": "S4210206754"
 },
 {
@@ -6148,42 +6322,41 @@
 ],
 "ajoute_le": "2027-01-01",
 "fiche": {
-"verdict": "Chez la souris, un stress précoce induit des comportements anxieux et une maturation précoce du microbiome intestinal.",
-"type_etude": "autre",
+"verdict": "ELS induced sex-dependent anxiety-like and repetitive behaviors, increased SCFA microbes, earlier microbiome maturation, antibiotic modulation improved anxiety, no GI damage, protective BBB effect in vitro.",
+"type_etude": "expérimentale",
 "design": [
-"modèle animal",
-"in vitro"
+"modèle animal"
 ],
-"population": "Souris (modèle de stress de literie et de nidification limités)",
-"intervention": "Stress précoce par réduction de la literie et de la nidification",
+"population": null,
+"intervention": "ELS",
 "resultats_cles": [
-"Augmentation des comportements de type anxieux et répétitifs dépendante du sexe.",
-"Augmentation des microbes producteurs d'acides gras à chaîne courte et maturation microbienne précoce.",
-"La modulation antibiotique améliore l'anxiété selon le sexe."
+"Comportements anxieux et répétitifs augmentés, indépendants de l'apprentissage",
+"Augmentation des microbiennes productrices d'AFC et maturation précoce du microbiote",
+"Modulation antibiotique améliore l'anxiété de façon sex‑dépendante"
 ],
-"conclusion": "Le stress précoce altère la communication intestin-cerveau via des modifications microbiennes plutôt que par rupture de la barrière.",
+"conclusion": "ELS entraîne des comportements anxieux et répétitifs, modifie le microbiote précocement, sans lésions intestinales, indiquant une altération du gut‑brain axis.",
 "limites": [
-"modèle animal",
-"différences liées au sexe"
+"modèle animal uniquement",
+"absence de groupe contrôle"
 ],
 "niveau_preuve": 1,
 "critere_principal": null,
-"conclusion_favorable": "non",
-"citation": null,
-"pertinence": 4,
-"pertinence_raison": "Au cœur du sujet axe intestin-cerveau et anxiété, bien que sur modèle animal.",
+"conclusion_favorable": "oui",
+"citation": "These results underscore the importance of microbiome-inclusive biobehavioral research for the future implementation of personalized anxiety treatments.",
+"pertinence": 3,
+"pertinence_raison": "études mécanismes microbiome‑anxiété, utile pour la prise en charge",
 "mots_cles_fr": [
-"stress précoce",
 "microbiome",
 "anxiété",
-"axe intestin-cerveau"
+"stress précoce"
 ],
-"titre_court": "Stress précoce, microbiome et anxiété chez la souris",
-"conclusion_simple": "Chez l'animal, le stress précoce modifie le microbiote et favorise l'anxiété, soulignant l'importance de l'axe intestin-cerveau.",
-"modele": "gemini-3.5-flash-lite",
+"titre_court": "Stress précoce chez la souris et microbiome",
+"conclusion_simple": "Le stress précoce modifie le microbiote et induit des comportements anxieux chez la souris, ouvrant des pistes pour des approches ciblées.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
 "date": "2027-01-01",
 "consignes": 3,
-"abstract": "dbfcf577"
+"abstract": "dbfcf577",
+"refaite": true
 },
 "revue_oa": "S4210199197"
 },

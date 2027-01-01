@@ -69555,37 +69555,41 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "Étude autoethnographique explorant les liens entre alexithymie, intéroception et somatisation dans le trauma complexe.",
-"type_etude": "autre",
+"verdict": "Auto-ethnographie et neurophénoménologie relient alexithymie, interoception et somatisation dans trauma complexe, proposant modèle autorégulation TCC, mouvement somatique et « Thérapie de la Ternure ».",
+"type_etude": "qualitative",
 "design": [
-"autoethnographique",
-"neurophénoménologique"
+"auto-ethnographique"
 ],
-"population": "Profils à triple exceptionnelleté et trauma complexe (TEPT-C)",
-"intervention": "Modèle d'autorregulaion associant TCC, mouvement somatique et thérapie de la ternure",
+"population": null,
+"intervention": null,
 "resultats_cles": [
-"Lien théorique entre déconnexion corporelle, alexithymie et somatisation (douleurs, blocs moteurs).",
-"Proposition d'un modèle d'autorégulation somatique et cognitive."
+"relation alexithymie interoception atípique et somatisation",
+"manifestations physiques: douleur diffuse, blocages moteurs, crises autonomiques",
+"modèle d'autorégulation par intégration TCC, mouvement somatique, Thérapie de la Ternure"
 ],
-"conclusion": "La déconnexion des signaux corporels induit des somatisations nécessitant une approche intégrant TCC et travail somatique.",
+"conclusion": "Proposition d'un modèle d'autorégulation intégrant TCC, mouvement somatique et « Thérapie de la Ternure » pour relier esprit adulte et mémoire émotionnelle enfantine chez des profils à triple exceptionnalité et trauma complexe.",
 "limites": [
-"Étude de cas autoethnographique",
-"Absence de validation empirique objective"
+"auto-ethnographique",
+"effectif non généralisable"
 ],
 "niveau_preuve": 1,
-"qualite_methodo": "non évaluable",
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
 "pertinence": 4,
-"pertinence_raison": "Écho direct avec l'intéroception, l'alexithymie et la somatisation en TCC et approche corporelle.",
+"pertinence_raison": "Lien direct avec alexithymie, interoception, somatisation, trauma complexe.",
 "mots_cles_fr": [
 "alexithymie",
-"intéroception",
-"somatisation",
-"trauma complexe"
+"interoception",
+"somatisation"
 ],
-"titre_court": "Alexithymie et somatisation dans le trauma complexe",
-"conclusion_simple": "L'intéroception atypique et l'alexithymie alimentent les somatisations du trauma, justifiant des approches somatiques.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Alexithymie interoception atípique douleur somatique",
+"conclusion_simple": "L'étude propose un modèle d'autorégulation intégrant TCC, mouvement somatique et « Thérapie de la Ternure » pour relier esprit adulte et mémoire émotionnelle enfantine chez des profils à triple except",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "ef019fc9",
+"refaite": true
 },
 "revue_oa": "S4306400562"
 },
@@ -151354,37 +151358,41 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "L'évitement des sensations corporelles (intéroception) médie le lien entre symptômes physiques et détresse psychologique chez 312 adultes.",
+"verdict": "Une association significative entre symptômes anaémie-like et détresse psychologique via l'interoception est démontrée, mais le modèle inverse non significatif.",
 "type_etude": "transversale",
 "design": [
-"questionnaire en ligne",
-"analyse de médiation"
+"transversale"
 ],
-"population": "312 participants non cliniques de 5 pays",
+"population": "N=312 adultes non cliniques, âge moyen 38.3 ans",
 "intervention": null,
 "resultats_cles": [
-"Association positive entre symptômes et détresse (r = 0.55, p < 0.001)",
-"Médiation partielle par la dimension intéroceptive de non-distraction (β = 0.079)"
+"correlation r=0.55 p<0.001 entre symptômes anaémie-like et détresse psychologique",
+"interoceptive awareness 'Not-Distracting' médiation partielle β=0.079",
+"modèle inversé non significatif"
 ],
-"conclusion": "L'évitement des sensations corporelles est associé à une plus grande détresse psychologique en présence de symptômes physiques.",
+"conclusion": "Une association entre symptômes physiques et résultats psychologiques via l'interoception, soulignant le rôle de l'évitement des sensations corporelles.",
 "limites": [
-"Étude transversale",
-"Échantillon non clinique"
+"étude transversale",
+"échantillon non clinique"
 ],
 "niveau_preuve": 2,
-"qualite_methodo": "correcte",
-"pertinence": 5,
-"pertinence_raison": "Lien direct intéroception, évitement et détresse en lien avec les symptômes fonctionnels.",
+"critere_principal": "significatif",
+"conclusion_favorable": "oui",
+"citation": "This study identified an association between physical symptoms and psychological outcomes through interoceptive awareness, particularly highlighting the role of avoidance of bodily sensations in the psychological well-being of individuals with anaemia-like symptoms.",
+"pertinence": 3,
+"pertinence_raison": "Intérêt pour l'interoception et l'évitement des sensations dans la détresse psychologique.",
 "mots_cles_fr": [
-"intéroception",
-"évitement",
-"détresse psychologique",
-"symptômes physiques"
+"interoception",
+"anaémie",
+"destresse psychologique"
 ],
-"titre_court": "Intéroception et détresse face aux symptômes physiques",
-"conclusion_simple": "L'évitement des sensations corporelles aggrave la détresse psychologique face aux symptômes physiques.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Interoception et symptômes anaemia-like en détresse psychologique",
+"conclusion_simple": "Chez des adultes non cliniques, l'interoception médiane partiellement relie les symptômes anaémie-like à la détresse psychologique, tandis que le modèle inverse non significatif, soulignant le rôle de",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "59f9f40c",
+"refaite": true
 },
 "revue_oa": "S4210224676"
 },
@@ -152652,33 +152660,41 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "Cette revue résume l'impact des probiotiques et psychobiotiques sur l'axe intestin-cerveau et les troubles psychiatriques et fonctionnels.",
+"verdict": "Cette revue explore les voies de communication gut-brain et leurs implications en pathologie, soulignant le rôle des probiotiques et prébiotes en santé mentale.",
 "type_etude": "revue narrative",
-"design": [],
-"population": null,
-"intervention": "Probiotiques, prébiotiques, synbiotiques",
-"resultats_cles": [
-"Effets thérapeutiques des psychobiotiques sur le stress, l'anxiété et la dépression",
-"Amélioration des troubles gastro-intestinaux comme le syndrome de l'intestin irritable"
+"design": [
+"revue narrative"
 ],
-"conclusion": "Les psychobiotiques et modulations du microbiote offrent des perspectives prometteuses dans la gestion des troubles mentaux et digestifs.",
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"probiotiques potentiels pour dépression, autisme, fibromyalgie",
+"psychobiotiques et synbiotes prometteurs pour atténuer détresse psychiatrique",
+"communication gut-brain impliquée dans pathologie"
+],
+"conclusion": "Cette revue vise à explorer les voies de communication gut-brain et leurs implications en pathologie.",
 "limites": [
-"Revue narrative sans description détaillée de la méthode de sélection"
+"variabilité des souches et doses",
+"designs d'études hétérogènes"
 ],
 "niveau_preuve": 1,
-"qualite_methodo": "non évaluable",
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
 "pertinence": 4,
-"pertinence_raison": "Intérêt pour l'axe intestin-cerveau et les psychobiotiques dans les troubles fonctionnels digestifs.",
+"pertinence_raison": "Pertinent pour la pratique en psychogastroentérologie et les probiotiques.",
 "mots_cles_fr": [
-"microbiote",
 "probiotiques",
-"axe intestin-cerveau",
-"psychobiotiques"
+"santé mentale",
+"gut-brain"
 ],
-"titre_court": "Probiotiques et santé mentale : axe intestin-cerveau",
-"conclusion_simple": "Les probiotiques et psychobiotiques modulent l'axe intestin-cerveau et aident à gérer stress et troubles digestifs.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Probiotiques et santé mentale : communication gut-brain",
+"conclusion_simple": "Cette revue suggère que probiotiques et synbiotes pourraient atténuer dépression, anxiété et troubles du spectre autistique via la communication gut-brain, mais les preuves varient selon souches et do",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "39f58ccc",
+"refaite": true
 },
 "revue_oa": "S183237076",
 "libre_verifie": "2026-12-21"
@@ -152773,33 +152789,41 @@
 ],
 "ajoute_le": "2026-11-18",
 "fiche": {
-"verdict": "La thérapie cognitive basée sur la pleine conscience (MBCT) pourrait agir en restaurant l'engagement sensoriel et l'intéroception contre la rumination.",
-"type_etude": "revue narrative",
-"design": [],
-"population": null,
-"intervention": "Mindfulness-Based Cognitive Therapy (MBCT)",
-"resultats_cles": [
-"La vulnérabilité dépressive est liée à une hyperactivité frontale et une inhibition sensorielle",
-"L'intéroception (Sense Foraging) offre des accès complémentaires pour contrer la souffrance"
+"verdict": "Sense Foraging propose l'interoception comme complément TCC pleine conscience pour élargir engagement sensoriel et pratiques informelles, mais approche théorique.",
+"type_etude": "qualitative",
+"design": [
+"théorique"
 ],
-"conclusion": "L'intéroception et l'engagement sensoriel complètent les changements cognitifs de la MBCT pour réduire la souffrance.",
+"population": null,
+"intervention": null,
+"resultats_cles": [
+"MBCT cible rumination via activité frontale",
+"inhibition sensorielle verrouille états de souffrance",
+"Sense foraging cadre interoception comme complément"
+],
+"conclusion": "Sense Foraging offre points d'accès multiples pour engagement aux états contemplatifs et peut initier pratiques informelles soutenues.",
 "limites": [
-"Cadre théorique / argumentaire sans nouvelle donnée empirique"
+"théorique sans données empiriques",
+"pas d'essai clinique"
 ],
 "niveau_preuve": 1,
-"qualite_methodo": "non évaluable",
-"pertinence": 5,
-"pertinence_raison": "Pleine conscience, intéroception et rumination, très pertinent en TCC et hypnose digestive.",
+"critere_principal": null,
+"conclusion_favorable": "indéterminé",
+"citation": null,
+"pertinence": 4,
+"pertinence_raison": "Lien avec MBCT, interoception, pleine conscience en pratique clinique.",
 "mots_cles_fr": [
-"pleine conscience",
-"intéroception",
-"rumination",
-"sensorialité"
+"interoception",
+"MBCT",
+"pleine conscience"
 ],
-"titre_court": "Engagement intéroceptif dans la MBCT",
-"conclusion_simple": "Intégrer l'intéroception et la sensorialité renforce l'efficacité de la pleine conscience contre la rumination.",
-"modele": "gemini-3.5-flash-lite",
-"date": "2026-11-21"
+"titre_court": "Interoception engagement sensoriel TCC pleine conscience",
+"conclusion_simple": "Le cadre Sense Foraging propose l'interoception comme complément à la TCC pleine conscience pour élargir l'engagement sensoriel et soutenir des pratiques informelles, mais repose sur une approche théo",
+"modele": "nvidia/nemotron-3.5-lightning:free",
+"date": "2027-01-01",
+"consignes": 3,
+"abstract": "b065df82",
+"refaite": true
 }
 },
 {
