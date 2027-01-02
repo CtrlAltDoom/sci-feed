@@ -3,6 +3,7 @@
 Lancés par GitHub à chaque changement de code, avant la publication. En local, ils sont sautés
 si Playwright n'est pas installé :  pip install playwright  puis  python -m playwright install chromium
 """
+import base64
 import datetime as dt
 import functools
 import http.server
@@ -657,6 +658,61 @@ class TestSite(unittest.TestCase):
         p.wait_for_function("document.querySelectorAll('.carte').length >= 1")
         self.assertFalse(p.locator("#accueil").evaluate("d => d.open"))          # déjà configurée : plus d'accueil
         ctx.close()
+
+    def test_reglages_notifications_et_bases(self):
+        """Réglages : canal ntfy gardé dans l'état partagé (lu par la veille), essai, et bases interrogées."""
+        from veille import __main__ as principal, notifications
+        ctx = self.navigateur.new_context(viewport={"width": 400, "height": 850}, service_workers="block")
+        self.addCleanup(ctx.close)
+        p, envois, coffre = ctx.new_page(), [], {}
+        p.on("pageerror", lambda e: self.erreurs.append(str(e)))
+        ok = {"Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "*, authorization", "Access-Control-Allow-Methods": "*"}
+        ctx.route("https://ntfy.sh/**", lambda r: (envois.append(json.loads(r.request.post_data)), r.fulfill(json={}, headers=ok)))
+        def github(r):
+            if r.request.method == "OPTIONS":
+                return r.fulfill(status=204, headers=ok)
+            if r.request.method == "PUT":
+                coffre["c"] = json.loads(r.request.post_data)["content"]
+                return r.fulfill(json={"content": {"sha": "s"}}, headers=ok)
+            if "/contents/" in r.request.url:
+                return r.fulfill(json={"sha": "s", "content": coffre["c"]}, headers=ok) if "c" in coffre else r.fulfill(status=404, json={}, headers=ok)
+            r.fulfill(json={"private": True, "permissions": {"push": True}}, headers=ok)
+        ctx.route("https://api.github.com/**", github)
+        p.goto(self.url)
+        p.wait_for_selector(".carte")
+        p.click("#perso-ouvrir")
+        p.click("#sec-sources summary")
+        for nom in ("PubMed", "Europe PMC", "OpenAlex", "ClinicalTrials.gov"):
+            self.assertIn(nom, p.inner_text("#sources-liste"))
+        p.click("#sec-notifs summary")
+        self.assertTrue(p.locator("#notifs-sync").is_visible())                  # pas de coffre : rien à créer
+        self.assertTrue(p.locator("#notifs-creer").is_disabled())
+        p.click("#sec-sync summary")
+        p.fill("#sync-jeton", "github_pat_" + "a" * 40); p.fill("#sync-depot", "moi/sci-feed-donnees")
+        p.click("#sync-connecter")
+        p.wait_for_function("!document.getElementById('notifs-creer').disabled")
+        p.click("#notifs-creer")
+        p.wait_for_function("/Canal enregistré/.test(document.getElementById('notifs-message').textContent)")
+        canal = p.inner_text("#notifs-canal")
+        self.assertRegex(canal, r"^veilleuse-[a-z2-9]{12}$")
+        p.click("#notifs-essai")
+        p.wait_for_function("/Envoyé/.test(document.getElementById('notifs-message').textContent)")
+        self.assertEqual(envois[0]["topic"], canal)
+        # article sans fiche : « cette nuit », ou « en cours » juste après l'installation ; sans clé IA, aucune promesse
+        donnees = json.loads((self.tmp / "site" / "data.json").read_text(encoding="utf-8"))
+        donnees["articles"] = [dict({k: v for k, v in a.items() if k != "fiche"}, resume="Background.") for a in donnees["articles"][:1]]
+        p.route("**/data.json*", lambda r: r.fulfill(json=donnees))
+        for ia, route, attendu in ((True, "", "prévue cette nuit"), (True, dt.datetime.now(dt.timezone.utc).isoformat(), "en cours de création"), (False, "", "aucune clé IA")):
+            donnees["meta"].update(ia=ia, fiches_en_route=route)
+            p.reload(); p.wait_for_selector(".carte")
+            self.assertIn(attendu, p.locator(".carte p.attente").first.text_content())
+        # la veille lit ce canal dans le coffre ; un nom abîmé est ignoré
+        etat = json.loads(base64.b64decode(coffre["c"]))
+        for e, attendu in ((etat, canal), ({"reglages": {"canal": "a b"}}, "ancien"), (None, "ancien")):
+            with mock.patch.dict(os.environ, {"NTFY_TOPIC": "ancien", "GITHUB_ACTIONS": ""}), \
+                    mock.patch.object(notifications, "etat_configure", lambda: True), mock.patch.object(notifications, "etat_appli", lambda: e):
+                principal.canal_depuis_l_appli()
+                self.assertEqual(os.environ["NTFY_TOPIC"], attendu)
 
     def test_carte_repliee_en_francais(self):
         """Carte repliée : titre français et conclusion ; dépliée : titre original et signalements."""

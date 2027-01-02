@@ -395,3 +395,4 @@ html.verre .icone:not([aria-expanded="true"]):not([aria-pressed="true"]) { backg
   #impression tr, #impression li, #impression figure { break-inside: avoid; }
   #impression h3 { break-after: avoid; }
 }
+.perso .icone:disabled { opacity: .5; cursor: default; }

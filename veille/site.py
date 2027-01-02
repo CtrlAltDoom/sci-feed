@@ -5,9 +5,10 @@ import datetime as dt
 import email.utils
 import html
 import json
+import os
 import shutil
 
-from . import audio, controle, dossiers, methode, recherche, revues, suivi, texte_integral
+from . import audio, controle, dossiers, methode, recherche, resume_ia, revues, suivi, texte_integral
 from .core import (RACINE, aujourd_hui, avis, bonus_serieux, contient, interet, log, themes_correspondants,
                    url_sure)
 from .pipeline import ETAT, charger
@@ -194,6 +195,14 @@ def construire(cfg: dict, inline: bool = False, articles: list[dict] | None = No
         # informations sur les revues, une seule fois par revue (et non recopiées dans chaque article)
         "revues": {a["revue_oa"]: a["revue_info"] for a in articles if a.get("revue_oa") and a.get("revue_info")},
     }
+    # « où sont cherchées les études » et « notifications », dans les réglages de l'appli (le canal n'y est jamais écrit)
+    src = cfg.get("sources") or {}
+    meta["sources"] = [s for s in ("pubmed", "europepmc", "openalex", "clinicaltrials") if (src.get(s) or {}).get("actif", True)]
+    rss = src.get("rss") or {}
+    if rss.get("actif", True):
+        meta["flux"] = [str(f.get("nom") or "") for f in (rss.get("flux") or []) + (rss.get("flux_libres") or []) if f.get("nom")]
+    meta["ia"] = bool((cfg.get("ia") or {}).get("actif", True) and resume_ia.ChaineLLM(cfg.get("ia") or {}).clients)
+    meta["notifs"] = bool(os.environ.get("NTFY_TOPIC"))
     if (cfg.get("site") or {}).get("ancien_gist"):
         meta["ancien_gist"] = True                 # l'appli accepte aussi une clé « gist » (veille d'avant le coffre privé)
     eps = audio.episodes() if mp3 else []          # audios du jour (5 articles de la notification)

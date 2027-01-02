@@ -972,7 +972,7 @@
     } else {
       const apercu = a.resume ? a.resume.slice(0, 260) + (a.resume.length > 260 ? "…" : "") : a.extrait || "";
       corps = (apercu ? `<p class="extrait">${esc(apercu)}</p>` : "") +
-        `<p class="attente">${apercu ? "Fiche IA en attente (prochaine mise à jour)" : "Pas d'abstract disponible"}</p>`;
+        `<p class="attente">${apercu ? ficheAttendue() : "Pas d'abstract disponible"}</p>`;
     }
 
     corps += ligneMethode(a);
@@ -987,7 +987,7 @@
     if (f && f.pertinence) mini.push(`<span>Pour moi ${points(f.pertinence, "Pertinence")}</span>`);
     if (f && (f.a_verifier || []).length) mini.push(`<span class="douteux">chiffre à vérifier</span>`);
     if (f && f.alerte_conclusion) mini.push(`<span class="douteux">conclusion à vérifier</span>`);
-    if (!f) mini.push(`<span class="attente">${a.resume || a.extrait ? "fiche IA à venir" : "pas d'abstract"}</span>`);
+    if (!f && (DATA.meta.ia !== false || !(a.resume || a.extrait))) mini.push(`<span class="attente">${a.resume || a.extrait ? "fiche IA à venir" : "pas d'abstract"}</span>`);
     return `<article class="carte${lu ? " lu" : ""}${ouvert ? "" : " replie"}" data-id="${esc(a.id)}">${meta}
       <h2><button class="titre-btn" type="button" data-act="deplier" aria-expanded="${ouvert}">${esc((f && f.titre_court) || a.titre)}</button></h2>
       ${f && f.titre_court ? `<p class="titre-vo" lang="en">${esc(a.titre)}</p>` : ""}${f && (f.conclusion_simple || f.verdict) ? `<p class="apercu">${esc(f.conclusion_simple || f.verdict)}</p>` : ""}
@@ -1567,10 +1567,65 @@
     $("motcle-ajouter").hidden = mk.length >= MAX_MOTS_CLES;
     majResumes();
   }
+  // article sans fiche : quand viendra-t-elle ? Sans clé IA dans la veille, rien n'est promis.
+  function ficheAttendue() {
+    if (DATA.meta.ia === false) return "Sans résumé en français : aucune clé IA dans cette veille";
+    const t = Date.parse(DATA.meta.fiches_en_route || "");
+    return Date.now() - t < 3 * 3600e3 ? "Fiche IA en cours de création, en général dans la demi-heure" : "Fiche IA prévue cette nuit";
+  }
+
+  // ---------- réglages : notifications du téléphone ----------
+  // Le nom du canal ntfy est gardé dans le coffre privé ; la veille l'y lit (veille/__main__.py).
+  const canalNotifs = () => (etat.reglages && etat.reglages.canal) || "";
+  function majNotifs() {
+    const c = canalNotifs(), relie = sync.actif();
+    $("notifs-resume").textContent = c || DATA.meta.notifs ? "✓ activées" : "non activées";
+    $("notifs-resume").className = "sec-resume" + (c || DATA.meta.notifs ? " ok" : "");
+    $("notifs-deja").hidden = !!c || !DATA.meta.notifs;
+    $("notifs-sync").hidden = relie || !!c;
+    $("notifs-creer").hidden = !!c; $("notifs-creer").disabled = !relie;
+    $("notifs-creer").textContent = DATA.meta.notifs ? "Créer un nouveau canal" : "Créer mon canal";
+    $("notifs-canal").hidden = $("notifs-copier").hidden = !c; $("notifs-canal").textContent = c;
+    $("notifs-essai").disabled = !c;
+  }
+  function brancherNotifs() {
+    const dire = (t) => { $("notifs-message").textContent = t; };
+    $("notifs-creer").addEventListener("click", async () => {
+      const canal = "veilleuse-" + Array.from(crypto.getRandomValues(new Uint8Array(12)), (x) => "abcdefghijkmnpqrstuvwxyz23456789"[x % 32]).join("");
+      poser("reglages", "canal", canal); enregistrer(); majNotifs(); dire("Enregistrement dans votre coffre…");
+      await sync.maintenant();
+      dire(sync.ok() ? "Canal enregistré. Ajoutez-le dans ntfy, puis faites un essai." : "Canal créé, mais pas encore enregistré dans le coffre. Vérifiez la partie « Synchronisation entre appareils ».");
+    });
+    $("notifs-copier").addEventListener("click", async () => dire(await copier(canalNotifs(), $("perso")) ? "Nom copié." : "Copie impossible : recopiez le nom à la main."));
+    $("notifs-essai").addEventListener("click", async () => {
+      dire("Envoi…");
+      try {
+        const r = await fetch("https://ntfy.sh/", { method: "POST", body: JSON.stringify({ topic: canalNotifs(), title: document.title, message: "Ça marche ! Vos prochaines études arriveront ici, le matin." }) });
+        dire(r.ok ? "Envoyé : regardez votre téléphone." : "ntfy a un souci passager. Réessayez plus tard.");
+      } catch (e) { dire("ntfy ne répond pas. Réessayez plus tard."); }
+    });
+  }
+
+  // ---------- réglages : bases interrogées ----------
+  const BASES = {
+    pubmed: ["PubMed", "https://pubmed.ncbi.nlm.nih.gov/", "la référence en médecine et en santé, psychologie comprise"],
+    europepmc: ["Europe PMC", "https://europepmc.org/", "sciences de la vie, et études pas encore relues (PsyArXiv, medRxiv, bioRxiv…)"],
+    openalex: ["OpenAlex", "https://openalex.org/", "toutes les disciplines, utile pour la psychologie et les sciences humaines"],
+    clinicaltrials: ["ClinicalTrials.gov", "https://clinicaltrials.gov/", "les essais cliniques en cours ou prévus"],
+  };
+  function majSources() {
+    const bases = (DATA.meta.sources || []).filter((s) => BASES[s]), flux = DATA.meta.flux || [];
+    $("sec-sources").hidden = !bases.length;
+    $("sources-resume").textContent = `${bases.length} base${bases.length > 1 ? "s" : ""}` + (flux.length ? ` · ${flux.length} flux` : "");
+    $("sources-liste").innerHTML = bases.map((s) => `<li><a href="${BASES[s][1]}" target="_blank" rel="noopener"><b>${BASES[s][0]}</b> ↗</a> : ${BASES[s][2]}</li>`).join("") +
+      (flux.length ? `<li><b>Flux suivis directement</b> : ${flux.map(esc).join(", ")}</li>` : "");
+  }
+
   // ce qu'on voit sur chaque rubrique repliée des réglages
   function majResumes() {
     const n = mesSujets().length, c = Object.keys(etat.cachees).filter((k) => etat.cachees[k]).length;
     $("sujets-resume").textContent = [n ? `${n} à moi` : "", c ? `${c} masquée${c > 1 ? "s" : ""}` : ""].filter(Boolean).join(" · ");
+    majNotifs(); majSources();
     $("apparence-resume").textContent = $("fond-resume").textContent ? "Fond : " + $("fond-resume").textContent : "";
     $("gouts-actif").checked = !gouts.coupe();
     $("gouts-resume").textContent = gouts.coupe() ? "coupé" : gouts.actif() ? "actif" : "";
@@ -1662,6 +1717,7 @@
       sync.connecter(j, d).then(majSync);
       majSync();
     });
+    brancherNotifs();
     $("sync-maintenant").addEventListener("click", () => sync.maintenant().then(majSync));
     $("sync-deconnecter").addEventListener("click", () => { sync.deconnecter(); majSync(); });
     $("perso-puces").addEventListener("change", (e) => {

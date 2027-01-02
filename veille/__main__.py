@@ -15,6 +15,7 @@
 import argparse
 import logging
 import os
+import re
 import sys
 
 from .core import charger_config
@@ -46,6 +47,21 @@ def profil_depuis_l_appli(cfg: dict):
     ia["profil_lecteur"] = profil or "lecteur scientifique (clinicien ou chercheur)."
 
 
+def canal_depuis_l_appli():
+    """Canal ntfy créé dans les réglages de l'appli (rangé dans le coffre privé). Plus récent que le secret
+    NTFY_TOPIC, il le remplace. Jamais écrit dans le journal, public, des tâches GitHub."""
+    from . import notifications
+    if not notifications.etat_configure():
+        return
+    etat = notifications.etat_appli()
+    reg = etat.get("reglages") if isinstance(etat, dict) else None
+    canal = str((reg if isinstance(reg, dict) else {}).get("canal") or "")
+    if re.fullmatch(r"[A-Za-z0-9_-]{16,64}", canal):
+        if os.environ.get("GITHUB_ACTIONS"):
+            print(f"::add-mask::{canal}", flush=True)
+        os.environ["NTFY_TOPIC"] = canal
+
+
 def main():
     p = argparse.ArgumentParser(prog="veille", description="Veille scientifique automatisée")
     p.add_argument("action", choices=["tout", "collecter", "resumer", "audio", "site", "notifier", "suivi", "tester-ia",
@@ -68,6 +84,8 @@ def main():
     garde_proprietaire(cfg)
     if args.action in ("tout", "resumer", "notifier", "audio"):
         profil_depuis_l_appli(cfg)
+    if args.action in ("tout", "notifier", "suivi", "site"):
+        canal_depuis_l_appli()
     if args.rattrapage:                         # réglages ia.rattrapage (durée limitée : la file reste libre)
         resume_ia.reglages_rattrapage(cfg)
     if args.duree:
