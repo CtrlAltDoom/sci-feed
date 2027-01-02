@@ -1707,6 +1707,36 @@
     return { afficher };
   })();
 
+  // ---------- réglages : nouveautés, jusqu'au premier jour (histoire.json, propre à cette veille) ----------
+  // Un point sur le rouage tant que la dernière session n'a pas été vue ; chaque session se déplie.
+  const histoire = (() => {
+    const CLE = nomStockage("veille-histoire-vue");
+    let sessions = [];
+    const vue = () => { try { return localStorage.getItem(CLE) || ""; } catch (e) { return "9"; } };
+    const jour = (d) => new Date(d + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
+    function signaler() {
+      const neuf = !!sessions.length && sessions[0].date > vue();
+      $("perso-ouvrir").classList.toggle("a-du-neuf", neuf);
+      $("histoire-resume").textContent = neuf ? "du nouveau" : "";
+    }
+    async function charger() {
+      try { sessions = (await (await fetch("histoire.json", { cache: "no-cache" })).json()).sessions || []; } catch (e) { return; }
+      if (!sessions.length) return;
+      const n = sessions.reduce((t, s) => t + s.points.length, 0);
+      $("sec-histoire").hidden = false;
+      $("histoire-total").textContent = `${n} nouveautés depuis le ${jour(sessions[sessions.length - 1].date)}. Touchez une date pour la déplier.`;
+      $("histoire-liste").innerHTML = sessions.map((s) => `<details class="histoire"><summary><b>${esc(s.titre)}</b> <small>${esc(jour(s.date))} · ${s.points.length}</small></summary>
+        <ul class="perso-etapes">${s.points.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></details>`).join("");
+      $("sec-histoire").addEventListener("toggle", () => {
+        if (!$("sec-histoire").open) return;
+        try { localStorage.setItem(CLE, sessions[0].date); } catch (e) { }
+        signaler();
+      });
+      signaler();
+    }
+    return { charger };
+  })();
+
   // ce qu'on voit sur chaque rubrique repliée des réglages
   function majResumes() {
     const n = mesSujets().length, c = Object.keys(etat.cachees).filter((k) => etat.cachees[k]).length;
@@ -2273,6 +2303,7 @@
     accueil.peutEtre();                   // nouvelle veille sans aucun thème : écran d'accueil
     appli.afficher();
     setTimeout(chargerArchive, 300);      // après le premier affichage
+    if (!window.VEILLE_DATA) setTimeout(histoire.charger, 600);
     window.addEventListener("hashchange", suivreArticle);            // appli déjà ouverte
     suivreArticle();
   }

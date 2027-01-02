@@ -693,6 +693,24 @@ class TestSite(unittest.TestCase):
         self.assertTrue(p.locator("#propose-appli").is_hidden())
         self.assertEqual(self.erreurs, [])
 
+    def test_nouveautes_depuis_le_debut(self):
+        """Point sur le rouage jusqu'à la première lecture ; chaque session se déplie, de la dernière à la toute première."""
+        ctx = self.navigateur.new_context(viewport={"width": 400, "height": 850}, service_workers="block")
+        self.addCleanup(ctx.close)
+        p = ctx.new_page()
+        p.on("pageerror", lambda e: self.erreurs.append(str(e)))
+        p.goto(self.url)
+        p.wait_for_selector("#perso-ouvrir.a-du-neuf")
+        p.click("#perso-ouvrir"); p.click("#sec-histoire > summary")
+        p.wait_for_selector("#perso-ouvrir:not(.a-du-neuf)", state="attached")
+        sessions = p.locator(".histoire")
+        self.assertEqual(p.locator(".histoire li:visible").count(), 0)
+        sessions.last.locator("summary").click()
+        self.assertIn("Première version", sessions.last.inner_text())
+        dates = [s["date"] for s in json.loads((Path(__file__).parent.parent / "web" / "histoire.json").read_text(encoding="utf-8"))["sessions"]]
+        self.assertEqual(dates, sorted(dates, reverse=True))
+        self.assertEqual(self.erreurs, [])
+
     def test_masquer_les_etudes_pas_encore_relues(self):
         """Étiquette claire ; réglage gardé : cache ces études partout, sauf favoris et choix explicite du type."""
         ctx = self.navigateur.new_context(viewport={"width": 400, "height": 850}, service_workers="block")

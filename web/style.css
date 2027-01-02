@@ -400,3 +400,6 @@ html.verre .icone:not([aria-expanded="true"]):not([aria-pressed="true"]) { backg
 .ia-champ { display: block; width: 100%; box-sizing: border-box; font: inherit; margin: 6px 0; padding: 7px 10px; border: 1px solid rgba(128,128,128,.45); border-radius: 10px; background: transparent; color: inherit; }
 .propose-appli span { display: inline-flex; gap: 10px; align-items: center; margin-left: 6px; }
 .propose-appli[hidden] { display: none; }
+.rouage { position: relative; } .rouage.a-du-neuf::after { content: ""; position: absolute; top: 4px; right: 4px; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
+.histoire { border-left: 2px solid var(--ligne); padding: 2px 0 2px 10px; }
+.histoire summary { cursor: pointer; padding: 9px 0; font-size: .9rem; } .histoire small { color: var(--doux); margin-left: 4px; }

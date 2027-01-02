@@ -1,0 +1,133 @@
+{
+ "sessions": [
+  {
+   "date": "2027-01-02",
+   "titre": "Tout régler depuis l'application",
+   "points": [
+    "Jusqu'à 20 sujets, au lieu de 12.",
+    "Notifications, clés d'IA et ordre des services se règlent dans l'application.",
+    "HAL rejoint les bases : thèses et mémoires français.",
+    "« Pas encore relue par des experts » remplace « preprint », et ces études peuvent être masquées.",
+    "Les bases sont interrogées en même temps : la collecte est plus rapide.",
+    "Des explications pour installer SciFeed comme une application.",
+    "Et cette page, pour remonter jusqu'au premier jour."
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "titre": "Le dossier de preuves",
+   "points": [
+    "Un premier dossier réunit les études sur l'hypnose et le syndrome de l'intestin irritable : tableau, graphiques, désaccords et questions ouvertes.",
+    "Chaque lundi, un point sur ce qui a changé dans les dossiers.",
+    "Les études qui citent les travaux clés sont suivies.",
+    "Le résumé de la semaine arrive lui aussi à 7 h."
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "titre": "Une lecture plus critique",
+   "points": [
+    "Chaque fiche dit ce que l'étude précise, ou non, sur sa méthode.",
+    "Un avertissement quand la conclusion semble plus favorable que les résultats.",
+    "Les résultats tirés du texte intégral, quand il est libre.",
+    "Un tri qui apprend des favoris, sur l'appareil seulement.",
+    "Les essais et les études pas encore relues sont reliés à leur publication quand elle paraît."
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "titre": "Le grand contrôle",
+   "points": [
+    "« Partager » un article et « Demander à l'IA » en un toucher.",
+    "Les titres en français sur les cartes.",
+    "Une recherche en français et en anglais, avec ou sans accents.",
+    "« Annuler » après « Tout marquer comme lu ».",
+    "Des boutons plus grands et des couleurs plus lisibles.",
+    "L'application s'ouvre même quand le réseau est présent mais muet.",
+    "Un meilleur choix des études du matin, et des notifications programmées pour 7 h.",
+    "Toucher une notification ouvre directement la fiche."
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "titre": "Une version à partager",
+   "points": [
+    "Naissance de l'application partagée, aujourd'hui Veilleuse, pour que chacun puisse avoir sa propre veille."
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "titre": "Des mots plus clairs",
+   "points": [
+    "Les étiquettes s'appellent maintenant « Mots-clés », et les filtres sont expliqués."
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "titre": "Ses propres sujets",
+   "points": [
+    "Créer ses sujets de recherche dans l'application : ils sont cherchés dès la nuit suivante.",
+    "Des réglages rangés par rubriques à déplier."
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "titre": "Fond d'écran et sauvegardes",
+   "points": [
+    "Un fond d'écran au choix : Bleu nuit, ou une photo de l'appareil.",
+    "Une copie de secours privée des favoris."
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "titre": "Des cartes compactes",
+   "points": [
+    "Le titre d'abord : toucher pour déplier la fiche."
+   ]
+  },
+  {
+   "date": "2026-11-22",
+   "titre": "Écouter ses études",
+   "points": [
+    "Un bouton « Écouter » sur chaque fiche.",
+    "Les fiches en MP3 : l'écoute continue écran éteint.",
+    "L'audio du jour : les études du matin en quelques minutes, aussi en podcast.",
+    "La recherche et les filtres se replient, pour laisser la place aux articles.",
+    "La collecte passe la nuit, pour des notifications le matin."
+   ]
+  },
+  {
+   "date": "2026-11-21",
+   "titre": "Des résumés sans retard",
+   "points": [
+    "Les fiches manquantes sont rattrapées chaque soir, toutes seules, dans la limite des offres gratuites.",
+    "Les notifications arrivent même quand GitHub prend du retard."
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "titre": "Nouveau logo",
+   "points": [
+    "Le logo actuel, avec ses icônes et son écran d'ouverture sombre.",
+    "Trois services d'IA se relaient quand l'un ne répond pas."
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "titre": "Les débuts",
+   "points": [
+    "Première version : chaque jour, les nouvelles études de PubMed, Europe PMC, OpenAlex, ClinicalTrials.gov et des flux de revues, réunies sans doublon.",
+    "Une fiche de lecture en français, écrite par une IA, pour chaque étude.",
+    "Des mots-clés de tri en couleur, et un signalement rouge pour les études sur l'animal.",
+    "L'application s'installe sur le téléphone et s'ouvre même sans connexion.",
+    "Les lus, les favoris et les réglages se retrouvent sur le téléphone et l'ordinateur.",
+    "Le tri « Pour moi » mélange intérêt, sérieux de la revue et fraîcheur.",
+    "Chaque revue a son domaine et sa notoriété.",
+    "Alertes si la veille tombe en panne, et modèles d'IA de secours.",
+    "Un site bien plus léger, qui s'ouvre vite.",
+    "Les favoris ne sont jamais effacés, et une alerte part si l'un d'eux est rétracté.",
+    "« Nouveaux depuis ta dernière visite », et le résumé du dimanche."
+   ]
+  }
+ ]
+}
