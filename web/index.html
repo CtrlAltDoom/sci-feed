@@ -339,6 +339,32 @@
   <div id="dossier-corps"></div>
 </dialog>
 
+<dialog class="perso dossier" id="question" aria-labelledby="question-titre">
+  <form method="dialog" class="perso-tete">
+    <h2 id="question-titre">Poser une question</h2>
+    <button class="icone" value="fermer">Fermer</button>
+  </form>
+  <div id="question-sans-cle" hidden>
+    <p class="perso-aide">L'application cherche les études dans PubMed et dans votre veille, puis l'IA répond en citant chacune. Il lui faut une clé Google, gratuite.</p>
+    <ol class="perso-etapes">
+      <li><a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Créer une clé ↗</a> réservée à cet usage, sans carte bancaire.</li>
+      <li>Collez-la ici :
+        <p class="perso-actions"><input type="password" id="question-cle" aria-label="Clé Google" autocomplete="off" spellcheck="false">
+        <button class="icone" id="question-cle-garder" type="button">Garder</button></p></li>
+    </ol>
+    <p class="perso-aide" id="question-cle-message" role="status"></p>
+    <p class="perso-aide">Elle reste dans ce navigateur et ne part que chez Google. Elle n'est ni publiée, ni synchronisée avec vos autres appareils. En cas de doute, supprimez-la sur la page de Google : elle ne marche plus nulle part.</p>
+  </div>
+  <div id="question-form" hidden>
+    <textarea id="question-texte" class="ia-champ" rows="2" maxlength="400" aria-label="Votre question" placeholder="L'hypnose aide-t-elle dans l'intestin irritable ?" enterkeyhint="search"></textarea>
+    <p class="perso-actions"><button class="icone" id="question-envoyer" type="button">Chercher la réponse</button></p>
+    <p class="dos-doux">N'écrivez rien qui permette de reconnaître un patient : la question est envoyée à Google et à PubMed.</p>
+  </div>
+  <div id="question-corps" aria-live="polite"></div>
+  <details id="question-passees" hidden><summary>Questions récentes</summary><ul class="dos-articles" id="question-liste"></ul></details>
+  <p><button class="lien dos-doux" id="question-oublier" type="button" hidden>Effacer ma clé de cet appareil</button></p>
+</dialog>
+
 <main>
   <div class="resume-liste">
     <span id="compteur"></span>
@@ -350,6 +376,7 @@
     <button class="icone" id="audio-jour-stop" type="button" title="Arrêter la lecture" hidden>■ Stop</button>
     <span class="audio-jour-info" id="audio-jour-info"></span>
   </div>
+  <button class="icone question-ouvrir" id="question-ouvrir" type="button">Poser une question aux études</button>
   <button class="lien dossiers-acces" id="dossiers-acces" type="button" hidden></button>
   <p class="retour-dossier" id="retour-selection" hidden>
     <b id="selection-nom"></b>
