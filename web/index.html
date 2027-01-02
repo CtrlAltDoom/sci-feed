@@ -107,6 +107,18 @@
     </p>
   </details>
 
+  <details class="perso-section" id="sec-gouts">
+    <summary>Tri qui apprend de vos choix <span class="sec-resume" id="gouts-resume"></span></summary>
+    <label class="perso-case"><input type="checkbox" id="gouts-actif"> Ajuster « Pour moi » d'après mes favoris et mes « Pas intéressé »</label>
+    <p class="perso-aide" id="gouts-etat"></p>
+    <p class="perso-aide">Petit ajustement, recalculé à chaque ouverture, qui ne prend jamais le pas sur vos thèmes. Les articles seulement lus ne comptent pas. Le calcul se fait sur cet appareil : ce qu'il apprend n'est ni enregistré ni envoyé.</p>
+  </details>
+
+  <details class="perso-section" id="sec-apparence">
+    <summary>Apparence <span class="sec-resume" id="apparence-resume"></span></summary>
+    <button class="perso-sousmenu" id="fond-ouvrir" type="button">Fond d'écran <span id="fond-resume"></span></button>
+  </details>
+
   <details class="perso-section" id="sec-notifs">
     <summary>Notifications sur le téléphone <span class="sec-resume" id="notifs-resume"></span></summary>
     <p class="perso-aide">Chaque matin vers 7 h, les études les plus utiles pour vous. C'est gratuit, sur iPhone et Android.</p>
@@ -142,25 +154,6 @@
     </div>
     <p class="perso-aide" id="ia-message" role="status"></p>
     <p class="perso-aide">Vos changements servent dès la prochaine recherche, cette nuit. Pour arrêter un service, supprimez sa ligne sur la page GitHub des clés.</p>
-  </details>
-
-  <details class="perso-section" id="sec-sources">
-    <summary>Où sont cherchées les études <span class="sec-resume" id="sources-resume"></span></summary>
-    <p class="perso-aide">Chaque nuit, vos thèmes sont cherchés dans ces bases gratuites. Une étude trouvée à plusieurs endroits n'apparaît qu'une fois.</p>
-    <ul class="perso-etapes" id="sources-liste"></ul>
-    <p class="perso-aide">Les bases payantes, comme PsycINFO, Embase, Scopus ou Web of Science, ne sont pas interrogées. OpenAlex couvre une partie de leurs revues.</p>
-  </details>
-
-  <details class="perso-section" id="sec-gouts">
-    <summary>Tri qui apprend de vos choix <span class="sec-resume" id="gouts-resume"></span></summary>
-    <label class="perso-case"><input type="checkbox" id="gouts-actif"> Ajuster « Pour moi » d'après mes favoris et mes « Pas intéressé »</label>
-    <p class="perso-aide" id="gouts-etat"></p>
-    <p class="perso-aide">Petit ajustement, recalculé à chaque ouverture, qui ne prend jamais le pas sur vos thèmes. Les articles seulement lus ne comptent pas. Le calcul se fait sur cet appareil : ce qu'il apprend n'est ni enregistré ni envoyé.</p>
-  </details>
-
-  <details class="perso-section" id="sec-apparence">
-    <summary>Apparence <span class="sec-resume" id="apparence-resume"></span></summary>
-    <button class="perso-sousmenu" id="fond-ouvrir" type="button">Fond d'écran <span id="fond-resume"></span></button>
   </details>
 
   <details class="perso-section" id="sec-sync">
@@ -201,7 +194,14 @@
     </p>
     <p class="perso-aide" id="perso-message"></p>
   </details>
-  <p class="perso-aide perso-partage">Un collègue veut sa propre veille, avec ses thèmes ? <a href="installer.html" target="_blank" rel="noopener">Installer SciFeed pas à pas ↗</a> (gratuit, 15 minutes).</p>
+  <details class="perso-section" id="sec-sources">
+    <summary>Où sont cherchées les études <span class="sec-resume" id="sources-resume"></span></summary>
+    <p class="perso-aide">Chaque nuit, vos thèmes sont cherchés dans ces bases gratuites. Une étude trouvée à plusieurs endroits n'apparaît qu'une fois.</p>
+    <ul class="perso-etapes" id="sources-liste"></ul>
+    <p class="perso-aide">Les bases payantes, comme PsycINFO, Embase, Scopus ou Web of Science, ne sont pas interrogées. OpenAlex couvre une partie de leurs revues.</p>
+  </details>
+
+  <p class="perso-aide perso-partage">Un collègue veut sa propre veille, avec ses thèmes ? <a href="https://ctrlaltdoom.github.io/Veilleuse/installer.html" target="_blank" rel="noopener">Installer Veilleuse<!--nom gardé--> pas à pas ↗</a> (gratuit, 15 minutes).</p>
 </dialog>
 
 <dialog class="perso accueil" id="accueil" aria-labelledby="accueil-titre">

@@ -1624,7 +1624,7 @@
     $("ia-resume").textContent = la.length ? "✓ " + la.join(", ") : DATA.meta.ia ? "✓ active" : "non activée";
     $("ia-resume").className = "sec-resume" + (la.length || DATA.meta.ia ? " ok" : "");
     $("ia-etat").textContent = la.length || DATA.meta.ia ? "Une IA résume vos articles en français." : "Aucune clé trouvée à la dernière mise à jour : les articles s'affichent sans résumé en français.";
-    $("ia-liste").innerHTML = ordre.map((k, i) => `<li><b>${IAS[k][0]}</b> ${cles.includes(k) ? "✓ clé trouvée" : "<small>pas de clé</small>"}
+    $("ia-liste").innerHTML = ordre.map((k, i) => `<li><b>${IAS[k][0]}</b> ${cles.includes(k) ? "✓ clé trouvée" : "✗ pas de clé"}
       <button class="lien" type="button" data-ia="${k}">${cles.includes(k) ? "Changer la clé" : "Ajouter une clé"}</button>${i ? ` <button class="lien" type="button" data-ia-monter="${k}" aria-label="Essayer ${IAS[k][0]} plus tôt">↑ Monter</button>` : ""}</li>`).join("");
     const s = iaOuverte, compte = sync.depotParDefaut().split("/")[0], nom = DOSSIER_SITE.split("/")[1];
     $("ia-guide").hidden = !s;
