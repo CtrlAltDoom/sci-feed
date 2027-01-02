@@ -1387,7 +1387,7 @@
     const PUBMED = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/", IA = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions";
     // un modèle saturé, trop lent ou retiré laisse la place au suivant. Mesuré en janvier 2027 sur 20 résumés :
     // 3 à 7 s pour les « lite », 26 s et plus pour les autres, gardés pour la recherche approfondie.
-    const RAPIDES = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite"], SOLIDES = ["gemini-3.6-flash", "gemini-3.8-flash"].concat(RAPIDES);
+    const RAPIDES = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite"], SOLIDES = ["gemini-3.6-flash"].concat(RAPIDES);
     const LUES = 20, LUES_LOIN = 60, PAQUET = 15, MINIMUM = 3, GARDEES = 10;      // études lues au plus ; en dessous du minimum : pas de réponse
     const dlg = () => $("question"), corps = () => $("question-corps");
     const lire = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } };
@@ -1563,7 +1563,8 @@ Rends un SEUL objet JSON : {"question": "...", "concepts": [{"en": ["..."], "fr"
   Chiffres : seulement ceux des études citées par la phrase, écrits à l'identique. Pas de conseil médical.
   Si les études ne permettent pas de répondre : "phrases": [].`;
     const REGLE_ETUDES = (fermee) => `- "etudes" : TOUTES les études, une fois chacune. "reponse" : ` + (fermee ? `ce que CETTE étude répond à « ${fermee} » :
-  "oui" : nettement ; "peut-être" : oui, avec une réserve sur la solidité ; "mitigé" : oui sur un critère ou un groupe, non sur un autre ; "non" : pas d'effet ou pas de lien ; "autre question" : elle n'y répond pas, ou tu hésites.`
+  "oui" : nettement ; "peut-être" : oui, avec une réserve sur la solidité ; "mitigé" : oui sur un critère ou un groupe, non sur un autre ; "non" : pas d'effet ou pas de lien ; "autre question" : elle n'y répond pas, ou tu hésites.
+  Juge la conclusion des auteurs avec ses réserves, et la question EXACTE. C'est "autre question" si l'étude ne mesure qu'un mécanisme ou un critère voisin, si elle ne fait que mentionner le sujet, ou si son résultat porte sur plusieurs interventions mêlées sans résultat propre à celle de la question.`
       : `"utile" si son résumé donne un élément de réponse, sinon "autre question".`) + `
   "citation" : 6 à 20 mots du résumé, recopiés à l'identique dans sa langue, sans coupure, qui le montrent. "" pour "autre question".`;
     const consignesReponse = (f) => `Tu réponds en français à une question. ${REGLE}
@@ -1577,6 +1578,14 @@ ${REGLE_ETUDES(f)}`;
 Rends un SEUL objet JSON : {"phrases": [{"texte": "...", "etudes": [1, 4]}]}
 ${REGLE_PHRASES} 4 à 7 phrases : la réponse, la taille de l'effet si elle est donnée, pour qui, face à quoi (attente, autre traitement), la durée, puis les désaccords et les limites.`;
     const RESERVE = /\b(?:may|might|could|possibl[ey]|potential(?:ly)?|promising|preliminary|uncertain|inconclusive|insufficient|(?:low|limited|weak|poor)[- ](?:\w+[- ])?(?:certainty|quality|evidence))\b/i;      // comme dans veille/dossiers_auto.py
+    // en fin de résumé, les auteurs disent eux-mêmes que les preuves sont fragiles
+    const PREUVES_FAIBLES = /\b(?:(?:very )?low|limited|poor|inadequate|insufficient)[- ](?:\w+[- ])?(?:certainty|quality|confidence|evidence)\b|\blimitations in the quality\b|\b(?:quality|certainty) (?:of (?:the )?[\w ]{1,30})?(?:was|were|is|remains) (?:\w+ )?(?:low|poor|limited|inadequate|insufficient)\b|\b(?:high|unclear) risk of bias\b/i;
+    // la phrase complète de l'article, pour que la réserve coupée par l'IA (« …, although ») soit vue et affichée
+    function phraseEntiere(resume, c) {
+      const l = resume.split(/(?<=[.!?])\s+(?=[A-Z([])/);
+      for (let i = 0; i < l.length; i++) for (const t of [l[i], l.slice(i, i + 2).join(" ")]) if (mots_(t).includes(c)) return t.length <= 600 ? t.trim() : "";
+      return "";
+    }
     const mots_ = (t) => " " + (String(t || "").normalize("NFKC").toLowerCase().match(/[\p{L}\p{N}]+/gu) || []).join(" ") + " ";
     const nombres = (t) => new Set((String(t).replace(/(\d)[, \u202f\u00a0](?=\d{3}(?!\d))/g, "$1").match(/\d+(?:[.,·]\d+)?/g) || []).map((x) => String(parseFloat(x.replace(/[,·]/, ".")))));
     const couper = (t) => (t.length > 2200 ? t.slice(0, 900) + " […] " + t.slice(-1250) : t);        // la conclusion est à la fin
@@ -1586,8 +1595,8 @@ ${REGLE_PHRASES} 4 à 7 phrases : la réponse, la taille de l'effet si elle est 
         const a = liste[Number(e && e.n) - 1], r = sansAccent(e && e.reponse), c = mots_(e && e.citation);
         if (!a || a.avis || !(fermee ? ["oui", "peut-etre", "mitige", "non"] : ["utile", "oui", "peut-etre", "mitige", "non"]).includes(r)) return;
         if (c.trim().split(" ").length < 5 || !mots_(a.resume).includes(c)) return;                // phrase introuvable dans le résumé : pas comptée
-        a.preuve = String(e.citation).trim().slice(0, 400);
-        a.avis = !fermee ? "utile" : r === "oui" && RESERVE.test(a.preuve) ? "peut-etre" : r;
+        a.preuve = phraseEntiere(a.resume, c) || String(e.citation).trim().slice(0, 400);
+        a.avis = !fermee ? "utile" : r === "oui" && (RESERVE.test(a.preuve) || PREUVES_FAIBLES.test(a.resume.slice(-700))) ? "peut-etre" : r;
       });
     }
     function verifierPhrases(l, liste) {
@@ -1624,7 +1633,7 @@ ${REGLE_PHRASES} 4 à 7 phrases : la réponse, la taille de l'effet si elle est 
       if (liste.filter((a) => a.avis).length < MINIMUM) return r;
       dire(`${liste.filter((a) => a.avis).length} études répondent à la question. Je rédige la synthèse…`);
       let place = 30;                                                // liste déjà rangée de la preuve la plus forte à la moins forte
-      const [j, m] = await demander(SOLIDES, consignesRediger, `QUESTION : ${q}\n\n${enFiches(liste, (a) => a.avis && place-- > 0)}`, 60000, (x) => Array.isArray(x.phrases));
+      const [j, m] = await demander(SOLIDES, consignesRediger, `QUESTION : ${q}\n\n${enFiches(liste, (a) => a.avis && place-- > 0)}`, 45000, (x) => Array.isArray(x.phrases));
       return Object.assign(r, { phrases: verifierPhrases(j.phrases, liste), modele: m });
     }
     async function poserQuestion(q, avant) {                         // avant : la réponse rapide, quand on cherche plus loin
@@ -1679,7 +1688,7 @@ ${REGLE_PHRASES} 4 à 7 phrases : la réponse, la taille de l'effet si elle est 
       const reste = autres.length ? `<details><summary>${P(autres.length, "{n} étude lue, mais pas comptée", "{n} études lues, mais pas comptées")}</summary><p class="dos-doux">Elles répondent à une autre question, ou rien dans leur résumé ne le montre clairement.</p><ul class="dos-articles">${autres.map((a) => ligne(a)).join("")}</ul></details>` : "";
       const bases = r.loin ? `<p class="dos-doux">${r.total} études différentes trouvées, ${r.etudes.length} lues, les plus solides d'abord.${(r.muettes || []).length ? ` Sans réponse : ${esc(r.muettes.join(", "))}.` : ""}${r.rates ? ` ${r.rates} n'ont pas pu être lues.` : ""}</p>` : "";
       const encours = (r.essais || []).length ? `<section><h3>Essais en cours</h3><p class="dos-doux">Pas encore de résultat : ils ne comptent pas dans la réponse.</p><ul class="dos-articles">${r.essais.map((e) => `<li><a href="https://clinicaltrials.gov/study/${e.nct}" target="_blank" rel="noopener" lang="en">${esc(e.titre)} ↗</a>${e.fin ? `<br><span class="dos-doux">fin prévue en ${esc(e.fin)}</span>` : ""}</li>`).join("")}</ul></section>` : "";
-      const loin = r.loin ? "" : `<div class="question-loin"><button class="icone" type="button" data-question-loin>Chercher plus loin</button><p class="dos-doux">Cinq bases au lieu d'une, jusqu'à ${LUES_LOIN} études, les preuves les plus solides d'abord. Compter une à deux minutes.</p></div>`;
+      const loin = r.loin ? "" : `<div class="question-loin"><button class="icone" type="button" data-question-loin>Chercher plus loin</button><p class="dos-doux">Cinq bases au lieu d'une, jusqu'à ${LUES_LOIN} études, les preuves les plus solides d'abord. Environ une minute.</p></div>`;
       const pied = `<p class="dos-doux">Cherché : ${esc(r.mots.join(" + "))} · ${esc(fmtJour(r.le.slice(0, 10)))} · ${r.duree} s${r.modele ? " · " + esc(r.modele) : ""}</p>`;
       const tete = `<p class="dos-question">${esc(r.q)}</p>`;
       if (!ok) {
