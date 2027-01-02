@@ -1031,6 +1031,7 @@
   // Un fichier par dossier, chargé à l'ouverture et gardé pour le hors connexion. L'adresse (#dossier=…) suit :
   // le bouton « retour » du téléphone ferme le dossier, et la notification du lundi l'ouvre directement.
   let seul = null;                       // carte affichée seule, en venant d'un dossier
+  let selection = null;                  // { nom, ids } : les articles d'un résumé ou d'un bilan, en touchant sa notification
   const dossiers = (() => {
     const CLE_VUS = "veille-dossiers-v1", charges = {}, dlg = () => $("dossier");
     let vus = {}; try { vus = JSON.parse(localStorage.getItem(CLE_VUS) || "{}"); } catch (e) { }
@@ -1382,8 +1383,12 @@
     return det.join("");
   }
 
+  // ce que la page montre : une carte seule, les articles d'un bilan, ou la liste filtrée
+  const enCours = () => seul ? [PAR_ID.get(seul)] : selection ? selection.ids.map((id) => PAR_ID.get(id)).filter(Boolean) : filtrer();
   function afficher() {
-    const liste = seul ? [PAR_ID.get(seul)] : filtrer();
+    const liste = enCours();
+    $("retour-selection").hidden = !!seul || !selection;
+    if (selection) $("selection-nom").textContent = selection.nom;
     dossiers.majRetour();
     const nonLus = liste.filter((a) => !etat.lus[a.id]).length;
     $("compteur").textContent = `${liste.length} article${liste.length > 1 ? "s" : ""} · ${nonLus} non lu${nonLus > 1 ? "s" : ""}` +
@@ -1490,7 +1495,7 @@
     const cartes = [...document.querySelectorAll("#liste .carte")].filter((c) => c.getBoundingClientRect().top < window.innerHeight || ouverts.has(c.dataset.id));
     debutFige = new Map(cartes.map((c, i) => [c.dataset.id, i]));
   }
-  const rafraichir = (garderPage) => { if (!garderPage) { vise = null; seul = null; affiches = PAR_PAGE; debutFige = new Map(); } afficherThemes(); afficher(); majFavoris(); majBoutonsEntete(); };
+  const rafraichir = (garderPage) => { if (!garderPage) { vise = null; seul = null; selection = null; affiches = PAR_PAGE; debutFige = new Map(); } afficherThemes(); afficher(); majFavoris(); majBoutonsEntete(); };
 
   // ---------- adresse « #article=… » (toucher une notification) ----------
   // La carte est amenée sous l'en-tête et dépliée, donc marquée comme lue.
@@ -1506,7 +1511,7 @@
     if (!PAR_ID.has(id)) { annoncer("Cet article n'est pas encore arrivé dans l'appli."); return; }
     history.replaceState(null, "", location.pathname + location.search);       // recharger la page ne le rouvre pas
     document.querySelectorAll("dialog[open]").forEach((d) => d.close());
-    vise = id; seul = null; ouverts.add(id);
+    vise = id; seul = null; selection = null; ouverts.add(id);
     if (!etat.lus[id]) { poser("lus", id, 1); enregistrer(); }
     rafraichir(true);
     const placer = () => {
@@ -1520,6 +1525,23 @@
     let bouge = false;
     ["wheel", "touchstart", "keydown", "pointerdown"].forEach((t) => window.addEventListener(t, () => { bouge = true; }, { once: true, passive: true }));
     [300, 1200].forEach((t) => setTimeout(() => { if (!bouge && vise === id) placer(); }, t));
+  }
+
+  // ---------- adresse « #mois=id,id… » (toucher un résumé, veille/bilans.py) ----------
+  // Ces articles-là seulement, dans l'ordre de la notification, sans les marquer comme lus.
+  async function suivreListe() {
+    const m = location.hash.match(/^#(matin|semaine|mois)=(.+)$/);
+    if (!m) return;
+    let ids = [];
+    try { ids = m[2].split(",").map(decodeURIComponent); } catch (e) { /* adresse abîmée */ }
+    for (let i = 0; i < 50 && !ids.every((id) => PAR_ID.has(id)) && DATA.meta.archive && !DATA.archiveOk; i++) await new Promise((ok) => setTimeout(ok, 100));
+    if (location.hash !== m[0]) return;
+    if (!ids.some((id) => PAR_ID.has(id))) { annoncer(T("Ces articles ne sont pas encore arrivés dans l'appli.")); return; }
+    history.replaceState(null, "", location.pathname + location.search);
+    document.querySelectorAll("dialog[open]").forEach((d) => d.close());
+    vise = null; seul = null;
+    selection = { ids, nom: { matin: T("Études du matin"), semaine: T("Résumé de la semaine"), mois: T("Bilan du mois") }[m[1]] };
+    rafraichir(true); window.scrollTo(0, 0);
   }
 
   // en-tête condensé : nombre de filtres actifs sur le bouton « Filtres », loupe marquée si une recherche est en cours
@@ -1636,6 +1658,24 @@
     $("notifs-creer").textContent = DATA.meta.notifs ? "Créer un nouveau canal" : "Créer mon canal";
     $("notifs-canal").hidden = $("notifs-copier").hidden = !c; $("notifs-canal").textContent = c;
     $("notifs-essai").disabled = !c;
+    // ce qui est reçu : le choix fait ici, sinon le réglage de la veille
+    const r = etat.reglages || {}, d = DATA.meta.notifs_choix;
+    $("notifs-choix").hidden = !d || !(c || DATA.meta.notifs);
+    if (!d) return;
+    const options = (select, liste, choisi) => {
+      select.innerHTML = liste.map(([v, nom]) => `<option value="${v}">${esc(nom)}</option>`).join("");
+      select.value = choisi; select.disabled = !relie;
+    };
+    const nombre = r.notif_nombre || String(d.nombre), nombres = [...new Set([0, 1, 2, 3, 5, 8, 10, +nombre])].sort((x, y) => x - y);
+    options($("notifs-nombre"), nombres.map((n) => [n, n ? T("{0} par jour", n) : T("Aucune")]), nombre);
+    const lundi = Date.UTC(2024, 0, 1), jour = (i) => new Date(lundi + i * JOUR).toLocaleDateString("fr-FR", { weekday: "long", timeZone: "UTC" });
+    options($("notifs-semaine"), [["non", T("Jamais")]].concat([0, 1, 2, 3, 4, 5, 6].map((i) => [i, T("Le {0}", jour(i))])),
+      r.bilan_semaine || (d.semaine == null ? "non" : String(d.semaine)));
+    $("notifs-groupe").checked = r.notif_groupe ? r.notif_groupe === "oui" : d.groupe;
+    $("notifs-mois").checked = r.bilan_mois ? r.bilan_mois === "oui" : d.mois;
+    $("notifs-mois").disabled = !relie; $("notifs-groupe").disabled = !relie || +nombre < 2;
+    $("notifs-choix-aide").textContent = relie ? T("Vos choix comptent dès la prochaine préparation. Ce qui est déjà programmé pour demain matin ne change pas.")
+      : T("Pour modifier ces choix, connectez d'abord cet appareil à votre coffre, dans « Synchronisation entre appareils ».");
   }
   function brancherNotifs() {
     const dire = (t) => { $("notifs-message").textContent = t; };
@@ -1645,6 +1685,10 @@
       await sync.maintenant();
       dire(sync.ok() ? "Canal enregistré. Ajoutez-le dans ntfy, puis faites un essai." : "Canal créé, mais pas encore enregistré dans le coffre. Vérifiez la partie « Synchronisation entre appareils ».");
     });
+    const noter = (id, cle, valeur) => $(id).addEventListener("change", (e) => { poser("reglages", cle, valeur(e.target)); enregistrer(); majNotifs(); });
+    const coche = (x) => (x.checked ? "oui" : "non");
+    noter("notifs-nombre", "notif_nombre", (x) => x.value); noter("notifs-groupe", "notif_groupe", coche);
+    noter("notifs-semaine", "bilan_semaine", (x) => x.value); noter("notifs-mois", "bilan_mois", coche);
     $("notifs-copier").addEventListener("click", async () => dire(await copier(canalNotifs(), $("perso")) ? "Nom copié." : "Copie impossible : recopiez le nom à la main."));
     $("notifs-essai").addEventListener("click", async () => {
       dire("Envoi…");
@@ -2423,7 +2467,7 @@
     }, true);
     $("plus").addEventListener("click", () => { affiches += PAR_PAGE; afficher(); });
     $("tout-lu").addEventListener("click", () => {
-      const avant = filtrer().filter((a) => !etat.lus[a.id]).map((a) => [a.id, etat.horo["lus|" + a.id]]);
+      const avant = enCours().filter((a) => !etat.lus[a.id]).map((a) => [a.id, etat.horo["lus|" + a.id]]);
       if (!avant.length) return;
       avant.forEach(([id]) => poser("lus", id, 1));
       enregistrer(true); rafraichir();                              // envoyé aux autres appareils après le délai d'annulation
@@ -2451,8 +2495,9 @@
     appli.afficher();
     setTimeout(chargerArchive, 300);      // après le premier affichage
     if (!window.VEILLE_DATA) setTimeout(histoire.charger, 600);
-    window.addEventListener("hashchange", suivreArticle);            // appli déjà ouverte
-    suivreArticle();
+    $("selection-fermer").addEventListener("click", () => { rafraichir(); window.scrollTo(0, 0); });
+    window.addEventListener("hashchange", () => { suivreArticle(); suivreListe(); });            // appli déjà ouverte
+    suivreArticle(); suivreListe();
   }
 
   // appli installable (Android / iPhone / PC) et consultable hors connexion
@@ -2461,7 +2506,7 @@
     // réseau lent : l'appli s'est ouverte avec ce qu'elle avait en mémoire, et du plus récent vient d'arriver
     navigator.serviceWorker.addEventListener("message", (e) => {
       if (e.data !== "donnees-recentes") return;
-      if (location.hash.startsWith("#article=")) { location.reload(); return; }      // l'article demandé vient sans doute d'arriver
+      if (/^#(article|matin|semaine|mois)=/.test(location.hash)) { location.reload(); return; }      // l'article demandé vient sans doute d'arriver
       annoncer("Une mise à jour est arrivée.", { texte: "Afficher", faire: () => location.reload() }, 15000);
     });
   }

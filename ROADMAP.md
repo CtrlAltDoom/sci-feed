@@ -74,6 +74,7 @@ Dans l'ordre, du plus utile au moins urgent :
 - 💡 Réveil externe par cron-job.org (workflow lancé avec `si_pas_fait`) si les créneaux GitHub ne suffisent pas
 - ✅ Pas de notification pour ce qui est déjà lu, favori ou masqué dans l'appli (secret `SYNC_GIST_ID`)
 - ✅ Résumé de la semaine le dimanche (les 10 articles marquants des 7 derniers jours, en une notification, sans IA ni bandeau)
+- ✅ Notifications au choix dans l'appli (0 à 10 études par matin, regroupées ou non, jour du résumé) et bilan du mois : recommandations, puis études les plus solides
 - 💡 Notifications de l'appli elle-même (Web Push), sans appli tierce
 - ✅ Appli installable (Android, iPhone, PC) avec icône, consultable hors connexion
 - ✅ Repère « nouveaux depuis ma dernière visite » : badge « Nouveau », raccourci « N nouveaux depuis ta dernière visite », vue dédiée dans les filtres. Propre à chaque appareil ; une visite qui suit de moins de 3 h garde les mêmes « nouveaux »

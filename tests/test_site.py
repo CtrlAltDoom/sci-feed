@@ -417,6 +417,23 @@ class TestSite(unittest.TestCase):
             p.evaluate("(h) => { location.hash = '#article=' + h; }", h)
             p.locator("#annonce", has_text="pas encore arrivé").wait_for()
 
+    def test_ouvrir_la_liste_d_un_bilan(self):
+        """Toucher le bilan du mois : ses articles seulement, dans son ordre, sans les marquer comme lus."""
+        p = self.page
+        p.goto("about:blank")
+        p.goto(self.url + "#mois=demo%3A3,demo%3A1,demo%3Aabsent")
+        p.locator("#selection-nom").wait_for()                                      # attend aussi l'archive
+        self.assertEqual(p.evaluate("[...document.querySelectorAll('.carte')].map((c) => c.dataset.id)"), ["demo:3", "demo:1"])
+        self.assertEqual(p.inner_text("#selection-nom"), "Bilan du mois")
+        self.assertIn("2 non lus", p.inner_text("#compteur"))
+        p.click("#selection-fermer")
+        p.wait_for_function("document.querySelectorAll('.carte').length === 3")
+        self.assertTrue(p.is_hidden("#retour-selection"))
+        p.evaluate("location.hash = '#semaine=demo%3A2'")
+        p.wait_for_function("document.querySelectorAll('.carte').length === 1")
+        p.evaluate("location.hash = '#mois=demo%3Aabsent'")
+        p.locator("#annonce", has_text="pas encore arrivés").wait_for()
+
     def test_partager_et_demander_a_l_ia(self):
         p = self.page
         # partage espionné (navigator.share) ; presse-papiers et ouverture de Gemini interceptés
@@ -790,6 +807,17 @@ class TestSite(unittest.TestCase):
         p.click("#notifs-essai")
         p.wait_for_function("/Envoyé/.test(document.getElementById('notifs-message').textContent)")
         self.assertEqual(envois[0]["topic"], canal)
+        # ce qui est reçu : réglages de départ de la veille, puis choix gardés dans l'état partagé
+        self.assertEqual(p.input_value("#notifs-nombre"), "5")
+        self.assertEqual(p.input_value("#notifs-semaine"), "6")
+        self.assertFalse(p.is_checked("#notifs-mois"))
+        p.select_option("#notifs-nombre", "0"); self.assertTrue(p.is_disabled("#notifs-groupe"))
+        p.select_option("#notifs-nombre", "3"); p.check("#notifs-groupe"); p.select_option("#notifs-semaine", "non"); p.check("#notifs-mois")
+        reg = p.evaluate("JSON.parse(localStorage.getItem(Object.keys(localStorage).find((k) => k.startsWith('veille-etat')))).reglages")
+        cfg = {"notifications": {"nombre": 5, "hebdo": {"actif": True, "jour": 6}}}
+        principal.notifs_depuis_l_appli(cfg, reg)
+        self.assertEqual(cfg["notifications"], {"nombre": 3, "quotidiennes": True, "format": "resume",
+                                                "hebdo": {"actif": False, "jour": 6}, "mensuel": {"actif": True}})
         # article sans fiche : « cette nuit », ou « en cours » juste après l'installation ; sans clé IA, aucune promesse
         donnees = json.loads((self.tmp / "site" / "data.json").read_text(encoding="utf-8"))
         donnees["articles"] = [dict({k: v for k, v in a.items() if k != "fiche"}, resume="Background.") for a in donnees["articles"][:1]]

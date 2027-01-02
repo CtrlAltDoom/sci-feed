@@ -2,7 +2,7 @@
    Le réseau d'abord (toujours la dernière version), mais pas plus de 1,5 s : ensuite, on sert ce qu'on
    a déjà et le téléchargement continue derrière. Un réseau présent mais muet (métro, wifi d'hôtel)
    ne laisse donc plus l'écran vide. Le cache sert aussi si le site répond par une erreur. */
-const VERSION = "veille-v40", DELAI = 1500;
+const VERSION = "veille-v41", DELAI = 1500;
 // un cache par site (plusieurs SciFeed peuvent partager un domaine : compte.github.io/sci-feed/, /scifeed/…)
 const DOSSIER = new URL(self.registration.scope).pathname;
 const CACHE = VERSION + ":" + DOSSIER;

@@ -149,6 +149,15 @@
   <details class="perso-section" id="sec-notifs">
     <summary>Notifications sur le téléphone <span class="sec-resume" id="notifs-resume"></span></summary>
     <p class="perso-aide">Chaque matin vers 7 h, les études les plus utiles pour vous. C'est gratuit, sur iPhone et Android.</p>
+    <div id="notifs-choix" hidden>
+      <label>Études du matin <select id="notifs-nombre"></select></label>
+      <p class="perso-aide">C'est un maximum : les jours calmes, vous en recevez moins. L'audio du jour suit ce choix.</p>
+      <label class="perso-case"><input type="checkbox" id="notifs-groupe"> Les regrouper en une seule notification</label>
+      <label>Résumé de la semaine <select id="notifs-semaine"></select></label>
+      <label class="perso-case"><input type="checkbox" id="notifs-mois"> Bilan du mois, dans les premiers jours du mois suivant</label>
+      <p class="perso-aide">D'abord les recommandations officielles sur vos thèmes, puis les études les plus solides : synthèses, essais randomisés, grandes revues.</p>
+      <p class="perso-aide" id="notifs-choix-aide"></p>
+    </div>
     <p class="perso-aide" id="notifs-deja" hidden>Elles sont déjà activées. Ne créez un nouveau canal que si vous avez perdu le nom de l'ancien : il le remplacera.</p>
     <p class="perso-aide alerte" id="notifs-sync" hidden>Connectez d'abord cet appareil à votre coffre, dans « Synchronisation entre appareils » : le nom du canal y est gardé en privé.</p>
     <ol class="perso-etapes" id="notifs-etapes">
@@ -342,6 +351,10 @@
     <span class="audio-jour-info" id="audio-jour-info"></span>
   </div>
   <button class="lien dossiers-acces" id="dossiers-acces" type="button" hidden></button>
+  <p class="retour-dossier" id="retour-selection" hidden>
+    <b id="selection-nom"></b>
+    <button class="icone" id="selection-fermer" type="button">Toute la liste</button>
+  </p>
   <p class="retour-dossier" id="retour-dossier" hidden>
     <button class="icone" id="retour-dossier-lien" type="button">‹ Retour au dossier</button>
     <button class="icone" id="retour-liste" type="button">Toute la liste</button>

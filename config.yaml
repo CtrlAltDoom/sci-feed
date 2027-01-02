@@ -324,6 +324,11 @@ notifications:
     jour: 6                # 0 = lundi … 6 = dimanche
     nombre: 10
     priorite: 3            # normale : pas de bandeau
+  mensuel:                 # bilan du mois, entre le 1er et le 5 : recommandations officielles, puis études les plus solides du mois écoulé
+    actif: true
+    nombre: 8              # en tout
+    recommandations: 3     # au plus
+    priorite: 3
 
 # ------------------------------------------------------------
 #  ALERTES DE SANTÉ (même canal ntfy que les notifications)

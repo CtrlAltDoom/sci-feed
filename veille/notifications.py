@@ -213,8 +213,9 @@ def resume_semaine(cfg: dict, base, etat: dict, maintenant: dt.datetime, essai: 
     if essai:
         print(f"\n[{titre}]\n{corps}")
         return 1
-    from . import sante
-    if sante.envoyer_ntfy(cfg, titre, corps, int(h.get("priorite", 3)), ["calendar"], adresse_site(cfg), livraison):
+    from . import bilans, sante
+    clic = bilans.lien_liste(adresse_site(cfg), "semaine", [a for _, a in candidats[:len(lignes)]])
+    if sante.envoyer_ntfy(cfg, titre, corps, int(h.get("priorite", 3)), ["calendar"], clic, livraison):
         etat["dernier_hebdo"] = jour
         _sauver_etat(etat)
         log.info("Résumé de la semaine envoyé (%d articles).", len(lignes))
@@ -438,7 +439,18 @@ def notifier(cfg: dict, essai: bool = False, forcer: bool = False, client=None,
         resume_semaine(cfg, base, etat, maintenant, essai, livraison)
     except Exception as ex:           # le résumé de la semaine ne bloque jamais les notifications du jour
         log.warning("Résumé de la semaine en échec : %s", ex)
+    try:
+        from . import bilans
+        bilans.du_mois(cfg, base, etat, maintenant, essai, livraison)
+    except Exception as ex:
+        log.warning("Bilan du mois en échec : %s", ex)
     vus = deja_vus_dans_l_appli() if n.get("ignorer_deja_vus", True) else set()
+    if not n.get("quotidiennes", True):          # « Études du matin : aucune » : les résumés et les dossiers seulement
+        _point_dossiers(cfg, base, etat, jour_envoi, livraison, vus, essai)
+        if not essai:
+            etat["dernier_envoi"] = jour_envoi.isoformat()
+            _sauver_etat(etat)
+        return 0
     exclus = set(etat.get("envoyes", {})) | vus
     choix = selection_de_la_nuit(cfg, base, set(etat.get("envoyes", {})), maintenant.date()) \
         or selectionner(cfg, base, exclus)
@@ -456,8 +468,9 @@ def notifier(cfg: dict, essai: bool = False, forcer: bool = False, client=None,
 
     if n.get("format", "par_article") == "resume":
         corps = "\n\n".join(f"{i}. {t}\n{m.splitlines()[0] if m else ''}" for i, (_, t, m) in enumerate(textes, 1))
-        messages = [{"title": f"SciFeed : {len(textes)} articles ce matin", "message": corps,
-                     "click": site or textes[0][0].get("url", ""), "tags": ["books"]}]
+        from .bilans import lien_liste
+        messages = [{"title": f"SciFeed : {len(textes)} article{'s' if len(textes) > 1 else ''} ce matin", "message": corps,
+                     "click": lien_liste(site, "matin", [a for a, _, _ in textes]) or textes[0][0].get("url", ""), "tags": ["books"]}]
         if action_audio:
             messages[0]["actions"] = action_audio
     else:

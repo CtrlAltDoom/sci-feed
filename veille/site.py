@@ -206,6 +206,12 @@ def construire(cfg: dict, inline: bool = False, articles: list[dict] | None = No
     meta["ia_ordre"] = [(f or {}).get("cle_env", "LLM_API_KEY") for f in ia.get("fournisseurs") or [{}]]
     meta["ia_cles"] = [c for c in meta["ia_ordre"] if os.environ.get(c)]         # noms des secrets remplis, jamais les clés
     meta["notifs"] = bool(os.environ.get("NTFY_TOPIC"))
+    n = cfg.get("notifications") or {}
+    hebdo = n.get("hebdo") or {}
+    meta["notifs_choix"] = {                       # ce qui est réglé aujourd'hui (rubrique « Notifications » de l'appli)
+        "nombre": int(n.get("nombre", 5)) if n.get("quotidiennes", True) else 0, "groupe": n.get("format") == "resume",
+        "semaine": int(hebdo.get("jour", 6)) if hebdo.get("actif", True) else None,
+        "mois": bool((n.get("mensuel") or {}).get("actif", False))}
     if (cfg.get("site") or {}).get("ancien_gist"):
         meta["ancien_gist"] = True                 # l'appli accepte aussi une clé « gist » (veille d'avant le coffre privé)
     eps = audio.episodes() if mp3 else []          # audios du jour (5 articles de la notification)

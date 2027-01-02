@@ -18,7 +18,8 @@ log = logging.getLogger("veille")
 RACINE = Path(__file__).resolve().parent.parent
 
 DESIGNS_FORTS = ["randomized", "randomised", "controlled trial", "meta-analysis",
-                 "meta-analyses", "meta-analytic", "systematic review", "umbrella review"]
+                 "meta-analyses", "meta-analytic", "systematic review", "umbrella review",
+                 "practice guideline", "practice guidelines", "consensus statement", "position statement"]
 
 
 # ---------------------------------------------------------------- configuration

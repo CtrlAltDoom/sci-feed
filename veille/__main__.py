@@ -48,6 +48,26 @@ def profil_depuis_l_appli(cfg: dict):
     ia["profil_lecteur"] = profil or "lecteur scientifique (clinicien ou chercheur)."
 
 
+def notifs_depuis_l_appli(cfg: dict, reg: dict):
+    """Rubrique « Notifications » de l'appli : combien d'études le matin, résumé de la semaine, bilan du mois.
+    Une valeur absente ou inattendue laisse le choix de config.yaml."""
+    n = cfg.setdefault("notifications", {})
+    nombre = str(reg.get("notif_nombre") or "")
+    if nombre == "0":                          # aucune : l'audio du jour, lui, garde son nombre d'articles
+        n["quotidiennes"] = False
+    elif re.fullmatch(r"[1-9]|1[0-5]", nombre):
+        n["nombre"], n["quotidiennes"] = int(nombre), True
+    if reg.get("notif_groupe") in ("oui", "non"):
+        n["format"] = "resume" if reg["notif_groupe"] == "oui" else "par_article"
+    jour = str(reg.get("bilan_semaine") or "")
+    if jour == "non":
+        n["hebdo"] = dict(n.get("hebdo") or {}, actif=False)
+    elif re.fullmatch(r"[0-6]", jour):
+        n["hebdo"] = dict(n.get("hebdo") or {}, actif=True, jour=int(jour))
+    if reg.get("bilan_mois") in ("oui", "non"):
+        n["mensuel"] = dict(n.get("mensuel") or {}, actif=reg["bilan_mois"] == "oui")
+
+
 def reglages_depuis_l_appli(cfg: dict):
     """Réglages faits dans l'appli (rangés dans le coffre privé) : ordre des services IA, et canal ntfy. Plus
     récent que le secret NTFY_TOPIC, ce canal le remplace ; jamais écrit dans le journal, public, des tâches GitHub."""
@@ -72,6 +92,7 @@ def reglages_depuis_l_appli(cfg: dict):
         ia["fournisseurs"] = sorted(ia["fournisseurs"], key=rang)
     if reg.get("preprints") == "non":          # « Masquer les études pas encore relues » : notifications aussi
         cfg.setdefault("notifications", {})["sans_preprints"] = True
+    notifs_depuis_l_appli(cfg, reg)
     canal = str(reg.get("canal") or "")
     if re.fullmatch(r"[A-Za-z0-9_-]{16,64}", canal):
         if os.environ.get("GITHUB_ACTIONS"):

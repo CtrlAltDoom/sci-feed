@@ -331,6 +331,11 @@ html.verre .icone:not([aria-expanded="true"]):not([aria-pressed="true"]) { backg
 .dossiers-acces { display: block; min-height: 44px; padding: 4px 2px; font-size: .85rem; text-align: left; }
 .retour-dossier { display: flex; gap: 8px; margin: 4px 0 10px; }
 .retour-dossier .icone { min-height: 44px; }
+#retour-selection { align-items: center; justify-content: space-between; }
+#notifs-choix { margin-bottom: 12px; }
+#notifs-choix > label:not(.perso-case) { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 10px; }
+#notifs-choix select { min-height: 44px; }
+#notifs-choix .perso-case { margin: 10px 0; }
 .dossier-lien { margin: 4px 0; font-size: .85rem; }
 .dossier-lien .lien { min-height: 44px; text-align: left; }
 .dossier { width: min(860px, 100vw - 12px); max-width: none; max-height: calc(100dvh - 12px); }
