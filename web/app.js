@@ -3,6 +3,9 @@
   "use strict";
   const PAR_PAGE = 40;
   const $ = (id) => document.getElementById(id);
+  // textes venus du moteur partagé : mêmes écritures, en français seulement
+  const T = (s, ...v) => s.replace(/\{(\d)\}/g, (_, i) => v[i]);
+  const P = (n, un, des, ...v) => T(n > 1 ? des : un, ...v).replace("{n}", n);
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g,
     (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   // Fiches déjà générées : l'IA a parfois écrit « null », « N/A », « non précisé »… au lieu de rien.
@@ -1199,6 +1202,42 @@
       window.print();
     }
 
+    // --- dossier par thème (veille/dossiers_auto.py) : des listes d'études, la conclusion des auteurs, aucun avis
+    const NATURES = () => [["recommandation", T("Recommandations officielles")], ["synthese", T("Grandes synthèses")], ["essai", T("Essais avec tirage au sort")]];
+    const tailleAuto = (e, n) => !e.taille ? "" : n === "essai" ? P(e.taille, "{n} personne", "{n} personnes") : P(e.taille, "{n} étude réunie", "{n} études réunies");
+    const lienAuto = (e) => (e.doi ? "https://doi.org/" + e.doi : `https://pubmed.ncbi.nlm.nih.gov/${e.pmid}/`);
+    function corpsAuto() {
+      const etude = (e, n) => {
+        const m = e.methode || {}, faits = [tailleAuto(e, n)].concat((m.oui || []).filter((k) => k !== "effectif").map((k) => (METHODE[k] || [])[0]), (m.non || []).map((k) => (METHODE[k] || [])[1])).filter(Boolean);
+        const fin = e.traduction
+          ? `<p class="dos-concl"><q>${esc(e.traduction)}</q></p><details><summary>${T("Texte original")}</summary><p lang="en">${esc(e.conclusion)}</p></details><p class="dos-doux">${T("Conclusion des auteurs, traduite par l'IA.")}</p>`
+          : e.conclusion ? `<p class="dos-concl"><q lang="en">${esc(e.conclusion)}</q></p><p class="dos-doux">${T("Conclusion des auteurs.")}</p>`
+            : `<p class="dos-doux">${T("Le résumé n'annonce pas de conclusion : ouvrez l'article.")}</p>`;
+        return `<li><a href="${esc(lienAuto(e))}" target="_blank" rel="noopener" lang="en">${esc(e.titre)} ↗</a><br><span class="dos-doux">${esc([e.revue, fmtJour(e.date)].concat(faits).filter(Boolean).join(" · "))}</span>${fin}` +
+          (e.url_libre ? `<a class="dos-doux" href="${esc(e.url_libre)}" target="_blank" rel="noopener">${T("Texte libre ↗")}</a>` : "") + `</li>`;
+      };
+      const bloc = ([n, nom]) => {
+        const l = (d.listes || {})[n] || [], t = (d.totaux || {})[n] || {};
+        const sur = !t.total ? "" : t.depuis ? P(t.total, "{n} trouvée sur PubMed depuis {0}", "{n} trouvées sur PubMed depuis {0}", t.depuis) : P(t.total, "{n} trouvée sur PubMed", "{n} trouvées sur PubMed");
+        return `<section><h3>${nom}</h3>` + (l.length ? `<p class="dos-doux">${esc(P(l.length, "{n} étude gardée", "{n} études gardées"))}${sur ? " · " + esc(sur) : ""}</p><ul class="dos-articles">${l.map((e) => etude(e, n)).join("")}</ul>`
+          : `<p class="dos-doux">${T("Rien trouvé sur PubMed pour ces mots-clés.")}</p>`) + `</section>`;
+      };
+      const neuf = d.nouveaux || [];
+      return `<p class="dos-auto"><b>${T("Assemblé automatiquement, sans relecture humaine.")}</b> ${T("Les conclusions sont celles des auteurs, parfois plus favorables que leurs résultats. Des études importantes peuvent manquer.")}</p>` +
+        `<p class="dos-date">${esc(T("Mis à jour le {0}", jour(d.maj)))}</p><p class="perso-actions"><button class="icone" type="button" data-dos="copier">${T("Copier")}</button></p>` +
+        (neuf.length ? `<section><h3>${T("Nouveau dans votre veille")}</h3><ul class="dos-articles">${neuf.map((n) => ligneArticle(n, n.id, `<br><span class="dos-doux">${neufs.has(n.id) ? `<span class="badge nouveau">${T("Nouveau")}</span> ` : ""}${esc([n.revue, fmtJour(n.date)].filter(Boolean).join(" · "))}</span>`)).join("")}</ul></section>` : "") +
+        NATURES().map(bloc).join("") +
+        `<p class="dos-doux">${T("Type d'étude d'après PubMed. Synthèses et essais : les plus cités chaque année d'après OpenAlex, et les plus récents.")}</p>`;
+    }
+    function texteAuto() {
+      const l = [d.titre, T("Assemblé automatiquement, sans relecture humaine."), T("Mis à jour le {0}", jour(d.maj))];
+      NATURES().forEach(([n, nom]) => {
+        const e = (d.listes || {})[n] || [];
+        if (e.length) l.push("", nom.toUpperCase(), ...e.map((y) => `• ${y.titre} ${[y.revue, (y.date || "").slice(0, 4)].filter(Boolean).join(", ")}. ${lienAuto(y)}${y.conclusion ? "\n  " + (y.traduction || y.conclusion) : ""}`));
+      });
+      return l.join("\n");
+    }
+
     // --- ouverture, fermeture
     const lire = (id) => charges[id] ? Promise.resolve(charges[id]) : (DATA.dossiers ? Promise.resolve(DATA.dossiers[id])
       : fetch(`dossiers/${encodeURIComponent(id)}.json`, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }))
@@ -1214,7 +1253,7 @@
       poser_(m.titre, `<p class="attente">Chargement du dossier…</p>`);
       lire(m.id).then((r) => {
         d = r; qui = ""; tri = "annee"; defile = 0; neufs = new Set(nonVus(m));
-        poser_(d.titre, corps(false), d.id); dlg().scrollTop = 0;
+        poser_(d.titre, d.auto ? corpsAuto() : corps(false), d.id); dlg().scrollTop = 0;
         vus[m.id] = (m.nouveaux || []).slice();
         try { localStorage.setItem(CLE_VUS, JSON.stringify(vus)); } catch (e) { }
         majAcces();
@@ -1268,7 +1307,7 @@
         if (b.dataset.carte) voirCarte(b.dataset.carte);
         if (b.dataset.dos === "imprimer") imprimer();
         if (b.dataset.dos === "copier") {
-          const ok = await copier(enTexte(), dlg());
+          const ok = await copier(d.auto ? texteAuto() : enTexte(), dlg());
           b.textContent = ok ? "Copié ✓" : "Copie impossible"; setTimeout(() => { b.textContent = "Copier"; }, 2500);
         }
         const filtrerPar = (v) => {
@@ -1804,11 +1843,51 @@
     return { charger };
   })();
 
+  // ---------- réglages : dossiers par thème (facultatifs, éteints au départ ; préparés par la collecte) ----------
+  const choixDossiers = (() => {
+    const MAX = 10;
+    const themes = () => DATA.meta.themes.filter((t) => t.id !== "revues").map((t) => ({ id: t.id, nom: nomsThemes[t.id] || t.nom })).concat(mesThemes().map((m) => ({ id: m.id, nom: nomsThemes[m.id] || m.nom })));
+    const nomDe = (cle) => cle.split("+").map((i) => (themes().find((t) => t.id === i) || {}).nom);
+    // un thème supprimé depuis : son choix est oublié
+    const choisis = () => { let l = []; try { l = JSON.parse((etat.reglages || {}).dossiers || "[]"); } catch (e) { } return (Array.isArray(l) ? l : []).filter((c) => typeof c === "string" && nomDe(c).every(Boolean)); };
+    const pret = (cle) => (DATA.meta.dossiers || []).some((m) => m.id === "auto-" + cle.split("+").sort().join("--").replace(/_/g, "-"));
+    function garder(l) { poser("reglages", "dossiers", l.length ? JSON.stringify(l) : ""); enregistrer(); majResumes(); }
+    function basculer(cle, oui) {
+      const l = choisis().filter((c) => c !== cle);
+      if (oui && l.length >= MAX) { annoncer(T("{0} dossiers au plus.", MAX)); afficher(); return; }
+      garder(oui ? l.concat(cle) : l);
+    }
+    function afficher() {
+      const ts = themes(), l = choisis(), etatDe = (c) => `<small>${pret(c) ? T("prêt") : T("après la prochaine recherche")}</small>`;
+      $("dossiers-resume").textContent = l.length ? P(l.length, "{n} choisi", "{n} choisis") : T("aucun");
+      $("dossiers-sans-coffre").hidden = sync.actif();
+      $("dossiers-themes").innerHTML = ts.map((t) => `<label class="perso-case"><input type="checkbox" data-dossier-theme="${esc(t.id)}"${l.includes(t.id) ? " checked" : ""}> ${esc(t.nom)} ${l.includes(t.id) ? etatDe(t.id) : ""}</label>`).join("") || `<p class="perso-aide">${T("Ajoutez d'abord un thème.")}</p>`;
+      const garde = [$("dossiers-a").value, $("dossiers-b").value];
+      ["dossiers-a", "dossiers-b"].forEach((k, i) => {
+        $(k).innerHTML = `<option value="">${i ? T("Second thème") : T("Premier thème")}</option>` + ts.map((t) => `<option value="${esc(t.id)}">${esc(t.nom)}</option>`).join("");
+        $(k).value = ts.some((t) => t.id === garde[i]) ? garde[i] : "";
+      });
+      $("dossiers-croiser").hidden = ts.length < 2;
+      $("dossiers-croises").innerHTML = l.filter((c) => c.includes("+")).map((c) => `<li>${esc(nomDe(c).join(" × "))} ${etatDe(c)} <button type="button" class="lien" data-dossier-retirer="${esc(c)}">${T("Retirer")}</button></li>`).join("");
+    }
+    function brancher() {
+      $("dossiers-themes").addEventListener("change", (e) => { if (e.target.dataset.dossierTheme) basculer(e.target.dataset.dossierTheme, e.target.checked); });
+      $("dossiers-croises").addEventListener("click", (e) => { const b = e.target.closest("[data-dossier-retirer]"); if (b) basculer(b.dataset.dossierRetirer, false); });
+      $("dossiers-ajouter").addEventListener("click", () => {
+        const a = $("dossiers-a").value, b = $("dossiers-b").value;
+        if (!a || !b || a === b) { annoncer(T("Choisissez deux thèmes différents.")); return; }
+        $("dossiers-a").value = $("dossiers-b").value = "";
+        basculer([a, b].sort().join("+"), true);
+      });
+    }
+    return { afficher, brancher };
+  })();
+
   // ce qu'on voit sur chaque rubrique repliée des réglages
   function majResumes() {
     const n = mesSujets().length, c = Object.keys(etat.cachees).filter((k) => etat.cachees[k]).length;
     $("sujets-resume").textContent = [n ? `${n} à moi` : "", c ? `${c} masquée${c > 1 ? "s" : ""}` : ""].filter(Boolean).join(" · ");
-    appli.afficher(); majNotifs(); majIA(); majSources();
+    appli.afficher(); majNotifs(); majIA(); majSources(); choixDossiers.afficher();
     $("apparence-resume").textContent = $("fond-resume").textContent ? "Fond : " + $("fond-resume").textContent : "";
     $("gouts-actif").checked = !gouts.coupe();
     $("sans-preprints").checked = sansPreprints();
@@ -1929,6 +2008,7 @@
       enregistrer();
       gouts.calculer().then(() => { rafraichir(); majResumes(); });
     });
+    choixDossiers.brancher();
     $("sans-preprints").addEventListener("change", (e) => {
       poser("reglages", "preprints", e.target.checked ? "non" : "");
       enregistrer(); rafraichir(); majResumes();

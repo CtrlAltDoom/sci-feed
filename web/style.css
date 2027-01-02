@@ -337,6 +337,9 @@ html.verre .icone:not([aria-expanded="true"]):not([aria-pressed="true"]) { backg
 .dossier .icone { min-height: 44px; }
 .dossier h3, #impression h3 { font-size: 1rem; margin: 22px 0 6px; }
 .dos-question { font-size: 1.05rem; font-weight: 600; line-height: 1.4; margin: 12px 0 4px; }
+.dos-auto { background: var(--accent-clair); border-radius: 10px; padding: 10px 12px; font-size: .88rem; margin: 12px 0; }
+.dos-concl { margin: 6px 0 2px; }
+.dos-croiser select { min-height: 40px; max-width: 100%; padding: 4px 8px; border-radius: 10px; border: 1px solid var(--ligne); background: var(--fond); color: var(--texte); }
 .dos-date { font-size: .85rem; color: var(--doux); margin: 0 0 10px; }
 .dos-doux { color: var(--doux); font-size: .82rem; }
 .dos-phrases, .dos-articles { margin: 0; padding-left: 18px; font-size: .95rem; }

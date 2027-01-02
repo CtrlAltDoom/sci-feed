@@ -388,7 +388,12 @@ def ajouter_au_site(articles: list[dict], meta: dict) -> list[dict]:
         dossiers, liens = pour_le_site(articles)
     except Exception as ex:
         log.warning("Dossiers absents du site : %s", ex)
-        return []
+        dossiers, liens = [], {}
+    try:                                    # dossiers par thème, choisis dans l'appli (facultatifs)
+        from . import dossiers_auto
+        dossiers = dossiers + dossiers_auto.pour_le_site(articles)
+    except Exception as ex:
+        log.warning("Dossiers par thème absents du site : %s", ex)
     if dossiers:
         meta["dossiers"] = [{"id": d["id"], "titre": d["titre"], "nouveaux": [n["id"] for n in d["nouveaux"] if not n.get("mention")]}
                             for d in dossiers]

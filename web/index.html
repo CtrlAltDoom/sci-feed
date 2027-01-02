@@ -121,6 +121,22 @@
     <button class="perso-sousmenu" id="fond-ouvrir" type="button">Fond d'écran <span id="fond-resume"></span></button>
   </details>
 
+  <details class="perso-section" id="sec-dossiers">
+    <summary>Dossiers de preuves <span class="sec-resume" id="dossiers-resume"></span></summary>
+    <p class="perso-aide">Facultatif. Un dossier réunit les recommandations, les grandes synthèses et les essais les plus cités sur un thème, avec la conclusion de leurs auteurs. Il est remis à jour chaque semaine.</p>
+    <p class="perso-aide" id="dossiers-sans-coffre" hidden>Il faut d'abord relier l'application à votre coffre, dans « Synchronisation entre appareils ».</p>
+    <div id="dossiers-themes"></div>
+    <div id="dossiers-croiser">
+      <p class="perso-aide">Croiser deux thèmes donne un dossier plus précis : seules les études qui parlent des deux sont gardées.</p>
+      <p class="perso-actions dos-croiser">
+        <select id="dossiers-a" aria-label="Premier thème"></select>
+        <select id="dossiers-b" aria-label="Second thème"></select>
+        <button class="icone" id="dossiers-ajouter" type="button">Croiser</button>
+      </p>
+      <ul class="perso-etapes" id="dossiers-croises"></ul>
+    </div>
+  </details>
+
   <details class="perso-section" id="sec-sources">
     <summary>Où sont cherchées les études <span class="sec-resume" id="sources-resume"></span></summary>
     <label class="perso-case"><input type="checkbox" id="sans-preprints"> Masquer les études pas encore relues par des experts</label>

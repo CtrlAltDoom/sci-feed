@@ -184,10 +184,11 @@ def collecter(cfg: dict) -> int:
     normal = c.get("jours_glissants", 4)
     recul = max([fenetre(cfg, etat, s, jour) for s in SOURCES_API] or [normal])
     depuis = jour - dt.timedelta(days=recul)
-    themes = cfg.get("themes", [])
+    themes, etat_lecteur = cfg.get("themes", []), None
     from . import notifications, sujets   # import local : notifications dépend de pipeline
     if notifications.etat_configure():    # sujets ajoutés dans l'appli (coffre privé ou gist)
-        themes = sujets.ajouter_aux_themes(cfg, notifications.etat_appli())
+        etat_lecteur = notifications.etat_appli()
+        themes = sujets.ajouter_aux_themes(cfg, etat_lecteur)
     log.info("Collecte depuis le %s (%d thèmes)", depuis, len(themes))
 
     # les bases répondent en même temps (chacune à son rythme, thème après thème) : bien plus rapide la première fois
@@ -260,6 +261,9 @@ def collecter(cfg: dict) -> int:
             a["retracte"] = False
     from . import dossiers
     dossiers.suivre(cfg, http)    # nouvelles citations des études clés, une fois par semaine ; jamais d'erreur
+    if notifications.etat_configure():    # dossiers par thème choisis dans l'appli (facultatifs), une recherche par semaine
+        from . import dossiers_auto
+        dossiers_auto.construire(cfg, http, etat_lecteur, themes)
     sante.noter(nouveaux=nouveaux)
     base = purger(base, (jour - dt.timedelta(days=c.get("conserver_jours", 180))).isoformat())
     etat["derniere_collecte"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
