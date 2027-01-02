@@ -456,13 +456,8 @@ ia:
   # Chaîne de fournisseurs gratuits, essayés dans l'ordre : quand l'un est épuisé (quota, panne,
   # clé refusée) ou a utilisé sa part ci-dessous, le suivant prend le relais.
   # Un fournisseur dont le secret est absent est simplement ignoré.
+  # Gemini d'abord, OpenRouter en secours (choix du 02/01/2027).
   fournisseurs:
-    - nom: "OpenRouter"
-      base_url: "https://openrouter.ai/api/v1"
-      cle_env: "LLM_API_KEY"
-      modeles: ["openrouter/free"]
-      max_requetes: 40           # gratuit : 50 requêtes/jour
-      duree_max_minutes: 12      # modèles lents (20 s à 4 min par lot) : on laisse vite la place
     - nom: "Google AI Studio"
       base_url: "https://generativelanguage.googleapis.com/v1beta/openai"
       cle_env: "GEMINI_API_KEY"
@@ -474,6 +469,12 @@ ia:
       requetes_par_minute: 5     # le plus strict des modèles ci-dessus : jamais de 429 « par minute »
       delai_requete_secondes: 120    # réponse habituelle : bien moins ; au-delà, on passe au modèle suivant
       reasoning_effort: "low"
+    - nom: "OpenRouter"
+      base_url: "https://openrouter.ai/api/v1"
+      cle_env: "LLM_API_KEY"
+      modeles: ["openrouter/free"]
+      max_requetes: 40           # gratuit : 50 requêtes/jour
+      duree_max_minutes: 12      # modèles lents (20 s à 4 min par lot) : on laisse vite la place
     - nom: "Mistral"
       base_url: "https://api.mistral.ai/v1"
       cle_env: "MISTRAL_API_KEY"
