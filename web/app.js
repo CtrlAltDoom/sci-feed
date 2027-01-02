@@ -1699,7 +1699,7 @@ ${REGLE_PHRASES} 4 à 7 phrases : la réponse, la taille de l'effet si elle est 
       const barres = r.question ? dossiers.barres([["Méta-analyses et revues systématiques", "synthese"], ["Essais avec tirage au sort", "essai"], ["Autres études", "autre"]]
         .map(([nom, n]) => [nom, r.etudes.filter((a) => a.nature === n).map((a) => a.avis)])) : "";
       corps().innerHTML = `${tete}<p class="question-base">${base(r, ordre.length)}</p>${large}${bases}` +
-        r.phrases.map((p) => `<p class="question-phrase">${esc(p.texte)} ${p.etudes.map((i) => numeros.get(r.etudes[i - 1])).sort((a, b) => a - b).map((n) => `<button type="button" class="dos-renvoi" data-question-etude="${n}" aria-label="Étude ${n}">${n}</button>`).join(" ")}` +
+        r.phrases.map((p) => `<p class="question-phrase">${esc(p.texte)} <span class="dos-doux">Réfs :</span> ${p.etudes.map((i) => numeros.get(r.etudes[i - 1])).sort((a, b) => a - b).map((n) => `<button type="button" class="dos-renvoi" data-question-etude="${n}" aria-label="Étude ${n}">${n}</button>`).join(" ")}` +
           (p.douteux.length ? ` <span class="douteux">chiffre à vérifier : ${esc(p.douteux.join(" ; "))}</span>` : "") + `</p>`).join("") +
         `<p class="dos-doux">${PRUDENCE}</p><p class="perso-actions"><button class="icone" type="button" data-question-copier>Copier</button></p>${loin}` +
         (barres ? `<section class="dos-cons"><h3>Consensus</h3><p class="dos-question">${esc(r.question)}</p>${barres}<p class="dos-doux">Une étude, une voix. L'IA range chaque étude d'après son résumé, et la phrase retenue est affichée dessous.</p></section>` : "") +
