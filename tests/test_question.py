@@ -29,7 +29,8 @@ REMPLISSAGE = "Adults were followed for twelve weeks in several centres and symp
 ETUDES = {"1": ("Meta-Analysis", "Hypnotherapy improved symptoms in 54% of patients. " + REMPLISSAGE), "2": ("Randomized Controlled Trial", "Hypnotherapy may improve global symptoms of the bowel. " + REMPLISSAGE),
           "3": ("Randomized Controlled Trial", "There was no difference between the two groups. " + REMPLISSAGE), "4": ("Randomized Controlled Trial", "A study about something else entirely. " + REMPLISSAGE),
           "5": ("Retracted Publication", "Hypnotherapy cured every single patient in this trial. " + REMPLISSAGE)}
-MOTS = {"concepts": [{"en": ["hypnotherapy"], "fr": ["hypnose"]}, {"en": ["IBS", 'irritable" OR cancer'], "fr": ["SII"]}], "intervention": True}
+MOTS = {"concepts": [{"en": ["hypnotherapy"], "fr": ["hypnose"]}, {"en": ["IBS", 'irritable" OR cancer'], "fr": ["SII"]}], "intervention": True, "question": "L'hypnose aide-t-elle dans le SII ?"}
+LONG = "Gut-directed hypnotherapy reduced abdominal pain compared with waiting list. " + REMPLISSAGE
 
 
 @unittest.skipIf(sync_playwright is None, "Playwright non installé (tests du site sautés)")
@@ -62,6 +63,9 @@ class TestQuestion(unittest.TestCase):
         self.mots, self.reponse, self.refus = MOTS, {}, {}
         self.p.route("https://eutils.ncbi.nlm.nih.gov/**", self.pubmed)
         self.p.route("https://generativelanguage.googleapis.com/**", self.ia)
+        self.autres, self.recues = {}, []
+        for hote in ("www.ebi.ac.uk", "api.openalex.org", "api.archives-ouvertes.fr", "clinicaltrials.gov"):
+            self.p.route(f"https://{hote}/**", self.base)
         self.p.goto(f"http://127.0.0.1:{self.serveur.server_address[1]}/")
         self.p.wait_for_selector(".carte")
         self.p.click("#question-ouvrir")
@@ -77,6 +81,11 @@ class TestQuestion(unittest.TestCase):
         else:
             route.fulfill(headers=CORS, body="<PubmedArticleSet>" + "".join(article(i, *ETUDES[i]) for i in q["id"][0].split(",")) + "</PubmedArticleSet>")
 
+    def base(self, route):
+        hote = urlparse(route.request.url).hostname
+        self.recues.append(hote)
+        route.fulfill(status=200 if hote in self.autres else 500, headers=CORS, body=json.dumps(self.autres.get(hote, {})))
+
     def ia(self, route):
         if route.request.method == "OPTIONS":
             return route.fulfill(headers=CORS)
@@ -84,10 +93,22 @@ class TestQuestion(unittest.TestCase):
         self.modeles.append(envoi["model"])
         if envoi["model"] in self.refus:
             return route.fulfill(status=self.refus[envoi["model"]], headers=CORS, body="{}")
-        mots = "recherche dans PubMed" in envoi["messages"][0]["content"]
+        systeme = envoi["messages"][0]["content"]
+        mots = "recherche dans PubMed" in systeme
+        reponse = self.juger(envoi["messages"][1]["content"]) if "Tu ranges" in systeme else self.synthese if "synthèse critique" in systeme else self.reponse
         if not mots:
             self.contenu = envoi["messages"][1]["content"]
-        route.fulfill(headers=CORS, body=json.dumps({"choices": [{"message": {"content": json.dumps(self.mots if mots else self.reponse)}}]}))
+        route.fulfill(headers=CORS, body=json.dumps({"choices": [{"message": {"content": json.dumps(self.mots if mots else reponse)}}]}))
+
+    @staticmethod
+    def juger(contenu):
+        """Joue l'IA qui range : les études sur l'hypnose disent oui, avec les premiers mots de leur résumé."""
+        sortie = []
+        for bloc in contenu.split("### Étude ")[1:]:
+            resume = bloc.split("\n")[2].removeprefix("RESULTS: ")
+            oui = "hypnotherapy" in resume.lower()
+            sortie.append({"n": int(bloc.split()[0]), "reponse": "oui" if oui else "autre question", "citation": " ".join(resume.split()[:7]) if oui else ""})
+        return {"etudes": sortie}
 
     def demander(self):
         if self.p.is_visible("#question-cle"):
@@ -99,8 +120,8 @@ class TestQuestion(unittest.TestCase):
         return self.p.inner_text("#question-corps")
 
     # la veille d'exemple donne une étude de plus (la 5e : hypnotherapy + IBS dans le titre)
-    REPONSE = {"question": "L'hypnose aide-t-elle dans le SII ?", "phrases": [
-        {"texte": "L'hypnose améliore 54 % des patients [1].", "etudes": [1]},
+    REPONSE = {"phrases": [
+        {"texte": "L'hypnose améliore 54 % des patients [études 1 ; 99].", "etudes": [1]},
         {"texte": "Un essai parle de 99 % <b>.", "etudes": [2]},
         {"texte": "Phrase sans étude.", "etudes": []}, {"texte": "Phrase qui cite une étude inventée.", "etudes": [42]}],
         "etudes": [{"n": 1, "reponse": "oui", "citation": "Hypnotherapy improved symptoms in 54% of patients"},
@@ -146,9 +167,44 @@ class TestQuestion(unittest.TestCase):
         self.assertIn("Aucune étude trouvée", self.demander())
         self.assertEqual(len(self.modeles), 1)                                          # pas de réponse demandée à l'IA
 
+    def test_question_ouverte(self):
+        """« Quels… » : pas de oui ni de non, donc pas de barres, même si l'IA en propose."""
+        self.mots, self.reponse = dict(MOTS, question="Quels mécanismes expliquent la douleur ?"), self.REPONSE
+        self.assertIn("basée sur 3 études", self.demander())
+        self.assertEqual(self.p.locator(".cons-barre").count(), 0)
+
+    def test_chercher_plus_loin(self):
+        self.reponse, p = self.REPONSE, self.p
+        self.synthese = {"phrases": [{"texte": "L'hypnose réduit la douleur.", "etudes": [1, 2]}]}
+        self.demander()
+        self.assertEqual(self.recues, [])                                               # la réponse rapide n'interroge que PubMed
+        self.autres = {
+            "www.ebi.ac.uk": {"resultList": {"result": [
+                {"id": "1", "source": "MED", "doi": "10.1/1", "title": "Study 1", "abstractText": LONG, "pubYear": "2024"},          # déjà dans PubMed
+                {"id": "P9", "source": "PPR", "doi": "10.1/P9", "title": "A <i>systematic review</i> of hypnotherapy", "abstractText": "<h4>Results</h4>" + LONG, "pubYear": "2026"}]}},
+            "api.openalex.org": {"results": [{"id": "https://openalex.org/W1", "doi": "https://doi.org/10.1/W1", "display_name": "Hypnotherapy practice guideline", "publication_year": 2023, "type": "article",
+                "abstract_inverted_index": {"%s" % m: [i for i, x in enumerate(LONG.split()) if x == m] for m in LONG.split()}}]},
+            "clinicaltrials.gov": {"studies": [{"protocolSection": {"identificationModule": {"nctId": "NCT01234567", "briefTitle": "Hypnosis trial to come"}}}]}}
+        p.click("[data-question-loin]")
+        p.wait_for_selector("text=Sans réponse")
+        t = p.inner_text("#question-corps")
+        self.assertIn("Sans réponse : HAL.", t)                                         # base en panne : signalée, sans bloquer
+        self.assertIn("L'hypnose réduit la douleur.", t)
+        self.assertEqual(t.count("Study 1"), 1)                                         # doublon fusionné
+        titres = [x for x in p.locator("#question-corps h3").all_inner_texts()]
+        self.assertLess(titres.index("Recommandations officielles"), titres.index("Méta-analyses et revues systématiques"))
+        self.assertLess(titres.index("Méta-analyses et revues systématiques"), titres.index("Essais avec tirage au sort"))
+        self.assertIn("pas encore relue", t)
+        self.assertIn("Hypnosis trial to come", t)
+        self.assertNotIn("cured every", self.contenu)
+        self.assertIn("gemini-3.6-flash", self.modeles)
+        self.assertEqual(p.locator("[data-question-loin]").count(), 0)
+        if os.environ.get("CAPTURES"):
+            p.screenshot(path=os.environ["CAPTURES"] + "/loin.png")
+
     def test_pannes(self):
         self.reponse = self.REPONSE
-        self.refus = {"gemini-3.5-flash-lite": 503, "gemini-3.6-flash": 429}
+        self.refus = {"gemini-3.5-flash-lite": 503}
         self.assertIn("basée sur 3 études", self.demander())                            # modèle suivant
         self.refus = {m: 429 for m in ("gemini-3.5-flash-lite", "gemini-3.1-flash-lite")}
         self.assertIn("limite gratuite", self.demander())

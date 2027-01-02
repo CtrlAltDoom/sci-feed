@@ -431,3 +431,4 @@ html.verre .icone:not([aria-expanded="true"]):not([aria-pressed="true"]) { backg
 #question .dos-articles li.vise { background: var(--accent-clair); }
 #question summary { min-height: 44px; display: list-item; padding: 10px 0; }
 #question-envoyer:disabled { opacity: .5; }
+.question-loin { margin: 14px 0; } .question-loin .dos-doux { margin: 6px 0 0; }
