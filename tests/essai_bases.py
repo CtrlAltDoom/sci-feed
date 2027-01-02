@@ -21,13 +21,15 @@ with sync_playwright() as pw:
     m = requests.get("https://openrouter.ai/api/v1/models").json()["data"]
     libres = [a for a in m if a["id"].endswith(":free") and a.get("context_length", 0) >= 30000]
     for a in libres: print("LIBRE", a["id"], a["context_length"], "json" if "response_format" in a.get("supported_parameters", []) else "")
-    choix = [a["id"] for a in libres if "response_format" in a.get("supported_parameters", [])][:7]
-    for mod, f in [("openrouter/free", True), ("openrouter/free", True)] + [(c, True) for c in choix]:
-        s, d, t = p.evaluate(JS, [K, mod, SYS, TXT, f])
+    G, N, L = "google/gemma-4-31b-it:free", "nvidia/nemotron-3.5-lightning:free", "liquid/lfm-3-1.7b:free"
+    COURT = ("Réponds par un objet JSON.", 'Rends {"phrases": [{"texte": "ok", "etudes": []}], "etudes": []}')
+    for nom, mod, (sy, tx), f in [("court", "openrouter/free", COURT, True), ("court", L, COURT, False), ("court", G, COURT, False), ("court", N, COURT, False),
+                                  ("long", G, (SYS, TXT), False), ("long", N, (SYS, TXT), False), ("long", "openrouter/free", (SYS, TXT), False)]:
+        s, d, t = p.evaluate(JS.replace("60000", "110000"), [K, mod, sy, tx, f])
         try:
             j = json.loads(t); c = j["choices"][0]["message"]["content"]; o = json.loads(c[c.index("{"):c.rindex("}") + 1])
             e = [y for y in o["etudes"] if y.get("citation")]
             ok = sum(1 for y in e if mots(y["citation"]) in mots(res[int(y["n"]) - 1]))
-            print("ESSAI", mod, "->", j.get("model"), s, d, "s ; etudes", len(o["etudes"]), "citations exactes", ok, "/", len(e), "|", [y["texte"] for y in o["phrases"]][:2], flush=True)
+            print("ESSAI", nom, mod, "->", j.get("model"), s, d, "s ; etudes", len(o["etudes"]), "citations exactes", ok, "/", len(e), "|", [y["texte"] for y in o["phrases"]][:2], flush=True)
         except Exception as ex:
-            print("ESSAI", mod, s, d, "s ECHEC", type(ex).__name__, t[:300].replace("\n", " "), flush=True)
+            print("ESSAI", nom, mod, s, d, "s ECHEC", type(ex).__name__, t.strip()[:300].replace("\n", " "), flush=True)
