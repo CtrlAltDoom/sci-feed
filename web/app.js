@@ -19,6 +19,10 @@
   // partagent le stockage du navigateur : chacun garde ses données sous un nom à lui.
   const DOSSIER_SITE = location.pathname.replace(/[^/]*$/, "");
   const nomStockage = (nom) => nom + (["/", "/sci-feed/"].includes(DOSSIER_SITE) ? "" : ":" + DOSSIER_SITE);
+  // « #coffre=<clé> » : adresse du code à scanner, pour relier un téléphone. Retirée aussitôt de la barre d'adresse ;
+  // ce qui suit # ne part jamais sur le réseau.
+  const LIEN_TEL = location.hash.match(/^#coffre=(github_pat_\w{20,})(?:&depot=([\w.-]+\/[\w.-]+))?(&neuf)?$/);
+  if (LIEN_TEL) history.replaceState(null, "", location.pathname + location.search);
   const CLE = nomStockage("veille-etat-v1");
   // alias : raccourcis personnels des puces ("t:sii" / "e:anx_dep" -> "Anx") ; cachees : puces masquées
   // sujets : sujets de recherche ajoutés par le lecteur ("m_fibro" -> '{"nom":…,"mots":[…],"titre":false}')
@@ -182,6 +186,7 @@
       actif: () => !!cfg.jeton,
       coffre: () => enCoffre(),
       depot: () => cfg.depot || "",
+      cle: () => (enCoffre() ? cfg.jeton || "" : ""),          // pour relier un autre appareil, à la demande de la personne
       depotParDefaut,
       message: () => dernierMessage || (cfg.jeton ? "Connecté" : "Non configurée"),
       ok: () => dernierOk,
@@ -1686,9 +1691,12 @@
     const vue = () => { try { return !!localStorage.getItem(CLE); } catch (e) { return true; } };
     const noter = () => { try { localStorage.setItem(CLE, "1"); } catch (e) { } };
     function afficher() {
-      $("sec-appli").hidden = installee();
-      $("appli-direct").hidden = !invite; $("appli-gestes").hidden = !!invite;
-      $("appli-android").hidden = iphone; $("appli-iphone").hidden = android; $("appli-ordi").hidden = iphone || android;
+      $("sec-appli").hidden = $("pied-installer").hidden = installee();
+      $("appli-direct").hidden = !invite;
+      $("appli-android").hidden = iphone || !!invite || (!android && !!sync.cle()); $("appli-iphone").hidden = !iphone; $("appli-ordi").hidden = iphone || android || !!invite;
+      $("appli-gestes").hidden = iphone || !!invite;
+      $("appli-copier-ligne").hidden = !sync.cle(); $("appli-coller-ligne").hidden = !sync.cle();
+      $("appli-tel").hidden = iphone || android || !sync.cle();
       $("propose-appli").hidden = installee() || vue() || !(iphone || android);      // sur téléphone, une seule fois
     }
     async function installer() {
@@ -1702,9 +1710,68 @@
     window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); invite = e; afficher(); });
     window.addEventListener("appinstalled", () => { faite = true; invite = null; noter(); afficher(); annoncer("C'est installé : cherchez l'icône parmi vos applications."); });
     $("appli-installer").addEventListener("click", installer);
+    $("pied-installer").addEventListener("click", installer);      // bandeau manqué : toujours possible plus tard
     $("propose-oui").addEventListener("click", () => { noter(); installer(); afficher(); });
     $("propose-non").addEventListener("click", () => { noter(); afficher(); });
-    return { afficher };
+
+    // --- ordinateur : un code à scanner ouvre la veille sur le téléphone, déjà reliée au coffre
+    $("appli-code-voir").addEventListener("click", async () => {
+      const zone = $("appli-code");
+      if (!zone.hidden) { zone.hidden = true; zone.innerHTML = ""; $("appli-code-voir").textContent = "Afficher le code"; return; }
+      try {
+        if (!window.qrcode) await new Promise((ok, non) => { const s = document.createElement("script"); s.src = "qr.js"; s.onload = ok; s.onerror = non; document.head.appendChild(s); });
+      } catch (e) { annoncer("Le code n'a pas pu s'afficher. Vérifiez votre connexion, puis réessayez."); return; }
+      const c = window.qrcode(0, "L"), d = sync.depot();
+      c.addData(location.origin + DOSSIER_SITE + "#coffre=" + sync.cle() + (d.toLowerCase() === sync.depotParDefaut() ? "" : "&depot=" + d)); c.make();
+      zone.innerHTML = c.createSvgTag({ cellSize: 4, margin: 16, scalable: true, alt: "Code à scanner avec le téléphone" });
+      zone.hidden = false; $("appli-code-voir").textContent = "Cacher le code";
+    });
+
+    // --- iPhone : l'icône de l'écran d'accueil ne partage rien avec Safari. On copie la clé d'un côté, on la colle de l'autre.
+    $("appli-copier").addEventListener("click", async () => {
+      $("appli-copiee").textContent = await copier(sync.cle(), $("perso")) ? "✓ Copiée" : "La copie n'a pas marché. Réessayez.";
+    });
+    async function relier(cle, depot) {
+      const ici = sync.depotParDefaut().split("/")[0], d = depot || sync.depotParDefaut();
+      // seulement un coffre du compte de CE site : un lien piégé ne peut pas brancher l'appli ailleurs
+      if (sync.actif() || !/^github_pat_\w{20,}$/.test(cle) || !ici || d.split("/")[0].toLowerCase() !== ici) return false;
+      await sync.connecter(cle, d);
+      if (!sync.ok() && navigator.onLine !== false) { sync.deconnecter(); return false; }
+      if (accueil.ouvert() && mesThemes().length) accueil.fermer();
+      afficher();
+      return true;
+    }
+    const fini = () => { $("coller").close(); annoncer("C'est fait : vos thèmes et vos favoris sont là."); };
+    async function coller(texte) {
+      const cle = (String(texte).match(/github_pat_\w{20,}/) || [""])[0];
+      if (!cle) { $("coller-message").textContent = "Ce n'est pas la clé. Retournez dans Safari, touchez « Copier ma clé », puis revenez ici."; $("coller-main").hidden = false; return; }
+      $("coller-message").textContent = "Un instant…";
+      if (await relier(cle)) fini();
+      else $("coller-message").textContent = navigator.onLine === false ? "Pas de connexion internet. Réessayez dans un moment." : "Cette clé n'ouvre pas votre coffre. Recopiez-la depuis Safari, puis réessayez.";
+    }
+    $("coller-bouton").addEventListener("click", async () => {
+      let t = null;
+      try { t = await navigator.clipboard.readText(); } catch (e) { /* refusé : à la main */ }
+      if (t === null) { $("coller-message").textContent = "Une petite bulle « Coller » apparaît : touchez-la. Sinon, appuyez longtemps dans la case ci-dessous, puis « Coller »."; $("coller-main").hidden = false; return; }
+      coller(t);
+    });
+    $("coller-case").addEventListener("input", (e) => { if (e.target.value.trim().length > 30) { coller(e.target.value); e.target.value = ""; } });
+    $("coller-sans").addEventListener("click", () => { $("coller").close(); try { sessionStorage.setItem(CLE + ":sans", "1"); } catch (e) { } accueil.peutEtre(); });
+    $("coller").addEventListener("cancel", (e) => e.preventDefault());
+
+    // au démarrage ; vrai si un écran de liaison prend la place de l'accueil
+    function demarrer() {
+      if (LIEN_TEL) {
+        if (sync.actif()) return false;
+        relier(LIEN_TEL[1], LIEN_TEL[2]).then((ok) => { annoncer(ok ? "Ce téléphone est relié à votre veille." : "Le téléphone n'a pas pu être relié. Affichez à nouveau le code, puis scannez-le."); if (!ok) accueil.peutEtre(); });
+        return true;
+      }
+      let sans = false; try { sans = !!sessionStorage.getItem(CLE + ":sans"); } catch (e) { }
+      if (!iphone || !installee() || sync.actif() || sans || !sync.depotParDefaut()) return false;
+      $("coller").showModal();
+      return true;
+    }
+    return { afficher, demarrer };
   })();
 
   // ---------- réglages : nouveautés, jusqu'au premier jour (histoire.json, propre à cette veille) ----------
@@ -2005,7 +2072,7 @@
       let vu = false; try { vu = !!sessionStorage.getItem(nomStockage("veille-accueil-vu")); } catch (e) { }
       if (vide() && !vu) afficher();
     }
-    return { afficher, brancher: brancher_, peutEtre, ouvert: () => dlg().open };
+    return { afficher, brancher: brancher_, peutEtre, ouvert: () => dlg().open, fermer: () => dlg().close() };
   })();
 
   // ---------- fond d'écran (réglage de cet appareil seulement, jamais synchronisé) ----------
@@ -2300,7 +2367,7 @@
     rafraichir();
     dossiers.brancher();
     sync.demarrer();
-    accueil.peutEtre();                   // nouvelle veille sans aucun thème : écran d'accueil
+    if (!appli.demarrer()) accueil.peutEtre();                   // nouvelle veille sans aucun thème : écran d'accueil
     appli.afficher();
     setTimeout(chargerArchive, 300);      // après le premier affichage
     if (!window.VEILLE_DATA) setTimeout(histoire.charger, 600);

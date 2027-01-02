@@ -149,11 +149,22 @@
     <summary>Installer comme une application <span class="sec-resume" id="appli-resume"></span></summary>
     <p class="perso-aide">SciFeed s'ouvre alors depuis sa propre icône, sans passer par le navigateur. Rien à télécharger dans une boutique.</p>
     <p class="perso-actions" id="appli-direct" hidden><button class="icone" type="button" id="appli-installer">Installer l'application</button></p>
+    <ol class="gestes-tel" id="appli-iphone" hidden>
+      <li id="appli-copier-ligne"><button class="icone" type="button" id="appli-copier">Copier ma clé</button> <span id="appli-copiee" role="status"></span><br><small>Elle servira une seule fois, à la fin.</small></li>
+      <li>Touchez <b>Partager</b> <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg> au bord de l'écran.<br><small>Vous ne le voyez pas ? Touchez d'abord <b>•••</b>.</small></li>
+      <li>Descendez, touchez <b>Sur l'écran d'accueil</b>, puis <b>Ajouter</b>.</li>
+      <li id="appli-coller-ligne">Ouvrez la nouvelle icône et touchez <b>Coller ma clé</b>.</li>
+    </ol>
     <ul class="perso-etapes" id="appli-gestes">
       <li id="appli-android"><b>Android :</b> dans Chrome, menu <b>⋮</b>, puis « Installer l'application » ou « Ajouter à l'écran d'accueil ».</li>
-      <li id="appli-iphone"><b>iPhone, iPad :</b> dans Safari, touchez le bouton de partage (s'il n'est pas visible : <b>•••</b>, puis « Partager »). Descendez, puis « Sur l'écran d'accueil » et « Ajouter ». L'icône démarre à vide : ouvrez-la et reconnectez-la à votre coffre dans « Synchronisation entre appareils ».</li>
       <li id="appli-ordi"><b>Ordinateur :</b> dans Chrome ou Edge, petite icône d'installation à droite de l'adresse.</li>
     </ul>
+    <div id="appli-tel" hidden>
+      <p class="perso-aide"><b>Sur votre téléphone :</b> scannez ce code avec l'appareil photo. Votre veille s'ouvre, avec vos thèmes et vos favoris.</p>
+      <p class="perso-actions"><button class="icone" type="button" id="appli-code-voir">Afficher le code</button></p>
+      <div class="code-qr" id="appli-code" hidden></div>
+      <p class="perso-aide">Ne montrez ce code à personne : il ouvre votre coffre.</p>
+    </div>
   </details>
 
   <details class="perso-section" id="sec-ia">
@@ -242,6 +253,16 @@
   <p class="perso-actions"><button class="icone principal" id="accueil-fini" type="button">C'est parti</button></p>
 </dialog>
 
+<dialog class="perso coller" id="coller" aria-labelledby="coller-titre">
+  <h2 id="coller-titre">Dernier geste</h2>
+  <p>Touchez ce bouton, puis la petite bulle « Coller » qui apparaît.</p>
+  <p><button class="icone principal" type="button" id="coller-bouton">Coller ma clé</button></p>
+  <p id="coller-main" hidden><input type="password" id="coller-case" placeholder="Appuyez longtemps ici, puis Coller" aria-label="Clé du coffre" autocomplete="off"></p>
+  <p class="perso-aide" id="coller-message" role="status"></p>
+  <details><summary>Je n'ai pas copié de clé</summary><p class="perso-aide">Ouvrez votre veille dans Safari, puis les réglages ⚙, « Installer comme une application », et touchez « Copier ma clé ». Revenez ensuite ici.</p></details>
+  <p><button class="lien" type="button" id="coller-sans">Continuer sans mes thèmes ni mes favoris</button></p>
+</dialog>
+
 <dialog class="perso" id="sujet-dialogue">
   <form method="dialog" class="perso-tete">
     <h2 id="sujet-titre">Nouveau sujet</h2>
@@ -315,6 +336,7 @@
 
 <footer class="pied">
   <p><a href="feed.xml">Flux RSS</a> · <button class="lien" id="export">Exporter les favoris (Zotero .ris)</button></p>
+  <p><button class="lien" id="pied-installer" type="button">Installer l'application</button></p>
   <details class="flux"><summary>Flux RSS par thème et par mot-clé</summary><ul id="liste-flux"></ul></details>
   <p class="note">Fiches générées par IA à partir des abstracts : à vérifier avant tout usage clinique. Vos lus/favoris restent dans ce navigateur.</p>
 </footer>
