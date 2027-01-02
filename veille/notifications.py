@@ -293,7 +293,7 @@ def contenu(a: dict, info: dict | None, etiquettes: list[str]) -> tuple[str, str
         " · ".join([et["type"]] + et["details"][:2]).strip(" ·"),
         _couper(population, 40),
         f"{_couper(a.get('revue', ''), 40)} {_points((info or {}).get('niveau', 0))}".strip(),
-        "pas encore relue par des experts" if a.get("preprint") else "",
+        "preprint non relu" if a.get("preprint") else "",
         "lu en texte intégral" if texte_integral.valable(f, a) else "",
     ] if x)
     return titre, "\n".join(x for x in [phrase, repere] if x)

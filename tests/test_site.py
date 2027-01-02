@@ -723,7 +723,7 @@ class TestSite(unittest.TestCase):
         p.route("**/data.json*", lambda r: r.fulfill(json=donnees))
         p.goto(self.url); p.wait_for_selector(".carte")
         carte = p.locator(f".carte[data-id='{ident}']")
-        self.assertIn("pas encore relue par des experts", carte.locator(".badge.pp").text_content())
+        self.assertIn("preprint · non relu", carte.locator(".badge.pp").text_content())
         p.click("#perso-ouvrir"); p.click("#sec-sources > summary")
         self.assertFalse(p.is_checked("#sans-preprints"))
         p.check("#sans-preprints")
