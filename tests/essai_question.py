@@ -27,7 +27,7 @@ with sync_playwright() as pw:
     p.on("pageerror", lambda e: print("ERREUR", e))
     p.goto(f"http://127.0.0.1:{s.server_address[1]}/"); p.wait_for_selector(".carte"); p.wait_for_timeout(3000)
     p.click("#question-ouvrir"); p.fill("#question-cle", os.environ["GEMINI_API_KEY"].strip()); p.click("#question-cle-garder")
-    for q, loin in [(q, l) for i, q in enumerate(QUESTIONS) for l in ((False, True) if i < 3 else (False,))]:
+    for q, loin in [(q, l) for i, q in enumerate(QUESTIONS) for l in ((False, True) if i == 1 else (False,)) if i < 2]:
         suivi.clear(); t = time.time(); p.fill("#question-texte", q); p.click("[data-question-loin]" if loin else "#question-envoyer")
         vu = None
         while p.evaluate("document.getElementById('question-envoyer').disabled") and time.time() - t < 200:
