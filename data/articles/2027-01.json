@@ -8058,6 +8058,201 @@
 "revue_oa": "S7407066420"
 },
 {
+"id": "x:5177",
+"titre": "ВОЗРАСТНАЯ ДИНАМИКА КЛИНИЧЕСКОЙ КАРТИНЫ ФУНКЦИОНАЛЬНЫХ РАССТРОЙСТВ ЖЕЛУДОЧНО-КИШЕЧНОГО ТРАКТА И ОСОБЕННОСТИ ПСИХОМОТОРНОГО РАЗВИТИЯ У ДОНОШЕННЫХ И НЕДОНОШЕННЫХ ДЕТЕЙ ПЕРВОГО ГОДА ЖИЗНИ С ПЕРИНАТАЛЬНЫМ ПОРАЖЕНИЕМ ЦЕНТРАЛЬНОЙ НЕРВНОЙ СИСТЕМЫ",
+"resume": "Background. Functional gastrointestinal disorders (FGIDs) are common in infancy, but their clinical course in infants with perinatal central nervous system (CNS) injury and the influence of gestational age are poorly described. Aim. To describe the age-related dynamics of gastrointestinal symptoms in term and preterm infants with FGIDs and perinatal CNS injury and to compare them with physical growth, reflex status and psychomotor development in infants with FGIDs without neurological pathology. Methods. In a two-centre comparative cross-sectional study in Fergana, Uzbekistan (2 February 2024 to 27 March 2026), 260 infants younger than 12 months with Rome IV-defined FGIDs were studied: 123 with clinically confirmed perinatal CNS injury (92 term, group 1A; 31 preterm, group 1B) and 137 term controls without neurological pathology. Gastrointestinal symptoms by age band, reflex status and psychomotor development (Griffiths scales) were assessed. Groups were compared by Fisher's exact test and Welch's t-test; age trends were tested by the Cochran–Armitage test; Benjamini–Hochberg correction was applied. Results. In infants with CNS injury, the frequency of regurgitation fell from 72.4% at 1–3 months to 57.1% at 4–6 months and 29.7% at 7–12 months (p < 0.001), and of vomiting from 53.4% to 46.4% and 18.9% (q = 0.005), whereas constipation rose from 10.3% to 28.6% and 35.1% (q = 0.009). Preterm infants more often had regurgitation (77.4% vs 48.9%), vomiting (61.3% vs 34.8%) and weight loss (32.3% vs 12.0%) than term infants with CNS injury (q = 0.037 for each). Normal reflex activity was found in 56.5% (1A), 38.7% (1B) and 92.0% (controls) of infants, and normal psychomotor development in 52.2%, 32.3% and 90.5%. The total developmental score was 89.3 ± 1.1, 83.3 ± 1.4 and 97.1 ± 0.8, and preterm infants scored lower than term infants in all five domains (p ≤ 0.005). Conclusions. In infants with perinatal CNS injury, FGIDs shift with age from upper gastrointestinal symptoms to constipation, and prematurity is associated with more frequent upper gastrointestinal symptoms, weight loss and lower developmental scores.",
+"auteurs": [
+"Саидова Латофат Собир қизи",
+"Umida Tulkinovna Omonova",
+"Акрамова Хурсандой Абдумаликовна"
+],
+"revue": "JOURNAL OF NEUROLOGY AND NEUROSURGICAL RESEARCH",
+"date": "2026-12-30",
+"doi": "",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "",
+"url_libre": "",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"sii"
+],
+"ajoute_le": "2027-01-01",
+"fiche": {
+"verdict": "Chez les nourrissons avec lésion du SNC, les troubles digestifs évoluent de symptômes hauts vers la constipation.",
+"type_etude": "transversale",
+"design": [
+"comparative",
+"multicentrique"
+],
+"population": "260 nourrissons de moins de 12 mois avec troubles digestifs fonctionnels",
+"intervention": "123 avec lésion périnatale du SNC (92 à terme, 31 prématurés) et 137 témoins à terme",
+"resultats_cles": [
+"Régurgitations : de 72,4 % à 1-3 mois à 29,7 % à 7-12 mois (p < 0,001).",
+"Constipation : de 10,3 % à 35,1 % (q = 0,009).",
+"Scores de développement plus bas chez les prématurés (p ≤ 0,005)."
+],
+"conclusion": "Les troubles digestifs changent avec l'âge et la prématurité aggrave les symptômes hauts et le retard de développement.",
+"limites": [
+"absence de groupe contrôle prématuré sans lésion du SNC"
+],
+"niveau_preuve": 2,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 1,
+"pertinence_raison": "Population pédiatrique, hors champ des troubles fonctionnels digestifs de l'adulte.",
+"mots_cles_fr": [
+"nourrissons",
+"troubles digestifs",
+"lésion SNC",
+"développement"
+],
+"titre_court": "Troubles digestifs et SNC chez le nourrisson",
+"conclusion_simple": "Les troubles digestifs du nourrisson avec atteinte du SNC évoluent avec l'âge, de la régurgitation vers la constipation.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2027-01-02",
+"consignes": 3,
+"abstract": "3aeeb5d3"
+},
+"revue_oa": "S4210191951"
+},
+{
+"id": "x:5180",
+"titre": "ปัจจัยทำนายกลุ่มอาการหลังผ่าตัดถุงน้ำดีในผู้ป่วยโรคนิ่วในถุงน้ำดีหลังผ่าตัดแบบผ่านกล้อง",
+"resume": "Purpose: To identify predictive factors of post-cholecystectomy syndrome among patients with gallstones undergoing laparoscopic cholecystectomy. Design: A prospective study with predictive research design. Methods: Through convenience sampling, a sample consisted of 134 patients who scheduled for elective admission one day prior to laparoscopic cholecystectomy at the inpatient surgical ward and emergency surgical wards of a tertiary hospital in Bangkok, Thailand. Data were collected using a questionnaire of personal information, medical history, and treatment, the Short-Form Leeds Dyspepsia Questionnaire, the Charlson Comorbidity Index, the Depression Anxiety Stress Scales, and the Post-cholecystectomy Syndrome Questionnaire. Data were analyzed using descriptive statistics and binary logistic regression. Main findings: The research findings revealed that post-cholecystectomy syndrome developed in 67.9% of patients. The majority of patients were female (65.7%) and had a mean age of 59.8 years. Factors that could predict the occurrence of post-cholecystectomy syndrome included pre-existing comorbidities (OR = 2.31, 95%CI [1.02, 5.23], p < .05) and preoperative anxiety (OR = 3.49, 95%CI [1.40, 8.72], p < .05). Conclusion and recommendations: Preoperative anxiety and pre-existing comorbidities were identified as significant predictors of PCS. Accordingly, nurses should routinely assess anxiety in all patients scheduled for the surgery and implement preoperative anxiety reduction interventions; postoperative anxiety assessment and nursing care should also be provided. For patients with comorbid conditions, postoperative surveillance for PCS should be incorporated into care planning, accompanied by behavioral modification counseling and self-management education tailored to the underlying comorbid disease to mitigate contributing risk factors.",
+"auteurs": [
+"Nartaleela Chailerd",
+"Kessiri Wongkongkam",
+"Natma Thongteratham",
+"Thawatchai Akaraviputh"
+],
+"revue": "Nursing Science Journal of Thailand",
+"date": "2026-12-30",
+"doi": "",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "",
+"url_libre": "https://he02.tci-thaijo.org/index.php/ns/article/view/280239",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2027-01-01",
+"fiche": {
+"verdict": "L'anxiété préopératoire et les comorbidités prédisent la survenue du syndrome post-cholécystectomie.",
+"type_etude": "cohorte",
+"design": [
+"prospective"
+],
+"population": "134 patients programmés pour une cholécystectomie laparoscopique",
+"intervention": "questionnaires préopératoires et suivi",
+"resultats_cles": [
+"Syndrome post-cholécystectomie présent chez 67,9 % des patients.",
+"Comorbidités préexistantes : OR = 2,31 (IC 95 % [1,02, 5,23], p < 0,05).",
+"Anxiété préopératoire : OR = 3,49 (IC 95 % [1,40, 8,72], p < 0,05)."
+],
+"conclusion": "L'anxiété et les comorbidités sont des facteurs prédictifs significatifs du syndrome post-cholécystectomie.",
+"limites": [
+"échantillon de convenance",
+"hôpital tertiaire unique"
+],
+"niveau_preuve": 3,
+"critere_principal": null,
+"conclusion_favorable": "non",
+"citation": null,
+"pertinence": 2,
+"pertinence_raison": "Sujet proche mais concerne la chirurgie biliaire et non les troubles fonctionnels purs.",
+"mots_cles_fr": [
+"cholécystectomie",
+"anxiété",
+"comorbidités",
+"syndrome post-opératoire"
+],
+"titre_court": "Facteurs du syndrome post-cholécystectomie",
+"conclusion_simple": "L'anxiété préopératoire et les comorbidités sont associées au syndrome post-cholécystectomie.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2027-01-02",
+"consignes": 3,
+"abstract": "dc1bf04c"
+},
+"revue_oa": "S7407066133"
+},
+{
+"id": "x:5183",
+"titre": "АРТ-ТЕРАПІЯ ЯК ЗАСІБ ЗНИЖЕННЯ РІВНЯ ТРИВОЖНОСТІ В ПІДЛІТКІВ: ЕФЕКТИВНІСТЬ ТА ПРАКТИЧНІ АСПЕКТИ",
+"resume": "This article provides a rigorous theoretical and methodological rationale, as well as practical implications, regarding the efficacy of art therapy as a key tool for managing and reducing anxiety in adolescents. It examines the specific nature of adolescent anxiety, which arises from the interplay of diverse factors: marked hormonal shifts, cognitive reorganization, social instability, intensifying identity crises, and the detrimental impact of chronic psycho-emotional stress. The paper demonstrates that conventional verbal modalities of psychological support often prove ineffective or encounter profound defense mechanisms, such as age-typical withdrawal, negativism, alexithymia, and resistance to directive communication. Art therapy, by contrast, offers a gentle, safe, and non-invasive form of psychological intervention rooted in the non-verbal expression of repressed emotions. Within the scope of this study, a detailed comparative analysis of key art-therapeutic modalities (drawing and painting using fluid and graphic media, collage, clay therapy, and mandala therapy) was conducted. We present the specific therapeutic impact of various techniques on psychophysiological states, the down-regulation of limbic system hyperactivation, and the stabilization of autonomic function in adolescents. The expediency of a differentiated selection of art-therapeutic techniques tailored to the adolescent’s emotional state, individual needs, and the specific manifestation of anxiety is substantiated. Furthermore, we delineate a universal four-stage framework for corrective art therapy sessions: cultivating a climate of trust and relaxation; direct creative self-expression free from evaluation; a phase of symbolic verbalization in dialogue with the artwork; and final resource stabilization. Particular emphasis is placed on transforming the visualized image of anxiety to facilitate a shift from feelings of helplessness toward internal locus of control. The practical significance of the proposed approach lies in its versatility across individual and group psychological interventions with adolescents exhibiting elevated anxiety levels. Both theoretical insights and empirical evidence demonstrate that the systematic application of art therapy fosters a significant reduction in state and trait anxiety, enhances emotional efficacy, harmonizes self-concept, and expands individual adaptive capacity amid sociocultural uncertainty.",
+"auteurs": [
+"О. Вінниченко",
+"О. Люта"
+],
+"revue": "Pedagogical education: theory and practice. Psychology. Pedagogy",
+"date": "2026-12-30",
+"doi": "",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "",
+"url_libre": "https://pedosvita.kubg.edu.ua/index.php/journal/article/view/564",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"alexithymie"
+],
+"ajoute_le": "2027-01-01",
+"fiche": {
+"verdict": "L'art-thérapie diminue l'anxiété chez les adolescents en favorisant l'expression non verbale et le contrôle interne.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "art-thérapie",
+"resultats_cles": [
+"diminution de l'anxiété",
+"amélioration de l'efficacité émotionnelle",
+"stabilisation du concept de soi"
+],
+"conclusion": "L'application systématique de l'art-thérapie réduit l'anxiété et améliore l'efficacité émotionnelle, le concept de soi et la capacité d'adaptation chez les adolescents.",
+"limites": [],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "the systematic application of art therapy fosters a significant reduction in state and trait anxiety, enhances emotional efficacy, harmonizes self-concept, and expands individual adaptive capacity amid sociocultural uncertainty.",
+"pertinence": 3,
+"pertinence_raison": "Art-thérapie pour réduire l'anxiété adolescente, utile en santé mentale.",
+"mots_cles_fr": [
+"art-thérapie",
+"anxiété",
+"adolescents"
+],
+"titre_court": "Art-thérapie diminue l'anxiété adolescente",
+"conclusion_simple": "L'art-thérapie peut aider à réduire l'anxiété chez les adolescents, mais les preuves restent limitées.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2027-01-02",
+"consignes": 3,
+"abstract": "45ec074c"
+},
+"revue_oa": "S4210182966"
+},
+{
 "id": "doi:10.2174/0109298673533916261216095656",
 "titre": "Elucidating the Molecular Mechanisms Linking PFAS Exposure to Enteric Disorders: An Integrated Network Toxicology and Molecular Docking Study",
 "resume": "INTRODUCTION: Per- and Polyfluoroalkyl Substances (PFAS) are persistent environmental contaminants known to affect immune function. While epidemiological studies have associated PFAS exposure with gastrointestinal outcomes, potential molecular links between PFAS and the four Gastrointestinal (GI) disorders remain largely unknown. We investigated potential molecular associations between PFAS and Crohn's Disease (CD), Ulcerative Colitis (UC), Irritable Bowel Syndrome (IBS), and celiac disease. METHODS: We employed an integrated systems biology approach combining database mining with computational simulation. PFAS- and disease-associated genes were retrieved from GeneCards and the Comparative Toxicogenomics Database. Common targets were analyzed via protein-protein interaction networks and functional enrichment to identify key signaling hubs. Molecular docking assessed predicted interactions between eight PFAS compounds and six shared proteins, while three independent 100 ns Molecular Dynamics (MD) simulations examined IL6-PFNA as a focused case. RESULTS: Six proteins-TNF, TGFB1, NFKB1, INS, IL6, and IFNG-were shared across the four disease-associated target sets. Enrichment analysis of the overlapping genes highlighted pathways related to inflammation, tissue remodeling, and metabolic regulation. Among the predicted interactions examined by docking, IL6-PFNA yielded a mean score of -6.60 ± 0.10 kcal/mol across three searches. In three independent 100 ns MD simulations initiated from a docked pose, PFNA sampled different positions near the IL6 surface, with protein contacts and variable hydrogen-bonding patterns. The simulations characterized local IL6-PFNA contacts, while the stability of the interaction remains uncertain. DISCUSSION: The analysis prioritized inflammation- and metabolism-related proteins within the overlapping gene sets. This study may contribute to highlighting candidate targets for both legacy and alternative PFAS, providing a basis for future experimental validation and environmental health research. CONCLUSION: This study identified common candidate pathways linking PFAS-associated genes to genes associated with CD, UC, IBS, and celiac disease through an integrated systems biology approach. The results may highlight inflammatory, fibrotic, and immunometabolic pathways as priorities for future experimental investigation.",
@@ -9580,6 +9775,327 @@
 "ajoute_le": "2027-01-01",
 "fiche": null,
 "revue_oa": "S2898474876"
+},
+{
+"id": "x:5176",
+"titre": "การศึกษางานวิจัยด้านการนวดทุยหนารักษาโรคลำไส้แปรปรวน",
+"resume": "This article reviews the progress on the use of Tuina massage in the treatment of irritable bowel syndrome (IBS) over the past 20 years (2006–2026) to serve as an academic database and a guideline for future research development. Research data were collected from three databases: China National Knowledge Infrastructure (CNKI), Wanfang Data, and Weipu Wang (VIP), with articles meeting the inclusion criteria selected for outcome analysis. The findings reveal that Tuina massage is effective in alleviating IBS symptoms, demonstrating efficacy superior or equivalent to pharmacological treatments by helping balance the liver and spleen according to traditional Chinese medicine principles. In the diarrhea-predominant group, 54 acupoints were used with a total frequency of 200 times. The most frequently used acupoints were Guanyuan (关元, CV4), Zhongwan (中脘, CV12), Qihai (气海, CV6) and Tianshu (天枢, ST25), 31.00% of the acupoints distributed along the foot Taiyang bladder meridian (足太阳膀胱经). In the constipation-predominant group, 42 acupoints were used with a total frequency of 77 times, with the most frequently used acupoints being Zhongwan (中脘, CV12) and Qihai (气海, CV6), 33.77% of the acupoints were distributed along the Ren Meridian (任脉). Thus, Tuina massage is a safe alternative therapy with minimal side effects. From a public health perspective, promoting patients' knowledge and ability to perform basic self-acupressure will help reduce recurrence rates, decrease healthcare costs, and sustainably improve the patients' quality of life.",
+"auteurs": [
+"Wannakeson Saetan",
+"Pradsara Klappradit",
+"Nattha Munsala"
+],
+"revue": "Thailand Journal of Traditional Chinese Medicine",
+"date": "2026-12-29",
+"doi": "",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "",
+"url_libre": "https://he01.tci-thaijo.org/index.php/TJTCM/article/download/290530/194611",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif",
+"sii"
+],
+"ajoute_le": "2027-01-01",
+"fiche": {
+"verdict": "Le Tuina massage soulage l'IBS, comparable ou supérieur aux traitements pharmacologiques, avec peu d'effets secondaires.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "Tuina massage comparé aux traitements pharmacologiques",
+"resultats_cles": [
+"allègement des symptômes de l'IBS",
+"efficacité comparable ou supérieure aux médicaments",
+"sécurité avec effets secondaires minimes"
+],
+"conclusion": "Le Tuina massage est une alternative sûre et efficace aux traitements pharmacologiques de l'IBS.",
+"limites": [],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "The findings reveal that Tuina massage is effective in alleviating IBS symptoms, demonstrating efficacy superior or equivalent to pharmacological treatments",
+"pertinence": 3,
+"pertinence_raison": "Tuina massage pour IBS, alternative sûre et efficace.",
+"mots_cles_fr": [
+"Tuina",
+"IBS",
+"massage"
+],
+"titre_court": "Tuina pour soulager l'IBS",
+"conclusion_simple": "Le Tuina massage peut réduire les symptômes de l'IBS, offrant une alternative sûre aux traitements médicamenteux.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2027-01-02",
+"consignes": 3,
+"abstract": "6a395f55"
+},
+"revue_oa": "S7407067719"
+},
+{
+"id": "x:5178",
+"titre": "อาหาร จุลชีพในลำไส้ และภาวะซึมเศร้าในวัยรุ่น: การทบทวนวรรณกรรมเชิงพรรณนาเกี่ยวกับแกนจุลชีพในลำไส้-สมอง",
+"resume": "Depression is a major mental health concern among adolescents, affecting their development and long-term quality of life, and represents a significant public health issue. Epidemiological studies indicate that the prevalence of depressive symptoms tends to increase during adolescence, making this developmental period particularly important for early identification and timely intervention. Emerging evidence suggests that the microbiota-gut-brain axis may play an important role in linking dietary patterns, gut microbiota composition, and depressive symptoms. This narrative review aimed to synthesize current evidence on the relationships among diet, gut microbiota and adolescent depression. Relevant studies were identified through searches of majors academic database and qualitatively synthesized. Following screening 16 eligible articles were included in the narrative synthesis. The review found that diet is an important modifiable factor associated with the composition and diversity of the gut microbiota. Western dietary patterns, characterized by high intakes of saturated fats, refined sugars, and ultra-processed foods, have been associated with gut dysbiosis and an increased risk of depressive symptoms. In contrast, healthier dietary patterns, particularly the Mediterranean diet, are associated with beneficial microbial profiles and more favourable mental health outcomes. Adolescence represents a critical developmental period during which interactions between diet and gut microbiota may have important implications for mental health. In conclusion, adolescence may represent a critical developmental period during which interactions between diet and the microbiome may influence mental health. The current evidence suggests that dietary pattern may be associated with depressive symptoms through mechanisms involving the gut microbiota and the microbiota-gut-brain axis. Dietary interventions may therefore represent promising complementary approaches to supporting adolescent mental health. However, further longitudinal and interventional studies focusing on adolescent populations are needed to clarify causal relationships and underlying biological mechanisms",
+"auteurs": [
+"Phittayut Lertrujikul",
+"Supanat Saengwanit",
+"Kridpat Smithichote",
+"Kawisara Yooyongwatana",
+"Siriporn Shupetchsomboon"
+],
+"revue": "Journal of Raj Pracha Samasai Institute",
+"date": "2026-12-29",
+"doi": "",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "",
+"url_libre": "https://he04.tci-thaijo.org/index.php/rpsi/article/download/4612/3583",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif",
+"psychogastro"
+],
+"ajoute_le": "2027-01-01",
+"fiche": {
+"verdict": "L'alimentation influence la dépression chez les adolescents via la microbiota intestinale.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "alimentation",
+"resultats_cles": [
+"l'alimentation modifie la composition de la microbiota",
+"les régimes occidentaux augmentent le risque de dépression",
+"les régimes méditerranéens favorisent une meilleure santé mentale"
+],
+"conclusion": "Les habitudes alimentaires modulant la microbiota intestinale peuvent influencer la dépression chez les adolescents, suggérant des interventions diététiques complémentaires.",
+"limites": [
+"absence d'études interventives"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "Dietary interventions may therefore represent promising complementary approaches to supporting adolescent mental health.",
+"pertinence": 3,
+"pertinence_raison": "Alimentation et microbiota influencent la dépression adolescente.",
+"mots_cles_fr": [
+"alimentation",
+"microbiota",
+"dépression"
+],
+"titre_court": "Alimentation et dépression chez l'adolescent",
+"conclusion_simple": "Une alimentation modulant la microbiota peut aider à prévenir la dépression chez les adolescents, mais des études interventives sont nécessaires.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2027-01-02",
+"consignes": 3,
+"abstract": "2d00ba15"
+},
+"revue_oa": "S7407079077"
+},
+{
+"id": "x:5179",
+"titre": "อาหาร จุลชีพในลำไส้ และภาวะซึมเศร้าในวัยรุ่น: การทบทวนวรรณกรรมเชิงพรรณนาเกี่ยวกับแกนจุลชีพในลำไส้-สมอง",
+"resume": "Depression is a major mental health concern among adolescents, affecting their development and long-term quality of life, and represents a significant public health issue. Epidemiological studies indicate that the prevalence of depressive symptoms tends to increase during adolescence, making this developmental period particularly important for early identification and timely intervention. Emerging evidence suggests that the microbiota-gut-brain axis may play an important role in linking dietary patterns, gut microbiota composition, and depressive symptoms. This narrative review aimed to synthesize current evidence on the relationships among diet, gut microbiota and adolescent depression. Relevant studies were identified through searches of majors academic database and qualitatively synthesized. Following screening 16 eligible articles were included in the narrative synthesis. The review found that diet is an important modifiable factor associated with the composition and diversity of the gut microbiota. Western dietary patterns, characterized by high intakes of saturated fats, refined sugars, and ultra-processed foods, have been associated with gut dysbiosis and an increased risk of depressive symptoms. In contrast, healthier dietary patterns, particularly the Mediterranean diet, are associated with beneficial microbial profiles and more favourable mental health outcomes. Adolescence represents a critical developmental period during which interactions between diet and gut microbiota may have important implications for mental health. In conclusion, adolescence may represent a critical developmental period during which interactions between diet and the microbiome may influence mental health. The current evidence suggests that dietary pattern may be associated with depressive symptoms through mechanisms involving the gut microbiota and the microbiota-gut-brain axis. Dietary interventions may therefore represent promising complementary approaches to supporting adolescent mental health. However, further longitudinal and interventional studies focusing on adolescent populations are needed to clarify causal relationships and underlying biological mechanisms",
+"auteurs": [
+"Phittayut Lertrujikul",
+"Supanat Saengwanit",
+"Kridpat Smithichote",
+"Kawisara Yooyongwatana",
+"Siriporn Shupetchsomboon"
+],
+"revue": "Journal of Raj Pracha Samasai Institute",
+"date": "2026-12-29",
+"doi": "",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "",
+"url_libre": "https://he04.tci-thaijo.org/index.php/rpsi/article/download/4612/3583",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif",
+"psychogastro"
+],
+"ajoute_le": "2027-01-01",
+"fiche": {
+"verdict": "L'alimentation influence la dépression chez les adolescents via la microbiota intestinale.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "alimentation",
+"resultats_cles": [
+"l'alimentation modifie la composition de la microbiota",
+"les régimes occidentaux augmentent le risque de dépression",
+"les régimes méditerranéens favorisent une meilleure santé mentale"
+],
+"conclusion": "Les habitudes alimentaires modulant la microbiota intestinale peuvent influencer la dépression chez les adolescents, suggérant des interventions diététiques complémentaires.",
+"limites": [
+"absence d'études interventives"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "Dietary interventions may therefore represent promising complementary approaches to supporting adolescent mental health.",
+"pertinence": 3,
+"pertinence_raison": "Alimentation et microbiota influencent la dépression adolescente.",
+"mots_cles_fr": [
+"alimentation",
+"microbiota",
+"dépression"
+],
+"titre_court": "Alimentation et dépression chez l'adolescent",
+"conclusion_simple": "Une alimentation modulant la microbiota peut aider à prévenir la dépression chez les adolescents, mais des études interventives sont nécessaires.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2027-01-02",
+"consignes": 3,
+"abstract": "2d00ba15"
+},
+"revue_oa": "S7407079077"
+},
+{
+"id": "x:5181",
+"titre": "ความก้าวหน้าในการวิจัยทางคลินิกของการใช้ยาสมุนไพรจีนร่วมกับเคมีบำบัดในการรักษามะเร็งปอดชนิดไม่ใช่เซลล์เล็กระยะลุกลาม",
+"resume": "Advanced non-small cell lung cancer (NSCLC) is one of the most common types of lung cancer in clinical practice. Most patients are diagnosed at an advanced stage and consequently lose the opportunity for curative surgical treatment. Chemotherapy remains an important therapeutic approach for advanced NSCLC; however, it is often associated with adverse effects, including myelosuppression, gastrointestinal toxicity, impaired immune function, and hepatic and renal dysfunction, which negatively affect patients’ quality of life and treatment compliance. In recent years, with the continuous development of integrative oncology, traditional Chinese medicine (TCM) combined with chemotherapy has been increasingly applied in the treatment of advanced NSCLC. This review summarizes the recent clinical research progress of TCM combined with chemotherapy for advanced NSCLC based on relevant domestic and international literature. retrieved from PubMed, China National Knowledge Infrastructure (CNKI), Wanfang and Weipu Wang (VIP) databases from 2012 AD to the present. Current evidence suggests that the combination therapy can improve clinical efficacy and disease control rates, enhance immune function, alleviate clinical symptoms, improve quality of life, reduce chemotherapy-related toxicities, particularly myelosuppression, gastrointestinal reactions, and liver and kidney damage, increase chemotherapy completion rates, and prolong patient survival. Nevertheless, limitations such as small sample sizes and heterogeneous study quality remain. Therefore, high-quality, large-scale, multicenter randomized controlled trials are still needed to further clarify the mechanisms and clinical value of TCM combined with chemotherapy in advanced NSCLC and to provide stronger evidence for integrative treatment strategies in lung cancer.",
+"auteurs": [
+"Wachirawut Sophonthammaparn",
+"Sirapat Rattanakrachang",
+"Gong Yabin"
+],
+"revue": "Thailand Journal of Traditional Chinese Medicine",
+"date": "2026-12-29",
+"doi": "",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "",
+"url_libre": "https://he01.tci-thaijo.org/index.php/TJTCM/article/download/289600/194613",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif"
+],
+"ajoute_le": "2027-01-01",
+"fiche": {
+"verdict": "L'association de la médecine traditionnelle chinoise et de la chimiothérapie améliore l'efficacité dans le cancer du poumon.",
+"type_etude": "revue narrative",
+"design": [
+"revue de la littérature"
+],
+"population": "patients atteints d'un cancer du poumon non à petites cellules avancé",
+"intervention": "médecine traditionnelle chinoise combinée à la chimiothérapie",
+"resultats_cles": [
+"Amélioration de l'efficacité clinique et réduction des toxicités de la chimiothérapie.",
+"Limites méthodologiques : petits effectifs et hétérogénéité des études."
+],
+"conclusion": "La thérapie combinée améliore les résultats cliniques mais nécessite des essais randomisés de grande envergure.",
+"limites": [
+"hétérogénéité des études incluses",
+"petits effectifs dans les études sources"
+],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "Current evidence suggests that the combination therapy can improve clinical efficacy and disease control rates, enhance immune function, alleviate clinical symptoms, improve quality of life, reduce chemotherapy-related toxicities",
+"pertinence": 1,
+"pertinence_raison": "Hors sujet (oncologie thoracique et médecine traditionnelle chinoise).",
+"mots_cles_fr": [
+"cancer du poumon",
+"chimiothérapie",
+"médecine traditionnelle chinoise"
+],
+"titre_court": "Médecine chinoise et cancer du poumon avancé",
+"conclusion_simple": "L'association de la médecine chinoise à la chimiothérapie semble bénéfique mais les preuves restent fragiles.",
+"modele": "gemini-3.5-flash-lite",
+"date": "2027-01-02",
+"consignes": 3,
+"abstract": "86f7065c"
+},
+"revue_oa": "S7407067719"
+},
+{
+"id": "x:5182",
+"titre": "การศึกษางานวิจัยด้านการนวดทุยหนารักษาโรคลำไส้แปรปรวน",
+"resume": "This article reviews the progress on the use of Tuina massage in the treatment of irritable bowel syndrome (IBS) over the past 20 years (2006–2026) to serve as an academic database and a guideline for future research development. Research data were collected from three databases: China National Knowledge Infrastructure (CNKI), Wanfang Data, and Weipu Wang (VIP), with articles meeting the inclusion criteria selected for outcome analysis. The findings reveal that Tuina massage is effective in alleviating IBS symptoms, demonstrating efficacy superior or equivalent to pharmacological treatments by helping balance the liver and spleen according to traditional Chinese medicine principles. In the diarrhea-predominant group, 54 acupoints were used with a total frequency of 200 times. The most frequently used acupoints were Guanyuan (关元, CV4), Zhongwan (中脘, CV12), Qihai (气海, CV6) and Tianshu (天枢, ST25), 31.00% of the acupoints distributed along the foot Taiyang bladder meridian (足太阳膀胱经). In the constipation-predominant group, 42 acupoints were used with a total frequency of 77 times, with the most frequently used acupoints being Zhongwan (中脘, CV12) and Qihai (气海, CV6), 33.77% of the acupoints were distributed along the Ren Meridian (任脉). Thus, Tuina massage is a safe alternative therapy with minimal side effects. From a public health perspective, promoting patients' knowledge and ability to perform basic self-acupressure will help reduce recurrence rates, decrease healthcare costs, and sustainably improve the patients' quality of life.",
+"auteurs": [
+"Wannakeson Saetan",
+"Pradsara Klappradit",
+"Nattha Munsala"
+],
+"revue": "Thailand Journal of Traditional Chinese Medicine",
+"date": "2026-12-29",
+"doi": "",
+"pmid": "",
+"pmcid": "",
+"nct": "",
+"url": "",
+"url_libre": "https://he01.tci-thaijo.org/index.php/TJTCM/article/download/290530/194611",
+"types": [],
+"preprint": false,
+"retracte": false,
+"essai_registre": false,
+"sources": [
+"openalex"
+],
+"themes": [
+"psy_digestif",
+"sii"
+],
+"ajoute_le": "2027-01-01",
+"fiche": {
+"verdict": "Le Tuina massage soulage l'IBS, comparable ou supérieur aux traitements pharmacologiques, avec peu d'effets secondaires.",
+"type_etude": "revue narrative",
+"design": [],
+"population": null,
+"intervention": "Tuina massage comparé aux traitements pharmacologiques",
+"resultats_cles": [
+"allègement des symptômes de l'IBS",
+"efficacité comparable ou supérieure aux médicaments",
+"sécurité avec effets secondaires minimes"
+],
+"conclusion": "Le Tuina massage est une alternative sûre et efficace aux traitements pharmacologiques de l'IBS.",
+"limites": [],
+"niveau_preuve": 1,
+"critere_principal": null,
+"conclusion_favorable": "oui",
+"citation": "The findings reveal that Tuina massage is effective in alleviating IBS symptoms, demonstrating efficacy superior or equivalent to pharmacological treatments",
+"pertinence": 3,
+"pertinence_raison": "Tuina massage pour IBS, alternative sûre et efficace.",
+"mots_cles_fr": [
+"Tuina",
+"IBS",
+"massage"
+],
+"titre_court": "Tuina pour soulager l'IBS",
+"conclusion_simple": "Le Tuina massage peut réduire les symptômes de l'IBS, offrant une alternative sûre aux traitements médicamenteux.",
+"modele": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+"date": "2027-01-02",
+"consignes": 3,
+"abstract": "6a395f55"
+},
+"revue_oa": "S7407067719"
 },
 {
 "id": "doi:10.21320/2309-1355-2026-103-4-26-3",

@@ -3,9 +3,11 @@
   "hypnose-sii": {
    "doi:10.1002/jpn3.70739": {
     "abstract": "14b9a854",
-    "essais": 1,
+    "essais": 2,
     "date": "2027-01-01",
-    "modele": "liquid/lfm-3-1.7b:free"
+    "modele": "particle-ai/particle-1:free",
+    "position": "nuance",
+    "citation": "Adequate relief after 12 months was 74% (37/50 children) in the control group and 80% (35/44 children) in the intervention group."
    }
   }
  },
