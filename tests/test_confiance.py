@@ -80,6 +80,14 @@ class TestFenetre(unittest.TestCase):
         une_source = {"derniere_collecte": "2026-12-19T03:00+00:00", "sources_ok": {"openalex": "2026-12-12"}}
         self.assertEqual((f(une_source), f(une_source, "openalex")), (4, 11))         # une seule source en panne
 
+    def test_le_site_connait_les_services_branches(self):
+        """Chaque étape qui construit le site reçoit les mêmes repères, sinon l'appli dirait « aucune clé IA »."""
+        w = yaml.safe_load((RACINE / ".github/workflows/veille.yml").read_text(encoding="utf-8"))
+        etapes = [e for j in w["jobs"].values() for e in j["steps"] if "veille site" in e.get("run", "")]
+        self.assertGreaterEqual(len(etapes), 2)
+        for e in etapes:
+            self.assertLessEqual({"GEMINI_API_KEY", "LLM_API_KEY", "MISTRAL_API_KEY", "AUTRE_API_KEY", "NTFY_TOPIC", "DONNEES_TOKEN", "COFFRE"}, set(e.get("env") or {}), e["name"])
+
     def test_le_workflow_repart_de_la_derniere_base(self):
         """Sans `ref: main`, un passage en file d'attente réécrit une base périmée (325 fiches perdues le 26/11)."""
         for nom in ("veille.yml", "notifications.yml"):
