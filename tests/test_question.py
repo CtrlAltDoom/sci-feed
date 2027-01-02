@@ -135,7 +135,7 @@ class TestQuestion(unittest.TestCase):
         self.assertIn("basée sur 3 études", t)
         self.assertEqual(p.locator(".question-phrase").count(), 2)                      # sans étude réelle : retirées
         self.assertNotIn("inventée", t)
-        self.assertIn("Réfs : 1", " ".join(p.locator(".question-phrase").first.inner_text().split()))
+        self.assertIn("Refs : 1", " ".join(p.locator(".question-phrase").first.inner_text().split()))
         self.assertIn("chiffre à vérifier : 99", p.locator(".question-phrase").nth(1).inner_text())
         self.assertNotIn("chiffre", p.locator(".question-phrase").first.inner_text())
         self.assertIn("Peut-être 1", p.locator(".cons-niveau").nth(1).inner_text())     # réserve coupée par l'IA : phrase entière affichée, jamais un oui tout court
