@@ -26,7 +26,7 @@ def article(pmid, type_, resume, titre=None):
 
 
 REMPLISSAGE = "Adults were followed for twelve weeks in several centres and symptoms were recorded every day by all of them. " * 2
-ETUDES = {"1": ("Meta-Analysis", "Hypnotherapy improved symptoms in 54% of patients. " + REMPLISSAGE), "2": ("Randomized Controlled Trial", "Hypnotherapy may improve global symptoms of the bowel. " + REMPLISSAGE),
+ETUDES = {"1": ("Meta-Analysis", "Hypnotherapy improved symptoms in 54% of patients. " + REMPLISSAGE), "2": ("Randomized Controlled Trial", "Hypnotherapy improved global symptoms of the bowel, although this may be due to chance. " + REMPLISSAGE),
           "3": ("Randomized Controlled Trial", "There was no difference between the two groups. " + REMPLISSAGE), "4": ("Randomized Controlled Trial", "A study about something else entirely. " + REMPLISSAGE),
           "5": ("Retracted Publication", "Hypnotherapy cured every single patient in this trial. " + REMPLISSAGE)}
 MOTS = {"concepts": [{"en": ["hypnotherapy"], "fr": ["hypnose"]}, {"en": ["IBS", 'irritable" OR cancer'], "fr": ["SII"]}], "intervention": True, "question": "L'hypnose aide-t-elle dans le SII ?"}
@@ -125,7 +125,7 @@ class TestQuestion(unittest.TestCase):
         {"texte": "Un essai parle de 99 % <b>.", "etudes": [2]},
         {"texte": "Phrase sans étude.", "etudes": []}, {"texte": "Phrase qui cite une étude inventée.", "etudes": [42]}],
         "etudes": [{"n": 1, "reponse": "oui", "citation": "Hypnotherapy improved symptoms in 54% of patients"},
-                   {"n": 2, "reponse": "oui", "citation": "Hypnotherapy may improve global symptoms of the bowel"},
+                   {"n": 2, "reponse": "oui", "citation": "Hypnotherapy improved global symptoms of the bowel"},
                    {"n": 3, "reponse": "non", "citation": "There was no difference between the two groups"},
                    {"n": 4, "reponse": "oui", "citation": "a sentence that is not in the abstract"}]}
 
@@ -137,7 +137,8 @@ class TestQuestion(unittest.TestCase):
         self.assertNotIn("inventée", t)
         self.assertIn("chiffre à vérifier : 99", p.locator(".question-phrase").nth(1).inner_text())
         self.assertNotIn("chiffre", p.locator(".question-phrase").first.inner_text())
-        self.assertIn("Peut-être 1", p.locator(".cons-niveau").nth(1).inner_text())     # « may » : jamais un oui tout court
+        self.assertIn("Peut-être 1", p.locator(".cons-niveau").nth(1).inner_text())     # réserve coupée par l'IA : phrase entière affichée, jamais un oui tout court
+        self.assertIn("although this may be due to chance", t)
         self.assertNotIn("cured every", self.contenu)                                   # article rétracté : pas lu
         self.assertIn("54%", self.contenu)
         self.assertTrue(all('"irritable OR cancer"[tiab]' in x for x in self.termes), self.termes)
