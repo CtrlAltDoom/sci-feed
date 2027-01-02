@@ -196,6 +196,12 @@ class TestSelection(unittest.TestCase):
         self.assertEqual(len(self.choisir(a, b)), 1)
         self.assertEqual(self.choisir(a, b, deja=[a["id"]]), [])
 
+    def test_etudes_pas_encore_relues_ecartees_sur_demande(self):
+        a = art("Irritable bowel syndrome and stress", fiche=fiche(), preprint=True)
+        self.assertEqual(self.choisir(a), [a["titre"]])
+        self.cfg["notifications"]["sans_preprints"] = True
+        self.assertEqual(self.choisir(a), [])
+
     def test_plusieurs_themes(self):
         mots = ["alosetron", "bloating", "gluten", "sleep", "exercise", "stigma"]
         sii = [art(f"Irritable bowel syndrome {m}", fiche=fiche(pertinence=5)) for m in mots]

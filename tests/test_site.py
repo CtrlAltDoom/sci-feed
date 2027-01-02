@@ -659,6 +659,33 @@ class TestSite(unittest.TestCase):
         self.assertFalse(p.locator("#accueil").evaluate("d => d.open"))          # déjà configurée : plus d'accueil
         ctx.close()
 
+    def test_masquer_les_etudes_pas_encore_relues(self):
+        """Étiquette claire ; réglage gardé : cache ces études partout, sauf favoris et choix explicite du type."""
+        ctx = self.navigateur.new_context(viewport={"width": 400, "height": 850}, service_workers="block")
+        self.addCleanup(ctx.close)
+        p = ctx.new_page()
+        p.on("pageerror", lambda e: self.erreurs.append(str(e)))
+        donnees = json.loads((self.tmp / "site" / "data.json").read_text(encoding="utf-8"))
+        ident = donnees["articles"][1]["id"]
+        donnees["articles"][1]["preprint"] = True
+        p.route("**/data.json*", lambda r: r.fulfill(json=donnees))
+        p.goto(self.url); p.wait_for_selector(".carte")
+        carte = p.locator(f".carte[data-id='{ident}']")
+        self.assertIn("pas encore relue par des experts", carte.locator(".badge.pp").text_content())
+        p.click("#perso-ouvrir"); p.click("#sec-sources > summary")
+        self.assertFalse(p.is_checked("#sans-preprints"))
+        p.check("#sans-preprints")
+        self.assertEqual(carte.count(), 0)
+        p.reload(); p.wait_for_selector(".carte")
+        self.assertEqual(carte.count(), 0)                                     # gardé d'une fois sur l'autre
+        choisir = lambda v: p.evaluate("(v) => { const s = document.getElementById('f-type'); s.value = v; s.dispatchEvent(new Event('change')); }", v)
+        choisir("preprint")
+        self.assertEqual(carte.count(), 1)
+        carte.locator("[data-act=fav]").first.click()
+        choisir("")
+        self.assertEqual(carte.count(), 1)                                     # un favori reste visible
+        self.assertEqual(self.erreurs, [])
+
     def test_reglages_notifications_et_bases(self):
         """Réglages : canal ntfy gardé dans l'état partagé (lu par la veille), essai, et bases interrogées."""
         from veille import __main__ as principal, notifications
@@ -721,13 +748,14 @@ class TestSite(unittest.TestCase):
             self.assertIn(attendu, p.locator(".carte p.attente").first.text_content())
         # la veille lit ce canal dans le coffre ; un nom abîmé est ignoré
         etat = json.loads(base64.b64decode(coffre["c"]))
-        for e, attendu in ((etat, canal), ({"reglages": {"canal": "a b"}}, "ancien"), (None, "ancien")):
+        for e, attendu in ((etat, canal), ({"reglages": {"canal": "a b", "preprints": "non"}}, "ancien"), (None, "ancien")):
             with mock.patch.dict(os.environ, {"NTFY_TOPIC": "ancien", "GITHUB_ACTIONS": ""}), \
                     mock.patch.object(notifications, "etat_configure", lambda: True), mock.patch.object(notifications, "etat_appli", lambda: e):
                 cfg = core.charger_config(EXEMPLE)
                 avant = [f["cle_env"] for f in cfg["ia"]["fournisseurs"]]
                 principal.reglages_depuis_l_appli(cfg)
                 self.assertEqual(os.environ["NTFY_TOPIC"], attendu)
+                self.assertEqual(bool(cfg["notifications"].get("sans_preprints")), bool(e) and e is not etat)
                 apres = [f["cle_env"] for f in cfg["ia"]["fournisseurs"]]       # l'ordre des services IA choisi dans l'appli
                 self.assertEqual(apres, ["MISTRAL_API_KEY"] + [c for c in avant if c != "MISTRAL_API_KEY"] + ["AUTRE_API_KEY"] if e is etat else avant)
 

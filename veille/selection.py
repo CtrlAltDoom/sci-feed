@@ -136,7 +136,8 @@ def choisir(cfg: dict, base, deja: set[str], jour: dt.date | None = None) -> lis
     ecart = {}                           # id -> points ajoutés par les goûts appris
     candidats = []
     for a in base.articles:
-        if a["id"] in deja or a.get("ajoute_le", "") < depuis or not recevable(a):
+        if a["id"] in deja or a.get("ajoute_le", "") < depuis or not recevable(a) \
+                or (a.get("preprint") and n.get("sans_preprints")):
             continue
         e = themes_correspondants(a, cfg.get("etiquettes", []))
         ids = set(a.get("themes", [])) | set(e)

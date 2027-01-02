@@ -635,6 +635,10 @@
     return i >= 0 && i < PAR_PAGE ? liste : [PAR_ID.get(vise)].concat(liste.filter((a) => a.id !== vise));
   }
 
+  // réglage « Masquer les études pas encore relues » (preprints) ; un favori reste toujours visible
+  const sansPreprints = () => (etat.reglages || {}).preprints === "non";
+  const pasRelueCachee = (a) => !!a.preprint && sansPreprints() && !etat.favoris[a.id];
+
   function filtrer() {
     const { groupes: mots, aussi } = analyserRecherche($("recherche").value);
     rechercheAussi = aussi;
@@ -647,6 +651,7 @@
     let liste = DATA.articles.filter((a) => {
       const masque = !!etat.masques[a.id];
       if (etat.vue === "masques") { if (!masque) return false; } else if (masque) return false;
+      if (etat.vue !== "masques" && etat.type !== "preprint" && pasRelueCachee(a)) return false;
       if (etat.vue === "nonlus" && etat.lus[a.id]) return false;
       if (etat.vue === "nouveaux" && !estNouveau(a)) return false;
       if (etat.vue === "favoris" && !etat.favoris[a.id]) return false;
@@ -863,7 +868,7 @@
   function texteAPartager(a, avecAbstract) {
     const f = a.fiche, l = [a.titre, reference(a)];
     if (a.retracte) l.push("⚠ Article rétracté");
-    if (a.preprint) l.push("Preprint (pas encore relu par les pairs)");
+    if (a.preprint) l.push("Étude pas encore relue par des experts (preprint)");
     if (f) {
       const quoi = [f.type_etude && f.type_etude !== "autre" ? f.type_etude : "", renseigne(f.population)].filter(Boolean).join(", ");
       l.push("");
@@ -942,7 +947,7 @@
     if (estNouveau(a)) badges.push(`<span class="badge nouveau">Nouveau</span>`);
     if (a.retracte) badges.push(`<span class="badge ret">RÉTRACTÉ</span>`);
     if (a.avis) badges.push(`<span class="badge pp">avis de ${esc(a.avis)}, pas une étude</span>`);
-    if (a.preprint) badges.push(`<span class="badge pp">preprint · non relu</span>`);
+    if (a.preprint) badges.push(`<span class="badge pp" title="Preprint : mis en ligne par ses auteurs avant la relecture par une revue">pas encore relue par des experts</span>`);
     if (a.essai_registre) badges.push(`<span class="badge reg">essai enregistré</span>`);
     if (badgeSuivi(a)) badges.push(`<span class="badge suivi">${esc(badgeSuivi(a))}</span>`);
     if ((a.etiquettes || []).includes("animal")) badges.push(`<span class="badge animal">Étude animale</span>`);
@@ -1152,7 +1157,7 @@
       : a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titre)} ↗</a>` : esc(a.titre)}${dessous}</li>`;
     function nouveautes() {
       const un = (n) => ligneArticle(n, n.id, `<br><span class="dos-doux">${neufs.has(n.id) ? `<span class="badge nouveau">Nouveau</span> ` : ""}${n.retracte ? `<span class="badge ret">RÉTRACTÉ</span> ` : ""}` +
-        `${esc([n.type, n.preprint ? "preprint, non relu" : "", n.revue, fmtJour(n.date)].filter(Boolean).join(" · "))}</span><br>` +
+        `${esc([n.type, n.preprint ? "pas encore relue par des experts" : "", n.revue, fmtJour(n.date)].filter(Boolean).join(" · "))}</span><br>` +
         (n.ia ? `<b>${esc(n.ia.position)}</b> ce que dit le dossier <span class="dos-doux">(proposé par l'IA)</span> : <q lang="en">${esc(n.ia.citation)}</q>` : n.mention ? "" : `<b>à lire</b>`));
       const l = d.nouveaux || [], sujet = l.filter((n) => !n.mention), mention = l.filter((n) => n.mention);
       return `<section><h3>Nouveau dans ta veille</h3>` + (sujet.length ? `<ul class="dos-articles">${sujet.map(un).join("")}</ul>` : `<p class="dos-doux">Rien de neuf sur ce sujet depuis le ${esc(jour(d.maj))}.</p>`) +
@@ -1340,7 +1345,7 @@
     $("compteur").textContent = `${liste.length} article${liste.length > 1 ? "s" : ""} · ${nonLus} non lu${nonLus > 1 ? "s" : ""}` +
       (rechercheAbstracts ? " · recherche dans les abstracts…" : "") +
       (rechercheAussi.length ? " · aussi cherché : " + rechercheAussi.join(", ") : "");
-    const nbNouveaux = DATA.articles.filter((a) => estNouveau(a) && !etat.masques[a.id]).length;
+    const nbNouveaux = DATA.articles.filter((a) => estNouveau(a) && !etat.masques[a.id] && !pasRelueCachee(a)).length;
     const bn = $("voir-nouveaux");
     bn.hidden = !nbNouveaux && etat.vue !== "nouveaux";
     bn.textContent = etat.vue === "nouveaux" ? "Tout afficher" :
@@ -1373,7 +1378,7 @@
     const cT = {}, cE = {};
     const vueFav = etat.vue === "favoris";   // en vue favoris, les compteurs comptent les favoris
     DATA.articles.forEach((a) => {
-      if (vueFav ? !etat.favoris[a.id] : (etat.masques[a.id] || etat.lus[a.id])) return;
+      if (vueFav ? !etat.favoris[a.id] : (etat.masques[a.id] || etat.lus[a.id] || pasRelueCachee(a))) return;
       themesDe(a).forEach((t) => { cT[t] = (cT[t] || 0) + 1; });
       etiquettesDe(a).forEach((t) => { cE[t] = (cE[t] || 0) + 1; });
     });
@@ -1677,6 +1682,7 @@
     majNotifs(); majIA(); majSources();
     $("apparence-resume").textContent = $("fond-resume").textContent ? "Fond : " + $("fond-resume").textContent : "";
     $("gouts-actif").checked = !gouts.coupe();
+    $("sans-preprints").checked = sansPreprints();
     $("gouts-resume").textContent = gouts.coupe() ? "coupé" : gouts.actif() ? "actif" : "";
     $("gouts-etat").textContent = gouts.resume();
     $("sync-resume").textContent = sync.actif() ? (sync.ok() ? "✓ connectée" : "connectée") : "non configurée";
@@ -1793,6 +1799,10 @@
       poser("reglages", "gouts", e.target.checked ? "" : "non");
       enregistrer();
       gouts.calculer().then(() => { rafraichir(); majResumes(); });
+    });
+    $("sans-preprints").addEventListener("change", (e) => {
+      poser("reglages", "preprints", e.target.checked ? "non" : "");
+      enregistrer(); rafraichir(); majResumes();
     });
     $("perso-export").addEventListener("click", exporterEtat);
     $("perso-import").addEventListener("change", (e) => {

@@ -191,7 +191,8 @@ def resume_semaine(cfg: dict, base, etat: dict, maintenant: dt.datetime, essai: 
     exclure = set(n.get("exclure") or [])
     candidats = []
     for a in base.articles:
-        if a.get("ajoute_le", "") < depuis or a.get("retracte") or avis(a) or a["id"] in masques:
+        if a.get("ajoute_le", "") < depuis or a.get("retracte") or avis(a) or a["id"] in masques \
+                or (a.get("preprint") and n.get("sans_preprints")):
             continue
         e = themes_correspondants(a, cfg.get("etiquettes", []))
         if (set(a.get("themes", [])) | set(e)) & exclure:
@@ -292,7 +293,7 @@ def contenu(a: dict, info: dict | None, etiquettes: list[str]) -> tuple[str, str
         " · ".join([et["type"]] + et["details"][:2]).strip(" ·"),
         _couper(population, 40),
         f"{_couper(a.get('revue', ''), 40)} {_points((info or {}).get('niveau', 0))}".strip(),
-        "preprint non relu" if a.get("preprint") else "",
+        "pas encore relue par des experts" if a.get("preprint") else "",
         "lu en texte intégral" if texte_integral.valable(f, a) else "",
     ] if x)
     return titre, "\n".join(x for x in [phrase, repere] if x)

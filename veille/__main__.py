@@ -70,6 +70,8 @@ def reglages_depuis_l_appli(cfg: dict):
     if ordre and ia.get("fournisseurs"):       # les services que l'appli ne connaît pas restent à la suite
         rang = lambda f: ordre.index(c) if (c := (f or {}).get("cle_env", "LLM_API_KEY")) in ordre else len(ordre)
         ia["fournisseurs"] = sorted(ia["fournisseurs"], key=rang)
+    if reg.get("preprints") == "non":          # « Masquer les études pas encore relues » : notifications aussi
+        cfg.setdefault("notifications", {})["sans_preprints"] = True
     canal = str(reg.get("canal") or "")
     if re.fullmatch(r"[A-Za-z0-9_-]{16,64}", canal):
         if os.environ.get("GITHUB_ACTIONS"):

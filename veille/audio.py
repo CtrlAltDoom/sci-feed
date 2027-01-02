@@ -373,7 +373,7 @@ def script_secours(articles: list[dict], jour: dt.date) -> str:
             if t and _phrase(t) not in phrases:
                 phrases.append(_phrase(t))
         if a.get("preprint"):
-            phrases.append("Attention, c'est un preprint, pas encore relu par des pairs.")
+            phrases.append("Attention, cette étude n'a pas encore été relue par des experts.")
         morceaux_txt.append(" ".join(phrases))
     morceaux_txt.append("C'est tout pour aujourd'hui. Les fiches complètes sont dans l'appli SciFeed. Bonne journée.")
     return "\n\n".join(morceaux_txt)

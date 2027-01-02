@@ -55,10 +55,10 @@
         <option value="">Tous les types</option>
         <option value="synthese">Méta-analyses & revues systématiques</option>
         <option value="ecr">Essais randomisés</option>
-        <option value="publies">Publiés (hors preprints)</option>
-        <option value="preprint">Preprints</option>
+        <option value="publies">Publiées et relues par des experts</option>
+        <option value="preprint">Pas encore relues (preprints)</option>
         <option value="registre">Essais enregistrés (à venir)</option>
-        <option value="suivi">Essais et preprints publiés depuis</option>
+        <option value="suivi">Essais et études publiés depuis</option>
       </select>
     </label>
     <label>Preuve min.
@@ -121,6 +121,8 @@
 
   <details class="perso-section" id="sec-sources">
     <summary>Où sont cherchées les études <span class="sec-resume" id="sources-resume"></span></summary>
+    <label class="perso-case"><input type="checkbox" id="sans-preprints"> Masquer les études pas encore relues par des experts</label>
+    <p class="perso-aide">Leurs auteurs les ont mises en ligne avant qu'une revue les vérifie. Vos favoris restent visibles, et rien n'est effacé. Si vous utilisez un coffre, les notifications suivent ce choix.</p>
     <p class="perso-aide">Chaque nuit, vos thèmes sont cherchés dans ces bases gratuites. Une étude trouvée à plusieurs endroits n'apparaît qu'une fois.</p>
     <ul class="perso-etapes" id="sources-liste"></ul>
     <p class="perso-aide">Les bases payantes, comme PsycINFO, Embase, Scopus ou Web of Science, ne sont pas interrogées. OpenAlex couvre une partie de leurs revues.</p>
