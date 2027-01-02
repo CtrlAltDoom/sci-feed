@@ -5,13 +5,13 @@ Ils sont gardés dans le gist de synchronisation (clé « sujets » de veille-sy
 Dans l'appli, ils filtrent tout de suite les articles déjà collectés. Ici, la collecte les ajoute
 aux thèmes de config.yaml : chaque nuit, PubMed, Europe PMC, OpenAlex… sont aussi interrogés
 avec ces mots-clés (un article est retenu s'il contient au moins un des mots-clés).
-Garde-fous : 12 sujets au plus, 25 mots-clés par sujet, mots de 3 lettres ou plus."""
+Garde-fous : 20 sujets au plus, 25 mots-clés par sujet, mots de 3 lettres ou plus."""
 import json
 import re
 
 from .core import log
 
-MAX_SUJETS, MAX_MOTS = 12, 25
+MAX_SUJETS, MAX_MOTS = 20, 25
 
 
 def depuis_etat(etat: dict | None, deja: set[str] | None = None) -> list[dict]:

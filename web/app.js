@@ -304,7 +304,7 @@
   // ---------- sujets ajoutés par le lecteur ----------
   // Filtre local immédiat (mots-clés cherchés dans titre, abstract, mots-clés de l'article), et, si
   // l'appareil est synchronisé, la collecte de la nuit les cherche aussi dans les sources (veille/sujets.py).
-  const MAX_SUJETS = 12, MAX_MOTS = 25;
+  const MAX_SUJETS = 20, MAX_MOTS = 25;
   // même règle que veille/core.py : espaces et tirets interchangeables, « mot* » = troncature
   const motif = (terme) => {
     terme = terme.toLowerCase().trim();
@@ -1563,6 +1563,7 @@
       `<p class="perso-groupe">Thèmes de collecte</p>` + DATA.meta.themes.map((t) => ligne("t", t)).join("") +
       `<p class="perso-groupe">Mots-clés</p>` + DATA.meta.etiquettes.map((t) => ligne("e", t)).join("");
     $("sujet-ajouter").hidden = ms.length >= MAX_SUJETS;
+    $("sujets-nombreux").hidden = ms.length + DATA.meta.themes.length < 12;
     $("motcle-ajouter").hidden = mk.length >= MAX_MOTS_CLES;
     majResumes();
   }
