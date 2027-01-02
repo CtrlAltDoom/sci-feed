@@ -1704,9 +1704,7 @@
     $("notifs-canal").hidden = $("notifs-copier").hidden = !c; $("notifs-canal").textContent = c;
     $("notifs-essai").disabled = !c;
     // ce qui est reçu : le choix fait ici, sinon le réglage de la veille
-    const r = etat.reglages || {}, d = DATA.meta.notifs_choix;
-    $("notifs-choix").hidden = !d || !(c || DATA.meta.notifs);
-    if (!d) return;
+    const r = etat.reglages || {}, d = DATA.meta.notifs_choix || { nombre: 5, semaine: 6 };    // données d'avant ce réglage : ceux de départ
     const options = (select, liste, choisi) => {
       select.innerHTML = liste.map(([v, nom]) => `<option value="${v}">${esc(nom)}</option>`).join("");
       select.value = choisi; select.disabled = !relie;
@@ -2547,7 +2545,15 @@
 
   // appli installable (Android / iPhone / PC) et consultable hors connexion
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
-    navigator.serviceWorker.register("sw.js").catch(() => { /* facultatif */ });
+    // appli restée ouverte en arrière-plan : au retour, on cherche une nouvelle version et on la propose
+    const dejaLa = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.register("sw.js").then((reg) => {
+      document.addEventListener("visibilitychange", () => { if (!document.hidden) reg.update().catch(() => { /* hors connexion */ }); });
+    }).catch(() => { /* facultatif */ });
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (!dejaLa || performance.now() < 60000) return;             // page tout juste chargée : déjà à jour
+      annoncer("Une mise à jour est arrivée.", { texte: "Afficher", faire: () => location.reload() }, 15000);
+    });
     // réseau lent : l'appli s'est ouverte avec ce qu'elle avait en mémoire, et du plus récent vient d'arriver
     navigator.serviceWorker.addEventListener("message", (e) => {
       if (e.data !== "donnees-recentes") return;

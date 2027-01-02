@@ -417,6 +417,17 @@ class TestSite(unittest.TestCase):
             p.evaluate("(h) => { location.hash = '#article=' + h; }", h)
             p.locator("#annonce", has_text="pas encore arrivé").wait_for()
 
+    def test_choix_des_notifications_avec_d_anciennes_donnees(self):
+        """Données gardées en mémoire, d'avant ce réglage : les choix s'affichent quand même."""
+        p = self.page
+        donnees = p.evaluate("fetch('data.json').then((r) => r.json())")
+        donnees["meta"].pop("notifs_choix")
+        p.route("**/data.json", lambda r: r.fulfill(json=donnees))
+        p.reload(); p.wait_for_selector(".carte")
+        p.click("#perso-ouvrir"); p.click("#sec-notifs summary")
+        self.assertTrue(p.is_visible("#notifs-nombre"))
+        self.assertEqual((p.input_value("#notifs-nombre"), p.input_value("#notifs-semaine")), ("5", "6"))
+
     def test_ouvrir_la_liste_d_un_bilan(self):
         """Toucher le bilan du mois : ses articles seulement, dans son ordre, sans les marquer comme lus."""
         p = self.page
