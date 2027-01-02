@@ -32,4 +32,4 @@ jobs:
       - name: Essai reel de la question aux etudes
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: PYTHONPATH=. python tests/${{ vars.RIEN || 'essai_bases.py' }}
+        run: PYTHONPATH=. python tests/${{ vars.RIEN || 'essai_question.py' }}

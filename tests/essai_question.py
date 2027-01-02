@@ -19,7 +19,7 @@ with sync_playwright() as pw:
     suivi, debut = [], {}
     p.on("request", lambda r: debut.__setitem__(r, time.time()))
     def fin(r):
-        if "google" in r.url or "ncbi" in r.url:
+        if not r.url.startswith("http://127"):
             rep = r.response()
             suivi.append((r.url.split("?")[0].rsplit("/", 1)[-1], r.method, (json.loads(r.post_data or "{}")).get("model", "") if r.method == "POST" else "", rep.status if rep else 0, round(time.time() - debut[r], 1)))
     p.on("requestfinished", fin)
@@ -27,13 +27,13 @@ with sync_playwright() as pw:
     p.on("pageerror", lambda e: print("ERREUR", e))
     p.goto(f"http://127.0.0.1:{s.server_address[1]}/"); p.wait_for_selector(".carte"); p.wait_for_timeout(3000)
     p.click("#question-ouvrir"); p.fill("#question-cle", os.environ["GEMINI_API_KEY"].strip()); p.click("#question-cle-garder")
-    for q in QUESTIONS:
-        suivi.clear(); t = time.time(); p.fill("#question-texte", q); p.click("#question-envoyer")
+    for q, loin in [(q, l) for i, q in enumerate(QUESTIONS) for l in ((False, True) if i < 3 else (False,))]:
+        suivi.clear(); t = time.time(); p.fill("#question-texte", q); p.click("[data-question-loin]" if loin else "#question-envoyer")
         vu = None
-        while p.evaluate("document.getElementById('question-envoyer').disabled") and time.time() - t < 150:
+        while p.evaluate("document.getElementById('question-envoyer').disabled") and time.time() - t < 200:
             if vu is None and p.locator("#question-corps .dos-articles li").count(): vu = time.time() - t
             p.wait_for_timeout(100)
-        print(f"\n======== {q}\nETUDES A {vu and round(vu, 1)} s, REPONSE A {time.time() - t:.1f} s ; {suivi}")
-        print(p.inner_text("#question-corps")[:6000], flush=True)
-        p.wait_for_timeout(8000)
+        print(f"\n======== {"PLUS LOIN " if loin else ""}{q}\nETUDES A {vu and round(vu, 1)} s, REPONSE A {time.time() - t:.1f} s ; {suivi}")
+        print(p.inner_text("#question-corps")[:9000], flush=True)
+        p.wait_for_timeout(15000)
     n.close()
