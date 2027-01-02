@@ -343,6 +343,15 @@ html.verre .icone:not([aria-expanded="true"]):not([aria-pressed="true"]) { backg
 .dossier h3, #impression h3 { font-size: 1rem; margin: 22px 0 6px; }
 .dos-question { font-size: 1.05rem; font-weight: 600; line-height: 1.4; margin: 12px 0 4px; }
 .dos-auto { background: var(--accent-clair); border-radius: 10px; padding: 10px 12px; font-size: .88rem; margin: 12px 0; }
+/* consensus : une barre par niveau de preuve ; chaque part est aussi écrite, la couleur ne porte rien seule */
+.dos-cons { border: 1px solid var(--ligne); border-radius: 12px; padding: 4px 14px 10px; margin: 14px 0; }
+.dos-cons .dos-question { margin: 0 0 6px; }
+.cons-niveau h4 { font-size: .9rem; margin: 12px 0 6px; } .cons-niveau h4 .dos-doux { font-weight: 400; }
+.cons-barre { display: flex; gap: 3px; height: 14px; } .cons-niveau:first-of-type .cons-barre { height: 24px; }
+.cons-barre span { flex: 1 1 0; min-width: 6px; } .cons-barre span:first-child { border-radius: 7px 0 0 7px; } .cons-barre span:last-child { border-radius: 0 7px 7px 0; } .cons-barre span:only-child { border-radius: 7px; }
+.cons-oui { background: var(--accent); } .cons-peut { background: #d9a441; } .cons-mit { background: #8d9a96; } .cons-non { background: var(--faible); }
+.cons-legende { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 0; margin: 8px 0 0; font-size: .85rem; font-variant-numeric: tabular-nums; }
+.cons-legende i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; } .cons-legende .zero { color: var(--doux); }
 .dos-concl { margin: 6px 0 2px; }
 .dos-croiser select { min-height: 40px; max-width: 100%; padding: 4px 8px; border-radius: 10px; border: 1px solid var(--ligne); background: var(--fond); color: var(--texte); }
 .dos-date { font-size: .85rem; color: var(--doux); margin: 0 0 10px; }

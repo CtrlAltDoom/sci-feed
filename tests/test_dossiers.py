@@ -294,7 +294,7 @@ class TestEcran(unittest.TestCase):
         self.assertFalse([u for u in self.demandes if "/dossiers/" in u])          # chargé seulement à l'ouverture
         self.ouvrir()
         texte = p.inner_text("#dossier")
-        for t in ("pas encore relu par un humain", "deux études <b>.", "54 % contre 39 % · RR 1,4 [0,95 ; 2,1]", "nuance ce que dit le dossier (proposé par l'IA)",
+        for t in ("pas encore relu", "deux études <b>.", "54 % contre 39 % · RR 1,4 [0,95 ; 2,1]", "nuance ce que dit le dossier (proposé par l'IA)",
                   "Citing hypnosis study <i>", "cite Alpha 2006", "1 article qui ne fait que citer le sujet"):
             self.assertIn(t, texte)
         self.assertLessEqual(p.evaluate("(() => { const d = document.getElementById('dossier'); return d.scrollWidth - d.clientWidth; })()"), 0)

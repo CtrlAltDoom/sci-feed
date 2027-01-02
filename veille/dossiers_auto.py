@@ -4,7 +4,9 @@ Choisis dans l'appli (réglages › Dossiers de preuves), éteints au départ. U
 PubMed est interrogé sans limite de date, et trois listes sont gardées : recommandations, synthèses, essais
 avec tirage au sort. Le type vient de PubMed, le classement du nombre de citations par an (OpenAlex), et la
 conclusion est celle des auteurs, recopiée telle quelle. L'IA ne fait que la traduire : une traduction qui
-change un nombre ou perd une négation est refusée. Rien ici ne dit si un traitement marche.
+change un nombre ou perd une négation est refusée.
+Consensus (juger) : si une question commune a un sens, l'IA range la conclusion de chaque synthèse et de chaque
+essai (oui, peut-être, mitigé, non), phrase recopiée à l'appui ; l'appli ne fait que compter.
 
 À ne pas confondre avec les dossiers écrits et relus à part (dossiers/*.json, veille/dossiers.py)."""
 from __future__ import annotations
@@ -14,7 +16,7 @@ import json
 import re
 import time
 
-from . import methode, pipeline
+from . import controle, methode, pipeline
 from .core import aujourd_hui, avis, contient, doi_propre, empreinte, log, titre_normalise
 from .sources import openalex, pubmed
 
@@ -249,7 +251,12 @@ def construire(cfg: dict, http, etat: dict | None, themes: list[dict]) -> int:
                 vieux["noms"] = d["noms"]
                 continue
             try:
-                tout[d["id"]] = dict(d, sujet=sujet, maj=aujourd_hui().isoformat(), **_rechercher(cfg, http, ths, vieux))
+                neuf = dict(d, sujet=sujet, maj=aujourd_hui().isoformat(), **_rechercher(cfg, http, ths, vieux))
+                if vieux and vieux.get("sujet") == sujet:            # même sujet : question et réponses gardées
+                    neuf.update({k: vieux[k] for k in ("question", "question_langue") if k in vieux})
+                else:
+                    _oublier_consensus(neuf)
+                tout[d["id"]] = neuf
                 faits += 1
             except Exception as ex:
                 log.warning("Dossier par thème « %s » non mis à jour : %s", " × ".join(d["noms"]), ex)
@@ -273,7 +280,7 @@ def _rechercher(cfg: dict, http, themes: list[dict], vieux: dict | None) -> dict
         totaux[n] = {"total": total, "depuis": depuis}
         for e in listes[n]:                                  # traduction déjà faite : gardée
             avant = traduits.get((e["pmid"], e.get("conclusion"))) or {}
-            e.update({k: avant[k] for k in ("traduction", "essais") if k in avant})
+            e.update({k: avant[k] for k in ("traduction", "essais", *_JUGE) if k in avant})
     return {"listes": listes, "totaux": totaux}
 
 
@@ -327,6 +334,90 @@ def traduire(cfg: dict, client, maxi: int = 12) -> int:
         return 0
 
 
+# ---------------------------------------------------------------- consensus : ranger chaque conclusion, rien calculer
+AVIS = ("oui", "peut-etre", "mitige", "non")       # codes sans accent, traduits à l'affichage
+_JUGE = ("avis", "preuve", "essais_avis")
+CONSIGNES_CONSENSUS = """Tu ranges des conclusions d'articles scientifiques selon leur réponse à UNE question fermée.
+Sujet du dossier : {sujet}.
+{question}
+Pour chaque conclusion, « reponse » est l'un de ces mots :
+- "oui" : les auteurs concluent nettement que oui ;
+- "peut-être" : oui, mais avec une réserve sur la solidité (may, might, promising, limited evidence, low certainty) ;
+- "mitigé" : oui sur un critère, un moment ou un groupe, non sur un autre ;
+- "non" : pas d'effet, pas de différence avec le groupe comparé, ou effet défavorable ;
+- "autre question" : la conclusion ne répond pas à la question, ou tu hésites.
+« citation » : les mots de la conclusion, recopiés tels quels en anglais, qui le montrent (5 mots au moins).
+Ne te sers que du texte donné, jamais de ce que tu sais par ailleurs.
+Réponds par un SEUL objet JSON : {{"question": "...", "items": [{{"id": "...", "reponse": "...", "citation": "..."}}]}}"""
+_QUESTION_CONNUE = "Question, à recopier telle quelle : {q}"
+_QUESTION_A_ECRIRE = """Écris d'abord cette question, en {langue}, courte, sans sigle inexpliqué, à laquelle on répond par oui ou par non : « X améliore-t-il Y ? ».
+Elle doit porter sur le sujet du dossier, et la plupart des conclusions doivent y répondre. Formule-la pour que « oui » veuille dire que l'intervention étudiée marche.
+Si le sujet est une maladie ou un domaine où des interventions différentes sont étudiées, aucune question commune n'a de sens : rends "question": "" et "items": []."""
+# une réserve sur la solidité dans la phrase citée : jamais « oui » tout court
+_RESERVE = re.compile(r"\b(?:may|might|could|possibl[ey]|potential(?:ly)?|promising|preliminary|uncertain|inconclusive|insufficient"
+                      r"|(?:low|limited|weak|poor)[- ](?:\w+[- ])?(?:certainty|quality|evidence))\b", re.I)
+
+
+def _oublier_consensus(d: dict):
+    for k in ("question", "question_langue"):
+        d.pop(k, None)
+    for l in d["listes"].values():
+        for e in l:
+            for k in _JUGE:
+                e.pop(k, None)
+
+
+def juger(cfg: dict, client, maxi: int = 3) -> int:
+    """Une question par dossier, `maxi` dossiers par passage, deux essais par conclusion. Une réponse sans phrase
+    recopiée de la conclusion est refusée. Les recommandations ne comptent pas : ce ne sont pas des résultats."""
+    faits = 0
+    try:
+        tout, passages = charger(), 0
+        from .resume_ia import _extraire_json
+        for d in tout.values():
+            if d.get("question") == "":                       # pas de question commune : on n'insiste pas
+                continue
+            attente = [e for n in ("synthese", "essai") for e in d["listes"].get(n) or []
+                       if e.get("conclusion") and not e.get("avis") and e.get("essais_avis", 0) < 2]
+            if not attente or passages >= maxi:
+                continue
+            passages += 1
+            par_id = {f"c{i}": e for i, e in enumerate(attente)}
+            systeme = CONSIGNES_CONSENSUS.format(sujet=" × ".join(d["noms"]), question=_QUESTION_CONNUE.format(q=d["question"]) if d.get("question")
+                                                 else _QUESTION_A_ECRIRE.format(langue="français"))
+            try:
+                contenu, _ = client.completer(systeme, "\n\n".join(f"### id: {k}\nTitre : {e['titre']}\n{e['conclusion']}" for k, e in par_id.items()))
+                r = _extraire_json(contenu)
+            except ValueError:
+                r = {}
+            for e in attente:
+                e["essais_avis"] = e.get("essais_avis", 0) + 1
+            if not isinstance(r, dict) or not isinstance(r.get("question"), str):
+                continue
+            q = r["question"].strip()
+            if not d.get("question"):
+                if q and not (q.endswith("?") and 10 <= len(q) <= 200):
+                    continue
+                d["question"], d["question_langue"] = q, "fr"
+            if not d["question"]:
+                continue
+            for i in r.get("items") or []:
+                e = par_id.get(str(i.get("id", "")).strip()) if isinstance(i, dict) else None
+                avis_ = str(i.get("reponse") or "").strip(" .").lower().replace("ê", "e").replace("é", "e") if e else ""
+                if avis_ == "autre question":
+                    e["avis"] = avis_
+                elif avis_ in AVIS and controle.citation_presente(i.get("citation"), e["conclusion"]):
+                    e["preuve"] = str(i["citation"]).strip()[:400]
+                    e["avis"] = "peut-etre" if avis_ == "oui" and _RESERVE.search(e["preuve"]) else avis_
+                    faits += 1
+        if passages:
+            _sauver(tout)
+            log.info("Consensus : %d conclusion(s) rangée(s)", faits)
+    except Exception as ex:
+        log.warning("Consensus non calculé (%s)", ex)
+    return faits
+
+
 # ---------------------------------------------------------------- pour le site
 def pour_le_site(articles: list[dict]) -> list[dict]:
     """Dossiers prêts à afficher, avec les études fortes des 30 derniers jours venues de la veille."""
@@ -343,8 +434,8 @@ def pour_le_site(articles: list[dict]) -> list[dict]:
             nouveaux.append({"id": a["id"], "titre": (a.get("fiche") or {}).get("titre_court") or a["titre"], "nature": n,
                              "revue": a.get("revue") or "", "date": a.get("date") or "", "ajoute_le": a["ajoute_le"]})
         nouveaux.sort(key=lambda x: (x["ajoute_le"], x["date"]), reverse=True)
-        sans = ("essais",)
+        sans = ("essais", "essais_avis")
         listes = {n: [{k: v for k, v in e.items() if k not in sans} for e in l] for n, l in d["listes"].items()}
         sortie.append({"id": d["id"], "auto": True, "titre": " × ".join(d["noms"]), "themes": d["themes"], "maj": d["maj"],
-                       "listes": listes, "totaux": d["totaux"], "nouveaux": nouveaux[:15]})
+                       "listes": listes, "totaux": d["totaux"], **({"question": d["question"]} if "question" in d else {}), "nouveaux": nouveaux[:15]})
     return sortie

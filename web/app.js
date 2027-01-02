@@ -1051,7 +1051,7 @@
       return `${e.ref}. ${e.titre.replace(/\.$/, "")}. ${[e.revue, e.annee].filter(Boolean).join(", ")}${e.revue || e.annee ? ". " : ""}` +
         (genre === "doi" ? "https://doi.org/" + val : genre === "pmid" ? "PMID " + val : e.url || "");
     };
-    const relecture = () => (d.relu_par || "").trim() ? "relu par " + d.relu_par.trim() : "pas encore relu par un humain";
+    const relecture = () => (d.relu_par || "").trim() ? "relu par " + d.relu_par.trim() : "pas encore relu";
 
     // --- tableau
     const RANG_TYPE = ["recommandation", "méta-analyse", "revue systématique", "essai randomisé"];
@@ -1139,6 +1139,43 @@
         `Trait pointillé : pas de différence. Seules les études avec la même mesure sont réunies ; critères et moments peuvent différer, aucune moyenne n'est calculée ici.</p></section>` : "";
     }
 
+    // --- consensus : on compte des réponses, sans les peser. Deux barres, car une synthèse réunit déjà des essais.
+    const REPONSES = () => [["oui", "oui", T("Oui")], ["peut-etre", "peut", T("Peut-être")], ["mitige", "mit", T("Mitigé")], ["non", "non", T("Non")]];
+    const POSITIONS = () => [["en faveur", "oui", T("En faveur")], ["pas de différence", "mit", T("Pas de différence")], ["contre", "non", T("Contre")]];
+    const SEUIL_POURCENT = 5;                                         // en dessous, un pourcentage tromperait
+    function parts(n, total) {                                        // arrondis dont la somme fait 100
+      const brut = n.map((v) => v * 100 / total), r = brut.map(Math.floor);
+      brut.map((v, i) => [v - r[i], i]).sort((a, b) => b[0] - a[0]).slice(0, 100 - r.reduce((t, v) => t + v, 0)).forEach(([, i]) => r[i]++);
+      return r;
+    }
+    function niveau(nom, avis, choix) {
+      const n = choix.map(([c]) => avis.filter((a) => a === c).length), total = n.reduce((t, v) => t + v, 0);
+      if (!total) return null;
+      const pc = total >= SEUIL_POURCENT ? parts(n, total) : null;
+      return { nom, total, lignes: choix.map(([, classe, mot], i) => ({ classe, mot, n: n[i], pc: pc && T("{0} %", pc[i]) })) };
+    }
+    const niveaux = () => (d.auto
+      ? [["synthese", T("Méta-analyses et revues systématiques")], ["essai", T("Essais avec tirage au sort")]].map(([k, nom]) => niveau(nom, ((d.listes || {})[k] || []).map((e) => e.avis), REPONSES()))
+      : [[/^(méta-analyse|revue systématique)$/, T("Méta-analyses et revues systématiques")], [/^essai randomisé$/, T("Essais avec tirage au sort")]].map(([t, nom]) => niveau(nom, d.etudes.filter((e) => t.test(e.type)).map((e) => e.position), POSITIONS()))).filter(Boolean);
+    const NOTE_CONSENSUS = () => T("Ne compte que les études de ce dossier : des articles importants peuvent manquer et changer ce résultat.");
+    function consensus() {
+      const l = niveaux();
+      if (d.auto && !d.question) return d.question === "" ? `<section class="dos-cons"><h3>${T("Consensus")}</h3><p class="dos-doux">${T("Ces études ne posent pas toutes la même question : pas de consensus à afficher. Croisez ce thème avec un traitement, par exemple.")}</p></section>` : "";
+      if (!l.length) return "";
+      const barre = (v) => {
+        const vus = v.lignes.filter((x) => x.n);
+        return `<div class="cons-niveau"><h4>${v.nom} <span class="dos-doux">${esc(P(v.total, "{n} étude", "{n} études"))}</span></h4>` +
+          `<div class="cons-barre" aria-hidden="true">${vus.map((x) => `<span class="cons-${x.classe}" style="flex-grow:${x.n}"></span>`).join("")}</div>` +
+          `<ul class="cons-legende">${v.lignes.map((x) => `<li${x.n ? "" : ` class="zero"`}><i class="cons-${x.classe}"></i>${x.mot} <b>${x.pc || x.n}</b>${x.pc ? ` <span class="dos-doux">(${x.n})</span>` : ""}</li>`).join("")}</ul></div>`;
+      };
+      return `<section class="dos-cons"><h3>${T("Consensus")}</h3>${d.auto ? `<p class="dos-question">${esc(d.question)}</p>` : ""}${l.map(barre).join("")}` +
+        `<p class="dos-doux">${NOTE_CONSENSUS()}</p><details><summary>${T("Comment c'est compté")}</summary><p class="dos-doux">` +
+        `${T("Une étude, une voix, quelle que soit sa taille. Les synthèses sont à part, car elles réunissent déjà des essais : leur barre est en général la plus solide.")} ` +
+        `${d.auto ? T("L'IA range chaque étude d'après la conclusion de ses auteurs, avec la phrase qui le montre. Les études sans conclusion claire, ou qui répondent à une autre question, ne comptent pas.")
+          : T("« Pas de différence » peut aussi vouloir dire : aussi bien qu'un autre traitement. Les recommandations et les études de contexte ne comptent pas.")}</p></details></section>`;
+    }
+    const consensusTexte = () => (d.auto && !d.question ? [] : niveaux().map((v) => `• ${v.nom} (${v.total}) : ${v.lignes.filter((x) => x.n).map((x) => `${x.mot} ${x.pc ? `${x.pc} (${x.n})` : x.n}`).join(", ")}`));
+
     // --- dossier entier (complet : version imprimée, tout déplié)
     function corps(complet) {
       const renvois = (ids) => ids.map((id) => {
@@ -1150,6 +1187,7 @@
       return `<p class="dos-question">${esc(d.question)}</p>` +
         `<p class="dos-date">Mis à jour le ${esc(jour(d.maj))} · <span class="${(d.relu_par || "").trim() ? "" : "badge pp"}">${esc(relecture())}</span></p>` +
         (complet ? "" : `<p class="perso-actions"><button class="icone" type="button" data-dos="copier">Copier</button><button class="icone" type="button" data-dos="imprimer">Imprimer</button></p>`) +
+        consensus() +
         ((d.resume || []).length ? `<section><h3>Ce qu'on sait</h3>${phrases(d.resume)}</section>` : "") +
         (complet ? "" : nouveautes()) +
         `<section><h3>Les études (${d.etudes.length})</h3>` + (complet ? (qui ? `<p>Filtre : ${esc(qui)}</p>` : "") : `<div class="dos-tri">` +
@@ -1186,6 +1224,7 @@
       const ref = (ids) => ids.map((id) => (d.etudes.find((e) => e.id === id) || {}).ref).filter(Boolean).join(" ; ");
       const l = [d.titre, d.question, `Mis à jour le ${jour(d.maj)}, ${relecture()}.`];
       const bloc = (titre, lignes) => { if (lignes.length) l.push("", titre.toUpperCase(), ...lignes); };
+      if (consensusTexte().length) bloc(T("Consensus"), consensusTexte().concat(NOTE_CONSENSUS()));
       bloc("Ce qu'on sait", (d.resume || []).map((p) => `• ${p.texte} (${ref(p.etudes || [])})`));
       bloc(qui ? `Les études (${qui})` : "Les études", etudes().map((e) => `• ${[e.ref, [e.type, e.population].filter(Boolean).join(", "), e.effectif == null ? "" : "n = " + e.effectif, e.comparateur && "comparée à : " + e.comparateur,
         [resultat(e), signif(e)].filter(Boolean).join(", "), [e.critere, e.moment].filter(Boolean).join(", "), e.position].filter(Boolean).join(" | ")}${e.note ? "\n  " + e.note : ""}`));
@@ -1208,13 +1247,17 @@
     const tailleAuto = (e, n) => !e.taille ? "" : n === "essai" ? P(e.taille, "{n} personne", "{n} personnes") : P(e.taille, "{n} étude réunie", "{n} études réunies");
     const lienAuto = (e) => (e.doi ? "https://doi.org/" + e.doi : `https://pubmed.ncbi.nlm.nih.gov/${e.pmid}/`);
     function corpsAuto() {
+      const reponse = (e) => {
+        const r = d.question && REPONSES().find(([c]) => c === e.avis);
+        return r ? `<details><summary>${T("Dans le consensus :")} <b>${r[2]}</b></summary><p class="dos-doux">${T("Phrase retenue par l'IA :")} <q lang="en">${esc(e.preuve || "")}</q></p></details>` : "";
+      };
       const etude = (e, n) => {
         const m = e.methode || {}, faits = [tailleAuto(e, n)].concat((m.oui || []).filter((k) => k !== "effectif").map((k) => (METHODE[k] || [])[0]), (m.non || []).map((k) => (METHODE[k] || [])[1])).filter(Boolean);
         const fin = e.traduction
           ? `<p class="dos-concl"><q>${esc(e.traduction)}</q></p><details><summary>${T("Texte original")}</summary><p lang="en">${esc(e.conclusion)}</p></details><p class="dos-doux">${T("Conclusion des auteurs, traduite par l'IA.")}</p>`
           : e.conclusion ? `<p class="dos-concl"><q lang="en">${esc(e.conclusion)}</q></p><p class="dos-doux">${T("Conclusion des auteurs.")}</p>`
             : `<p class="dos-doux">${T("Le résumé n'annonce pas de conclusion : ouvrez l'article.")}</p>`;
-        return `<li><a href="${esc(lienAuto(e))}" target="_blank" rel="noopener" lang="en">${esc(e.titre)} ↗</a><br><span class="dos-doux">${esc([e.revue, fmtJour(e.date)].concat(faits).filter(Boolean).join(" · "))}</span>${fin}` +
+        return `<li><a href="${esc(lienAuto(e))}" target="_blank" rel="noopener" lang="en">${esc(e.titre)} ↗</a><br><span class="dos-doux">${esc([e.revue, fmtJour(e.date)].concat(faits).filter(Boolean).join(" · "))}</span>${fin}${reponse(e)}` +
           (e.url_libre ? `<a class="dos-doux" href="${esc(e.url_libre)}" target="_blank" rel="noopener">${T("Texte libre ↗")}</a>` : "") + `</li>`;
       };
       const bloc = ([n, nom]) => {
@@ -1224,14 +1267,16 @@
           : `<p class="dos-doux">${T("Rien trouvé sur PubMed pour ces mots-clés.")}</p>`) + `</section>`;
       };
       const neuf = d.nouveaux || [];
-      return `<p class="dos-auto"><b>${T("Assemblé automatiquement, sans relecture humaine.")}</b> ${T("Les conclusions sont celles des auteurs, parfois plus favorables que leurs résultats. Des études importantes peuvent manquer.")}</p>` +
+      return `<p class="dos-auto"><b>${T("Assemblé automatiquement, sans relecture.")}</b> ${T("Les conclusions sont celles des auteurs, parfois plus favorables que leurs résultats. Des études importantes peuvent manquer.")}</p>` +
         `<p class="dos-date">${esc(T("Mis à jour le {0}", jour(d.maj)))}</p><p class="perso-actions"><button class="icone" type="button" data-dos="copier">${T("Copier")}</button></p>` +
+        consensus() +
         (neuf.length ? `<section><h3>${T("Nouveau dans votre veille")}</h3><ul class="dos-articles">${neuf.map((n) => ligneArticle(n, n.id, `<br><span class="dos-doux">${neufs.has(n.id) ? `<span class="badge nouveau">${T("Nouveau")}</span> ` : ""}${esc([n.revue, fmtJour(n.date)].filter(Boolean).join(" · "))}</span>`)).join("")}</ul></section>` : "") +
         NATURES().map(bloc).join("") +
         `<p class="dos-doux">${T("Type d'étude d'après PubMed. Synthèses et essais : les plus cités chaque année d'après OpenAlex, et les plus récents.")}</p>`;
     }
     function texteAuto() {
-      const l = [d.titre, T("Assemblé automatiquement, sans relecture humaine."), T("Mis à jour le {0}", jour(d.maj))];
+      const l = [d.titre, T("Assemblé automatiquement, sans relecture."), T("Mis à jour le {0}", jour(d.maj))];
+      if (consensusTexte().length) l.push("", T("Consensus").toUpperCase(), d.question, ...consensusTexte(), NOTE_CONSENSUS());
       NATURES().forEach(([n, nom]) => {
         const e = (d.listes || {})[n] || [];
         if (e.length) l.push("", nom.toUpperCase(), ...e.map((y) => `• ${y.titre} ${[y.revue, (y.date || "").slice(0, 4)].filter(Boolean).join(", ")}. ${lienAuto(y)}${y.conclusion ? "\n  " + (y.traduction || y.conclusion) : ""}`));

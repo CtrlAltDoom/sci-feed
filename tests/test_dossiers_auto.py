@@ -151,6 +151,51 @@ class Cas(unittest.TestCase):
         self.assertEqual(faux.completer.call_count, 2)
         self.assertIn("traduction", da.pour_le_site([])[0]["listes"]["essai"][0])
 
+    def test_consensus(self):
+        """Une réponse sans phrase recopiée est refusée, une réserve ne fait jamais un « oui », et pas de question = pas de consensus."""
+        fiche = lambda i, c: {"pmid": str(i), "titre": f"Trial {i}", "conclusion": c}
+        depart = lambda **k: da._sauver({"auto-a": dict({"id": "auto-a", "themes": ["a"], "noms": ["A"], "sujet": "x", "maj": J(1), "totaux": {}, "listes": {
+            "recommandation": [fiche(9, "Hypnosis should be offered to all of them.")], "synthese": [fiche(1, "Hypnosis is effective for chronic pain in adults.")],
+            "essai": [fiche(2, "Hypnosis may be effective for chronic pain in adults."), fiche(3, "Hypnosis was not better than usual care."),
+                      fiche(4, "Costs were lower in the hypnosis group overall."), {"pmid": "5", "titre": "Sans conclusion"}]}}, **k)})
+        rendre = lambda q, *r: mock.Mock(completer=mock.Mock(return_value=(json.dumps({"question": q, "items": [
+            {"id": f"c{i}", "reponse": a, "citation": c} for i, a, c in r]}), "m")))
+        lus = lambda: {e["pmid"]: e.get("avis") for l in da.charger()["auto-a"]["listes"].values() for e in l}
+        depart()
+        ia = rendre("L'hypnose réduit-elle la douleur ?", (0, "oui", "is effective for chronic pain in adults"), (1, "Oui", "may be effective for chronic pain in adults"),
+                    (2, "oui", "was clearly better than usual care"), (3, "autre question", ""))
+        self.assertEqual(da.juger({}, ia), 2)
+        self.assertEqual(lus(), {"9": None, "1": "oui", "2": "peut-etre", "3": None, "4": "autre question", "5": None})
+        ia2 = rendre("Une autre question ?", (0, "non", "was not better than usual care"))
+        self.assertEqual(da.juger({}, ia2), 1)                                             # seule la réponse refusée est redemandée
+        self.assertIn("L'hypnose réduit-elle la douleur ?", ia2.completer.call_args[0][0])
+        self.assertEqual((da.charger()["auto-a"]["question"], lus()["3"]), ("L'hypnose réduit-elle la douleur ?", "non"))
+        da.juger({}, ia2)
+        self.assertEqual(ia2.completer.call_count, 1)
+        site_ = da.pour_le_site([])[0]
+        self.assertEqual(site_["question"], "L'hypnose réduit-elle la douleur ?")
+        self.assertNotIn("essais_avis", site_["listes"]["essai"][0])
+        depart()
+        ia3 = rendre("")
+        da.juger({}, ia3); da.juger({}, ia3)
+        self.assertEqual((ia3.completer.call_count, da.pour_le_site([])[0]["question"]), (1, ""))
+        depart()
+        self.assertEqual(da.juger({}, mock.Mock(completer=mock.Mock(side_effect=RuntimeError("panne")))), 0)
+
+    def test_consensus_garde_d_une_semaine_a_l_autre(self):
+        http = Faux({"Randomized Controlled Trial": [brut(1, ["Randomized Controlled Trial"])]})
+        self.construire(http, etat("m_hypnose"))
+        tout = da.charger(); d = tout["auto-m-hypnose"]
+        d.update(question="Marche-t-elle ?", question_langue="fr", maj=J(8)); d["listes"]["essai"][0].update(avis="non", preuve="p")
+        da._sauver(tout)
+        self.construire(http, etat("m_hypnose"))
+        d = da.charger()["auto-m-hypnose"]
+        self.assertEqual((d["question"], d["listes"]["essai"][0]["avis"]), ("Marche-t-elle ?", "non"))
+        self.construire(http, etat("m_hypnose"), [dict(HYPNOSE, _groupes=[["hypnosis"]])])   # mots-clés changés : on repart de zéro
+        d = da.charger()["auto-m-hypnose"]
+        self.assertNotIn("question", d)
+        self.assertNotIn("avis", d["listes"]["essai"][0])
+
 
 class Muet(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a):
@@ -167,7 +212,9 @@ class TestEcran(unittest.TestCase):
                  "conclusion": "Hypnosis was not superior.", "traduction": "L'hypnose n'était pas supérieure.", "methode": {"oui": ["tirage"], "non": ["aveugle"]}}
         (cls.tmp / "data" / "dossiers-auto.json").write_text(json.dumps({"auto-hypnose--sii": {
             "id": "auto-hypnose--sii", "themes": ["hypnose", "sii"], "noms": ["Hypnose", "SII"], "sujet": "x", "maj": J(1),
-            "listes": {"recommandation": [], "synthese": [], "essai": [essai]}, "totaux": {"essai": {"total": 40, "depuis": 2017}}}}))
+            "question": "L'hypnose améliore-t-elle le SII ?",
+            "listes": {"recommandation": [], "synthese": [dict(essai, pmid=f"s{i}", titre=f"Review {i}", avis=a, preuve="Hypnosis was good") for i, a in enumerate(["oui", "oui", "oui", "peut-etre", "mitige", "autre question"])],
+                       "essai": [dict(essai, avis="non", preuve="Hypnosis was not superior")]}, "totaux": {"essai": {"total": 40, "depuis": 2017}}}}))
         a = core.nouvel_article(titre="A new randomized trial of hypnosis", resume="IBS and hypnosis. " * 20, doi="10.1/9", date=J(2),
                                 types=["Randomized Controlled Trial"], themes=["hypnose", "sii"])
         a["id"], a["ajoute_le"] = "doi:10.1/9", J(1)
@@ -206,8 +253,13 @@ class TestEcran(unittest.TestCase):
         p.click("#dossiers-acces")
         p.wait_for_selector(".dos-concl")
         t = p.inner_text("#dossier-corps")
-        for x in ("sans relecture humaine", "L'hypnose n'était pas supérieure.", "120 personnes", "tirage au sort", "depuis 2017", "Hypnosis <b>trial</b>", "A new randomized trial"):
+        for x in ("sans relecture.", "L'hypnose n'était pas supérieure.", "120 personnes", "tirage au sort", "depuis 2017", "Hypnosis <b>trial</b>", "A new randomized trial"):
             self.assertIn(x, t)
+        self.assertEqual([x.split() for x in p.locator(".cons-niveau").first.locator("li").all_inner_texts()],
+                         [["Oui", "60", "%", "(3)"], ["Peut-être", "20", "%", "(1)"], ["Mitigé", "20", "%", "(1)"], ["Non", "0", "%", "(0)"]])
+        self.assertIn("Non 1", p.locator(".cons-niveau").nth(1).inner_text())              # une seule étude : pas de pourcentage
+        self.assertNotIn("%", p.locator(".cons-niveau").nth(1).inner_text())
+        self.assertEqual(p.locator("summary:has-text('Dans le consensus')").count(), 6)
         self.assertLessEqual(p.evaluate("document.getElementById('dossier').scrollWidth"), 400)
         self.capture("dossier")
         self.assertEqual(self.erreurs, [])

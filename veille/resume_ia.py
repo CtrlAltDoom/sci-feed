@@ -525,6 +525,7 @@ def resumer(cfg: dict, client=None) -> int:
     log.info("IA : %d articles en attente, %d fiches à refaire, %d lots prévus", len(attente), len(refaire), len(lots))
     from . import dossiers, dossiers_auto       # import local : dossiers se sert de ce module
     dossiers_auto.traduire(cfg, client)             # conclusions des dossiers par thème : une question au plus
+    dossiers_auto.juger(cfg, client)                # consensus : une question par dossier, trois dossiers au plus
     dossiers.proposer(cfg, base, client)            # une question au plus, seulement s'il y a du nouveau dans un dossier
     for n, lot in enumerate(lots):
         if time.time() - debut > duree_max:
