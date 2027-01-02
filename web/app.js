@@ -1464,7 +1464,7 @@ Rends un SEUL objet JSON : {"question": "...", "concepts": [{"en": ["..."], "fr"
         return { pmid: t(p.querySelector("MedlineCitation > PMID")), titre: t(art.querySelector("ArticleTitle")), revue: t(art.querySelector("Journal > ISOAbbreviation")) || t(art.querySelector("Journal > Title")),
           annee: (date.match(/\b(19|20)\d\d\b/) || [""])[0], types, doi: t(p.querySelector('PubmedData > ArticleIdList > ArticleId[IdType="doi"]')).toLowerCase(),
           resume: [...art.querySelectorAll("Abstract > AbstractText")].map((a) => (a.getAttribute("Label") ? a.getAttribute("Label") + ": " : "") + t(a)).join(" "),
-          nature: types.some((x) => /Systematic Review|Meta-Analysis/.test(x)) ? "synthese" : types.includes("Randomized Controlled Trial") ? "essai" : types.some((x) => /Guideline/.test(x)) ? "recommandation" : "autre" };
+          nature: types.some((x) => /Systematic Review|Meta-Analysis/.test(x)) ? "synthese" : types.includes("Randomized Controlled Trial") ? "essai" : types.some((x) => /Guideline/.test(x)) ? "recommandation" : /systematic review|meta-?analysis/i.test(t(art.querySelector("ArticleTitle"))) ? "synthese" : "autre" };
       }).filter((a) => a.resume.length > 150 && !PAS_UNE_ETUDE.test(a.titre) && !a.types.some((x) => PAS_UN_TYPE.test(x)));
     }
     // la veille : les notions dans le titre, la fiche ou l'extrait (articles récents, preprints et HAL compris)
@@ -1583,8 +1583,8 @@ ${REGLE_PHRASES} 4 à 7 phrases : la réponse, la taille de l'effet si elle est 
     // la phrase complète de l'article, pour que la réserve coupée par l'IA (« …, although ») soit vue et affichée
     function phraseEntiere(resume, c) {
       const l = resume.split(/(?<=[.!?])\s+(?=[A-Z([])/);
-      for (let i = 0; i < l.length; i++) for (const t of [l[i], l.slice(i, i + 2).join(" ")]) if (mots_(t).includes(c)) return t.length <= 600 ? t.trim() : "";
-      return "";
+      const t = l.find((x) => mots_(x).includes(c)) || l.map((x, i) => x + " " + (l[i + 1] || "")).find((x) => mots_(x).includes(c)) || "";
+      return t.length <= 600 ? t.replace(/^[A-Z][A-Z ,&/]{4,40}: /, "").trim() : "";
     }
     const mots_ = (t) => " " + (String(t || "").normalize("NFKC").toLowerCase().match(/[\p{L}\p{N}]+/gu) || []).join(" ") + " ";
     const nombres = (t) => new Set((String(t).replace(/(\d)[, \u202f\u00a0](?=\d{3}(?!\d))/g, "$1").match(/\d+(?:[.,·]\d+)?/g) || []).map((x) => String(parseFloat(x.replace(/[,·]/, ".")))));

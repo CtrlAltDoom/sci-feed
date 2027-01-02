@@ -27,7 +27,7 @@ def article(pmid, type_, resume, titre=None):
 
 REMPLISSAGE = "Adults were followed for twelve weeks in several centres and symptoms were recorded every day by all of them. " * 2
 ETUDES = {"1": ("Meta-Analysis", "Hypnotherapy improved symptoms in 54% of patients. " + REMPLISSAGE), "2": ("Randomized Controlled Trial", "Hypnotherapy improved global symptoms of the bowel, although this may be due to chance. " + REMPLISSAGE),
-          "3": ("Randomized Controlled Trial", "There was no difference between the two groups. " + REMPLISSAGE), "4": ("Randomized Controlled Trial", "A study about something else entirely. " + REMPLISSAGE),
+          "3": ("Randomized Controlled Trial", "Patients may drop out early. There was no difference between the two groups. " + REMPLISSAGE), "4": ("Randomized Controlled Trial", "A study about something else entirely. " + REMPLISSAGE),
           "5": ("Retracted Publication", "Hypnotherapy cured every single patient in this trial. " + REMPLISSAGE)}
 MOTS = {"concepts": [{"en": ["hypnotherapy"], "fr": ["hypnose"]}, {"en": ["IBS", 'irritable" OR cancer'], "fr": ["SII"]}], "intervention": True, "question": "L'hypnose aide-t-elle dans le SII ?"}
 LONG = "Gut-directed hypnotherapy reduced abdominal pain compared with waiting list. " + REMPLISSAGE
@@ -139,6 +139,7 @@ class TestQuestion(unittest.TestCase):
         self.assertNotIn("chiffre", p.locator(".question-phrase").first.inner_text())
         self.assertIn("Peut-être 1", p.locator(".cons-niveau").nth(1).inner_text())     # réserve coupée par l'IA : phrase entière affichée, jamais un oui tout court
         self.assertIn("although this may be due to chance", t)
+        self.assertNotIn("drop out early", t)                                           # la phrase d'avant n'est pas prise
         self.assertNotIn("cured every", self.contenu)                                   # article rétracté : pas lu
         self.assertIn("54%", self.contenu)
         self.assertTrue(all('"irritable OR cancer"[tiab]' in x for x in self.termes), self.termes)
