@@ -5,6 +5,7 @@ import datetime as dt
 import json
 import math
 import time
+from concurrent.futures import ThreadPoolExecutor
 
 from . import sante, stockage
 from .core import RACINE, Base, Http, aujourd_hui, est_exclu, log, themes_correspondants
@@ -189,20 +190,18 @@ def collecter(cfg: dict) -> int:
         themes = sujets.ajouter_aux_themes(cfg, notifications.etat_appli())
     log.info("Collecte depuis le %s (%d thèmes)", depuis, len(themes))
 
-    recus = []
-    for nom, module in SOURCES_API.items():
-        if not cfg["sources"].get(nom, {}).get("actif", False):
-            continue
+    # les bases répondent en même temps (chacune à son rythme, thème après thème) : bien plus rapide la première fois
+    def chercher(nom: str, module) -> tuple[list[dict], int]:
         recul = fenetre(cfg, etat, nom, jour)
         if recul > normal:
             log.info("  %s : fenêtre élargie à %d jours", nom, recul)
         # fenêtre plus longue = plus de résultats : le plafond suit, sinon les plus anciens manquent
         reglages = dict(cfg, collecte=dict(c, max_par_requete=min(
             1000, c.get("max_par_requete", 150) * max(1, math.ceil(recul / max(1, normal))))))
-        echecs = 0
+        h, trouves, echecs = Http(cfg.get("contact_email", "")), [], 0
         for th in themes:
             try:
-                lot = module.collecter(reglages, http, th, jour - dt.timedelta(days=recul), jour)
+                lot = module.collecter(reglages, h, th, jour - dt.timedelta(days=recul), jour)
             except Exception as ex:  # une source en panne ne bloque jamais les autres
                 log.warning("  %s [%s] en échec : %s", nom, th["id"], ex)
                 sante.noter_source(nom, echec=True)
@@ -212,10 +211,19 @@ def collecter(cfg: dict) -> int:
             if nom in FILTRE_LOCAL or th.get("perso"):   # sujets de l'appli : mêmes règles que dans l'appli
                 # recherche plein texte trop large côté serveur : on revérifie les mots-clés du thème
                 lot = [a for a in lot if themes_correspondants(a, [th])]
-                log.info("    après filtrage local : %d", len(lot))
+                log.info("    %s [%s] après filtrage local : %d", nom, th["id"], len(lot))
             for a in lot:
                 a["themes"] = sorted(set(a["themes"]) | {th["id"]})
-            recus += lot
+            trouves += lot
+        return trouves, echecs
+
+    recus = []
+    actives = {nom: module for nom, module in SOURCES_API.items() if cfg["sources"].get(nom, {}).get("actif", False)}
+    with ThreadPoolExecutor(max_workers=max(1, len(actives))) as fils:
+        resultats = {nom: fils.submit(chercher, nom, module) for nom, module in actives.items()}
+    for nom, r in resultats.items():                 # toujours dans le même ordre
+        lot, echecs = r.result()
+        recus += lot
         if not echecs:
             etat.setdefault("sources_ok", {})[nom] = jour.isoformat()
         else:                       # premier échec : on retient d'où il faudra repartir

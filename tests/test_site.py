@@ -659,6 +659,40 @@ class TestSite(unittest.TestCase):
         self.assertFalse(p.locator("#accueil").evaluate("d => d.open"))          # déjà configurée : plus d'accueil
         ctx.close()
 
+    def test_installer_comme_une_application(self):
+        """Android : installation directe, proposée une seule fois ; iPhone : les gestes ; déjà installée : plus rien."""
+        def page(ua, avant=""):
+            ctx = self.navigateur.new_context(viewport={"width": 400, "height": 850}, service_workers="block", user_agent=ua)
+            self.addCleanup(ctx.close)
+            p = ctx.new_page()
+            p.on("pageerror", lambda e: self.erreurs.append(str(e)))
+            if avant:
+                p.add_init_script(avant)
+            p.goto(self.url); p.wait_for_selector(".carte")
+            return p
+        p = page("Mozilla/5.0 (Linux; Android 15) Chrome/140 Mobile")
+        self.assertTrue(p.locator("#propose-appli").is_visible())
+        p.evaluate("""() => { const e = new Event('beforeinstallprompt', { cancelable: true }); window.demandes = 0;
+            e.prompt = async () => { window.demandes++; }; e.userChoice = Promise.resolve({ outcome: 'accepted' }); window.dispatchEvent(e); }""")
+        p.click("#propose-oui")
+        self.assertEqual(p.evaluate("window.demandes"), 1)
+        p.evaluate("window.dispatchEvent(new Event('appinstalled'))")
+        self.assertIn("installé", p.inner_text("#annonce"))
+        p.reload(); p.wait_for_selector(".carte")
+        self.assertTrue(p.locator("#propose-appli").is_hidden())
+        p = page("Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) Safari/604.1")
+        p.click("#propose-oui")
+        self.assertTrue(p.locator("#appli-iphone").is_visible())
+        self.assertFalse(p.locator("#appli-android").is_visible() or p.locator("#appli-direct").is_visible())
+
+        p = page("Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X)", "Object.defineProperty(navigator, 'standalone', { value: true })")
+        self.assertTrue(p.locator("#propose-appli").is_hidden())
+        p.click("#perso-ouvrir")
+        self.assertTrue(p.locator("#sec-appli").is_hidden())
+        p = page("Mozilla/5.0 (Windows NT 10.0) Chrome/140")                     # ordinateur : dans les réglages seulement
+        self.assertTrue(p.locator("#propose-appli").is_hidden())
+        self.assertEqual(self.erreurs, [])
+
     def test_masquer_les_etudes_pas_encore_relues(self):
         """Étiquette claire ; réglage gardé : cache ces études partout, sauf favoris et choix explicite du type."""
         ctx = self.navigateur.new_context(viewport={"width": 400, "height": 850}, service_workers="block")

@@ -87,6 +87,8 @@
 </header>
 
 <div class="alerte" id="alerte-veille" hidden></div>
+<div class="alerte propose-appli" id="propose-appli" hidden>Gardez SciFeed sous la main : installez-la comme une application.
+  <span><button class="icone" type="button" id="propose-oui">Installer</button> <button class="lien" type="button" id="propose-non">Non merci</button></span></div>
 
 <dialog class="perso" id="perso">
   <form method="dialog" class="perso-tete">
@@ -141,6 +143,17 @@
     </ol>
     <p class="perso-aide" id="notifs-message" role="status"></p>
     <p class="perso-aide">Gardez ce nom pour vous : toute personne qui le connaît peut lire vos notifications. Pour les arrêter, supprimez le canal dans ntfy.</p>
+  </details>
+
+  <details class="perso-section" id="sec-appli">
+    <summary>Installer comme une application <span class="sec-resume" id="appli-resume"></span></summary>
+    <p class="perso-aide">SciFeed s'ouvre alors depuis sa propre icône, sans passer par le navigateur. Rien à télécharger dans une boutique.</p>
+    <p class="perso-actions" id="appli-direct" hidden><button class="icone" type="button" id="appli-installer">Installer l'application</button></p>
+    <ul class="perso-etapes" id="appli-gestes">
+      <li id="appli-android"><b>Android :</b> dans Chrome, menu <b>⋮</b>, puis « Installer l'application » ou « Ajouter à l'écran d'accueil ».</li>
+      <li id="appli-iphone"><b>iPhone, iPad :</b> dans Safari, touchez le bouton de partage (s'il n'est pas visible : <b>•••</b>, puis « Partager »). Descendez, puis « Sur l'écran d'accueil » et « Ajouter ». L'icône démarre à vide : ouvrez-la et reconnectez-la à votre coffre dans « Synchronisation entre appareils ».</li>
+      <li id="appli-ordi"><b>Ordinateur :</b> dans Chrome ou Edge, petite icône d'installation à droite de l'adresse.</li>
+    </ul>
   </details>
 
   <details class="perso-section" id="sec-ia">

@@ -1675,11 +1675,43 @@
       (flux.length ? `<li><b>Flux suivis directement</b> : ${flux.map(esc).join(", ")}</li>` : "");
   }
 
+  // ---------- installer comme une application ----------
+  // Chrome et Edge proposent l'installation directe (beforeinstallprompt) ; ailleurs (iPhone), on montre les gestes.
+  const appli = (() => {
+    const CLE = nomStockage("veille-appli-vue");
+    let invite = null, faite = false;
+    const installee = () => faite || navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
+    const iphone = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    const android = /Android/.test(navigator.userAgent);
+    const vue = () => { try { return !!localStorage.getItem(CLE); } catch (e) { return true; } };
+    const noter = () => { try { localStorage.setItem(CLE, "1"); } catch (e) { } };
+    function afficher() {
+      $("sec-appli").hidden = installee();
+      $("appli-direct").hidden = !invite; $("appli-gestes").hidden = !!invite;
+      $("appli-android").hidden = iphone; $("appli-iphone").hidden = android; $("appli-ordi").hidden = iphone || android;
+      $("propose-appli").hidden = installee() || vue() || !(iphone || android);      // sur téléphone, une seule fois
+    }
+    async function installer() {
+      if (!invite) {                                       // pas d'installation directe : les gestes, dans les réglages
+        $("perso-ouvrir").click(); $("sec-appli").open = true; $("sec-appli").scrollIntoView({ block: "start" }); return;
+      }
+      const i = invite; invite = null;                     // une invitation ne sert qu'une fois
+      try { await i.prompt(); await i.userChoice; } catch (e) { /* refusée */ }
+      afficher();
+    }
+    window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); invite = e; afficher(); });
+    window.addEventListener("appinstalled", () => { faite = true; invite = null; noter(); afficher(); annoncer("C'est installé : cherchez l'icône parmi vos applications."); });
+    $("appli-installer").addEventListener("click", installer);
+    $("propose-oui").addEventListener("click", () => { noter(); installer(); afficher(); });
+    $("propose-non").addEventListener("click", () => { noter(); afficher(); });
+    return { afficher };
+  })();
+
   // ce qu'on voit sur chaque rubrique repliée des réglages
   function majResumes() {
     const n = mesSujets().length, c = Object.keys(etat.cachees).filter((k) => etat.cachees[k]).length;
     $("sujets-resume").textContent = [n ? `${n} à moi` : "", c ? `${c} masquée${c > 1 ? "s" : ""}` : ""].filter(Boolean).join(" · ");
-    majNotifs(); majIA(); majSources();
+    appli.afficher(); majNotifs(); majIA(); majSources();
     $("apparence-resume").textContent = $("fond-resume").textContent ? "Fond : " + $("fond-resume").textContent : "";
     $("gouts-actif").checked = !gouts.coupe();
     $("sans-preprints").checked = sansPreprints();
@@ -2239,6 +2271,7 @@
     dossiers.brancher();
     sync.demarrer();
     accueil.peutEtre();                   // nouvelle veille sans aucun thème : écran d'accueil
+    appli.afficher();
     setTimeout(chargerArchive, 300);      // après le premier affichage
     window.addEventListener("hashchange", suivreArticle);            // appli déjà ouverte
     suivreArticle();
