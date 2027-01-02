@@ -818,7 +818,7 @@
         Object.assign(st, { id: a.id, morceaux: [], i: 0, etat: "lecture", mode: "mp3" });
         l.src = a.audio;
         if (session && "MediaMetadata" in window) {
-          session.metadata = new MediaMetadata({ title: (a.fiche && a.fiche.titre_court) || a.titre, artist: "SciFeed",
+          session.metadata = new MediaMetadata({ title: (a.fiche && a.fiche.titre_court) || a.titre, artist: "SciFeed Prime",
             album: a.revue || "", artwork: [{ src: "icone-192.png", sizes: "192x192", type: "image/png" }] });
         }
         majBoutons(); majSession();
@@ -1654,7 +1654,7 @@
     const n = (v.titres || []).length, min = Math.max(1, Math.round((v.duree || 0) / 60));
     $("audio-jour-info").textContent = `${n} article${n > 1 ? "s" : ""} · ${min} min`;
     const jour = new Date(v.jour + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" });
-    const piste = { id: "jour:" + v.jour, audio: v.fichier, titre: `SciFeed — veille du ${jour}`, revue: "Audio du jour", fiche: null };
+    const piste = { id: "jour:" + v.jour, audio: v.fichier, titre: `SciFeed Prime — veille du ${jour}`, revue: "Audio du jour", fiche: null };
     $("audio-jour").addEventListener("click", () => ecoute.basculer(piste));
     $("audio-jour-stop").addEventListener("click", () => ecoute.arreter());
     boite.hidden = false;
@@ -2125,7 +2125,7 @@
       const m = { id: id || (tri ? "k_apercu" : "m_apercu"), mots: d.mots, titre: d.titre, motifs: d.mots.map(motif) };
       const n = DATA.articles.filter((a) => correspond(m, a, texteArticle(a))).length;
       const attente = DATA.articles.some(sansDetails);
-      $("sujet-apercu").textContent = `${n} article${n > 1 ? "s" : ""} déjà dans SciFeed ${n > 1 ? "correspondent" : "correspond"}` +
+      $("sujet-apercu").textContent = `${n} article${n > 1 ? "s" : ""} déjà dans SciFeed Prime ${n > 1 ? "correspondent" : "correspond"}` +
         (attente && !d.titre ? " (recherche dans les abstracts en cours…)" : ".");
       if (attente && !d.titre) chargerDetails(DATA.articles).then(() => { if (dlg().open) apercu(); }, () => { });
     };

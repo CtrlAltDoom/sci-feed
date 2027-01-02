@@ -150,7 +150,7 @@ def message(cfg: dict, recos: list[dict], etudes: list[dict], mois: int) -> tupl
                     lignes.append(f"   {repere}")
         texte = "\n".join(lignes)
         if len(texte.encode("utf-8")) <= OCTETS or len(recos) + len(etudes) <= 1:
-            return f"SciFeed : bilan du mois ({_mois(mois)})", texte, recos + etudes
+            return f"SciFeed Prime : bilan du mois ({_mois(mois)})", texte, recos + etudes
         (etudes or recos).pop()
 
 

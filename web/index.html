@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1f5f5b">
 <meta name="color-scheme" content="light dark">
-<title>SciFeed</title>
+<title>SciFeed Prime</title>
 <link rel="alternate" type="application/rss+xml" title="Flux RSS" href="feed.xml">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="favicon-64.png" type="image/png" sizes="64x64">
@@ -20,7 +20,7 @@
     <div class="marque">
       <div class="titre-ligne" style="display:flex;align-items:center;gap:8px">
         <img src="logo.png" alt="" class="logo" width="28" height="28" style="display:block;flex:none;border-radius:6px">
-        <h1 id="titre">SciFeed</h1>
+        <h1 id="titre">SciFeed Prime</h1>
       </div>
       <p class="maj" id="maj"></p>
     </div>
@@ -87,7 +87,7 @@
 </header>
 
 <div class="alerte" id="alerte-veille" hidden></div>
-<div class="alerte propose-appli" id="propose-appli" hidden>Gardez SciFeed sous la main : installez-la comme une application.
+<div class="alerte propose-appli" id="propose-appli" hidden>Gardez SciFeed Prime sous la main : installez-la comme une application.
   <span><button class="icone" type="button" id="propose-oui">Installer</button> <button class="lien" type="button" id="propose-non">Non merci</button></span></div>
 
 <dialog class="perso" id="perso">
@@ -172,7 +172,7 @@
 
   <details class="perso-section" id="sec-appli">
     <summary>Installer comme une application <span class="sec-resume" id="appli-resume"></span></summary>
-    <p class="perso-aide">SciFeed s'ouvre alors depuis sa propre icône, sans passer par le navigateur. Rien à télécharger dans une boutique.</p>
+    <p class="perso-aide">SciFeed Prime s'ouvre alors depuis sa propre icône, sans passer par le navigateur. Rien à télécharger dans une boutique.</p>
     <p class="perso-actions" id="appli-direct" hidden><button class="icone" type="button" id="appli-installer">Installer l'application</button></p>
     <ol class="gestes-tel" id="appli-iphone" hidden>
       <li id="appli-copier-ligne"><button class="icone" type="button" id="appli-copier">Copier ma clé</button> <span id="appli-copiee" role="status"></span><br><small>Elle servira une seule fois, à la fin.</small></li>
@@ -221,8 +221,8 @@
     <p class="perso-aide" id="sync-gist" hidden>Votre synchronisation par « gist » continue de marcher : rien à faire, et une clé <code>ghp_</code> (droit « gist ») se colle ci-dessous comme avant. Le coffre privé est un choix : si vous y passez, mettez d'abord sa clé dans le secret <code>DONNEES_TOKEN</code> de la veille, puis connectez tous vos appareils ; sinon la collecte de la nuit ne verrait plus vos nouveaux favoris.</p>
     <div id="sync-off">
       <ol class="perso-etapes">
-        <li><a id="coffre-creer" href="https://github.com/new?name=sci-feed-donnees&amp;visibility=private&amp;description=SciFeed%20%3A%20coffre%20priv%C3%A9%20de%20l%27appli%20(ne%20pas%20rendre%20public)" target="_blank" rel="noopener">Créer mon coffre privé ↗</a> : le nom est déjà rempli. Vérifiez que <b>Private</b> est coché, puis « Create repository ». Une seule fois, pas sur chaque appareil.</li>
-        <li><a id="coffre-cle" href="https://github.com/settings/personal-access-tokens/new?name=SciFeed%20coffre&amp;description=Synchronisation%20de%20l%27appli%20SciFeed%20(coffre%20priv%C3%A9%20seulement)&amp;expires_in=none&amp;contents=write" target="_blank" rel="noopener">Créer ma clé du coffre ↗</a> : tout est prérempli (droit « Contents » seulement, sans date d'expiration). Il reste un choix : dans « Repository access », prenez « Only select repositories », puis votre coffre. Enfin « Generate token ».</li>
+        <li><a id="coffre-creer" href="https://github.com/new?name=sci-feed-donnees&amp;visibility=private&amp;description=SciFeed%20Prime%20%3A%20coffre%20priv%C3%A9%20de%20l%27appli%20(ne%20pas%20rendre%20public)" target="_blank" rel="noopener">Créer mon coffre privé ↗</a> : le nom est déjà rempli. Vérifiez que <b>Private</b> est coché, puis « Create repository ». Une seule fois, pas sur chaque appareil.</li>
+        <li><a id="coffre-cle" href="https://github.com/settings/personal-access-tokens/new?name=SciFeed%20Prime%20coffre&amp;description=Synchronisation%20de%20l%27appli%20SciFeed%20Prime%20(coffre%20priv%C3%A9%20seulement)&amp;expires_in=none&amp;contents=write" target="_blank" rel="noopener">Créer ma clé du coffre ↗</a> : tout est prérempli (droit « Contents » seulement, sans date d'expiration). Il reste un choix : dans « Repository access », prenez « Only select repositories », puis votre coffre. Enfin « Generate token ».</li>
         <li>Copiez la clé (elle commence par <code>github_pat_</code>) et collez-la ici :</li>
       </ol>
       <p class="perso-actions">
@@ -254,10 +254,10 @@
   </details>
   <details class="perso-section" id="sec-histoire" hidden>
     <summary>Mises à jour et nouveautés <span class="sec-resume" id="histoire-resume"></span></summary>
-    <p class="perso-aide">SciFeed se met à jour toute seule : rien à installer. <span id="histoire-total"></span></p>
+    <p class="perso-aide">SciFeed Prime se met à jour toute seule : rien à installer. <span id="histoire-total"></span></p>
     <div id="histoire-liste"></div>
   </details>
-  <p class="perso-aide perso-partage">Un collègue veut sa propre veille, avec ses thèmes ? <a href="https://ctrlaltdoom.github.io/Veilleuse/installer.html" target="_blank" rel="noopener">Installer Veilleuse<!--nom gardé--> pas à pas ↗</a> (gratuit, autour de 10 minutes).</p>
+  <p class="perso-aide perso-partage">Un collègue veut sa propre veille, avec ses thèmes ? <a href="https://ctrlaltdoom.github.io/Veilleuse/installer.html" target="_blank" rel="noopener">Installer Open SciFeed<!--nom gardé--> pas à pas ↗</a> (gratuit, autour de 10 minutes).</p>
 </dialog>
 
 <dialog class="perso accueil" id="accueil" aria-labelledby="accueil-titre">

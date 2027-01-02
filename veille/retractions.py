@@ -59,7 +59,7 @@ def alerter(cfg: dict, articles: list[dict]) -> bool:
         return False
     from . import sante
     liste = "\n".join(f"• {a.get('titre', '')[:140]}" for a in articles[:10])
-    titre = ("⚠️ SciFeed : un de tes favoris a été rétracté" if len(articles) == 1
-             else f"⚠️ SciFeed : {len(articles)} de tes favoris ont été rétractés")
+    titre = ("⚠️ SciFeed Prime : un de tes favoris a été rétracté" if len(articles) == 1
+             else f"⚠️ SciFeed Prime : {len(articles)} de tes favoris ont été rétractés")
     return sante.envoyer_ntfy(cfg, titre, liste + "\n\nTouche pour voir la notice.", 4, ["warning"],
                               articles[0].get("url") or "")

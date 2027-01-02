@@ -2,7 +2,7 @@
 
 Chaque passage quotidien note ce qu'il a obtenu (data/sante.json) : résultats et échecs par source,
 nouveaux articles, fiches IA rédigées, file d'attente. Si un problème dure, une notification ntfy
-« ⚠️ SciFeed » part (au plus une fois par jour, rappel tous les 7 jours si ça persiste), puis une
+« ⚠️ SciFeed Prime » part (au plus une fois par jour, rappel tous les 7 jours si ça persiste), puis une
 notification « ✅ » quand tout est revenu dans l'ordre.
 """
 from __future__ import annotations
@@ -185,13 +185,13 @@ def alerter(cfg: dict, actuels: dict[str, str], etat: dict | None = None) -> str
     try:
         if nouveaux:
             texte = "\n".join(f"• {m}" for m in actuels.values())
-            if envoyer_ntfy(cfg, "⚠️ SciFeed : quelque chose ne va pas", texte, 4, ["warning"], _lien_actions()):
+            if envoyer_ntfy(cfg, "⚠️ SciFeed Prime : quelque chose ne va pas", texte, 4, ["warning"], _lien_actions()):
                 for k in actuels:
                     if k in nouveaux:
                         connus[k] = auj.isoformat()
                 resultat = "alerte"
         elif resolus and not actuels:
-            if envoyer_ntfy(cfg, "✅ SciFeed : tout est rentré dans l'ordre",
+            if envoyer_ntfy(cfg, "✅ SciFeed Prime : tout est rentré dans l'ordre",
                             "Les problèmes signalés ont disparu.", 3, ["white_check_mark"]):
                 resultat = "retabli"
         for k in resolus:

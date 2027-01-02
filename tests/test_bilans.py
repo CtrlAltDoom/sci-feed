@@ -91,7 +91,7 @@ class TestBilans(unittest.TestCase):
 
     def test_envoi_une_fois_par_mois(self):
         [e] = self.notifier(2)
-        self.assertEqual(e["title"], "SciFeed : bilan du mois (décembre)")
+        self.assertEqual(e["title"], "SciFeed Prime : bilan du mois (décembre)")
         self.assertLess(e["message"].index("Recommandations"), e["message"].index("Études les plus solides"))
         self.assertIn("delay", e)                                       # sonne à 7 h, comme les autres
         self.assertEqual(e["click"], "https://exemple.org/v/#mois=doi%3A10.1%2F3%2Cb,doi%3A10.1%2F1%2Cb,doi%3A10.1%2F2%2Cb")
@@ -142,7 +142,7 @@ class TestBilans(unittest.TestCase):
         with mock.patch.object(bilans.selection, "aujourd_hui", lambda: dt.date(2026, 12, 12)):
             self.notifier(1)
         [e] = self.envois
-        self.assertEqual(e["title"], "SciFeed : 2 articles ce matin")
+        self.assertEqual(e["title"], "SciFeed Prime : 2 articles ce matin")
         self.assertIn("#matin=doi%3A", e["click"])
 
 

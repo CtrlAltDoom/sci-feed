@@ -1,6 +1,6 @@
 {
-  "name": "SciFeed",
-  "short_name": "SciFeed",
+  "name": "SciFeed Prime",
+  "short_name": "SciFeed Prime",
   "description": "Veille scientifique quotidienne avec fiches de lecture",
   "lang": "fr",
   "start_url": "./",

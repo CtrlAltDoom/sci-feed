@@ -26,6 +26,8 @@ h1 { font-size: 1.15rem; margin: 0; letter-spacing: -.01em; }
 .marque { min-width: 0; }
 .titre-ligne { display: flex; align-items: center; gap: 8px; }
 .titre-ligne h1 { font-size: 1.3rem; white-space: nowrap; }
+/* petit téléphone : le nom passe sur deux lignes au lieu d'être coupé ou de passer sous les boutons */
+@media (max-width: 480px) { .titre-ligne h1 { font-size: 1.08rem; line-height: 1.1; white-space: normal; } }
 .logo { flex: none; display: block; }
 @media (prefers-color-scheme: dark) { .logo { filter: invert(1); } }
 .boutons { display: flex; gap: 6px; align-items: center; flex: none; }

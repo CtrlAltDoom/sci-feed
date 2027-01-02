@@ -208,7 +208,7 @@ def resume_semaine(cfg: dict, base, etat: dict, maintenant: dt.datetime, essai: 
         ligne = f"{i}. {f.get('titre_court') or _couper(a.get('titre', ''), 80)}"
         phrase = f.get("conclusion_simple") or f.get("verdict")
         lignes.append(ligne + (f"\n   {_couper(phrase, 110)}" if phrase else ""))
-    titre = f"SciFeed : les {len(lignes)} articles de la semaine"
+    titre = f"SciFeed Prime : les {len(lignes)} articles de la semaine"
     corps = "\n".join(lignes)
     if essai:
         print(f"\n[{titre}]\n{corps}")
@@ -469,7 +469,7 @@ def notifier(cfg: dict, essai: bool = False, forcer: bool = False, client=None,
     if n.get("format", "par_article") == "resume":
         corps = "\n\n".join(f"{i}. {t}\n{m.splitlines()[0] if m else ''}" for i, (_, t, m) in enumerate(textes, 1))
         from .bilans import lien_liste
-        messages = [{"title": f"SciFeed : {len(textes)} article{'s' if len(textes) > 1 else ''} ce matin", "message": corps,
+        messages = [{"title": f"SciFeed Prime : {len(textes)} article{'s' if len(textes) > 1 else ''} ce matin", "message": corps,
                      "click": lien_liste(site, "matin", [a for a, _, _ in textes]) or textes[0][0].get("url", ""), "tags": ["books"]}]
         if action_audio:
             messages[0]["actions"] = action_audio

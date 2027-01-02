@@ -3,8 +3,8 @@
 #  C'est le SEUL fichier à modifier pour adapter l'outil.
 # ============================================================
 
-titre: "SciFeed"
-nom_appli: "SciFeed"   # nom sous l'icône et dans les notifications (le moteur partagé s'appelle Veilleuse)
+titre: "SciFeed Prime"
+nom_appli: "SciFeed Prime"   # nom sous l'icône et dans les notifications (le moteur partagé s'appelle Open SciFeed)
 contact_email: ""   # demandé par PubMed / OpenAlex ; laissé vide ici, fourni par le secret CONTACT_EMAIL
 
 collecte:

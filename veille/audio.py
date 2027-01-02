@@ -326,7 +326,7 @@ def selection_enregistree(jour: dt.date) -> list[str] | None:
 
 CONSIGNES_SCRIPT = """Tu écris le texte d'une courte chronique audio, lue par une voix de synthèse, pour un {profil}
 Objectif : 3 à 5 minutes à l'oral, soit 450 à 700 mots au total.
-- Commence par une introduction très courte : « Bonjour, voici la veille SciFeed du {date}. » puis annonce le nombre d'articles.
+- Commence par une introduction très courte : « Bonjour, voici la veille SciFeed Prime du {date}. » puis annonce le nombre d'articles.
 - Pour chaque article, 3 à 5 phrases simples : le sujet, la population, le résultat principal, le niveau de preuve
   (dit en mots : étude préliminaire, essai randomisé solide…) et l'intérêt pour la pratique clinique.
 - Transitions naturelles entre les articles (« Deuxième étude… », « On change de sujet… »). Termine par une phrase de conclusion brève.
@@ -360,7 +360,7 @@ ORDINAUX = ["Premier article", "Deuxième article", "Troisième article", "Quatr
 def script_secours(articles: list[dict], jour: dt.date) -> str:
     """Sans IA : titre court, verdict et conclusion simple de chaque fiche, avec des transitions."""
     n = len(articles)
-    morceaux_txt = [f"Bonjour, voici la veille SciFeed du {date_parlee(jour)}. "
+    morceaux_txt = [f"Bonjour, voici la veille SciFeed Prime du {date_parlee(jour)}. "
                     f"{'Un article' if n == 1 else f'{n} articles'} aujourd'hui."]
     for i, a in enumerate(articles):
         f = a.get("fiche") or {}
@@ -375,7 +375,7 @@ def script_secours(articles: list[dict], jour: dt.date) -> str:
         if a.get("preprint"):
             phrases.append("Attention, cette étude n'a pas encore été relue par des experts.")
         morceaux_txt.append(" ".join(phrases))
-    morceaux_txt.append("C'est tout pour aujourd'hui. Les fiches complètes sont dans l'appli SciFeed. Bonne journée.")
+    morceaux_txt.append("C'est tout pour aujourd'hui. Les fiches complètes sont dans l'appli SciFeed Prime. Bonne journée.")
     return "\n\n".join(morceaux_txt)
 
 

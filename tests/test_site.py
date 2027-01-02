@@ -309,7 +309,7 @@ class TestSite(unittest.TestCase):
         self.assertIn("Pause", bouton.text_content())
         self.assertEqual(p.evaluate("__joue"), ["audio/arfid.mp3"])
         self.assertEqual(p.evaluate("__dit"), [])                                 # pas de synthèse vocale
-        self.assertEqual(p.evaluate("navigator.mediaSession.metadata && navigator.mediaSession.metadata.artist"), "SciFeed")
+        self.assertEqual(p.evaluate("navigator.mediaSession.metadata && navigator.mediaSession.metadata.artist"), "SciFeed Prime")
         bouton.click()                                                            # pause, puis reprise
         self.assertIn("Reprendre", bouton.text_content())
         bouton.click()

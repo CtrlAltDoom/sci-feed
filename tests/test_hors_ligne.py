@@ -693,7 +693,7 @@ class TestVeille(unittest.TestCase):
             self.assertEqual(envois.pop()["delay"], str(int(sept_h.timestamp())))
         self.assertEqual(len(envois), 1)
         m = envois[0]["message"]
-        self.assertEqual(envois[0]["title"], "SciFeed : les 8 articles de la semaine")  # 7 derniers jours (0 à 7)
+        self.assertEqual(envois[0]["title"], "SciFeed Prime : les 8 articles de la semaine")  # 7 derniers jours (0 à 7)
         self.assertTrue(m.startswith("1. Titre court"))
         self.assertNotIn("Titre court 9", m)                     # trop ancien, même très pertinent
         self.assertEqual(envois[0]["priority"], 3)

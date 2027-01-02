@@ -241,7 +241,7 @@ class TestAudioDuJour(_Bac):
         fige.start()
         self.addCleanup(fige.stop)
         s = audio.script_secours(base.articles[:2], jour)
-        self.assertTrue(s.startswith("Bonjour, voici la veille SciFeed du dimanche 22 novembre. 2 articles"))
+        self.assertTrue(s.startswith("Bonjour, voici la veille SciFeed Prime du dimanche 22 novembre. 2 articles"))
         self.assertIn("Premier article : Étude 1. Double le taux de répondeurs. Piste 1 à confirmer.", s)
         self.assertIn("Deuxième article : Étude 2.", s)
         self.assertNotIn("Piste 3", s)

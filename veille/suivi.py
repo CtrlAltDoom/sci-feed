@@ -530,8 +530,8 @@ def signaler(cfg: dict, suivi: dict, base: list[dict]) -> bool:
     if concernes:
         lignes = "\n".join(f"• {a.get('titre', '')[:140]}\n  {_libelle(l)} : {_precision(l)}\n  {_adresse(l)}".rstrip()
                            for a, l in concernes[:10])
-        titre = ("📄 SciFeed : un de tes favoris a été publié" if len(concernes) == 1
-                 else f"📄 SciFeed : {len(concernes)} de tes favoris ont été publiés")
+        titre = ("📄 SciFeed Prime : un de tes favoris a été publié" if len(concernes) == 1
+                 else f"📄 SciFeed Prime : {len(concernes)} de tes favoris ont été publiés")
         # toucher la notification : la fiche dans SciFeed, comme celles du matin ; l'adresse de l'éditeur est
         # dans le texte (le lien n'arrive sur la fiche qu'à la collecte suivante)
         site, (a, l) = notifications.adresse_site(cfg), concernes[0]
