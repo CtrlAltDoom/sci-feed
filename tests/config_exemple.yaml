@@ -376,6 +376,8 @@ sources:
     actif: true             # index ouvert, toutes disciplines (bon pour la psychologie hors PubMed)
   clinicaltrials:
     actif: true             # nouveaux essais enregistrés (ClinicalTrials.gov)
+  hal:
+    actif: true             # archive ouverte française : thèses, mémoires, articles de l'année
   rss:
     actif: true
     # Flux de revues : chaque article est filtré avec vos thèmes.

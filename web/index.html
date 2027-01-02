@@ -122,6 +122,28 @@
     <p class="perso-aide">Gardez ce nom pour vous : toute personne qui le connaît peut lire vos notifications. Pour les arrêter, supprimez le canal dans ntfy.</p>
   </details>
 
+  <details class="perso-section" id="sec-ia">
+    <summary>IA et résumés en français <span class="sec-resume" id="ia-resume"></span></summary>
+    <p class="perso-aide" id="ia-etat"></p>
+    <p class="perso-aide">Une seule clé suffit. Si vous en mettez plusieurs, les services sont essayés dans cet ordre : le suivant sert de secours quand le premier a atteint sa limite du jour.</p>
+    <ol class="perso-etapes ia-liste" id="ia-liste"></ol>
+    <div id="ia-guide" hidden>
+      <p class="perso-groupe" id="ia-titre"></p>
+      <p class="perso-aide" id="ia-note"></p>
+      <ol class="perso-etapes">
+        <li id="ia-creer"><a id="ia-obtenir" target="_blank" rel="noopener">Créer ma clé ↗</a>, puis copiez-la.</li>
+        <li id="ia-autre" hidden>Recopiez ces deux informations depuis la documentation du service :
+          <input type="url" id="ia-url" class="ia-champ" placeholder="https://api.exemple.com/v1" aria-label="Adresse du service" autocomplete="off">
+          <input type="text" id="ia-modele" class="ia-champ" placeholder="nom du modèle" aria-label="Nom du modèle" maxlength="120" autocomplete="off"></li>
+        <li><a id="ia-github" target="_blank" rel="noopener">Ouvrir vos clés sur GitHub ↗</a> Cherchez <code id="ia-secret"></code> dans la liste <b>Repository secrets</b>.
+          <br>Il y est : touchez le crayon, collez la clé, puis <b>Update secret</b>.
+          <br>Il n'y est pas : touchez <b>New repository secret</b>. Dans <b>Name</b>, collez ce nom <button class="lien" type="button" id="ia-copier">Copier le nom</button>, dans <b>Secret</b>, collez la clé, puis <b>Add secret</b>.</li>
+      </ol>
+    </div>
+    <p class="perso-aide" id="ia-message" role="status"></p>
+    <p class="perso-aide">Vos changements servent dès la prochaine recherche, cette nuit. Pour arrêter un service, supprimez sa ligne sur la page GitHub des clés.</p>
+  </details>
+
   <details class="perso-section" id="sec-sources">
     <summary>Où sont cherchées les études <span class="sec-resume" id="sources-resume"></span></summary>
     <p class="perso-aide">Chaque nuit, vos thèmes sont cherchés dans ces bases gratuites. Une étude trouvée à plusieurs endroits n'apparaît qu'une fois.</p>

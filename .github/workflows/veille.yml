@@ -120,6 +120,7 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          AUTRE_API_KEY: ${{ secrets.AUTRE_API_KEY }}        # facultatif : service IA ajouté dans les réglages de l'appli
           NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
@@ -157,6 +158,7 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          AUTRE_API_KEY: ${{ secrets.AUTRE_API_KEY }}        # facultatif : service IA ajouté dans les réglages de l'appli
           SYNC_GIST_ID: ${{ secrets.SYNC_GIST_ID }}
           DONNEES_TOKEN: ${{ secrets.DONNEES_TOKEN }}        # coffre privé (favoris, lus, sujets…) : remplace les gists
           COFFRE: ${{ vars.COFFRE }}                         # facultatif : autre nom que <vous>/sci-feed-donnees

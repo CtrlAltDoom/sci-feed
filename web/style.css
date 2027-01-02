@@ -396,3 +396,5 @@ html.verre .icone:not([aria-expanded="true"]):not([aria-pressed="true"]) { backg
   #impression h3 { break-after: avoid; }
 }
 .perso .icone:disabled { opacity: .5; cursor: default; }
+.ia-liste li { margin-bottom: 8px; } .ia-liste .lien { margin-left: 8px; }
+.ia-champ { display: block; width: 100%; box-sizing: border-box; font: inherit; margin: 6px 0; padding: 7px 10px; border: 1px solid rgba(128,128,128,.45); border-radius: 10px; background: transparent; color: inherit; }

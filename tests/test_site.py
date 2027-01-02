@@ -684,6 +684,19 @@ class TestSite(unittest.TestCase):
         p.click("#sec-sources summary")
         for nom in ("PubMed", "Europe PMC", "OpenAlex", "ClinicalTrials.gov"):
             self.assertIn(nom, p.inner_text("#sources-liste"))
+        self.assertIn("HAL", p.inner_text("#sources-liste"))
+        p.click("#sec-ia summary")                                               # clé IA : l'appli guide vers le secret GitHub
+        self.assertTrue(p.locator("#ia-guide").is_hidden())
+        p.click('[data-ia="MISTRAL_API_KEY"]')
+        self.assertEqual(p.inner_text("#ia-secret"), "MISTRAL_API_KEY")
+        self.assertIn("mistral.ai", p.get_attribute("#ia-obtenir", "href"))
+        p.click('[data-ia="AUTRE_API_KEY"]')                                     # un service de plus, au choix
+        p.fill("#ia-url", "https://api.exemple.com/v1"); p.fill("#ia-modele", "grand-modele"); p.press("#ia-modele", "Tab")
+        self.assertIn("Service enregistré", p.inner_text("#ia-message"))
+        premier = p.locator("#ia-liste b").nth(0).inner_text()
+        while p.locator('[data-ia-monter="MISTRAL_API_KEY"]').count():           # Mistral passe en tête
+            p.click('[data-ia-monter="MISTRAL_API_KEY"]')
+        self.assertEqual(p.locator("#ia-liste b").all_inner_texts()[:2], ["Mistral", premier])
         p.click("#sec-notifs summary")
         self.assertTrue(p.locator("#notifs-sync").is_visible())                  # pas de coffre : rien à créer
         self.assertTrue(p.locator("#notifs-creer").is_disabled())
@@ -711,8 +724,12 @@ class TestSite(unittest.TestCase):
         for e, attendu in ((etat, canal), ({"reglages": {"canal": "a b"}}, "ancien"), (None, "ancien")):
             with mock.patch.dict(os.environ, {"NTFY_TOPIC": "ancien", "GITHUB_ACTIONS": ""}), \
                     mock.patch.object(notifications, "etat_configure", lambda: True), mock.patch.object(notifications, "etat_appli", lambda: e):
-                principal.canal_depuis_l_appli()
+                cfg = core.charger_config(EXEMPLE)
+                avant = [f["cle_env"] for f in cfg["ia"]["fournisseurs"]]
+                principal.reglages_depuis_l_appli(cfg)
                 self.assertEqual(os.environ["NTFY_TOPIC"], attendu)
+                apres = [f["cle_env"] for f in cfg["ia"]["fournisseurs"]]       # l'ordre des services IA choisi dans l'appli
+                self.assertEqual(apres, ["MISTRAL_API_KEY"] + [c for c in avant if c != "MISTRAL_API_KEY"] + ["AUTRE_API_KEY"] if e is etat else avant)
 
     def test_carte_repliee_en_francais(self):
         """Carte repliée : titre français et conclusion ; dépliée : titre original et signalements."""

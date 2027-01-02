@@ -8,16 +8,16 @@ import time
 
 from . import sante, stockage
 from .core import RACINE, Base, Http, aujourd_hui, est_exclu, log, themes_correspondants
-from .sources import clinicaltrials, europepmc, openalex, pubmed, rss
+from .sources import clinicaltrials, europepmc, hal, openalex, pubmed, rss
 
 DATA = RACINE / "data"
 FICHIER = DATA / "articles.json"      # ancien format ; la base est dans data/articles/ (voir stockage.py)
 ETAT = DATA / "etat.json"
 SOURCES_API = {"pubmed": pubmed, "europepmc": europepmc, "openalex": openalex,
-               "clinicaltrials": clinicaltrials}
+               "clinicaltrials": clinicaltrials, "hal": hal}
 # OpenAlex (recherche avec racinisation) et ClinicalTrials.gov (recherche dans toute la fiche,
 # y compris lieux et critères) renvoient beaucoup de bruit : leurs résultats sont refiltrés.
-FILTRE_LOCAL = {"openalex", "clinicaltrials"}
+FILTRE_LOCAL = {"openalex", "clinicaltrials", "hal"}
 
 
 def proteger_favoris(base: Base, etat: dict | None) -> set[str] | None:
@@ -163,6 +163,9 @@ def fenetre(cfg: dict, etat: dict, source: str, jour: dt.date) -> int:
     normal = c.get("jours_glissants", 4)
     if not etat.get("derniere_collecte"):
         return c.get("jours_initiaux", 21)
+    connues = set(etat.get("sources_ok") or {})
+    if source not in connues and set(SOURCES_API) - {source} <= connues:      # source ajoutée depuis : première recherche
+        return max(normal, c.get("jours_initiaux", 21))
     derniere = (etat.get("sources_ok") or {}).get(source) or etat["derniere_collecte"]
     try:
         absence = (jour - dt.date.fromisoformat(derniere[:10])).days

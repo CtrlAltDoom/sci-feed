@@ -1606,11 +1606,60 @@
     });
   }
 
+  // ---------- réglages : clé IA ----------
+  // La clé reste dans les secrets GitHub de la veille, que personne ne peut relire : l'appli guide, sans jamais la voir.
+  const IAS = {
+    GEMINI_API_KEY: ["Google", "https://aistudio.google.com/apikey", "Conseillé : l'offre gratuite la plus généreuse."],
+    LLM_API_KEY: ["OpenRouter", "https://openrouter.ai/settings/keys", "Gratuit jusqu'à 50 demandes par jour, souvent plus lent."],
+    MISTRAL_API_KEY: ["Mistral", "https://console.mistral.ai/api-keys", "IA française, offre gratuite « Experiment ». Un numéro de téléphone est demandé."],
+    AUTRE_API_KEY: ["Autre service", "", "Pour un service « compatible OpenAI », par exemple Groq. Vérifiez ses tarifs avant."],
+  };
+  let iaOuverte = "";                       // service dont le mode d'emploi est déplié
+  const ordreIA = () => {                   // ordre choisi ici, sinon celui de config.yaml
+    const voulu = ((etat.reglages && etat.reglages.ia_ordre) || (DATA.meta.ia_ordre || []).join(",")).split(",");
+    return [...new Set([...voulu, ...Object.keys(IAS)])].filter((k) => IAS[k]);
+  };
+  function majIA() {
+    const cles = DATA.meta.ia_cles || [], ordre = ordreIA(), la = ordre.filter((k) => cles.includes(k)).map((k) => IAS[k][0]);
+    $("ia-resume").textContent = la.length ? "✓ " + la.join(", ") : DATA.meta.ia ? "✓ active" : "non activée";
+    $("ia-resume").className = "sec-resume" + (la.length || DATA.meta.ia ? " ok" : "");
+    $("ia-etat").textContent = la.length || DATA.meta.ia ? "Une IA résume vos articles en français." : "Aucune clé trouvée à la dernière mise à jour : les articles s'affichent sans résumé en français.";
+    $("ia-liste").innerHTML = ordre.map((k, i) => `<li><b>${IAS[k][0]}</b> ${cles.includes(k) ? "✓ clé trouvée" : "<small>pas de clé</small>"}
+      <button class="lien" type="button" data-ia="${k}">${cles.includes(k) ? "Changer la clé" : "Ajouter une clé"}</button>${i ? ` <button class="lien" type="button" data-ia-monter="${k}" aria-label="Essayer ${IAS[k][0]} plus tôt">↑ Monter</button>` : ""}</li>`).join("");
+    const s = iaOuverte, compte = sync.depotParDefaut().split("/")[0], nom = DOSSIER_SITE.split("/")[1];
+    $("ia-guide").hidden = !s;
+    if (!s) return;
+    $("ia-titre").textContent = "Clé " + IAS[s][0]; $("ia-note").textContent = IAS[s][2]; $("ia-secret").textContent = s;
+    const autre = s === "AUTRE_API_KEY";
+    $("ia-creer").hidden = autre; $("ia-autre").hidden = !autre;
+    if (autre) { let d = {}; try { d = JSON.parse(etat.reglages.ia_autre || "{}"); } catch (e) { } $("ia-url").value = d.url || ""; $("ia-modele").value = d.modele || ""; }
+    else $("ia-obtenir").href = IAS[s][1];
+    $("ia-github").href = compte && nom ? `https://github.com/${compte}/${nom}/settings/secrets/actions` : "https://github.com/";
+  }
+  function brancherIA() {
+    $("ia-liste").addEventListener("click", (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      if (b.dataset.ia) { iaOuverte = iaOuverte === b.dataset.ia ? "" : b.dataset.ia; majIA(); return; }
+      const o = ordreIA(), i = o.indexOf(b.dataset.iaMonter);
+      [o[i - 1], o[i]] = [o[i], o[i - 1]];
+      poser("reglages", "ia_ordre", o.join(",")); enregistrer(); majIA();
+      $("ia-message").textContent = sync.actif() ? `Ordre enregistré : ${o.map((k) => IAS[k][0]).join(", puis ")}.`
+        : "Ordre gardé sur cet appareil seulement. Connectez-le à votre coffre, dans « Synchronisation entre appareils », pour qu'il serve cette nuit.";
+    });
+    for (const id of ["ia-url", "ia-modele"]) $(id).addEventListener("change", () => {
+      const url = $("ia-url").value.trim(), modele = $("ia-modele").value.trim();
+      poser("reglages", "ia_autre", url || modele ? JSON.stringify({ url, modele }) : ""); enregistrer();
+      $("ia-message").textContent = url && !/^https:\/\/[\w.-]+(:\d+)?(\/[\w./-]*)?$/.test(url) ? "L'adresse doit commencer par https:// et ne contenir ni espace ni « ? »." : url && modele ? "Service enregistré." : "";
+    });
+    $("ia-copier").addEventListener("click", async () => { $("ia-message").textContent = await copier(iaOuverte, $("perso")) ? "Nom copié." : "Copie impossible : recopiez le nom à la main."; });
+  }
+
   // ---------- réglages : bases interrogées ----------
   const BASES = {
     pubmed: ["PubMed", "https://pubmed.ncbi.nlm.nih.gov/", "la référence en médecine et en santé, psychologie comprise"],
     europepmc: ["Europe PMC", "https://europepmc.org/", "sciences de la vie, et études pas encore relues (PsyArXiv, medRxiv, bioRxiv…)"],
     openalex: ["OpenAlex", "https://openalex.org/", "toutes les disciplines, utile pour la psychologie et les sciences humaines"],
+    hal: ["HAL", "https://hal.science/", "l'archive ouverte française : surtout des thèses et des mémoires introuvables ailleurs"],
     clinicaltrials: ["ClinicalTrials.gov", "https://clinicaltrials.gov/", "les essais cliniques en cours ou prévus"],
   };
   function majSources() {
@@ -1625,7 +1674,7 @@
   function majResumes() {
     const n = mesSujets().length, c = Object.keys(etat.cachees).filter((k) => etat.cachees[k]).length;
     $("sujets-resume").textContent = [n ? `${n} à moi` : "", c ? `${c} masquée${c > 1 ? "s" : ""}` : ""].filter(Boolean).join(" · ");
-    majNotifs(); majSources();
+    majNotifs(); majIA(); majSources();
     $("apparence-resume").textContent = $("fond-resume").textContent ? "Fond : " + $("fond-resume").textContent : "";
     $("gouts-actif").checked = !gouts.coupe();
     $("gouts-resume").textContent = gouts.coupe() ? "coupé" : gouts.actif() ? "actif" : "";
@@ -1717,7 +1766,7 @@
       sync.connecter(j, d).then(majSync);
       majSync();
     });
-    brancherNotifs();
+    brancherNotifs(); brancherIA();
     $("sync-maintenant").addEventListener("click", () => sync.maintenant().then(majSync));
     $("sync-deconnecter").addEventListener("click", () => { sync.deconnecter(); majSync(); });
     $("perso-puces").addEventListener("change", (e) => {

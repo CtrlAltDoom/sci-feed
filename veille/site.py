@@ -197,11 +197,14 @@ def construire(cfg: dict, inline: bool = False, articles: list[dict] | None = No
     }
     # « où sont cherchées les études » et « notifications », dans les réglages de l'appli (le canal n'y est jamais écrit)
     src = cfg.get("sources") or {}
-    meta["sources"] = [s for s in ("pubmed", "europepmc", "openalex", "clinicaltrials") if (src.get(s) or {}).get("actif", True)]
+    meta["sources"] = [s for s in ("pubmed", "europepmc", "openalex", "hal", "clinicaltrials") if (src.get(s) or {}).get("actif", False)]
     rss = src.get("rss") or {}
     if rss.get("actif", True):
         meta["flux"] = [str(f.get("nom") or "") for f in (rss.get("flux") or []) + (rss.get("flux_libres") or []) if f.get("nom")]
-    meta["ia"] = bool((cfg.get("ia") or {}).get("actif", True) and resume_ia.ChaineLLM(cfg.get("ia") or {}).clients)
+    ia = cfg.get("ia") or {}
+    meta["ia"] = bool(ia.get("actif", True) and resume_ia.ChaineLLM(ia).clients)
+    meta["ia_ordre"] = [(f or {}).get("cle_env", "LLM_API_KEY") for f in ia.get("fournisseurs") or [{}]]
+    meta["ia_cles"] = [c for c in meta["ia_ordre"] if os.environ.get(c)]         # noms des secrets remplis, jamais les clés
     meta["notifs"] = bool(os.environ.get("NTFY_TOPIC"))
     if (cfg.get("site") or {}).get("ancien_gist"):
         meta["ancien_gist"] = True                 # l'appli accepte aussi une clé « gist » (veille d'avant le coffre privé)

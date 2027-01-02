@@ -13,6 +13,7 @@
     python -m veille reste_rattrapage  # affiche reste=N (articles sans fiche IA ; 0 si ia.rattrapage.auto: false)
 """
 import argparse
+import json
 import logging
 import os
 import re
@@ -47,15 +48,29 @@ def profil_depuis_l_appli(cfg: dict):
     ia["profil_lecteur"] = profil or "lecteur scientifique (clinicien ou chercheur)."
 
 
-def canal_depuis_l_appli():
-    """Canal ntfy créé dans les réglages de l'appli (rangé dans le coffre privé). Plus récent que le secret
-    NTFY_TOPIC, il le remplace. Jamais écrit dans le journal, public, des tâches GitHub."""
+def reglages_depuis_l_appli(cfg: dict):
+    """Réglages faits dans l'appli (rangés dans le coffre privé) : ordre des services IA, et canal ntfy. Plus
+    récent que le secret NTFY_TOPIC, ce canal le remplace ; jamais écrit dans le journal, public, des tâches GitHub."""
     from . import notifications
     if not notifications.etat_configure():
         return
     etat = notifications.etat_appli()
     reg = etat.get("reglages") if isinstance(etat, dict) else None
-    canal = str((reg if isinstance(reg, dict) else {}).get("canal") or "")
+    reg = reg if isinstance(reg, dict) else {}
+    ordre = [x for x in str(reg.get("ia_ordre") or "").split(",") if x]
+    ia = cfg.get("ia") or {}
+    try:                                       # « Autre service » : adresse et modèle dans l'appli, clé en secret
+        autre = json.loads(reg.get("ia_autre") or "{}")
+        url, modele = str(autre.get("url") or "").strip(), str(autre.get("modele") or "").strip()
+    except (ValueError, TypeError, AttributeError):
+        url = modele = ""
+    if ia.get("fournisseurs") and modele and re.fullmatch(r"https://[\w.-]+(:\d+)?(/[\w./-]*)?", url):
+        ia["fournisseurs"] = ia["fournisseurs"] + [{"nom": "Autre service", "base_url": url.removesuffix("/chat/completions"),
+                                                    "cle_env": "AUTRE_API_KEY", "modeles": [modele]}]
+    if ordre and ia.get("fournisseurs"):       # les services que l'appli ne connaît pas restent à la suite
+        rang = lambda f: ordre.index(c) if (c := (f or {}).get("cle_env", "LLM_API_KEY")) in ordre else len(ordre)
+        ia["fournisseurs"] = sorted(ia["fournisseurs"], key=rang)
+    canal = str(reg.get("canal") or "")
     if re.fullmatch(r"[A-Za-z0-9_-]{16,64}", canal):
         if os.environ.get("GITHUB_ACTIONS"):
             print(f"::add-mask::{canal}", flush=True)
@@ -84,8 +99,8 @@ def main():
     garde_proprietaire(cfg)
     if args.action in ("tout", "resumer", "notifier", "audio"):
         profil_depuis_l_appli(cfg)
-    if args.action in ("tout", "notifier", "suivi", "site"):
-        canal_depuis_l_appli()
+    if args.action in ("tout", "notifier", "suivi", "site", "resumer", "audio"):
+        reglages_depuis_l_appli(cfg)
     if args.rattrapage:                         # réglages ia.rattrapage (durée limitée : la file reste libre)
         resume_ia.reglages_rattrapage(cfg)
     if args.duree:

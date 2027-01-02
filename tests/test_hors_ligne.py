@@ -11,7 +11,7 @@ from pathlib import Path
 from unittest import mock
 
 from veille import audio, core, dossiers, libre, notifications, pipeline, resume_ia, sante, site
-from veille.sources import clinicaltrials, europepmc, openalex, pubmed, rss
+from veille.sources import clinicaltrials, europepmc, hal, openalex, pubmed, rss
 EXEMPLE = Path(__file__).resolve().parent / "config_exemple.yaml"   # thèmes d'exemple (le config.yaml du moteur est vide)
 
 AUJ = core.aujourd_hui().isoformat()
@@ -179,6 +179,8 @@ def faux_get(self, url, params=None, **kw):
         return Reponse(EUROPEPMC)
     if "clinicaltrials" in url:
         return Reponse(CT)
+    if "archives-ouvertes" in url:
+        return Reponse({"response": {"numFound": 0, "docs": []}})
     return Reponse(RSS)
 
 
@@ -193,6 +195,28 @@ class FauxLLM:
                    "resultats_cles": ["52 % vs 27 % de répondeurs (p = 0,004)"], "niveau_preuve": "4",
                    "qualite_methodo": "correcte", "pertinence": 5, "limites": ["monocentrique"]} for i in ids]
         return "```json\n" + json.dumps({"fiches": fiches}) + "\n```", "faux-modele"
+
+
+class TestHal(unittest.TestCase):
+    def test_hal(self):
+        """HAL : requête, tri des vieux dépôts, thèse en français gardée ; première recherche d'une source ajoutée."""
+        q = hal.requete([["hypno*", "gut-brain*"], ["pain"]])
+        self.assertEqual(q, '(title_t:hypno* OR abstract_t:hypno* OR title_t:"gut-brain" OR abstract_t:"gut-brain") AND (title_t:"pain" OR abstract_t:"pain")')
+        these = {"docType_s": "THESE", "title_s": ["Hypnose et douleur"], "en_title_s": ["Hypnosis and pain"], "abstract_s": ["Résumé"],
+                 "en_abstract_s": ["Hypnosis in chronic pain."], "producedDate_s": "2026", "uri_s": "https://hal.science/tel-1", "authFullName_s": ["A B"]}
+        docs = [these, dict(these, producedDate_s="2017-08"), dict(these, abstract_s=None, en_abstract_s=None), dict(these, docType_s="ART", journalTitle_s="Douleurs", producedDate_s="2026-12-01")]
+        jour = dt.date(2027, 1, 2)
+        a, b = hal.analyser(docs, jour)
+        self.assertEqual((a["titre"], a["resume"], a["revue"], a["types"], a["url"]), ("Hypnose et douleur", "Hypnosis in chronic pain.", "HAL (thèse)", ["Thèse"], "https://hal.science/tel-1"))
+        self.assertEqual((b["revue"], b["types"]), ("Douleurs", []))
+        self.assertEqual(hal.analyser(docs, jour, True)[0]["titre"], "Hypnosis and pain")
+        class Refus:
+            def get(self, *a, **k): return Reponse({"error": {"msg": "syntaxe"}})
+        with self.assertRaises(ValueError):
+            hal.collecter({"collecte": {}}, Refus(), {"id": "x", "_groupes": [["a"]]}, jour, jour)
+        etat = {"derniere_collecte": "2027-01-01T04:00", "sources_ok": {s: "2027-01-01" for s in pipeline.SOURCES_API if s != "hal"}}
+        c = {"collecte": {"jours_initiaux": 21, "jours_glissants": 4}}
+        self.assertEqual([pipeline.fenetre(c, etat, s, jour) for s in ("pubmed", "hal")], [4, 21])
 
 
 class TestVeille(unittest.TestCase):
